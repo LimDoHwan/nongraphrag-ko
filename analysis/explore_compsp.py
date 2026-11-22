@@ -5,14 +5,14 @@ compsp    : comp 엔티티(연속 명사 결합) + 공백으로 나뉜 어절 �
 gazcompsp : gazcomp(사전 최장 일치 우선) + 사전에 안 잡힌 명사에 compsp 규칙. 사전은 논문의 PMI·4B·31B 증류 사전.
 compsp +조정 : comp와 같은 검색 조정 6종(dense-seed 0.5/1.0 × PRF 없음/문서/문장, β=0.6).
 
-부록 B 41개 시스템과 분리된 목록(analysis/systems_explore.csv)을 쓴다. 응답 생성·판정 조건은 논문의
+통합 결과표의 41개 시스템과 분리된 목록(analysis/systems_explore.csv)을 쓴다. 응답 생성·판정 조건은 논문의
 10개 비교 시스템(◆)과 같다(gemma-4-31B-it, QA_SYS, 출력 한도 2,000, gpt-4o 판정). 단 compsp +조정 6종의 출력 한도는
 짝이 되는 comp +조정 행과 같게 했다(dense0.5 +PRF(문장)만 2,000, 나머지 256). 그래서 이 5개 행의 GPT-Acc·Contain은
 같은 조정의 comp 행과만 비교하고, compsp 기본과는 R@5(응답과 무관)로 비교한다.
 실험 코드: scripts/explore_compsp/ (README 참조).
 
-원고 대응(2026-11-01 21단계): <표 25> H2 검정 결과: compsp(A) 대 comp·noun(B), GPT-Acc(짝 비교 acc 표의 compsp 대 comp·noun 행),
-부록 B <표 54> ☆행, 부록 C <표 66>, <표 68>.
+원고 대응(2026-11-22 원고 30단계 번호): <표 24> H2 검정 결과: compsp(A) 대 comp·noun(B), GPT-Acc(짝 비교 acc 표의 compsp 대 comp·noun 행),
+통합 결과표(RESULTS.md)의 ☆ 행, 부록 B <표 59>, <표 61>.
 
 실행: python analysis/explore_compsp.py
 """

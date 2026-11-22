@@ -13,12 +13,12 @@ H5. 질의–문단 유사도의 가중 계수(pnw)를 원논문 기본값(0.05)
   R7  정점 위치의 불확실성: admin_full 문항 단위 부트스트랩(2,000회, 시드 고정)으로 full 최고 pnw의 분포.
       판정에는 쓰지 않는다
   R13 ④ 다중 도약 유지(2026-11-01 원고 요청, 스윕 결과를 본 뒤 추가한 기준): full 최고점 대 0.05의
-      admin full·hard R@5. 보정 없는 0.05에서 유의하게 낮지 않으면 충족(판정은 원고 쪽)
+      admin full·hard R@5. 보정 없는 0.05에서 유의하게 낮으면 기각, 아니면 기각되지 않음(판정은 원고 쪽)
 
 정확 McNemar(양측), 95% CI는 짝지은 비율 차이의 정규 근사(common.mcnemar). 차이는 A − B (%p). 다중 비교 보정 없음.
 최고점은 full R@5를 보고 고른 점이므로 ①·② 검정은 탐색적이다.
 
-원고 대응(2026-11-01 22절): 제4장 제5절 1항 <표 39>(R6 판정표, ③의 2.0·5.0 비교 포함, R13 ④), <표 40>(R7 부트스트랩).
+원고 대응(2026-11-22 원고 30단계 번호): 제4장 제5절 1항 <표 37>(R6 판정표, ③의 2.0·5.0 비교 포함, R13 ④), <표 38>(R7 부트스트랩).
 
 실행: python analysis/h5_tests.py
 """
@@ -106,7 +106,7 @@ def main():
             res = load({"admin_folder": f, "wiki_folder": f}, "admin_single")
             print(line(f"{name} · {p}", test(res, van["admin_single"], "acc")))
 
-    print("\n## R6. H5 판정표 (원고 <표 39>, admin R@5, 차이는 A − B %p, 괄호는 b/c와 p)\n")
+    print("\n## R6. H5 판정표 (원고 <표 37>, admin R@5, 차이는 A − B %p, 괄호는 b/c와 p)\n")
     print("| 계열 | full 최고 pnw | single (0.05 → 최고점) | ① 최고점 대 0.05 | ② 최고점 대 Vanilla [95% CI] "
           "| ③-1 full 2.0 대 최고점 | ③-1 full 5.0 대 최고점 | ③-2 hard 정점 | ③-2 hard 2.0 대 정점 | ③-2 hard 5.0 대 정점 |")
     print("|:--|--:|--:|:--|:--|:--|:--|--:|:--|:--|")
@@ -117,7 +117,7 @@ def main():
               f"{short(r['r1'])} | {short(r['r2'], ci=True)} | {short(r['r31']['2.0'])} | {short(r['r31']['5.0'])} | "
               f"{tie(r['hpeak'], r['hties'])} | {h[0]} | {h[1]} |")
 
-    print("\n## R13. <표 39> ④ 최고점 대 0.05 (다중 도약 유지): full / hard "
+    print("\n## R13. <표 37> ④ 최고점 대 0.05 (다중 도약 유지): full / hard "
           "(admin R@5, A = full 최고점, B = 0.05, 괄호는 b/c와 p)\n")
     print("| 계열 | full 최고 pnw | full (0.05 → 최고점) | ④ full 최고점 대 0.05 [95% CI] "
           "| hard (0.05 → 최고점) | ④ hard 최고점 대 0.05 [95% CI] |")
@@ -127,7 +127,7 @@ def main():
                  for d in ("admin_full", "admin_hard")]
         print(f"| {r['name']} | {r['best']} | {cells[0]} | {cells[1]} |")
 
-    print(f"\n## R7. full 최고 pnw의 부트스트랩 분포 (원고 <표 40>, admin_full 문항 단위, {N_BOOT:,}회, 시드 {SEED}, "
+    print(f"\n## R7. full 최고 pnw의 부트스트랩 분포 (원고 <표 38>, admin_full 문항 단위, {N_BOOT:,}회, 시드 {SEED}, "
           "같은 값이면 가장 작은 pnw)\n")
     pnws = boot[0][2]
     print("| 계열 | 표본 최고점 | 최빈값 | " + " | ".join(pnws) + " |")

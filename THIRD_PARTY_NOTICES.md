@@ -11,7 +11,7 @@
   - `hipporag2_korean.py`의 기본 설정값(동의어 간선 임계값 0.8, `passage_node_weight` 0.05, damping 0.5 등)은 원 저장소의 기본값을 따랐습니다.
 - OpenIE 프롬프트는 `src/track_02/graphrag/hipporag2.py`, `openie_4b.py`, `openie_4b_rerun.py`가, `engine.py`의 `QA_SYS`는 `src/track_02/common/`의 응답 재생성 스크립트와 `scripts/rerun_wiki_v2.py`, `scripts/explore_compsp/compsp_eval.py`가 가져다 씁니다.
 - 사실 필터 프롬프트(`FILTER_PROMPT`)는 원 저장소의 문구를 옮긴 것이 아니라 새로 작성했습니다.
-- 원고 부록 E에 기록한 파일 해시를 유지하려고 소스 파일 안에는 고지를 넣지 않고 이 파일에 둡니다.
+- README의 "구현 파일 해시와 데이터 체크섬"에 기록한 파일 해시를 유지하려고 소스 파일 안에는 고지를 넣지 않고 이 파일에 둡니다.
 
 원 저장소의 라이선스 전문은 다음과 같습니다.
 

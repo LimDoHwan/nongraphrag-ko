@@ -3,13 +3,13 @@
 학과 제출 자료의 "데이터 파일(CSV)"용으로, 원고 검정에 쓴 문항별 결과를 긴 형식(한 행 = 집합 × 시스템 × 문항)으로 낸다.
 열 설명(데이터 딕셔너리)은 analysis/item_level_data_dictionary.md이며, 출력 폴더에 데이터딕셔너리.md로 함께 복사한다.
 
-- 문항별결과_시스템.csv : 부록 B <표 54>의 51행(41개 시스템 + ☆ 탐색 조건 10개) × 4개 집합. <표 21>의 행은 모두 여기에 들어 있다
-- 문항별결과_스윕.csv   : 문단 가중 계수 스윕, 8개 계열 × 계수 11단계 × admin 3개 집합의 R@5 (<표 39>, 부록 F <표 81>~<표 83>)
+- 문항별결과_시스템.csv : 통합 결과표(RESULTS.md)의 51행(41개 시스템 + ☆ 탐색 조건 10개) × 4개 집합. 원고 <표 20>의 행은 모두 여기에 들어 있다
+- 문항별결과_스윕.csv   : 문단 가중 계수 스윕, 8개 계열 × 계수 11단계 × admin 3개 집합의 R@5 (원고 <표 37>. 계수별 R@5 원자료는 원고에 싣지 않음)
 - 문항별결과_스윕확인용.csv : 스윕 중 GPT-Acc를 확인용으로 낸 4개 점(comp 0.5·1.0, 4B 증류 사전 0.2·1.0) × admin 3개 집합
 
 질의·정답 문장은 넣지 않고 문항 ID로만 식별한다(AI 허브 원본 질의응답 재배포 금지).
 UTF-8(BOM 포함)로 써서 Excel에서 한글이 깨지지 않게 한다.
-쓴 뒤 CSV를 다시 읽어 집계한 값을 analysis/reference/appendix_b.csv(부록 B 수록값)와 대조한다.
+쓴 뒤 CSV를 다시 읽어 집계한 값을 analysis/reference/appendix_b.csv(통합 결과표 41개 시스템 행의 기준값)와 대조한다.
 
 실행: python analysis/item_level_csv.py [--out 출력 폴더]   (기본 출력: item_level/)
 """
@@ -27,7 +27,7 @@ EXPLORE = list(csv.DictReader(open(ROOT / "analysis" / "systems_explore.csv", en
 EXPLORE_LONG = {"compsp", "gazcompsp(PMI)", "gazcompsp(4B 증류 NER+RE)", "gazcompsp(31B 증류 NER+RE)",
                 "compsp +dense0.5 +PRF(문장)"}
 SETS = ["admin_single", "admin_full", "admin_hard"]
-# 스윕 파일 접두어 → (원고 부록 F의 계열 이름, PRF(문장) 사용, <표 54>의 대응 시스템)
+# 스윕 파일 접두어 → (계열 이름, PRF(문장) 사용, 통합 결과표의 대응 시스템)
 SERIES = {
     "comp": ("comp", 0, "comp"),
     "noun": ("noun", 0, "noun"),
@@ -113,7 +113,7 @@ def main():
 
 
 def verify(out):
-    """시스템 CSV를 다시 읽어 집계하고 부록 B 수록값(analysis/reference/appendix_b.csv, 41행)과 대조한다."""
+    """시스템 CSV를 다시 읽어 집계하고 통합 결과표 기준값(analysis/reference/appendix_b.csv, 41행)과 대조한다."""
     agg = defaultdict(lambda: [0, 0, 0, 0, 0])   # n, acc, contain, r5 합, r5 수
     with open(out / "문항별결과_시스템.csv", encoding="utf-8-sig") as f:
         for r in csv.DictReader(f):
@@ -136,8 +136,8 @@ def verify(out):
             cells += 1
             if got is None or f"{got:.3f}" != v:
                 bad += 1
-                print(f"  불일치: {r['name']} {col} 부록 B {v} / CSV {got}")
-    print(f"부록 B 수록값 대조: {cells}칸 중 불일치 {bad}칸")
+                print(f"  불일치: {r['name']} {col} 기준값 {v} / CSV {got}")
+    print(f"통합 결과표 기준값 대조: {cells}칸 중 불일치 {bad}칸")
 
 
 if __name__ == "__main__":

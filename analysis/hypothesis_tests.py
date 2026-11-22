@@ -1,15 +1,15 @@
 """제4장 가설 검정표 재생성 (정확 McNemar, 양측).
 
-  <표 22> H1 보조 비교(추출 범위): noun 대 nnp
-  <표 23> 복합명사 결합과 통계 사전의 효과: comp 대 noun(H2의 근거), gazcomp(PMI) 대 comp(추가 분석)
-  <표 26> H3 (가) 대표 조건: comp·gazcomp(PMI) 대 HippoRAG2(31B)
-  <표 27> H3 (가) 사전 출처 대응쌍: gazcomp(PMI) 대 4B·31B 증류 사전
-  <표 30> 구축 LLM 규모: 4B 대 31B (증류 사전, HippoRAG2 그래프)
-  <표 43> H5 관련(제4장 제5절 제3항): 검색 조정 6개 구성 대 comp (다중 도약 R@5)
-  <표 42>의 single 대 comp 열(R@5 값은 <표 44>): 검색 조정 6개 구성 대 comp (단일 도약 R@5)
+  <표 21> H1 보조 비교(추출 범위): noun 대 nnp
+  <표 22> 복합명사 결합과 통계 사전의 효과: comp 대 noun(H2의 근거), gazcomp(PMI) 대 comp(추가 분석)
+  <표 25> H3 (가) 대표 조건: comp·gazcomp(PMI) 대 HippoRAG2(31B)
+  <표 26> H3 (가) 사전 출처 대응쌍: gazcomp(PMI) 대 4B·31B 증류 사전
+  <표 29> 구축 LLM 규모: 4B 대 31B (증류 사전, HippoRAG2 그래프)
+  부록 B <표 64> H5 관련(본문은 제4장 제5절 제3항): 검색 조정 6개 구성 대 comp (다중 도약 R@5)
+  부록 B <표 63>의 single 대 comp 열(R@5 값은 <표 65>): 검색 조정 6개 구성 대 comp (단일 도약 R@5)
 
-표 번호는 2026-11-01 원고 21단계 기준(15단계와 같음). noun 대 nnp는 H1의 보조 비교로 판정에 쓰지 않음(H1 판정은 h1_vanilla_tests.py, 0.05/4).
-판정 유의수준: H5 관련(<표 43>) 0.05 (보정 없음), H3 (가) 0.05 (보정 없음, 제3장 제5절).
+표 번호는 2026-11-22 원고 30단계 번호. noun 대 nnp는 H1의 보조 비교로 판정에 쓰지 않음(H1 판정은 h1_vanilla_tests.py, 0.05/4).
+판정 유의수준: H5 관련(부록 B <표 64>) 0.05 (보정 없음), H3 (가) 0.05 (보정 없음, 제3장 제5절).
 표의 "b/c"는 A만 맞힌 문항 수 / B만 맞힌 문항 수, 차이는 A − B (%p)와 95% 신뢰구간.
 
 실행: python analysis/hypothesis_tests.py
@@ -42,31 +42,31 @@ def full_plan(r5_single=True):
 
 
 def main():
-    table("<표 22> H1 보조 비교(추출 범위): noun 대 nnp", "noun", "nnp (원논문 대응)", full_plan())
+    table("<표 21> H1 보조 비교(추출 범위): noun 대 nnp", "noun", "nnp (원논문 대응)", full_plan())
 
-    print("\n## <표 23> 복합명사 결합과 통계 사전의 효과")
+    print("\n## <표 22> 복합명사 결합과 통계 사전의 효과")
     table("comp 대 noun (H2의 근거)", "comp", "noun", [(d, "acc") for d in MULTI] + [(d, "r5") for d in ADMIN])
     table("gazcomp(PMI) 대 comp (추가 분석)", "gazcomp(PMI)", "comp", [(d, "acc") for d in MULTI] + [(d, "r5") for d in ADMIN])
 
-    print("\n## <표 26> H3 (가) 대표 조건")
+    print("\n## <표 25> H3 (가) 대표 조건")
     for a in ("comp", "gazcomp(PMI)"):
         table(f"{a} 대 HippoRAG2 (31B 그래프)", a, "HippoRAG2 (31B 그래프)", full_plan())
 
-    print("\n## <표 27> H3 (가) 사전 출처 대응쌍")
+    print("\n## <표 26> H3 (가) 사전 출처 대응쌍")
     for b in ("gazcomp(4B 증류 NER+RE)", "gazcomp(31B 증류 NER+RE)"):
         table(f"gazcomp(PMI) 대 {b}", "gazcomp(PMI)", b, full_plan())
 
-    print("\n## <표 30> 구축 LLM 규모 (A = 4B, B = 31B)")
+    print("\n## <표 29> 구축 LLM 규모 (A = 4B, B = 31B)")
     plan = [("wiki_ko", "acc")] + [(d, k) for d in ("admin_full", "admin_hard", "admin_single") for k in ("acc", "r5")]
     table("증류 사전", "gazcomp(4B 증류 NER+RE)", "gazcomp(31B 증류 NER+RE)", plan)
     table("HippoRAG2 그래프", "HippoRAG2 (4B 그래프)", "HippoRAG2 (31B 그래프)", plan)
 
     configs = ["comp +dense0.5 +PRF(문장)", "comp +dense0.5", "comp +dense1.0",
                "comp +dense0.5 +PRF(문서)", "comp +dense1.0 +PRF(문서)", "comp +dense1.0 +PRF(문장)"]
-    print("\n## <표 43> H5 관련(제4장 제5절 제3항): 검색 조정 구성 대 comp (R@5)")
+    print("\n## 부록 B <표 64> H5 관련(본문은 제4장 제5절 제3항): 검색 조정 구성 대 comp (R@5)")
     for c in configs:
         table(c, c, "comp", [(d, "r5") for d in ADMIN])
-    print("\n## <표 42>의 single 대 comp 열(R@5 값은 <표 44>): 단일 도약 R@5, 검색 조정 구성 대 comp")
+    print("\n## 부록 B <표 63>의 single 대 comp 열(R@5 값은 <표 65>): 단일 도약 R@5, 검색 조정 구성 대 comp")
     for c in configs:
         table(c, c, "comp", [("admin_single", "r5")])
 
