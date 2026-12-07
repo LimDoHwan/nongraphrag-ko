@@ -1,0 +1,64 @@
+{
+ "dataset": "admin_full",
+ "n_sample": 50,
+ "seed": 42,
+ "model": "gemma-4-31B-it",
+ "concurrency": 1,
+ "started": "2026-12-06 07:48:42",
+ "filter_prompt": "원본 HippoRAG2(지시문 + 예시 10개)",
+ "retrieval": "원본 출발 가중치 + 사실 간선 2배",
+ "filter": {
+  "graphrag-org-fix": {
+   "calls_per_query": 1,
+   "prompt_tokens": {
+    "n": 50,
+    "mean": 3068.02,
+    "median": 3067.5,
+    "min": 3033,
+    "max": 3104
+   },
+   "completion_tokens": {
+    "n": 50,
+    "mean": 55.92,
+    "median": 55.0,
+    "min": 22,
+    "max": 115
+   },
+   "seconds": {
+    "n": 50,
+    "mean": 2.56,
+    "median": 2.56,
+    "min": 1.03,
+    "max": 5.2
+   },
+   "top5_same_as_stored": 50,
+   "ppr_mode": 43
+  },
+  "graphrag-4b-fix": {
+   "calls_per_query": 1,
+   "prompt_tokens": {
+    "n": 50,
+    "mean": 3066.12,
+    "median": 3062.5,
+    "min": 3028,
+    "max": 3105
+   },
+   "completion_tokens": {
+    "n": 50,
+    "mean": 55.36,
+    "median": 55.0,
+    "min": 22,
+    "max": 112
+   },
+   "seconds": {
+    "n": 50,
+    "mean": 2.52,
+    "median": 2.5,
+    "min": 1.02,
+    "max": 5.06
+   },
+   "top5_same_as_stored": 50,
+   "ppr_mode": 42
+  }
+ }
+}

@@ -11,8 +11,22 @@ track_01 의 한국어 HippoRAG2 재구현을 track_02 데이터셋/평가로 �
 산출: results/track_02/graphrag-org_{dataset}/predictions.json + eval.json
 
 실행: python -m src.track_02.graphrag.hipporag2 --dataset admin_hard2k --stage all --workers 8
+
+원본 방식 검색(2026-12-06 추가, --stage retrieve-orig): 위 검색의 필터 프롬프트와 출발 가중치가 원본
+HippoRAG2 코드(OSU-NLP-Group/HippoRAG, src/hipporag/)와 달라 다중 도약 검색이 낮게 측정되었다.
+retrieve-orig 는 (1) 원본 필터 프롬프트(지시문 + 예시 10개, hipporag2_filter_prompt.json),
+(2) 원본 출발 가중치(사실 점수를 전체 사실에서 min-max 정규화 → 엔티티가 나오는 문서 수로 나눔 →
+여러 사실에 나오면 평균 → 상위 5개 엔티티만), (3) 사실 간선 무게 2배(원본은 양방향으로 등록)를 쓴다.
+검색만 하고 results/track_02/p1_retrieval/gfix_{variant}_{dataset}.json 에 쓴다(응답 생성은
+common/p1_gen_answers.py --groups D). 기존 --stage qa 의 동작은 바꾸지 않았다.
+(3)의 2배는 원본 커밋 d437bfb(2025-09-04, 이 구현을 만들 때의 main)의 동작이다. 원본은 2026-08-23의
+커밋 2f52a86 부터 무방향 그래프에서 사실 간선을 한 번만 등록한다(2026-10-06의 d5c8329 도 같다).
+--fact-edge 1 은 그 판처럼 2배를 하지 않고 gfix1x_{variant}_{dataset}.json 에 쓴다(민감도 분석,
+응답 생성은 --groups F).
 """
 import argparse
+import difflib
+import hashlib
 import json
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -41,6 +55,12 @@ def paths(dataset, variant=""):
     """variant="": 31B OpenIE(기본). variant="4b": 캐시된 4b OpenIE 재사용.
     variant="4bv2": 컨텍스트 한도 교란 제거 후 재추출한 E4B RE(openie_4b_rerun.py) 사용.
     반환 (graph_cache_dir, results_dir, openie_dir)."""
+    if variant in ("4bp1r3", "31bp1r3", "haiku55p1r3", "sonnet55p1r3") or variant.endswith("brinj"):
+        # "...brinj": 연결어를 강제로 넣은 추출(p1_bridge_oracle.py, 2026-12-04 탐색)
+        # 추출 프롬프트 조정 실험(2026-12): prompt_dev_p1.py --all 로 뽑은 추출을 재사용
+        return (CACHE_ROOT / f"hipporag2_{variant}_{dataset}",
+                RESULTS_ROOT / f"graphrag-{variant}_{dataset}",
+                CACHE_ROOT / f"openie_{variant}_{dataset}" / "openie")
     if variant == "4bv2":
         return (CACHE_ROOT / f"hipporag2_4bv2_{dataset}",
                 RESULTS_ROOT / f"graphrag-4bv2_{dataset}",
@@ -217,6 +237,130 @@ def build_graph_and_embeddings(dataset, variant=""):
     return g, ent_list, entities, facts, ent_vecs, fact_vecs, pass_vecs
 
 
+# ------------------------------ 3-0) 원본 방식 검색 ------------------------------
+FILTER_ORIG_FILE = Path(__file__).with_name("hipporag2_filter_prompt.json")
+FILTER_ORIG_INPUT = (
+    "[[ ## question ## ]]\n{question}\n\n[[ ## fact_before_filter ## ]]\n{fact_before_filter}\n\n"
+    "Respond with the corresponding output fields, starting with the field `[[ ## fact_after_filter ## ]]` "
+    "(must be formatted as a valid Python Fact), and then ending with the marker for `[[ ## completed ## ]]`.")
+LINKING_TOPK = 5          # 원본 linking_top_k: 출발점으로 쓰는 엔티티 수
+
+
+def orig_filter_template():
+    """원본 필터 프롬프트(지시문 + 예시 10개) → 메시지 목록(질문 직전까지)."""
+    pr = json.load(open(FILTER_ORIG_FILE, encoding="utf-8"))
+    tpl = [{"role": "system", "content": pr["system"]}]
+    for d in pr["demos"]:
+        tpl += [{"role": "user", "content": FILTER_ORIG_INPUT.format(
+                    question=d["question"], fact_before_filter=d["fact_before_filter"])},
+                {"role": "assistant", "content":
+                    f"[[ ## fact_after_filter ## ]]\n{d['fact_after_filter']}\n\n[[ ## completed ## ]]"}]
+    return tpl
+
+
+def orig_filter_kept(raw, cand):
+    """필터 응답 → 남긴 후보의 순번 목록. 원본처럼 가장 비슷한 후보에 맞춘다(순서 유지, 중복 제거)."""
+    seg = raw.split("[[ ## fact_after_filter ## ]]")[-1].split("[[ ## completed ## ]]")[0]
+    gen = [f for f in parse_json(seg, "fact") if isinstance(f, list) and len(f) >= 3]
+    cs = [str([s, r, o]) for s, r, o, _ in cand]
+    idx = []
+    for f in gen:
+        j = cs.index(difflib.get_close_matches(str(f[:3]), cs, n=1, cutoff=0.0)[0])
+        if j not in idx:
+            idx.append(j)
+    return idx[:FACT_TOPK]
+
+
+def run_retrieve_orig(dataset, workers, variant="", out=None, fact_edge=2):
+    """원본 방식으로 검색만 한다. 그래프와 임베딩은 이미 만든 것을 쓴다(없으면 중단).
+    필터 응답은 {graph_cache}/filter_orig/{sha1(질문 + 후보)}.json 에 둔다(있으면 다시 부르지 않음).
+    출력 파일이 이미 있으면 덮어쓰지 않고 문항별 상위 5개가 같은지만 비교해 알린다."""
+    import igraph as ig
+    texts, pids, questions = load_pp(dataset)
+    cache, _, _ = paths(dataset, variant)
+    assert (cache / "graph.pkl").exists(), f"그래프가 없다: {cache} (--stage graph 먼저)"
+    g = ig.Graph.Read_Pickle(str(cache / "graph.pkl"))
+    meta = json.load(open(cache / "graph_meta.json", encoding="utf-8"))
+    ent_list = meta["entities"]
+    entities = {e: i for i, e in enumerate(ent_list)}
+    facts = [tuple(f) for f in meta["facts"]]
+    z = np.load(cache / "embeddings.npz")
+    fact_vecs, pass_vecs = z["fact"], z["passage"]
+    nE, nP = len(ent_list), len(pids)
+    assert fact_edge in (1, 2)
+    if fact_edge == 2:
+        w = list(g.es["weight"])                  # 사실 간선 무게 2배(원본 d437bfb 는 (a,b)와 (b,a)를 모두 등록)
+        for s, r, o, pi in facts:
+            if s != o:
+                w[g.get_eid(entities[s], entities[o])] += 1.0
+        g.es["weight"] = w
+    df = np.zeros(nE)                             # 엔티티가 나오는 문서 수
+    for i in range(nP):
+        for e in g.neighbors(nE + i):
+            df[e] += 1
+    emb, llm, tpl = Embedder(), LLMClient(), orig_filter_template()
+    fcache = cache / "filter_orig"
+    fcache.mkdir(parents=True, exist_ok=True)
+
+    def retrieve(q):
+        qv = np.asarray(emb.encode(q["question"]), dtype="float32")
+        fs = fact_vecs @ qv
+        top = np.argsort(fs)[::-1][:FACT_TOPK]
+        cand = [facts[i] for i in top]
+        fj = json.dumps({"fact": [[s, r, o] for s, r, o, _ in cand]}, ensure_ascii=False)
+        cf = fcache / (hashlib.sha1((q["question"] + fj).encode()).hexdigest() + ".json")
+        if not cf.exists():
+            raw = llm.chat(tpl + [{"role": "user", "content": FILTER_ORIG_INPUT.format(
+                question=q["question"], fact_before_filter=fj)}], max_tokens=512)
+            json.dump({"raw": raw}, open(cf, "w", encoding="utf-8"), ensure_ascii=False)
+        kept = orig_filter_kept(json.load(open(cf, encoding="utf-8"))["raw"], cand)
+        dpr = pass_vecs @ qv
+        reset = np.zeros(nE + nP)
+        reset[nE:] = (dpr - dpr.min()) / (dpr.max() - dpr.min() + 1e-9) * PASSAGE_NODE_WEIGHT
+        fmm = (fs - fs.min()) / (fs.max() - fs.min() + 1e-9)
+        pw, occ = {}, {}
+        for j in kept:
+            (s, r, o, _), fi = cand[j], top[j]
+            for e in (s, o):
+                if e in entities:
+                    k = entities[e]
+                    pw[k] = pw.get(k, 0.0) + fmm[fi] / max(df[k], 1)
+                    occ[k] = occ.get(k, 0) + 1
+        if not pw:
+            return [pids[int(i)] for i in np.argsort(dpr)[::-1][:RETRIEVAL_TOPK]], "dense_fallback", len(kept)
+        for sc, k in sorted(((pw[k] / occ[k], k) for k in pw), reverse=True)[:LINKING_TOPK]:
+            reset[k] = sc
+        pr = np.array(g.personalized_pagerank(damping=DAMPING, reset=reset.tolist(), weights="weight")[nE:])
+        return [pids[int(i)] for i in np.argsort(pr)[::-1][:RETRIEVAL_TOPK]], "ppr", len(kept)
+
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        res = list(ex.map(retrieve, questions))
+    v = variant or "org"
+    items = []
+    for q, (ret, mode, nk) in zip(questions, res):
+        # wiki_ko 의 supporting 은 문서 ID가 아니라 근거 트리플이라 R@5를 내지 않는다
+        r5 = int(set(map(str, q["supporting"])) <= set(ret)) if q.get("supporting") and not dataset.startswith("wiki") else None
+        items.append({"id": q["id"], "retrieved": ret, "r5": r5, "mode": mode, "n_kept": nk})
+    scored = [x["r5"] for x in items if x["r5"] is not None]
+    print(f"[retrieve-orig] {v} {dataset} 사실 간선 {fact_edge}배: n={len(items)} "
+          f"R@5={(sum(scored) / len(scored) if scored else float('nan')):.3f} "
+          f"벡터 검색 대체={sum(x['mode'] != 'ppr' for x in items)}", flush=True)
+    tag = "fix" if fact_edge == 2 else "fix1x"
+    out = Path(out) if out else RESULTS_ROOT / "p1_retrieval" / f"g{tag}_{v}_{dataset}.json"
+    if out.exists():
+        old = {str(x["id"]): list(map(str, x["retrieved"])) for x in json.load(open(out, encoding="utf-8"))["items"]}
+        same = sum(old.get(str(x["id"])) == x["retrieved"] for x in items)
+        print(f"[retrieve-orig] 출력 파일이 이미 있어 덮어쓰지 않음: {out.name} — 상위 5개가 같은 문항 {same}/{len(items)}", flush=True)
+        return same == len(items)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    json.dump({"system": f"graphrag-{v}-{tag}", "variant": v, "dataset": dataset,
+               "method": "원본 필터 프롬프트 + 원본 출발 가중치 + 사실 간선 2배" if fact_edge == 2
+               else "원본 필터 프롬프트 + 원본 출발 가중치 (사실 간선 2배 없음)", "n": len(items), "items": items},
+              open(out, "w", encoding="utf-8"), ensure_ascii=False)
+    print(f"[retrieve-orig] 저장: {out}", flush=True)
+    return True
+
+
 # ------------------------------ 3) 검색 + QA ------------------------------
 def run_retrieval_qa(dataset, workers, no_judge, variant=""):
     import igraph as ig
@@ -352,13 +496,19 @@ def run_retrieval_qa(dataset, workers, no_judge, variant=""):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", required=True)
-    ap.add_argument("--stage", choices=["openie", "graph", "qa", "all"],
+    ap.add_argument("--stage", choices=["openie", "graph", "qa", "all", "retrieve-orig"],
                     default="all")
+    ap.add_argument("--out", default=None, help="retrieve-orig 의 출력 파일(기본: p1_retrieval/gfix_*.json)")
+    ap.add_argument("--fact-edge", type=int, default=2, choices=[1, 2],
+                    help="retrieve-orig 의 사실 간선 무게 배수(2: 원본 d437bfb, 1: 원본 2f52a86 이후). 1이면 gfix1x_*.json")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--no-judge", action="store_true")
-    ap.add_argument("--variant", default="", choices=["", "4b", "4bv2"],
+    ap.add_argument("--variant", default="", choices=["", "4b", "4bv2", "4bp1r3", "31bp1r3", "haiku55p1r3", "sonnet55p1r3"],
                     help="4b: 캐시된 gemma-4-4b OpenIE로 그래프 구축")
     args = ap.parse_args()
+    if args.stage == "retrieve-orig":
+        run_retrieve_orig(args.dataset, args.workers, args.variant, args.out, args.fact_edge)
+        return
     if args.stage in ("openie", "all") and not args.variant:
         run_openie(args.dataset, args.workers)  # 4b OpenIE는 openie_4b로 별도 추출됨
     if args.stage == "graph":

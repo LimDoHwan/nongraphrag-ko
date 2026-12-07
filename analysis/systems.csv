@@ -1,7 +1,7 @@
 no,name,main10,wiki_folder,wiki_dataset,admin_folder,runner,extract,tag,pnw,prf_beta,prf_sent,topk_kw,glossary_wiki_ko,glossary_admin_single,glossary_admin_full,glossary_admin_hard
 1,Vanilla RAG,1,vanillarag,wiki_ko,vanillarag,vanillarag,,,,,0,,,,,
-2,HippoRAG2 (31B 그래프),1,graphrag-org,wiki_ko,graphrag-org,hipporag2,,,,,0,,,,,
-3,HippoRAG2 (4B 그래프),1,graphrag-4bv2,wiki_ko,graphrag-4b,hipporag2,,4b,,,0,,,,,
+2,HippoRAG2 (31B 그래프),1,graphrag-org-fix,wiki_ko,graphrag-org-fix,hipporag2,,,,,0,,,,,
+3,HippoRAG2 (4B 그래프),1,graphrag-4bv2-fix,wiki_ko,graphrag-4b-fix,hipporag2,,4b,,,0,,,,,
 4,nnp (원논문 대응),1,linearrag-org-nnp,wiki_ko_v2,linearrag-org-nnp,linearrag,nnp,,,,0,,,,,
 5,noun,1,linearrag-new-noun,wiki_ko_v2,linearrag-new-noun,linearrag,noun,,,,0,,,,,
 6,comp,1,linearrag-new-comp,wiki_ko_v2,linearrag-new-comp,linearrag,comp,,,,0,,,,,

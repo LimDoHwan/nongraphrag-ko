@@ -69,6 +69,16 @@ def _load_admin_single():
     return passages, questions
 
 
+def _load_admin_neutral(fname="questions_neutral.json", cfile="chunks_full.json"):
+    """보조 집합(2026-12-05 탐색): admin_full 코퍼스 그대로 + 중립 규칙 연결어로 합성한 질문."""
+    chunks = json.load(open(DATA / "admin_ko" / cfile, encoding="utf-8"))
+    passages = [{"id": str(c["passage_id"]), "text": c["text"]} for c in chunks]
+    qs = json.load(open(DATA / "admin_ko" / fname, encoding="utf-8"))
+    questions = [{"id": q["id"], "question": q["question"], "answer": q["answer"],
+                  "supporting": [str(p) for p in q.get("supporting_facts", [])]} for q in qs]
+    return passages, questions
+
+
 def _load_admin_hard2k():
     chunks = json.load(open(DATA / "admin_ko" / "chunks_hard2k.json", encoding="utf-8"))
     passages = [{"id": str(c["passage_id"]), "text": c["text"]} for c in chunks]
@@ -91,6 +101,14 @@ def load_dataset(name: str):
         return _load_admin_full()
     if name == "admin_single":
         return _load_admin_single()
+    if name == "admin_neutral":
+        return _load_admin_neutral()
+    if name == "admin_neutral2":  # 31B 품질 채점으로 고른 111문항
+        return _load_admin_neutral("questions_neutral_v2.json")
+    if name == "admin_sub2":  # 111문항 + Sonnet 작성 문항, 확장 코퍼스(scripts/p4_build_sub2.py)
+        return _load_admin_neutral("questions_neutral_v3.json", "chunks_sub2.json")
+    if name == "admin_sub111":  # 111문항 + 축소 코퍼스(scripts/p3_build_sub111.py)
+        return _load_admin_neutral("questions_neutral_v2.json", "chunks_sub111.json")
     if name == "admin_hard2k":
         return _load_admin_hard2k()
     raise ValueError(f"unknown dataset: {name}")

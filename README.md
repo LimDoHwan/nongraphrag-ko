@@ -222,7 +222,8 @@ python hypothesis_revision_tests.py    # compsp·noun 대 증류 사전, 증류 
 
 | 단계 | 질의당 호출 | 입력 토큰(평균) | 출력 토큰(평균) | 시간(평균, 초) |
 |:--|--:|--:|--:|--:|
-| HippoRAG2 필터 | 1 | 232 | 35 | 1.6 |
+| HippoRAG2 필터: 원본 프롬프트(지시문 + 예시 10개), 현재 결과표의 값을 낸 방식. 2026-12-06 측정, `filter_orig_summary.json` | 1 | 3,066~3,068 | 55~56 | 2.5~2.6 |
+| HippoRAG2 필터: 이전 구현의 자작 프롬프트(2026-10-18 측정, `summary.json`) | 1 | 232 | 35 | 1.6 |
 | 응답 생성(방식별 범위) | 1 | 2,023~2,119 | 196~241 | 9.2~11.2 |
 | LinearRAG 검색(PRF 포함) | 0 | — | — | — |
 
@@ -291,13 +292,65 @@ python supplementary_analysis.py
 | (없음) | 부록 E 보완 분석 | `analysis/supplementary_analysis.py` |
 | 제4장 제5절의 검색 조정 보조 결과 표 3개 | 부록 B 10절 <표 63>~<표 65> | `analysis/hypothesis_tests.py`, `analysis/hypothesis_revision_tests.py` |
 
+## 8. HippoRAG2 질의 단계를 원 저장소 방식에 맞춰 다시 냄 (2026-12-05~07)
+
+통합 결과표(`RESULTS.md`)의 HippoRAG2 두 행은 2026-12-07부터 이 절의 방식으로 다시 낸 값입니다. 그래프와 OpenIE 추출 결과는 그대로이고 질의 단계만 바뀌었습니다.
+
+**경위.** HippoRAG2 재구현의 질의 단계를 원 저장소(OSU-NLP-Group/HippoRAG `src/hipporag/`, 커밋 `d437bfb`, 2025-09-04, 구현할 때 받은 사본의 `main` 끝)와 대조해 보니 세 곳이 달랐습니다.
+
+| 항목 | 원 저장소(`d437bfb`) | 이전 구현(`--stage qa`) | 지금 쓰는 방식(`--stage retrieve-orig`) |
+|:--|:--|:--|:--|
+| 사실 필터 프롬프트 | DSPy 지시문과 예시 10개(영어) | 예시 없는 한국어 지시문 | 원 저장소의 지시문과 예시 10개를 영어 원문 그대로(`hipporag2_filter_prompt.json`) |
+| PPR 출발 엔티티 가중치 | 사실 점수(min-max 정규화)를 엔티티가 나오는 문서 수로 나누고 여러 사실에 나오면 평균, 상위 5개 엔티티만 | 질의–사실 코사인 값을 그대로 더함, 개수 제한 없음 | 원 저장소와 같음 |
+| 사실 간선의 무게 | (주어, 목적어)와 (목적어, 주어)를 모두 등록해 문서–엔티티 간선의 2배 | 1배 | 2배 |
+
+**값의 변화**(이전 구현 → 지금, 정답률은 gpt-4o 판정).
+
+| 시스템 | wiki_ko 정답률 | admin single 정답률 / R@5 | admin full 정답률 / R@5 | admin hard 정답률 / R@5 |
+|:--|:--|:--|:--|:--|
+| HippoRAG2 (31B 그래프) | 0.793 → 0.800 | 0.933 → 0.940 / 0.927 → 0.933 | 0.652 → 0.667 / 0.545 → 0.584 | 0.233 → 0.252 / 0.194 → 0.214 |
+| HippoRAG2 (4B 그래프) | 0.750 → 0.784 | 0.917 → 0.937 / 0.923 → 0.937 | 0.649 → 0.659 / 0.509 → 0.556 | 0.262 → 0.272 / 0.175 → 0.214 |
+
+- 새 결과 폴더는 `results/track_02/graphrag-org-fix_*`, `graphrag-4b-fix_admin_*`, `graphrag-4bv2-fix_wiki_ko`이고 `analysis/systems.csv`가 이 폴더를 가리킵니다. 이전 구현의 폴더(`graphrag-org_*`, `graphrag-4b_admin_*`, `graphrag-4bv2_wiki_ko`)도 그대로 두었습니다. `analysis/reference/appendix_b.csv`의 두 행 22칸도 새 값으로 바꿨습니다(`master_table.py` 불일치 0칸).
+- 가설 검정 표(`hypothesis_tests.py`, `hypothesis_revision_tests.py`, `explore_compsp.py`, `supplementary_analysis.py`, `cost.py`)의 HippoRAG2 대비 행은 새 값으로 계산됩니다. 원고의 해당 표는 이 값으로 바꾸는 중이므로, 그 전 원고의 수치와는 다를 수 있습니다.
+- 필터 프롬프트가 길어져 질의 1건당 필터 입력 토큰이 약 232개에서 약 3,067개로 늘었습니다(5절의 표, `results/track_02/query_llm_usage/filter_orig_summary.json`).
+
+**실행 순서**(색인 캐시가 있어야 합니다).
+
+```bash
+python -m src.track_02.graphrag.hipporag2 --dataset admin_full --stage retrieve-orig --workers 8      # 검색만. 31B 그래프. --variant 4b / 4bv2 로 4B 그래프
+python -m src.track_02.common.p1_gen_answers --groups D E    # 검색 결과에 공통 조건(QA_SYS, 출력 한도 2,000, 온도 0)으로 응답 생성. D = admin, E = wiki_ko
+python -m src.track_02.common.p1_judge --names graphrag-org-fix graphrag-4b-fix --sets 'admin_*'      # gpt-4o-2024-08-06 판정. 같은 (질문, 정답, 답)의 기존 판정은 다시 쓰지 않고 가져다 씀
+python -m src.track_02.common.p1_judge --names graphrag-org-fix graphrag-4bv2-fix --sets 'wiki_ko*'   # wiki_ko
+```
+
+- `p1_gen_answers.py`와 `p1_judge.py`는 실험 때 쓴 그대로이며, 공개하지 않은 2026-12 탐색 실험의 입력 경로도 들어 있습니다(입력이 없는 묶음은 건너뜁니다). 응답과 검색 결과를 결과 폴더 형식(`predictions.json`, `eval.json`)으로 묶은 일회용 스크립트는 넣지 않았고 결과 폴더를 제공합니다.
+
+**원 저장소와 여전히 다른 점과 그 영향.**
+
+- 원 저장소는 커밋 `2f52a86`(2026-08-23)부터 사실 간선을 한 번만 등록합니다(현재 `main` 끝 `d5c8329`도 같음). 이 저장소의 값은 구현 당시 판인 `d437bfb`의 동작(2배)을 따릅니다.
+- 유사어 간선: 원 저장소는 영숫자(A-Za-z0-9)가 3자 이상인 엔티티에서만 유사어 간선을 냅니다(유사도 0.8 이상, 최대 100개). 이 구현은 모든 엔티티에서 상위 5개(0.8 이상)를 냅니다. 한글만으로 된 엔티티에서 유사어 간선이 나가지 않는 원 규칙을 그대로 따르지 않은 것입니다.
+- 이 두 가지를 바꿔 admin 세 집합을 다시 재 보았습니다(결과 폴더는 넣지 않았습니다). 조건은 (가) 이 저장소의 값, (나) 유사어 간선은 그대로 두고 사실 간선만 1배, (다) 유사어 간선까지 원 규칙으로 맞춘 `d437bfb` 재현, (라) 유사어 간선까지 원 규칙으로 맞춘 `d5c8329` 재현입니다.
+
+| 그래프 | 집합 | (가) 정답률 / R@5 | (나) | (다) | (라) |
+|:--|:--|:--|:--|:--|:--|
+| 31B | full | 0.667 / 0.584 | 0.685 / 0.599 | 0.652 / 0.566 | 0.659 / 0.566 |
+| 31B | hard | 0.252 / 0.214 | 0.291 / 0.262 | 0.214 / 0.184 | 0.252 / 0.194 |
+| 31B | single | 0.940 / 0.933 | 0.937 / 0.930 | 0.933 / 0.927 | 0.933 / 0.923 |
+| 4B | full | 0.659 / 0.556 | 0.677 / 0.570 | 0.656 / 0.548 | 0.659 / 0.548 |
+| 4B | hard | 0.272 / 0.214 | 0.311 / 0.272 | 0.291 / 0.204 | 0.291 / 0.233 |
+| 4B | single | 0.937 / 0.937 | 0.927 / 0.927 | 0.930 / 0.937 | 0.923 / 0.933 |
+
+- 그래프 행 자체의 정답률은 (가)와 나머지 세 조건 사이에 유의한 차이가 없습니다(정확 McNemar 양측, 18개 비교 모두 p ≥ 0.125).
+- LinearRAG와의 짝 검정에서 조건에 따라 유의성이 달라지는 칸이 있습니다. LLM을 쓰지 않는 구성(comp, 통계 사전)이 hard에서 31B 그래프보다 높다는 결과는 (가)·(다)·(라)에서 유의하고(정답률 p = 0.0009~0.029) (나)에서만 유의하지 않습니다(p = 0.099~0.17). 4B 그래프에 대해서는 hard 정답률 차이가 (가)의 통계 사전에서만 유의합니다(p = 0.043). 증류 사전과 compsp가 hard에서 두 그래프보다 높다는 결과는 네 조건 모두에서 유의합니다(정답률 p ≤ 0.043).
+
 ## 공개하지 않은 것
 
 | 항목 | 이유 | 대신 제공하는 것 |
 |:--|:--|:--|
 | AI-Hub 원문, 원문이 든 검색 코퍼스 | AI 허브 데이터 이용정책: 원본·단순 전처리본 재배포 금지 | 코퍼스별 문서 ID 목록 + 체크섬, 복원 스크립트 |
 | admin single 질의·정답 텍스트와 모델 출력 | AI-Hub 원본 질의응답의 부분집합. 맞힌 모델 출력은 원본 정답과 같은 문자열이라, 문항 ID 목록과 합치면 원본 정답이 복원됨 | (문항 ID, 문서 ID, 원본 QA 순번) 목록. 결과 파일의 정오 판정(`gpt4o`, `contain`)과 검색 결과는 그대로. 출력 12,300건은 `prediction: null`, `prediction_withheld: true` |
-| admin full·hard·hard2k 결과 중 추론 과정이 든 긴 모델 출력 (1,965건) | 출력 한도에 걸려 최종 답 없이 추론 과정만 남은 출력으로, 원문 인용이 들어 있을 수 있음. 기준: 200자 초과 또는 "Thought" 포함 | 정오 판정은 그대로. 해당 항목은 `prediction: null`, `prediction_withheld: true`. full·hard·hard2k의 나머지 단답 14,212건과 wiki_ko 출력 41,000건은 공개 |
+| admin full·hard·hard2k 결과 중 추론 과정이 든 긴 모델 출력 (1,958건) | 출력 한도에 걸려 최종 답 없이 추론 과정만 남은 출력으로, 원문 인용이 들어 있을 수 있음. 기준: 200자 초과 또는 "Thought" 포함 | 정오 판정은 그대로. 해당 항목은 `prediction: null`, `prediction_withheld: true`. full·hard·hard2k의 나머지 단답 14,219건과 wiki_ko 출력 41,000건은 공개 |
 | 색인 캐시(OpenIE 결과, 임베딩) | 원문 조각 포함, 용량 | 재실행으로 생성 |
 
 ## 알려진 제약
@@ -305,7 +358,7 @@ python supplementary_analysis.py
 - **admin single의 선별 스크립트가 없습니다.** 300문항의 목록(`questions_admin_single_ids.json`)으로 정확히 복원할 수는 있지만, 고른 규칙은 코드로 남아 있지 않습니다. 데이터로 확인되는 사실은 다음과 같습니다. 300문항 모두 Validation 분할의 원본 질의응답이며, 문서당 1문항입니다. 카테고리 구성은 Validation 분할의 구성 비율을 따릅니다. 방해 문서 10,000개는 정답 문서를 뺀 원천 풀에서 뽑았습니다.
 - **증류 사전 구축 스크립트(`distill_glossary.py`)는 복원본입니다.** 원 스크립트가 남아 있지 않아 산출물을 대조해 규칙을 복원했습니다. wiki_ko 4B 사전은 (낱말, 빈도) 집합까지 같게 재현됩니다.
 - **실행 시 어떤 사전을 썼는지는 기록되지 않았습니다.** `systems.csv`의 사전 파일은 색인 캐시를 각 후보 사전으로 다시 추출해 정확히 일치하는 것을 찾아 정했습니다. compdict(admin)만은 표본 문서에서 `glossary.json`과 거의 같은 `glossary_clean.json`이 구별되지 않아, 다른 PMI 조건과 같은 `glossary.json`으로 두었습니다.
-- **HippoRAG2는 공식 패키지가 아니라 원논문을 따라 재구현했습니다**(`src/track_02/graphrag/hipporag2.py`, `src/track_01/graph_rag/hipporag2_korean.py`). OpenIE 프롬프트와 질의응답 프롬프트는 원 저장소(OSU-NLP-Group/HippoRAG, MIT)의 템플릿을 한국어로 번역한 것입니다(`THIRD_PARTY_NOTICES.md`).
+- **HippoRAG2는 공식 패키지가 아니라 원논문을 따라 재구현했습니다**(`src/track_02/graphrag/hipporag2.py`, `src/track_01/graph_rag/hipporag2_korean.py`). OpenIE 프롬프트와 질의응답 프롬프트는 원 저장소(OSU-NLP-Group/HippoRAG, MIT)의 템플릿을 한국어로 번역한 것입니다(`THIRD_PARTY_NOTICES.md`). 질의 단계(사실 필터 프롬프트, PPR 출발 엔티티 가중치, 사실 간선 무게)는 2026-12-07부터 원 저장소 커밋 `d437bfb`의 동작에 맞춘 `--stage retrieve-orig`의 결과를 씁니다. 원 저장소와 여전히 다른 점(유사어 간선을 내는 규칙, 원 저장소가 2026-08-23에 바꾼 사실 간선 등록 방식)과 그 영향은 8절에 적었습니다.
 - **LinearRAG도 원 저장소 코드가 아니라 원 저장소(DEEP-PolyU/LinearRAG) 구현을 따라 재구현했습니다**(`src/track_02/linearrag/engine.py`).
   - 라이선스: LinearRAG 원 저장소(DEEP-PolyU/LinearRAG, 커밋 5da5262, 2026-06-11 취득, GPL-3.0)의 코드를 참고해 계산식과 기본값을 맞추었으나, 원 코드를 복사하지 않고 새로 작성했습니다. 원 저장소 코드는 이 저장소에 포함되어 있지 않습니다.
   - 같은 점: 씨앗 엔티티 선택, 문장 단위 활성화 전파, 문서 점수(정규화 유사도 × passage_ratio + log(1 + 엔티티 보너스)), 문서–엔티티 끈 무게(등장 횟수 비율), 개인화 페이지랭크(prpack)의 계산식이 원 저장소와 같습니다. 설정값 7개(top-5, 반복 3, 문장 1, passage_ratio 1.5, passage_node_weight 0.05, damping 0.5, 임계값 0.5)는 원 저장소 `config.py`의 기본값입니다. 원 저장소의 2wiki 실행 스크립트는 임계값 0.4·passage_ratio 0.05를 쓰는데, 이 연구는 두 코퍼스 모두 기본값을 썼습니다.
@@ -325,7 +378,7 @@ python supplementary_analysis.py
 | 파일 | 공개본 경로 | 원고에 실었던 해시 | 공개본 해시 | 차이 |
 |:--|:--|:--|:--|:--|
 | `hipporag2_korean.py` | `src/track_01/graph_rag/hipporag2_korean.py` | `9d2fd188b65e` | `9d2fd188b65e` | 같음 |
-| `graphrag/hipporag2.py` | `src/track_02/graphrag/hipporag2.py` | `efdb985ef65e` | `efdb985ef65e` | 같음. 처음 기록한 해시는 `50f83806b21c`(2026-09-14)이다. 그 뒤 wiki_ko의 4B 재추출판을 돌리려고 실행 옵션 `--variant 4bv2`를 추가했다. 바뀐 곳은 캐시·결과 경로, 결과 폴더 이름 표기, 옵션 선택지, OpenIE 단계 실행 조건 4곳뿐이다. 이 4곳을 되돌리면 `50f83806b21c`가 그대로 나온다. 검색 함수(`run_retrieval_qa`)는 바뀌지 않았으므로 31B·4B 그래프 결과는 변경 전 코드와 같다. 공개본은 실험 작업본과 같은 파일이다 |
+| `graphrag/hipporag2.py` | `src/track_02/graphrag/hipporag2.py` | `efdb985ef65e` | `fa2971550cfc` | 다름(2026-12-07). 원본 방식 검색 단계 `--stage retrieve-orig`(함수 `orig_filter_template`, `orig_filter_kept`, `run_retrieve_orig`)와 2026-12 탐색 실험용 `--variant` 선택지를 더해 해시가 바뀌었다. 이전 구현의 검색·응답 함수(`run_retrieval_qa`, `--stage qa`)는 그대로이다. 함께 쓰는 프롬프트 파일 `src/track_02/graphrag/hipporag2_filter_prompt.json`의 해시는 `32b0f416e01e`이다. `efdb985ef65e`에 대한 이전 설명: 처음 기록한 해시는 `50f83806b21c`(2026-09-14)이다. 그 뒤 wiki_ko의 4B 재추출판을 돌리려고 실행 옵션 `--variant 4bv2`를 추가했다. 바뀐 곳은 캐시·결과 경로, 결과 폴더 이름 표기, 옵션 선택지, OpenIE 단계 실행 조건 4곳뿐이다. 이 4곳을 되돌리면 `50f83806b21c`가 그대로 나온다. 검색 함수(`run_retrieval_qa`)는 바뀌지 않았으므로 31B·4B 그래프 결과는 변경 전 코드와 같다. 공개본은 실험 작업본과 같은 파일이다 |
 | `linearrag/engine.py` | `src/track_02/linearrag/engine.py` | `74c3c47ee54f` | `74c3c47ee54f` | 같음 |
 | `vanillarag/run.py` | `src/track_02/vanillarag/run.py` | `351787976145` | `351787976145` | 같음 |
 | `openie_4b.py` | `src/track_02/graphrag/openie_4b.py` | `abf34607b72a` | `abf34607b72a` | 같음. 실험 작업본의 해시는 `f841466e0c45`이다. 공개 정제로 내부 서버 주소를 환경변수 `OPENIE_4B_URL`로 바꾸고 `import os`를 추가했다. 그 밖에는 같다 |

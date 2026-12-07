@@ -10,7 +10,8 @@
   - 질의응답 시스템 프롬프트(`src/track_01/graph_rag/hipporag2_korean.py`와 `src/track_02/linearrag/engine.py`의 `QA_SYS`): 원 저장소 `src/hipporag/prompts/templates/rag_qa_musique.py`의 시스템 프롬프트("As an advanced reading comprehension assistant …", Thought/Answer 형식)를 한국어로 번역했습니다. LinearRAG 원 저장소도 같은 영어 프롬프트를 씁니다.
   - `hipporag2_korean.py`의 기본 설정값(동의어 간선 임계값 0.8, `passage_node_weight` 0.05, damping 0.5 등)은 원 저장소의 기본값을 따랐습니다.
 - OpenIE 프롬프트는 `src/track_02/graphrag/hipporag2.py`, `openie_4b.py`, `openie_4b_rerun.py`가, `engine.py`의 `QA_SYS`는 `src/track_02/common/`의 응답 재생성 스크립트와 `scripts/rerun_wiki_v2.py`, `scripts/explore_compsp/compsp_eval.py`가 가져다 씁니다.
-- 사실 필터 프롬프트(`FILTER_PROMPT`)는 원 저장소의 문구를 옮긴 것이 아니라 새로 작성했습니다.
+- 사실 필터 프롬프트는 두 가지입니다. `src/track_02/graphrag/hipporag2_filter_prompt.json`은 원 저장소 `src/hipporag/prompts/filter_default_prompt.py`(커밋 `d437bfb1805278b81e20c82357ed3f7d90f14901`)의 지시문과 예시 10개를 영어 원문 그대로 옮긴 것이며, `hipporag2.py --stage retrieve-orig`가 씁니다(2026-12-07 추가, 현재 결과표의 HippoRAG2 두 행). `hipporag2_korean.py`의 `FILTER_PROMPT`는 원 저장소의 문구를 옮긴 것이 아니라 새로 작성한 것으로, 이전 구현(`--stage qa`)이 씁니다.
+- 원본 방식 검색(`--stage retrieve-orig`)의 필터 응답 해석(원 저장소의 `difflib` 대조)과 PPR 출발 엔티티 가중치 계산은 원 저장소 `src/hipporag/HippoRAG.py`와 `rerank.py`의 동작을 따라 새로 작성했습니다.
 - README의 "구현 파일 해시와 데이터 체크섬"에 기록한 파일 해시를 유지하려고 소스 파일 안에는 고지를 넣지 않고 이 파일에 둡니다.
 
 원 저장소의 라이선스 전문은 다음과 같습니다.
