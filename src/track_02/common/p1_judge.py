@@ -36,7 +36,8 @@ def main():
     CACHE.mkdir(parents=True, exist_ok=True)
     files = [f for n in a.names for f in sorted(ANS.glob(f"{n}_{a.sets}.json"))]
     old = {}
-    for pf in glob.glob(str(RES / f"*_{a.sets}" / "predictions.json")):
+    # 읽는 순서를 고정한다(2026-12-07): 같은 (질문, 정답, 답)의 옛 판정이 폴더마다 엇갈릴 때 어느 값을 쓰는지가 실행 환경에 따라 달라지지 않게
+    for pf in sorted(glob.glob(str(RES / f"*_{a.sets}" / "predictions.json"))):
         for x in json.load(open(pf, encoding="utf-8")):
             if "gpt4o" in x:
                 old[key(x["question"], x["answer"], x.get("prediction") or "")] = bool(x["gpt4o"])
