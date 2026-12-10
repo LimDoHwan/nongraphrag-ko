@@ -488,7 +488,7 @@ python corpora_index_usage.py  # 부록 E <표 66> 색인 사용량과 처리 �
 
    검색 결과는 `results/track_02/p1_retrieval/`에 씁니다. 판례 스크립트는 `law_multi`를 검색한 뒤 `law_multi_hard`(이 저장소에서는 260문항)로 잘라 씁니다.
 
-- 문서 통계(고유명사 비율·흔한 엔티티 수·드문 엔티티 비율과 연결어·질의 통계, 원고 제4장 제6절 6항. 앞의 셋은 33단계 <표 47>에 있었고 34단계에서 원고에서 빠진 표)는 본문과 색인 캐시가 필요합니다: `python scripts/corpus_signals/corpus_signals.py`, `compare_corpora.py stats|systems|index|qent|sweep`, `compare_mech.py`, `compare_tilt.py`(원고 쪽 스크립트를 경로만 바꿔 옮김. 행정문서는 "2. 검색 재실행"의 복원 파일을 씁니다).
+- 문서 통계(고유명사 비율·흔한 엔티티 수·드문 엔티티 비율과 연결어·질의 통계, 원고 제4장 제6절 6항. 앞의 셋은 33단계 <표 47>에 있었고 34단계에서 원고에서 빠진 표)는 본문과 색인 캐시가 필요합니다: `python scripts/corpus_signals/corpus_signals.py`, `compare_corpora.py stats|systems|index|qent|sweep`, `compare_mech.py`, `compare_tilt.py`(원고 쪽 스크립트를 경로만 바꿔 옮김. 행정문서는 "2. 검색 재실행"의 복원 파일을 씁니다). 원고 제4장 제6절 6항과 제5장 제2절의 "연결어가 두 정답 문단 모두에서 31B 관계 그래프의 노드인 질의"(행정문서 19% = 54/279, 금융·법률 문서 64% = 194/303)와 hard에서 31B 그래프가 문단 B를 찾은 비율(노드이면 47%·41%, 아니면 19%·20%)은 **그래프 노드 기준**입니다. 곧 그래프 구축이 실제로 만드는 노드(개체명 목록 + 사실의 주어·목적어, 소문자·공백 한 칸으로 맞춤)로 셉니다. `compare_corpora.py index`와 `compare_mech.py`의 1)은 이 값과 함께 사실의 주어·목적어만 공백을 지우고 맞춘 값(18%·62%, 40%·21%)도 출력합니다(2026-12-11, 공유 문서 112절).
 
 ### ③ 전체 재실행
 

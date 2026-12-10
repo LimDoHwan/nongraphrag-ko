@@ -1,7 +1,8 @@
 # [공개본] 원고 쪽 tools/multi151/compare_corpora.py 를 저장소 경로로 옮긴 것이다(README 9절, 재현 수준 ②: 복원한 코퍼스와 다시 만든 색인 캐시가 필요). 계산은 같다.
+# 2026-12-11(공유 문서 112절): index 의 "다리가 두 문단에서 노드"를 두 정의로 함께 낸다. 원고 값은 그래프 노드 기준(graph_nodes)이다.
 """행정문서(admin_full)와 금융·법률 문서(finlaw_full)의 차이를 견준다(읽기만, 탐색).
 실행: python scripts/corpus_signals/compare_corpora.py [stats|systems|index|qent|sweep]"""
-import json, statistics as st, sys
+import json, re, statistics as st, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from verify_results import EXP, HERE, load, mcnemar, fmt, NAME
@@ -9,6 +10,21 @@ from verify_results import EXP, HERE, load, mcnemar, fmt, NAME
 C = EXP / "cache/track_02"
 norm = lambda s: str(s).replace(" ", "").lower()
 J = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
+# 관계 그래프 구축(src/track_02/graphrag/hipporag2.py → track_01 hipporag2_korean.norm_ent)의 노드 이름 정규화: 소문자, 공백을 한 칸으로
+norm_node = lambda s: re.sub(r"\s+", " ", str(s).strip().lower())
+
+
+def graph_nodes(o):
+    """한 문단의 OpenIE 결과(o)에서 관계 그래프가 실제로 만드는 엔티티 노드: 사실의 주어·목적어(둘 다 비지 않은 사실만) + 개체명 목록.
+    원고(36단계 보충, 공유 문서 112절)의 "연결어가 31B 관계 그래프의 노드"(행정문서 19%, 금융·법률 문서 64%)는 이 정의이다."""
+    s = set()
+    for t in o.get("triples", []):
+        if isinstance(t, list) and len(t) >= 3:
+            a, b = norm_node(t[0]), norm_node(t[2])
+            if a and b:
+                s.update((a, b))
+    s.update(x for x in (norm_node(e) for e in o.get("named_entities", []) if isinstance(e, str)) if x)
+    return s
 
 
 def data(name):
@@ -121,7 +137,7 @@ def index():
         for lab, folder in (("31B 사실", f"hipporag2_{name}_full"), ("4B 사실", f"openie_4b_{name}_full")):
             d = C / folder / "openie"
             ntr, empty, nodes = [], 0, {}
-            ents_of = {}
+            ents_of, gnodes_of = {}, {}
             for i, p in enumerate(P):
                 o = J(d / f"{i}.json")
                 tr = [t for t in o.get("triples", []) if isinstance(t, list) and len(t) >= 3]
@@ -132,12 +148,16 @@ def index():
                         if isinstance(x, str):
                             es.add(norm(x))
                 ents_of[p["id"]] = es
+                gnodes_of[p["id"]] = graph_nodes(o)
                 for e in es:
                     nodes[e] = nodes.get(e, 0) + 1
             cap = sum(1 for q in Q if norm(q["bridge"]) in ents_of[q["docs"][0]] and norm(q["bridge"]) in ents_of[q["docs"][1]])
             cap2 = sum(1 for q in Q if any(norm(q["bridge"]) in e for e in ents_of[q["docs"][0]]) and any(norm(q["bridge"]) in e for e in ents_of[q["docs"][1]]))
+            capg = sum(1 for q in Q if all(norm_node(q["bridge"]) in gnodes_of[dd] for dd in q["docs"]))
             shared = sum(1 for q in Q if ents_of[q["docs"][0]] & ents_of[q["docs"][1]])
-            print(f"{lab:8s} 문단당 사실 {st.mean(ntr):.1f}, 사실 없는 문단 {empty/len(P):.3f}, 서로 다른 노드 {len(nodes):,}, 한 문단에만 나오는 비율 {sum(v == 1 for v in nodes.values())/len(nodes):.2f} | 다리가 두 문단에서 노드 {cap/len(Q):.2f} (품은 것까지 {cap2/len(Q):.2f}) | A와 B가 노드를 하나라도 공유 {shared/len(Q):.2f}")
+            print(f"{lab:8s} 문단당 사실 {st.mean(ntr):.1f}, 사실 없는 문단 {empty/len(P):.3f}, 서로 다른 노드 {len(nodes):,}, 한 문단에만 나오는 비율 {sum(v == 1 for v in nodes.values())/len(nodes):.2f} | A와 B가 노드를 하나라도 공유 {shared/len(Q):.2f}")
+            print(f"         다리가 두 문단에서 그래프 노드(개체명 목록 + 사실의 주어·목적어, 구축 때의 정규화; 원고 값) {capg/len(Q):.3f} ({capg}/{len(Q)})"
+                  f" | 사실의 주어·목적어로 잡힘(공백 삭제) {cap/len(Q):.3f} ({cap}/{len(Q)}), 품은 것까지 {cap2/len(Q):.2f}")
 
 
 def qent():
