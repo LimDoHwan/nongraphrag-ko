@@ -1,19 +1,22 @@
 # 데이터 딕셔너리: 문항별 결과 CSV
 
-작성 2026-11-02. 제출 자료의 "데이터 파일(CSV)"과 "변수 코드북(Data Dictionary)"에 해당한다. CSV는 공개 저장소 `nongraphRAG-ko`의 `analysis/item_level_csv.py`로 만들며, 원천은 같은 저장소의 문항별 결과 파일이다(새 실행 없음). 2026-11-22에 원고 대응 표기를 원고 30단계의 번호(<표 1>~<표 91>, 부록 A~E)로 고쳤다. CSV의 내용은 바뀌지 않았다.
+작성 2026-11-02. 제출 자료의 "데이터 파일(CSV)"과 "변수 코드북(Data Dictionary)"에 해당한다. CSV는 공개 저장소 `nongraphRAG-ko`의 `analysis/item_level_csv.py`로 만들며, 원천은 같은 저장소의 문항별 결과 파일이다(새 실행 없음).
+
+- 2026-12-07: 관계 그래프 두 시스템(HippoRAG2 31B·4B 그래프)의 행을 원본 방식 질의 단계로 다시 낸 결과로 바꿨다(README 8절).
+- 2026-12-10: 금융·법률 문서(finlaw)와 판례(law)의 문항별 결과를 같은 형식으로 더했다(공유 문서 110절). wiki_ko·admin의 행은 그대로이고 두 코퍼스의 행은 그 뒤에 붙는다. 원고 대응 표기는 원고 34단계의 번호로 적었다(36단계도 번호가 같다).
 
 ## 1. 파일
 
 | 파일 | 행 수 | 한 행의 단위 | 원고 대응 |
 |:--|--:|:--|:--|
-| `문항별결과_시스템.csv` | 85,782 | 집합 × 시스템 × 문항 (51개 시스템 × 1,682문항) | 제4장 <표 19>, 공개 저장소의 통합 결과표(`RESULTS.md`). 이 시스템들 사이의 짝지은 검정(정확 McNemar)도 이 파일로 다시 계산할 수 있다 |
-| `문항별결과_스윕.csv` | 60,016 | 집합 × 계열 × 문단 가중 계수 × 문항 (8개 계열 × 11단계 × 682문항) | 제4장 <표 26>·<그림 4>와 제5절 1항의 부트스트랩 문단(33단계 <표 38>, 34단계에서 원고에서 빠진 표), 계수별 R@5 원자료(원고에는 싣지 않음) |
-| `문항별결과_스윕확인용.csv` | 2,728 | 집합 × 계열 × 계수 × 문항 (4개 점 × 682문항) | 제4장 제5절 본문의 확인용 GPT-Acc |
+| `문항별결과_시스템.csv` | 106,325 | 집합 × 시스템 × 문항. wiki_ko·admin 85,782행(51개 시스템 × 1,682문항), 금융·법률 문서 7,777행(11개 시스템 × 707문항), 판례 12,766행(13개 시스템 × 982문항) | 제4장 <표 19>(wiki_ko·admin), <표 27>(금융·법률 문서), <표 28>(판례), 공개 저장소의 통합 결과표(`RESULTS.md`). 같은 집합 안의 시스템 사이 짝지은 검정(정확 McNemar, <표 20>~<표 24>, <표 29>~<표 32>. <표 31>의 사건번호 규칙 두 조건은 검색만 하여 이 파일에 없다)도 이 파일로 다시 계산할 수 있다 |
+| `문항별결과_스윕.csv` | 208,648 | 집합 × 계열 × 문단 가중 계수 × 문항 (8개 계열 × 11단계). admin 60,016행(682문항), 금융·법률 문서 62,216행(707문항), 판례 86,416행(982문항) | 제4장 <표 26>·<그림 4>와 제5절 1항의 부트스트랩 문단(admin), <표 33>과 부록 E 제2절(세 코퍼스), 계수별 R@5 원자료(원고에는 싣지 않음) |
+| `문항별결과_스윕확인용.csv` | 2,728 | 집합 × 계열 × 계수 × 문항 (4개 점 × admin 682문항) | 제4장 제5절 본문의 확인용 GPT-Acc(admin만) |
 
 - 인코딩은 UTF-8(BOM 포함), 구분자는 쉼표이다. 첫 줄은 열 이름이다.
-- 평가 집합의 문항 수: wiki_ko 1,000 / admin_single 300 / admin_full 279 / admin_hard 103.
-- **질의·정답 문장과 모델 출력은 넣지 않았다.** admin single의 질의·정답은 AI 허브 원본 질의응답이라 재배포할 수 없으므로, 모든 파일에서 문항은 ID로만 식별한다. 문장이 필요하면 아래 3절의 파일로 연결한다.
-- 시스템별 정답률은 각 파일을 `dataset`·`system`(또는 `series`·`passage_node_weight`)으로 묶어 지표 열을 평균하면 된다. R@5는 빈칸을 뺀 평균이다.
+- 평가 집합의 문항 수: wiki_ko 1,000 / admin_single 300 / admin_full 279 / admin_hard 103 / finlaw_single 300 / finlaw_full 303 / finlaw_hard 104 / law_single 300 / law_multi 422 / law_hard 260.
+- **질의·정답 문장과 모델 출력은 넣지 않았다.** admin single, finlaw single, law single의 질의·정답은 AI 허브 원본 질의응답이라 재배포할 수 없으므로, 모든 파일에서 문항은 ID로만 식별한다. 문장이 필요하면 아래 3절의 파일로 연결한다.
+- 시스템별 정답률은 각 파일을 `dataset`·`system`(또는 `series`·`passage_node_weight`)으로 묶어 지표 열을 평균하면 된다. Contain과 R@5는 빈칸을 뺀 평균이다.
 
 ## 2. 열 정의
 
@@ -21,29 +24,29 @@
 
 | 열 | 자료형 | 정의 | 코딩·단위 | 빈칸 |
 |:--|:--|:--|:--|:--|
-| `dataset` | 문자 | 평가 집합 | `wiki_ko`, `admin_single`, `admin_full`, `admin_hard` (원고의 wiki_ko, 단일 도약 집합, 다중 도약 혼합 집합, 탐색 필수 집합) | 없음 |
-| `system_no` | 문자 | 시스템 번호 | `1`~`41` = `analysis/systems.csv`의 `no`(통합 결과표 `RESULTS.md`의 행 순서), `E1`~`E10` = `analysis/systems_explore.csv`의 행 순서(☆ 탐색 조건) | 없음 |
+| `dataset` | 문자 | 평가 집합 | `wiki_ko`, `admin_single`, `admin_full`, `admin_hard`, `finlaw_single`, `finlaw_full`, `finlaw_hard`, `law_single`, `law_multi`, `law_hard` (원고의 wiki_ko와 각 코퍼스의 단일 도약 집합, 다중 도약 혼합 집합, 탐색 필수 집합. 원고 표기로는 admin·finlaw의 single·full·hard, law의 single·multi·hard) | 없음 |
+| `system_no` | 문자 | 시스템 번호 | `1`~`41` = `analysis/systems.csv`의 `no`(통합 결과표 `RESULTS.md`의 행 순서), `E1`~`E10` = `analysis/systems_explore.csv`의 행 순서(☆ 탐색 조건), `L1`·`L2` = 판례의 대조 그래프 두 개(4.2절). 같은 시스템은 모든 집합에서 같은 번호이다 | 없음 |
 | `system` | 문자 | 시스템 이름 | 통합 결과표(`RESULTS.md`)의 행 이름에서 ◆·☆ 표시를 뺀 것. 원고 이름과의 대응은 4절 | 없음 |
-| `system_group` | 문자 | 시스템 구분 | `비교 시스템(◆)` = 원고의 10개 비교 시스템 / `기타 시스템` = 통합 결과표의 나머지 31개 / `탐색 조건(☆)` | 없음 |
-| `answer_max_tokens` | 정수 | 응답 생성의 출력 한도(토큰) | `2000` = ◆와 같은 응답 조건 / `256` = 일부 답이 잘린 조건이라 GPT-Acc·Contain은 참고값(통합 결과표의 설명) | 없음 |
+| `system_group` | 문자 | 시스템 구분 | `비교 시스템(◆)` = 원고의 10개 비교 시스템 / `기타 시스템` = 통합 결과표의 나머지 31개 / `탐색 조건(☆)` = wiki_ko·admin의 탐색 조건 / `추가 시스템` = 금융·법률 문서와 판례에서 10개 비교 시스템에 더한 compsp(원고 제3장 제3절 4항. 같은 시스템이 wiki_ko·admin에서는 탐색 조건 E1) / `대조 조건(판례)` = 사건번호 엔티티를 지운 관계 그래프 두 개 | 없음 |
+| `answer_max_tokens` | 정수 | 응답 생성의 출력 한도(토큰) | `2000` = ◆와 같은 응답 조건 / `256` = 일부 답이 잘린 조건이라 GPT-Acc·Contain은 참고값(통합 결과표의 설명). 금융·법률 문서와 판례의 행은 모두 2000 | 없음 |
 | `question_id` | 문자 | 문항 ID | 3절 | 없음 |
-| `gpt_acc` | 정수(0/1) | GPT-Acc: gpt-4o(별칭 호출. 세부 버전은 2026-09-14~15 판정분만 `gpt-4o-2024-08-06`으로 확인)가 응답이 정답과 의미상 일치한다고 판정했는지. 판정 시점은 2026년 6월부터 10월 사이로 문항마다 다를 수 있다 | 1 = 정답, 0 = 오답 | 없음 |
-| `contain` | 정수(0/1) | Contain: 조사를 떼고 정규화한 정답 문자열이 응답 안에 들어 있는지 | 1 = 포함, 0 = 미포함 | 없음 |
-| `r5` | 정수(0/1) | R@5: 문항의 정답 근거 문서가 **모두** 검색 상위 5개 안에 있는지 | 1 = 모두 포함, 0 = 아님 | **wiki_ko는 모든 행이 빈칸.** 번역 코퍼스에서 정답 근거 문서 대응을 산출할 수 없다(제3장 제2절). admin_hard의 Vanilla RAG는 적대적 필터의 정의상 모두 0이며 빈칸이 아니다 |
+| `gpt_acc` | 정수(0/1) | GPT-Acc: gpt-4o가 응답이 정답과 의미상 일치한다고 판정했는지(온도 0, 같은 질의·정답·응답은 한 번만 판정하고 재사용). wiki_ko·admin은 2026년 6월부터 12월 사이에 판정하였다. 6~10월 판정은 모델 별칭으로 호출하였고 세부 버전은 2026-09-14~15 판정분만 `gpt-4o-2024-08-06`으로 확인하였다. 관계 그래프 두 시스템의 응답 156건은 12월에 판정하였다. 판례는 2026-12-09, 금융·법률 문서는 2026-12-10에 판정하였다. 12월 판정은 모두 `gpt-4o-2024-08-06`을 지정해 호출하였고 응답의 모델 값도 같았다 | 1 = 정답, 0 = 오답 | 없음 |
+| `contain` | 정수(0/1) | Contain: 조사를 떼고 정규화한 정답 문자열이 응답 안에 들어 있는지 | 1 = 포함, 0 = 미포함 | **law_single은 모든 행이 빈칸.** 정답이 문장형 설명이어서 원고가 Contain을 산출하지 않는다(<표 28>의 주) |
+| `r5` | 정수(0/1) | R@5: 문항의 정답 근거 문서가 **모두** 검색 상위 5개 안에 있는지(단일 도약 집합은 정답 문서 1개) | 1 = 모두 포함, 0 = 아님 | **wiki_ko는 모든 행이 빈칸.** 번역 코퍼스에서 정답 근거 문서 대응을 산출할 수 없다(제3장 제2절). admin_hard, finlaw_hard, law_hard의 Vanilla RAG는 hard의 정의(밀집 검색 상위 5개에 문서 B 없음)상 모두 0이며 빈칸이 아니다 |
 
 ### 2.2 `문항별결과_스윕.csv` (검색만 실행, LLM 응답 없음)
 
 | 열 | 자료형 | 정의 | 코딩·단위 | 빈칸 |
 |:--|:--|:--|:--|:--|
-| `dataset` | 문자 | 평가 집합 | `admin_single`, `admin_full`, `admin_hard` | 없음 |
-| `series` | 문자 | 계열 | 5절의 계열 이름(원고 28단계까지 부록 F에 실었던 계수별 R@5 표의 열 이름) | 없음 |
+| `dataset` | 문자 | 평가 집합 | `admin_single`, `admin_full`, `admin_hard`, `finlaw_single`, `finlaw_full`, `finlaw_hard`, `law_single`, `law_multi`, `law_hard` | 없음 |
+| `series` | 문자 | 계열 | 5절의 계열 이름(원고 28단계까지 부록 F에 실었던 계수별 R@5 표의 열 이름). 세 코퍼스에서 같은 이름을 쓴다 | 없음 |
 | `base_system` | 문자 | 계열이 쓰는 추출 방식의 시스템 이름 | 2.1의 `system` 값. 계수 0.05가 이 시스템의 기본 설정이다 | 없음 |
 | `prf_sentence` | 정수(0/1) | PRF(문장) 사용 여부 | 1 = 사용, 0 = 사용하지 않음 | 없음 |
 | `passage_node_weight` | 실수 | 문단 가중 계수 | 0, 0.02, 0.05, 0.1, 0.2, 0.3, 0.5, 0.7, 1.0, 2.0, 5.0 (원논문 기본값 0.05) | 없음 |
 | `question_id` | 문자 | 문항 ID | 3절 | 없음 |
 | `r5` | 정수(0/1) | R@5 (2.1과 같은 정의) | 1 = 모두 포함, 0 = 아님 | 없음 |
 
-계수 0.05의 행은 스윕 실행에서 함께 낸 값이다. 그래서 `문항별결과_시스템.csv`의 기본 행과 최대 1문항 다를 수 있다(원고 28단계까지 부록 F의 주에 적었던 점이다. 29단계부터 그 표는 원고에 싣지 않는다).
+계수 0.05의 행은 스윕 실행에서 함께 낸 값이다. 그래서 `문항별결과_시스템.csv`의 기본 행과 최대 1문항 다를 수 있다(원고 28단계까지 부록 F의 주에 적었던 점이다. 29단계부터 그 표는 원고에 싣지 않는다). 금융·법률 문서와 판례에서는 PRF를 켜지 않은 여섯 계열 × 집합 36곳 가운데 finlaw_single의 31B 증류 사전 1문항만 달랐다.
 
 ### 2.3 `문항별결과_스윕확인용.csv`
 
@@ -57,16 +60,26 @@
 | admin_single | `sgl_0`~`sgl_299` | `data/admin_ko/questions_admin_single_ids.json`: (문항 ID, AI 허브 문서 ID, 원본 질의응답 순번). 질의·정답 문장은 AI 허브 원천 데이터에서 복원한다(README) |
 | admin_full | `anc_0`~`anc_464` 사이의 비연속 279개 | `data/admin_ko/questions_anchored.json`의 `id` (합성 질의) |
 | admin_hard | `admh_0`~`admh_102` | `data/admin_ko/questions_admin_hard.json`의 `id` (합성 질의) |
+| finlaw_single | `sh151_001`~`sh151_300` | `data/finlaw_ko/questions_single151_ids.json`: (문항 ID, AI 허브 질문 ID `qid`, 문서 ID, 정답 문단 `docs`). 질의·정답 문장은 AI 허브 원천 데이터(일련번호 71610)에서 `scripts/build_corpora_from_ids.py`로 복원한다 |
+| finlaw_full | `mh151_001`~`mh151_303` | `data/finlaw_ko/questions_multi151_full.json`의 `id` (합성 질의. 작성 모델은 각 문항의 `writer`) |
+| finlaw_hard | finlaw_full 가운데 104개 | `data/finlaw_ko/questions_multi151_hard.json`의 `id` |
+| law_single | `lsg_QA_` + AI 허브 질의응답 번호 | `data/law_ko/questions_law_single_ids.json`: (문항 ID, 정답 판례 `supporting_facts` 등). 질의·정답 문장은 AI 허브 원천 데이터(일련번호 71723)의 질의응답 파일에서 복원한다 |
+| law_multi | `law2_0`~`law2_711` 사이의 비연속 422개 | `data/law_ko/questions_law_multi.json`의 `id` (작성한 질의. 작성 모델은 각 문항의 `writer`) |
+| law_hard | law_multi 가운데 260개 | `data/law_ko/questions_law_hard_ids.json`(Vanilla RAG 상위 5개에 판례 B가 없는 문항. 공개본 `load_dataset("law_multi_hard")`와 같다). 결과는 law_multi의 결과 파일에서 자른다 |
 
 ## 4. 시스템 이름과 원고 조건 이름의 대응, 원천 파일
 
-원천 파일은 공개 저장소의 `results/track_02/{폴더}/predictions.json`이다. 열의 대응: `gpt4o` → `gpt_acc`, `contain` → `contain`, `supporting`·`retrieved` → `r5`. `{집합}`은 `admin_single`, `admin_full`, `admin_hard`이다.
+원천 파일은 공개 저장소의 `results/track_02/{폴더}/predictions.json`이다. 열의 대응: `gpt4o` → `gpt_acc`, `contain` → `contain`, `supporting`·`retrieved` → `r5`. 
+
+### 4.1 wiki_ko와 admin
+
+`{집합}`은 `admin_single`, `admin_full`, `admin_hard`이다. 2번·3번의 폴더는 2026-12-07에 원본 방식 질의 단계로 다시 낸 결과이다(이전 폴더 `graphrag-org_*`, `graphrag-4b_admin_*`, `graphrag-4bv2_wiki_ko`도 저장소에 남아 있으나 이 CSV에는 쓰지 않는다).
 
 | system_no | system | system_group | answer_max_tokens | 통합 결과표(`RESULTS.md`) 행 이름 | 제4장 <표 19> 행 이름 | wiki_ko 폴더 | admin 폴더 |
 |:--|:--|:--|--:|:--|:--|:--|:--|
 | 1 | Vanilla RAG | 비교 시스템(◆) | 2000 | Vanilla RAG ◆ | Vanilla RAG | `vanillarag_wiki_ko` | `vanillarag_{집합}` |
-| 2 | HippoRAG2 (31B 그래프) | 비교 시스템(◆) | 2000 | HippoRAG2 (31B 그래프) ◆ | HippoRAG2 (31B 그래프) | `graphrag-org_wiki_ko` | `graphrag-org_{집합}` |
-| 3 | HippoRAG2 (4B 그래프) | 비교 시스템(◆) | 2000 | HippoRAG2 (4B 그래프) ◆ | HippoRAG2 (4B 그래프) | `graphrag-4bv2_wiki_ko` | `graphrag-4b_{집합}` |
+| 2 | HippoRAG2 (31B 그래프) | 비교 시스템(◆) | 2000 | HippoRAG2 (31B 그래프) ◆ | HippoRAG2 (31B 그래프) | `graphrag-org-fix_wiki_ko` | `graphrag-org-fix_{집합}` |
+| 3 | HippoRAG2 (4B 그래프) | 비교 시스템(◆) | 2000 | HippoRAG2 (4B 그래프) ◆ | HippoRAG2 (4B 그래프) | `graphrag-4bv2-fix_wiki_ko` | `graphrag-4b-fix_{집합}` |
 | 4 | nnp (원논문 대응) | 비교 시스템(◆) | 2000 | nnp (원논문 대응) ◆ | nnp (원논문 대응) | `linearrag-org-nnp_wiki_ko_v2` | `linearrag-org-nnp_{집합}` |
 | 5 | noun | 비교 시스템(◆) | 2000 | noun ◆ | noun | `linearrag-new-noun_wiki_ko_v2` | `linearrag-new-noun_{집합}` |
 | 6 | comp | 비교 시스템(◆) | 2000 | comp ◆ | comp | `linearrag-new-comp_wiki_ko_v2` | `linearrag-new-comp_{집합}` |
@@ -118,6 +131,28 @@
 
 원고 본문의 약칭: "4B 증류 사전" = gazcomp(4B 증류 NER+RE), "31B 증류 사전" = gazcomp(31B 증류 NER+RE), "대표 구성" = comp +dense0.5 +PRF(문장). 시스템 이름의 `+dense0.5`·`+dense1.0`은 문단 가중 계수 0.5·1.0을 뜻한다.
 
+### 4.2 금융·법률 문서와 판례
+
+시스템 목록과 폴더는 `analysis/systems_corpora.csv`이다. 결과 폴더는 `{폴더}_finlaw_single`, `{폴더}_finlaw_full`, `{폴더}_finlaw_hard`, `{폴더}_law_single`, `{폴더}_law_multi`이고, law_hard는 `{폴더}_law_multi`에서 260문항을 자른다. 응답 조건은 ◆와 같다(gemma-4-31B-it, 출력 한도 2,000).
+
+| system_no | system | system_group | <표 27>·<표 28> 행 이름 | 폴더 | 코퍼스 |
+|:--|:--|:--|:--|:--|:--|
+| 1 | Vanilla RAG | 비교 시스템(◆) | Vanilla RAG | `vanillarag` | 둘 다 |
+| 2 | HippoRAG2 (31B 그래프) | 비교 시스템(◆) | HippoRAG2 (31B 그래프) | `graphrag-org-fix` | 둘 다 |
+| 3 | HippoRAG2 (4B 그래프) | 비교 시스템(◆) | HippoRAG2 (4B 그래프) | `graphrag-4b-fix` | 둘 다 |
+| 4 | nnp (원논문 대응) | 비교 시스템(◆) | nnp (원논문 대응) | `linearrag-org-nnp` | 둘 다 |
+| 5 | noun | 비교 시스템(◆) | noun | `linearrag-new-noun` | 둘 다 |
+| 6 | comp | 비교 시스템(◆) | comp | `linearrag-new-comp` | 둘 다 |
+| E1 | compsp | 추가 시스템 | compsp | `linearrag-new-compsp` | 둘 다 |
+| 28 | comp +dense0.5 +PRF(문장) | 비교 시스템(◆) | comp + dense0.5 + PRF(문장) | `linearrag-new-comp-pnw0.5-prf0.6sent` | 둘 다 |
+| 9 | gazcomp(PMI) | 비교 시스템(◆) | gazcomp (PMI) | `linearrag-new-gazcomp` | 둘 다 |
+| 15 | gazcomp(4B 증류 NER+RE) | 비교 시스템(◆) | gazcomp (4B 증류) | `linearrag-new-gazcomp-llm4b` | 둘 다 |
+| 13 | gazcomp(31B 증류 NER+RE) | 비교 시스템(◆) | gazcomp (31B 증류) | `linearrag-new-gazcomp-llm` | 둘 다 |
+| L1 | HippoRAG2 (31B 그래프, 사건번호 지움) | 대조 조건(판례) | (대조) 사건번호를 지운 31B 그래프 | `graphrag-31bnocase-fix` | 판례 |
+| L2 | HippoRAG2 (4B 그래프, 사건번호 지움) | 대조 조건(판례) | (대조) 사건번호를 지운 4B 그래프 | `graphrag-4bnocase-fix` | 판례 |
+
+판례의 사건번호 규칙 두 탐색 조건(comp·compsp + 사건번호 규칙, 원고 <표 31>)은 검색까지만 수행하여 응답이 없으므로 이 CSV에 넣지 않았다(검색 결과는 `results/track_02/p1_retrieval/law_linearrag-explore-*`).
+
 ## 5. 스윕 계열과 원천 파일
 
 | series (계열 이름) | prf_sentence | base_system | 원천 파일 |
@@ -133,6 +168,8 @@
 
 R@5의 정답 근거 문서는 같은 집합의 Vanilla RAG 결과(`results/track_02/vanillarag_{집합}/predictions.json`의 `supporting`)에서 가져온다(`analysis/pnw_sweep.py`와 같음).
 
+금융·법률 문서와 판례의 원천 파일은 같은 이름 규칙으로 `results/track_02/pnw_sweep_finlaw/{접두}_{집합}.json`(finlaw_single·full·hard), `results/track_02/pnw_sweep_law/{접두}_{집합}.json`(law_single·law_multi)이다. law_hard는 law_multi 파일에서 260문항을 자른다. 정답 근거 문서는 질문 파일(3절)의 정답 문서이며 결과 파일의 `supporting`과 같다(`analysis/corpora_h4.py`와 같음).
+
 스윕 확인용 GPT-Acc의 원천 파일:
 
 | series | passage_node_weight | 원천 파일 |
@@ -142,9 +179,9 @@ R@5의 정답 근거 문서는 같은 집합의 Vanilla RAG 결과(`results/trac
 | 4B 증류 사전 | 0.2 | `results/track_02/linearrag-new-gazcomp_llm4b-sweep-pnw0.2_{집합}/predictions.json` |
 | 4B 증류 사전 | 1.0 | `results/track_02/linearrag-new-gazcomp_llm4b-sweep-pnw1.0_{집합}/predictions.json` |
 
-## 6. 검증 (2026-11-02)
+## 6. 검증 (2026-11-02, 두 코퍼스는 2026-12-10)
 
-CSV를 다시 읽어 집계한 값을 원고 표와 대조하였다. 대조는 2026-11-02에 하였고, 아래 표의 번호는 원고 34단계의 번호로 적었다(2026-12-10에 30단계 번호에서 33단계 번호로, 같은 날 다시 34단계 번호로 바꿈. 7절 끝의 "원고 판과 표 번호"는 README에 있다).
+CSV를 다시 읽어 집계한 값을 원고 표와 대조하였다. wiki_ko·admin의 대조는 2026-11-02에 하였고(관계 그래프 두 행은 2026-12-07에 다시 대조), 아래 표의 번호는 원고 34단계의 번호로 적었다(2026-12-10에 30단계 번호에서 33단계 번호로, 같은 날 다시 34단계 번호로 바꿈. 7절 끝의 "원고 판과 표 번호"는 README에 있다).
 
 | 대조 대상 | 칸 수 | 불일치 |
 |:--|--:|--:|
@@ -155,6 +192,16 @@ CSV를 다시 읽어 집계한 값을 원고 표와 대조하였다. 대조는 2
 
 처음 대조할 때는 통합 결과표의 ☆ 행 admin full Contain 4칸이 원고의 반올림 차이로 달랐다(172/279 = 0.6165 → 0.616, 160/279 = 0.5735 → 0.573). 원고를 고친 뒤 다시 대조하여 0칸이 되었다.
 
+2026-12-10에 더한 두 코퍼스의 행은 다음과 같이 대조하였다. 스크립트가 실행할 때마다 앞의 두 줄과 스윕 첫 줄을 다시 확인한다.
+
+| 대조 대상 | 칸 수 | 불일치 |
+|:--|--:|--:|
+| 제4장 <표 27> 금융·법률 문서 (11행 × GPT-Acc·R@5 × 3개 집합, `analysis/reference/corpora_tables.csv`) | 66 | 0 |
+| 제4장 <표 28> 판례 (13행 × GPT-Acc·R@5 × 3개 집합, 같은 파일) | 78 | 0 |
+| <표 33> 첫 줄 "혼합 집합의 최고 계수"(금융·법률 문서 0.2~1.0, 판례 0.2~1.0) | 2 | 0 |
+| `analysis/corpora_h4.py`의 계열별 최고 계수와 단일 도약 R@5(0.05 → 최고점), 두 코퍼스 × 8개 계열 | 16줄 | 0 |
+| wiki_ko·admin 부분: 2026-12-07에 낸 세 파일과 바이트 단위 비교 | 3개 파일 | 0 |
+
 ## 7. 다시 만들기
 
 ```
@@ -162,4 +209,4 @@ cd nongraphRAG-ko/analysis
 python item_level_csv.py --out <출력 폴더>
 ```
 
-필요한 것은 공개 저장소의 `results/track_02/`뿐이다. 스크립트는 쓴 CSV를 다시 읽어 `analysis/reference/appendix_b.csv`와 대조한 결과를 출력한다.
+필요한 것은 공개 저장소의 `results/track_02/`와 `data/finlaw_ko/`·`data/law_ko/`의 문항 ID 파일뿐이다. 스크립트는 쓴 CSV를 다시 읽어 `analysis/reference/appendix_b.csv`, `analysis/reference/corpora_tables.csv`와 대조한 결과를 출력한다.

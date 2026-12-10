@@ -67,7 +67,7 @@ python integrated_table.py     # 통합 결과표 RESULTS.md: 41개 시스템 + 
 python master_table.py        # 통합 결과표의 41개 시스템 행 × 4개 집합, 기준값(reference/appendix_b.csv)과 자동 대조 (탐색 조건 10행은 explore_compsp.py·integrated_table.py)
 python hypothesis_tests.py    # 제4장 <표 20> H1 보조 비교(noun 대 nnp)·복합명사 결합과 통계 사전의 효과(제4장 제2절 2항, 원고에서 빠진 표), <표 22>·<표 23>(H3 (가)), 구축 LLM 규모(제4장 제3절 4항, 원고에서 빠진 표), 부록 A <표 46>(H4 관련, 본문은 제4장 제5절 제2항: 검색 조정 대 comp, 다중 도약)·<표 45>의 single 대 comp 열(단일 도약, R@5 값은 <표 47>): 정확 McNemar 검정, 95% 신뢰구간
 python h1_vanilla_tests.py   # 제4장 <표 20> H1 검정 결과와 추출 범위의 보조 비교(Vanilla RAG와의 비교 행, 2026-10-31 추가): nnp·noun·comp·gazcomp(PMI)·compsp·대표 구성 대 Vanilla RAG, 정확 McNemar, 보정 없는 원 p값
-python item_level_csv.py      # 제출용 문항별 결과 CSV 3개(통합 결과표 51행 × 4개 집합, 문단 가중 계수 스윕, 스윕 확인용)와 데이터 딕셔너리 → item_level/ (2026-11-02 추가)
+python item_level_csv.py      # 제출용 문항별 결과 CSV 3개(통합 결과표 51행 × 4개 집합과 금융·법률 문서·판례 각 3개 집합, 세 코퍼스의 문단 가중 계수 스윕, 스윕 확인용)와 데이터 딕셔너리 → item_level/ (2026-11-02 추가, 두 코퍼스는 2026-12-10)
 python cost.py                # 부록 C <표 55> 토큰, GPU-시간·화폐 환산(제4장 제4절 1항, 원고에서 빠진 표), wiki_ko ICER(제4장 제4절 3항, 원고에서 빠진 표), 제4장 <표 25> 비용 구조
 python category_distribution.py  # 제3장 제2절 2항의 카테고리 분포(admin full·hard·single, 원고에서 빠진 표). 복원한 원천 문서가 없으면 저장된 집계를 보여 줌 (2026-12-10 추가)
 python supplementary_analysis.py  # 부록 D 보완 분석: <표 60> 필터 통과·제거 문항 대조, <표 62> 판정 비교의 지표별 검정, GPT-Acc와 Contain의 일치(3.2절, 원고에서 빠진 표), 집합별 최고와의 격차(3.3절, 원고에서 빠진 표) (2026-11-22 추가, 7절)
@@ -80,7 +80,7 @@ python supplementary_analysis.py  # 부록 D 보완 분석: <표 60> 필터 통�
   - `h5_tests.py`: H4 단일 도약 대 Vanilla 검정, H4 판정표, 정점 위치 부트스트랩 (2026-10-28 추가): <표 26>(H4 판정, ③의 2.0·5.0 비교, ④ 다중 도약 유지 포함), 부트스트랩 분포(제4장 제5절 1항, 원고에서 빠진 표)
   - `h1_vanilla_tests.py`: <표 20> H1 검정 결과와 추출 범위의 보조 비교의 Vanilla RAG와의 비교 행 (2026-10-31 추가). 판정용 4개 비교는 comp·gazcomp(PMI) × wiki_ko·admin full GPT-Acc(0.05/4). 보고용 compsp·대표 구성 블록은 원고 미수록
   - `explore_compsp.py`: <표 21> H2 검정 결과(compsp 대 comp·noun, GPT-Acc), 통합 결과표(`RESULTS.md`)의 ☆ 행, 부록 A <표 41>, <표 43>
-  - `item_level_csv.py`: 문항별 결과의 긴 형식 CSV(한 행 = 집합 × 시스템 × 문항, 질의·정답 문장 없이 문항 ID로 식별). 집계하면 제4장 <표 19>, 통합 결과표(`RESULTS.md`), 문단 가중 계수 스윕의 계수별 R@5(6절)가 되며, 쓴 뒤 통합 결과표 기준값과 자동 대조. 열 설명은 `item_level_data_dictionary.md`
+  - `item_level_csv.py`: 문항별 결과의 긴 형식 CSV(한 행 = 집합 × 시스템 × 문항, 질의·정답 문장 없이 문항 ID로 식별). 집계하면 제4장 <표 19>·<표 27>·<표 28>, 통합 결과표(`RESULTS.md`), 세 코퍼스 문단 가중 계수 스윕의 계수별 R@5(6절, <표 26>·<표 33>)가 되며, 쓴 뒤 통합 결과표와 <표 27>·<표 28>의 기준값(`analysis/reference/`)과 자동 대조. 열 설명은 `item_level_data_dictionary.md`
   - `scripts/measure_query_llm.py`(결과 `results/track_02/query_llm_usage/`): 질의 1건당 생성형 LLM 사용량(제4장 제4절 1항, 원고에서 빠진 표)
   - `supplementary_analysis.py`: 부록 D <표 60>, <표 62>, 3.2절·3.3절의 문단(원고에서 빠진 표 둘)과 제4장 제7절의 판정 지표 교차 확인 수치 (2026-11-22 추가, 7절)
 
@@ -118,6 +118,7 @@ python supplementary_analysis.py  # 부록 D 보완 분석: <표 60> 필터 통�
 
 - `analysis/systems.csv`: 논문의 시스템 이름과 결과 폴더, 실행 설정, 사용한 엔티티 사전 파일을 잇는 목록입니다. `wiki_dataset` 열은 wiki_ko 결과 폴더의 접미사(`wiki_ko` 또는 `wiki_ko_v2`)입니다. `main10 = 1`은 가설 검정에 쓴 10개 비교 시스템(응답 생성 조건 동일)입니다.
 - `analysis/reference/appendix_b.csv`: 통합 결과표 41개 시스템 행의 기준값입니다(원고 28단계까지 부록 B에 실었던 값이라 파일 이름에 appendix_b가 남아 있습니다). wiki_ko 재실행으로 바뀐 LinearRAG 계열 74칸과 원고의 이중 반올림 6칸을 수정한 값(2026-10-15)이며, `master_table.py`는 이 값과 모두 일치해야 합니다.
+- `analysis/reference/corpora_tables.csv`: 원고 제4장 <표 27>(금융·법률 문서)·<표 28>(판례)의 GPT-Acc·R@5 144칸입니다(원고 34단계 값, 2026-12-10). `item_level_csv.py`가 문항별 CSV를 집계해 이 값과 대조합니다.
 - `results/track_02/graph_connectivity.csv`: 추출 방식별 그래프 연결성 지표(원고 제4장 제2절 2항, 원고에서 빠진 표. 고유·다리 엔티티 수, 허브 끈 비율, 끈 없는 언급 비율, 고립 문서 비율, 문서당 엔티티 수와 끈 수). `scripts/graph_connectivity.py`의 출력이며, 입력인 색인 캐시는 원문 조각이 들어 있어 공개하지 않으므로 결과를 파일로 제공합니다. wiki_ko는 `wiki_ko_v2` 색인 기준입니다.
 - 비용 표의 입력(`analysis/cost_inputs.csv`)에 대한 설명은 다음과 같습니다.
   - 입력 토큰: 실제 요청을 재구성해 센 정확값
@@ -365,7 +366,7 @@ python supplementary_analysis.py
 
 - 새 결과 폴더는 `results/track_02/graphrag-org-fix_*`, `graphrag-4b-fix_admin_*`, `graphrag-4bv2-fix_wiki_ko`이고 `analysis/systems.csv`가 이 폴더를 가리킵니다. 이전 구현의 폴더(`graphrag-org_*`, `graphrag-4b_admin_*`, `graphrag-4bv2_wiki_ko`)도 그대로 두었습니다. `analysis/reference/appendix_b.csv`의 두 행 22칸도 새 값으로 바꿨습니다(`master_table.py` 불일치 0칸).
 - 가설 검정 표(`hypothesis_tests.py`, `hypothesis_revision_tests.py`, `explore_compsp.py`, `supplementary_analysis.py`, `cost.py`)의 HippoRAG2 대비 행은 새 값으로 계산됩니다. 원고 32단계(2026-12-08)에 반영되었습니다.
-- 줄인 코퍼스의 hard(admin hard2k)도 31B 그래프 결과를 같은 방식으로 다시 낸 `graphrag-org-fix_admin_hard2k`로 바꿨습니다(2026-12-10). R@5 0.524 → 0.553, 그래프 경로로 검색한 질의 80 → 92문항(103문항 중)이고, 원고 32단계의 hard2k 서술(제3장 제3절, 제4장 제3절, 제5장 한계)이 이 값입니다. 이전 폴더 `graphrag-org_admin_hard2k`도 그대로 둡니다.
+- 줄인 코퍼스의 hard(admin hard2k)도 31B 그래프 결과를 같은 방식으로 다시 낸 `graphrag-org-fix_admin_hard2k`로 바꿨습니다(2026-12-10). R@5 0.524 → 0.553, 그래프 경로로 검색한 질의 80 → 92문항(103문항 중)이고, 원고 32단계의 hard2k 서술(제3장 제3절, 제4장 제3절, 제5장 한계)이 이 값입니다. 이전 폴더 `graphrag-org_admin_hard2k`도 그대로 둡니다. 같은 서술의 통계 사전 R@5 0.660(68/103)은 `results/track_02/linearrag-new-gazcomp_admin_hard2k/predictions.json`에서 센 값입니다(이 폴더의 `eval.json`에는 R@5 칸이 없습니다).
 - `scripts/bridge_strata.py`(연결어 보유 층별 비교, 원고 제4장 제3절 4항과 부록 A <표 39>)의 HippoRAG2 결과 폴더도 `graphrag-org-fix`로 바꿨습니다(2026-12-10).
 - 필터 프롬프트가 길어져 질의 1건당 필터 입력 토큰이 약 232개에서 약 3,067개로 늘었습니다(5절의 표, `results/track_02/query_llm_usage/filter_orig_summary.json`).
 

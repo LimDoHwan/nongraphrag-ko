@@ -1,15 +1,22 @@
-"""제출용 문항별 결과 CSV (2026-11-02 원고 요청, 공유 문서 26절).
+"""제출용 문항별 결과 CSV (2026-11-02 원고 요청, 공유 문서 26절. 2026-12-10 금융·법률 문서와 판례 추가, 공유 문서 110절).
 
 학과 제출 자료의 "데이터 파일(CSV)"용으로, 원고 검정에 쓴 문항별 결과를 긴 형식(한 행 = 집합 × 시스템 × 문항)으로 낸다.
 열 설명(데이터 딕셔너리)은 analysis/item_level_data_dictionary.md이며, 출력 폴더에 데이터딕셔너리.md로 함께 복사한다.
+표 번호는 원고 34단계(36단계도 같음)의 번호이다.
 
-- 문항별결과_시스템.csv : 통합 결과표(RESULTS.md)의 51행(41개 시스템 + ☆ 탐색 조건 10개) × 4개 집합. 원고 <표 19>의 행은 모두 여기에 들어 있다
-- 문항별결과_스윕.csv   : 문단 가중 계수 스윕, 8개 계열 × 계수 11단계 × admin 3개 집합의 R@5 (원고 <표 26>. 계수별 R@5 원자료는 원고에 싣지 않음)
+- 문항별결과_시스템.csv : 통합 결과표(RESULTS.md)의 51행(41개 시스템 + ☆ 탐색 조건 10개) × wiki_ko·admin 4개 집합(원고 <표 19>의 행은 모두 여기에 들어 있다),
+                          이어서 금융·법률 문서 11개 시스템 × 3개 집합(<표 27>), 판례 13개 시스템 × 3개 집합(<표 28>)
+- 문항별결과_스윕.csv   : 문단 가중 계수 스윕, 8개 계열 × 계수 11단계 × 집합의 R@5. admin 3개 집합(<표 26>) 다음에 금융·법률 3개·판례 3개 집합(<표 33>)
 - 문항별결과_스윕확인용.csv : 스윕 중 GPT-Acc를 확인용으로 낸 4개 점(comp 0.5·1.0, 4B 증류 사전 0.2·1.0) × admin 3개 집합
+
+wiki_ko·admin 부분은 2026-11-02(그래프 두 행은 2026-12-07)에 낸 파일과 같다. 두 코퍼스의 행은 그 뒤에 붙는다.
+판례 hard는 원고 정의(law_multi 가운데 Vanilla RAG 상위 5에 판례 B가 없는 260문항, data/law_ko/questions_law_hard_ids.json)로 law_multi 결과에서 자른다.
+판례 단일 도약은 정답이 문장형이라 원고가 Contain을 내지 않으므로 contain 칸을 비운다.
 
 질의·정답 문장은 넣지 않고 문항 ID로만 식별한다(AI 허브 원본 질의응답 재배포 금지).
 UTF-8(BOM 포함)로 써서 Excel에서 한글이 깨지지 않게 한다.
-쓴 뒤 CSV를 다시 읽어 집계한 값을 analysis/reference/appendix_b.csv(통합 결과표 41개 시스템 행의 기준값)와 대조한다.
+쓴 뒤 CSV를 다시 읽어 집계한 값을 analysis/reference/appendix_b.csv(통합 결과표 41개 시스템 행의 기준값)와
+analysis/reference/corpora_tables.csv(원고 <표 27>·<표 28>의 GPT-Acc·R@5)와 대조한다.
 
 실행: python analysis/item_level_csv.py [--out 출력 폴더]   (기본 출력: item_level/)
 """
@@ -41,6 +48,13 @@ SERIES = {
 CONFIRM = [("comp", "comp", "0.5"), ("comp", "comp", "1.0"),
            ("gazcomp_llm4b", "4B 증류 사전", "0.2"), ("gazcomp_llm4b", "4B 증류 사전", "1.0")]
 
+# 금융·법률 문서와 판례(원고 제4장 제6절). 결과 폴더는 analysis/systems_corpora.csv, 시스템 번호·이름은 wiki_ko·admin 행과 같게 맞춘다.
+CORPORA = list(csv.DictReader(open(ROOT / "analysis" / "systems_corpora.csv", encoding="utf-8")))
+CORPUS_SETS = {"finlaw": ["finlaw_single", "finlaw_full", "finlaw_hard"], "law": ["law_single", "law_multi", "law_hard"]}
+CONTROL_NO = {"graphrag-31bnocase-fix": "L1", "graphrag-4bnocase-fix": "L2"}   # 판례의 대조 그래프(사건번호 지움)
+SWEEP_DIR = {"finlaw": "pnw_sweep_finlaw", "law": "pnw_sweep_law"}
+DATA = ROOT / "data"
+
 
 def b(v):
     return "" if v is None else int(v)
@@ -70,6 +84,63 @@ def supporting(ds):
     return {r["id"]: set(map(str, r["supporting"])) for r in rows}
 
 
+def jl(p):
+    return json.load(open(p, encoding="utf-8"))
+
+
+def corpus_gold():
+    """두 코퍼스 집합의 문항 ID → 정답 문서 집합 (질문 파일 기준. 결과 파일의 supporting과 같은지는 corpus_load에서 확인)"""
+    g = {"finlaw_single": {q["id"]: set(map(str, q["docs"])) for q in jl(DATA / "finlaw_ko" / "questions_single151_ids.json")},
+         "finlaw_full": {q["id"]: set(map(str, q["docs"])) for q in jl(DATA / "finlaw_ko" / "questions_multi151_full.json")},
+         "finlaw_hard": {q["id"]: set(map(str, q["docs"])) for q in jl(DATA / "finlaw_ko" / "questions_multi151_hard.json")},
+         "law_single": {q["id"]: set(map(str, q["supporting_facts"])) for q in jl(DATA / "law_ko" / "questions_law_single_ids.json")},
+         "law_multi": {q["id"]: set(map(str, q["supporting_facts"])) for q in jl(DATA / "law_ko" / "questions_law_multi.json")}}
+    hard = set(jl(DATA / "law_ko" / "questions_law_hard_ids.json"))
+    g["law_hard"] = {i: v for i, v in g["law_multi"].items() if i in hard}
+    assert len(g["law_hard"]) == 260
+    return g
+
+
+GOLD = None
+
+
+def corpus_load(folder, ds):
+    """문항 ID → {"acc", "contain", "r5"}. 판례 hard는 law_multi 결과에서 260문항을 자르고, 판례 단일 도약의 contain은 None(빈칸)."""
+    global GOLD
+    GOLD = GOLD or corpus_gold()
+    src = "law_multi" if ds == "law_hard" else ds
+    g = GOLD[ds]
+    out = {}
+    for r in jl(RESULTS / f"{folder}_{src}" / "predictions.json"):
+        if r["id"] not in g:
+            continue
+        assert set(map(str, r["supporting"])) == g[r["id"]], (folder, ds, r["id"])
+        out[r["id"]] = {"acc": bool(r["gpt4o"]), "contain": None if ds == "law_single" else bool(r["contain"]),
+                        "r5": g[r["id"]] <= set(map(str, r["retrieved"][:5]))}
+    assert set(out) == set(g), (folder, ds, len(out), len(g))
+    return out
+
+
+def corpus_system_rows():
+    """[(코퍼스, system_no, system, system_group, 결과 폴더)] — 번호·이름·구분은 wiki_ko·admin 행과 같게"""
+    by_folder = {}
+    for no, name, group, _, row in system_rows():
+        by_folder.setdefault(row["admin_folder"], (no, name, group))
+    out = []
+    for corpus in CORPUS_SETS:
+        for r in CORPORA:
+            if r[corpus] != "1" or not (RESULTS / f"{r['folder']}_{CORPUS_SETS[corpus][0]}" / "predictions.json").exists():
+                continue   # 검색만 한 탐색 조건(사건번호 규칙)은 응답이 없어 넣지 않는다
+            if r["folder"] in CONTROL_NO:
+                no, name, group = CONTROL_NO[r["folder"]], r["name"], "대조 조건(판례)"
+            else:
+                no, name, group = by_folder[r["folder"]]
+                if r["folder"] == "linearrag-new-compsp":   # 두 코퍼스에는 10개 비교 시스템에 compsp를 더한 11개를 적용했다(원고 제3장 제3절 4항)
+                    group = "추가 시스템"
+            out.append((corpus, no, name, group, r["folder"]))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(ROOT / "item_level"))
@@ -82,6 +153,10 @@ def main():
         for d in DATASETS:
             for qid, v in sorted(load(row, d).items()):
                 rows.append([d, no, name, group, tokens, qid, int(v["acc"]), int(v["contain"]), b(v["r5"])])
+    for corpus, no, name, group, fld in corpus_system_rows():   # 금융·법률 문서, 판례 (응답 조건은 ◆와 같음)
+        for d in CORPUS_SETS[corpus]:
+            for qid, v in sorted(corpus_load(fld, d).items()):
+                rows.append([d, no, name, group, 2000, qid, int(v["acc"]), b(v["contain"]), b(v["r5"])])
     write(out / "문항별결과_시스템.csv",
           ["dataset", "system_no", "system", "system_group", "answer_max_tokens", "question_id",
            "gpt_acc", "contain", "r5"], rows)
@@ -95,6 +170,17 @@ def main():
             for pnw, top in j["top5"].items():
                 for qid, t in sorted(top.items()):
                     rows.append([d, series, base, prf, pnw, qid, int(sup[d][qid] <= set(map(str, t[:5])))])
+    global GOLD
+    GOLD = GOLD or corpus_gold()
+    for corpus, sets in CORPUS_SETS.items():   # 금융·법률 문서, 판례 (원고 <표 33>; 판례 hard는 law_multi에서 자름)
+        for key, (series, prf, base) in SERIES.items():
+            for d in sets:
+                src = "law_multi" if d == "law_hard" else d
+                j = json.load(open(RESULTS / SWEEP_DIR[corpus] / f"{key}_{src}.json", encoding="utf-8"))
+                for pnw, top in j["top5"].items():
+                    assert set(GOLD[d]) <= set(top), (corpus, key, d, pnw)
+                    for qid in sorted(GOLD[d]):
+                        rows.append([d, series, base, prf, pnw, qid, int(GOLD[d][qid] <= set(map(str, top[qid][:5])))])
     write(out / "문항별결과_스윕.csv",
           ["dataset", "series", "base_system", "prf_sentence", "passage_node_weight", "question_id", "r5"], rows)
 
@@ -110,34 +196,59 @@ def main():
 
     shutil.copyfile(ROOT / "analysis" / "item_level_data_dictionary.md", out / "데이터딕셔너리.md")
     verify(out)
+    verify(out, "corpora_tables.csv", "원고 <표 27>·<표 28>")
+    verify_sweep(out)
 
 
-def verify(out):
-    """시스템 CSV를 다시 읽어 집계하고 통합 결과표 기준값(analysis/reference/appendix_b.csv, 41행)과 대조한다."""
-    agg = defaultdict(lambda: [0, 0, 0, 0, 0])   # n, acc, contain, r5 합, r5 수
+def verify(out, ref_name="appendix_b.csv", label="통합 결과표"):
+    """시스템 CSV를 다시 읽어 집계하고 기준값(analysis/reference/의 파일)과 대조한다.
+    appendix_b.csv = 통합 결과표 41개 시스템 행, corpora_tables.csv = 원고 <표 27>·<표 28>의 GPT-Acc·R@5."""
+    agg = defaultdict(lambda: [0, 0, 0, 0, 0, 0])   # n, acc, contain 합, contain 수, r5 합, r5 수
     with open(out / "문항별결과_시스템.csv", encoding="utf-8-sig") as f:
         for r in csv.DictReader(f):
             a = agg[(r["system"], r["dataset"])]
             a[0] += 1
             a[1] += int(r["gpt_acc"])
-            a[2] += int(r["contain"])
+            if r["contain"] != "":
+                a[2] += int(r["contain"])
+                a[3] += 1
             if r["r5"] != "":
-                a[3] += int(r["r5"])
-                a[4] += 1
-    ref = list(csv.DictReader(open(ROOT / "analysis" / "reference" / "appendix_b.csv", encoding="utf-8")))
+                a[4] += int(r["r5"])
+                a[5] += 1
+    ref = list(csv.DictReader(open(ROOT / "analysis" / "reference" / ref_name, encoding="utf-8")))
     bad = cells = 0
     for r in ref:
         for col, v in r.items():
             if col == "name" or not v:
                 continue
             d, m = col.rsplit("_", 1)
-            n, acc, con, r5, nr5 = agg[(r["name"], d)]
-            got = {"acc": acc / n, "contain": con / n, "r5": r5 / nr5 if nr5 else None}[m]
+            n, acc, con, ncon, r5, nr5 = agg[(r["name"], d)]
+            got = {"acc": acc / n if n else None, "contain": con / ncon if ncon else None, "r5": r5 / nr5 if nr5 else None}[m]
             cells += 1
             if got is None or f"{got:.3f}" != v:
                 bad += 1
                 print(f"  불일치: {r['name']} {col} 기준값 {v} / CSV {got}")
-    print(f"통합 결과표 기준값 대조: {cells}칸 중 불일치 {bad}칸")
+    print(f"{label} 기준값 대조: {cells}칸 중 불일치 {bad}칸")
+
+
+def verify_sweep(out):
+    """스윕 CSV의 두 코퍼스 부분을 다시 읽어, 계열별 혼합 집합 최고 계수(동률이면 작은 값)의 범위를 원고 <표 33> 첫 줄과 견준다."""
+    expect = {"finlaw_full": "0.2~1.0", "law_multi": "0.2~1.0"}
+    agg = defaultdict(lambda: [0, 0])
+    with open(out / "문항별결과_스윕.csv", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            if r["dataset"] in expect:
+                a = agg[(r["dataset"], r["series"], r["passage_node_weight"])]
+                a[0] += 1
+                a[1] += int(r["r5"])
+    for d, e in expect.items():
+        best = []
+        for series in {s for (dd, s, _) in agg if dd == d}:
+            pts = sorted(((float(p), p, v[1] / v[0]) for (dd, s, p), v in agg.items() if dd == d and s == series))
+            top = max(v for _, _, v in pts)
+            best.append(min((x, p) for x, p, v in pts if v == top))
+        got = f"{min(best)[1]}~{max(best)[1]}"
+        print(f"스윕 {d}: 8개 계열의 최고 계수 {got} (원고 <표 33> {e}) {'일치' if got == e else '불일치'}")
 
 
 if __name__ == "__main__":
