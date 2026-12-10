@@ -36,7 +36,8 @@ data/
   finlaw_ko/     금융·법률 문서: 문단 ID 목록, 다중 도약 질의(원 질문 문장 제외), 단일 도약 ID 목록, 사전, 체크섬 (원문 없음)
   law_ko/        판례: 판례 ID 목록, 다중 도약 질의, hard ID 목록, 단일 도약 ID 목록, 사전, 사건 부호, 체크섬 (원문 없음)
 results/track_02/  시스템×데이터셋별 eval.json, predictions.json (41개 시스템 × 4개 집합 + hard2k 5개,
-                 금융·법률 문서 33개, 판례 26개), 계수 11단계 시험(pnw_sweep*), 색인 사용량(index_usage)
+                 금융·법률 문서 33개, 판례 26개), 계수 11단계 시험(pnw_sweep*), 색인 사용량(index_usage),
+                 연결어 보유 층별 비교(bridge_strata/), 카테고리 분포(category_distribution.csv)
                  LinearRAG 계열의 wiki_ko 결과는 {시스템}_wiki_ko_v2/ (아래 "wiki_ko_v2" 참조)
 scripts/         데이터 구축·복원, 시스템 실행, 보조 분석
   finlaw/ law/   금융·법률 문서와 판례의 실행 스크립트 (9절)
@@ -68,6 +69,7 @@ python hypothesis_tests.py    # 제4장 <표 20> H1 보조 비교(noun 대 nnp)�
 python h1_vanilla_tests.py   # 제4장 <표 20> H1 검정 결과와 추출 범위의 보조 비교(Vanilla RAG와의 비교 행, 2026-10-31 추가): nnp·noun·comp·gazcomp(PMI)·compsp·대표 구성 대 Vanilla RAG, 정확 McNemar, 보정 없는 원 p값
 python item_level_csv.py      # 제출용 문항별 결과 CSV 3개(통합 결과표 51행 × 4개 집합, 문단 가중 계수 스윕, 스윕 확인용)와 데이터 딕셔너리 → item_level/ (2026-11-02 추가)
 python cost.py                # 부록 C <표 55> 토큰, GPU-시간·화폐 환산(제4장 제4절 1항, 원고에서 빠진 표), wiki_ko ICER(제4장 제4절 3항, 원고에서 빠진 표), 제4장 <표 25> 비용 구조
+python category_distribution.py  # 제3장 제2절 2항의 카테고리 분포(admin full·hard·single, 원고에서 빠진 표). 복원한 원천 문서가 없으면 저장된 집계를 보여 줌 (2026-12-10 추가)
 python supplementary_analysis.py  # 부록 D 보완 분석: <표 60> 필터 통과·제거 문항 대조, <표 62> 판정 비교의 지표별 검정, GPT-Acc와 Contain의 일치(3.2절, 원고에서 빠진 표), 집합별 최고와의 격차(3.3절, 원고에서 빠진 표) (2026-11-22 추가, 7절)
 ```
 
@@ -86,10 +88,10 @@ python supplementary_analysis.py  # 부록 D 보완 분석: <표 60> 필터 통�
 
 | 33단계 번호 | 표 제목 | 원고에 남은 곳 (34단계) | 값을 내는 곳 (이 저장소) |
 |:--|:--|:--|:--|
-| <표 10> | 평가 집합의 카테고리 분포 (정답 근거 문서 기준) | 제3장 제2절 2항 "카테고리 분포" 문단(admin full의 값만) | 없음. admin hard·single의 값은 원고에서 빠졌고, 2절에서 복원한 문서 파일의 `doc_class`로 셀 수는 있으나 세는 스크립트는 넣지 않았습니다 |
+| <표 10> | 평가 집합의 카테고리 분포 (정답 근거 문서 기준) | 제3장 제2절 2항 "카테고리 분포" 문단(admin full의 값만) | `analysis/category_distribution.py` → `results/track_02/category_distribution.csv`(admin hard·single 포함. 다시 세려면 2절에서 복원한 문서 파일의 `doc_class`가 필요: 재현 수준 ②. 없으면 저장된 집계를 보여 줌) |
 | <표 22> | 복합명사 결합과 통계 사전의 효과 | 제4장 제2절 2항의 문장 | `analysis/hypothesis_tests.py` |
 | <표 23> | 추출 방식별 그래프 연결성 | 제4장 제2절 2항의 다리 엔티티 수 문단(고유 엔티티 수, 흔한 엔티티에 걸린 간선 비율 등은 원고에서 빠짐) | `results/track_02/graph_connectivity.csv`, `results/track_02/explore_compsp_connectivity.csv` (`scripts/graph_connectivity.py`, `scripts/explore_compsp/conn_pieces.py`의 출력. 다시 만들려면 색인 캐시가 필요) |
-| <표 28> | 연결어 보유 조건을 맞춘 비교 | 제4장 제3절 4항, 층별 표는 부록 A <표 39> | `scripts/bridge_strata.py` (출력 파일은 넣지 않았고, 실행에는 공개하지 않은 색인 캐시(LinearRAG 엔티티, HippoRAG2 OpenIE)가 필요: 재현 수준 ②·③) |
+| <표 28> | 연결어 보유 조건을 맞춘 비교 | 제4장 제3절 4항, 층별 표는 부록 A <표 39> | `results/track_02/bridge_strata/`(`scripts/bridge_strata.py --save`의 출력. 공개 파일만으로는 `--from-flags`로 다시 계산. 보유 여부를 처음부터 세려면 색인 캐시가 필요: 재현 수준 ②·③) |
 | <표 29> | 구축 LLM 규모(4B 대 31B)에 따른 성능 차이 | 제4장 제3절 4항 "구축 모델의 규모" 문단 | `analysis/hypothesis_tests.py` |
 | <표 30> | 색인 단계의 생성형 LLM 호출 수 | 제4장 제4절 1항(호출 수는 <표 19>의 열), 실제 호출과의 차이는 부록 C 제3절 | `analysis/cost.py`(부록 C <표 55>의 호출 열) |
 | <표 31> | admin 코퍼스의 색인 LLM 비용 | 제4장 제4절 1항(admin single 코퍼스의 값은 원고에서 빠짐) | `analysis/cost.py` |
@@ -105,8 +107,8 @@ python supplementary_analysis.py  # 부록 D 보완 분석: <표 60> 필터 통�
 | <표 58> | 증류 사전의 구성에 따른 성능 | 부록 A 제1절 둘째 문단 | `RESULTS.md`의 증류 NER 행과 NER+RE 행 |
 | <표 59> | 병합 사전의 성능 | 부록 A 제1절 셋째 문단 | `RESULTS.md`의 병합 사전 행 |
 | <표 62> | 추출 방식별 검색 조정 결과 (R@5) | 부록 A 제4절 "사전 계열의 검색 조정 효과" 문단 | `RESULTS.md`의 +dense·+PRF 행 |
-| <표 63> | 방식별 연결어 보유율 | 부록 A 제3절 둘째 문단(값을 모두 문장으로 옮김) | `scripts/bridge_strata.py` (출력 파일은 넣지 않았고, 실행에는 공개하지 않은 색인 캐시(LinearRAG 엔티티, HippoRAG2 OpenIE)가 필요: 재현 수준 ②·③) |
-| <표 65> | 통계 사전 대 LLM 증류 사전의 층별 비교 | 부록 A 제3절 끝 문단 | `scripts/bridge_strata.py` (출력 파일은 넣지 않았고, 실행에는 공개하지 않은 색인 캐시(LinearRAG 엔티티, HippoRAG2 OpenIE)가 필요: 재현 수준 ②·③) |
+| <표 63> | 방식별 연결어 보유율 | 부록 A 제3절 둘째 문단(값을 모두 문장으로 옮김) | `results/track_02/bridge_strata/`(`scripts/bridge_strata.py --save`의 출력. 공개 파일만으로는 `--from-flags`로 다시 계산. 보유 여부를 처음부터 세려면 색인 캐시가 필요: 재현 수준 ②·③) |
+| <표 65> | 통계 사전 대 LLM 증류 사전의 층별 비교 | 부록 A 제3절 끝 문단 | `results/track_02/bridge_strata/`(`scripts/bridge_strata.py --save`의 출력. 공개 파일만으로는 `--from-flags`로 다시 계산. 보유 여부를 처음부터 세려면 색인 캐시가 필요: 재현 수준 ②·③) |
 | <표 88> | 문서 증가량과 질의량에 따른 한 해의 생성형 LLM 비용 | 부록 D 2.2절 문단(값을 모두 문장으로 옮김) | OpenIE 쪽은 `analysis/cost.py`의 "문서 규모별 GPU 비용". 필터 쪽은 질의 1건당 평균(`results/track_02/query_llm_usage/`)에 건수를 곱한 값이라 스크립트 없음 |
 | <표 90> | 정답률(GPT-Acc)과 Contain의 문항 단위 일치 | 부록 D 3.2절 문단(집합별 건수와 카파는 원고에서 빠짐) | `analysis/supplementary_analysis.py`(2) |
 | <표 91> | 집합별 최고 정답률과의 격차 | 부록 D 3.3절 문단(집합별 격차 칸은 원고에서 빠짐) | `analysis/supplementary_analysis.py`(4) |
@@ -186,7 +188,7 @@ python -m src.track_02.data.synthesize_anchored     # 문서쌍 선택(규칙) +
 python -m src.track_02.data.filter_adversarial --distractors 10000 --topk 5   # 밀집 검색이 정답 문서를 못 찾는 질의만 → hard
 ```
 
-- 연결어 후보는 실험 조건 comp와 같은 규칙(연속 명사 결합)으로 뽑았습니다. 이 점이 결과에 주는 영향은 `scripts/bridge_strata.py`로 확인할 수 있습니다(논문 제4장 추가 분석).
+- 연결어 후보는 실험 조건 comp와 같은 규칙(연속 명사 결합)으로 뽑았습니다. 이 점이 결과에 주는 영향은 `scripts/bridge_strata.py`로 확인할 수 있습니다(원고 제4장 제3절 4항, 부록 A 제3절과 <표 39>). 출력(방식별 보유 비율, 층별 비교, 문항별 보유 여부)은 `results/track_02/bridge_strata/`에 있고, 색인 캐시 없이 `python scripts/bridge_strata.py --from-flags`로 같은 출력을 다시 낼 수 있습니다. 문항별 보유 여부 파일(`flags.csv`)에는 문항 ID와 1/0만 있고 연결어 문자열과 질의 문장은 없습니다.
 - 방해 문서는 원천 풀에서 무작위로 뽑았습니다(시드 42).
 
 ## 4. 탐색적 추가 실험: compsp·gazcompsp·compsp + 검색 조정

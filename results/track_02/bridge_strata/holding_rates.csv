@@ -1,0 +1,17 @@
+set,method,holding,n,rate_pct
+admin_full,comp,279,279,100.0
+admin_full,gazcomp(PMI),208,279,74.6
+admin_full,31B 증류,160,279,57.3
+admin_full,4B 증류,147,279,52.7
+admin_full,noun,23,279,8.2
+admin_full,nnp,20,279,7.2
+admin_full,HippoRAG2(31B),54,279,19.4
+admin_full,HippoRAG2(31B)~부분포함,212,279,76.0
+admin_hard,comp,103,103,100.0
+admin_hard,gazcomp(PMI),77,103,74.8
+admin_hard,31B 증류,56,103,54.4
+admin_hard,4B 증류,53,103,51.5
+admin_hard,noun,10,103,9.7
+admin_hard,nnp,8,103,7.8
+admin_hard,HippoRAG2(31B),17,103,16.5
+admin_hard,HippoRAG2(31B)~부분포함,80,103,77.7
