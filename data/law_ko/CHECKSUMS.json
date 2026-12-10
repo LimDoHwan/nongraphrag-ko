@@ -1,0 +1,17 @@
+{
+ "chunks_law.json": {
+  "canon_md5": "37d33a4449e30efc833bcf8086444882",
+  "file_md5_16": "17ce6bd6fe234f80",
+  "n": 11364
+ },
+ "questions_law_multi.json": {
+  "canon_md5": "1fed6ea87cc291135b4ff8c3e99c1fab",
+  "file_md5_16": "f93ebf7b33dec7fb",
+  "n": 422
+ },
+ "questions_law_single.json": {
+  "canon_md5": "aab10d5313a29ae01fac0c04697885ef",
+  "file_md5_16": "d6c104ce90d119e3",
+  "n": 300
+ }
+}

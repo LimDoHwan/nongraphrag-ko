@@ -1,0 +1,27 @@
+{
+ "model": "31b",
+ "cache": "hipporag2_law_full",
+ "documents": 11364,
+ "entities": 55106,
+ "facts": 127148,
+ "graph_vertices": 66470,
+ "graph_edges": 345023,
+ "seconds_total": 247.4,
+ "embedding_calls(엔티티, 트리플, 문서 순)": [
+  {
+   "items": 55106,
+   "seconds": 23.8
+  },
+  {
+   "items": 127148,
+   "seconds": 58.1
+  },
+  {
+   "items": 11364,
+   "seconds": 136.3
+  }
+ ],
+ "embedding_seconds": 218.2,
+ "blas_threads": "4",
+ "torch_threads": 4
+}

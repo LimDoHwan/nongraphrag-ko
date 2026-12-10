@@ -11,8 +11,8 @@ compsp +조정 : comp와 같은 검색 조정 6종(dense-seed 0.5/1.0 × PRF 없
 같은 조정의 comp 행과만 비교하고, compsp 기본과는 R@5(응답과 무관)로 비교한다.
 실험 코드: scripts/explore_compsp/ (README 참조).
 
-원고 대응(2026-11-22 원고 30단계 번호): <표 24> H2 검정 결과: compsp(A) 대 comp·noun(B), GPT-Acc(짝 비교 acc 표의 compsp 대 comp·noun 행),
-통합 결과표(RESULTS.md)의 ☆ 행, 부록 B <표 59>, <표 61>.
+원고 대응(원고 33단계 번호, 2026-12-10): <표 24> H2 검정 결과: compsp(A) 대 comp·noun(B), GPT-Acc(짝 비교 acc 표의 compsp 대 comp·noun 행),
+통합 결과표(RESULTS.md)의 ☆ 행, 부록 B <표 67>, <표 69>.
 
 실행: python analysis/explore_compsp.py
 """

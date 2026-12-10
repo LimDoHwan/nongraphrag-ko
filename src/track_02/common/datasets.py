@@ -88,7 +88,54 @@ def _load_admin_hard2k():
     return passages, questions
 
 
+def _load_law(single=False, qfile=None):
+    """법률 코퍼스(2026-12-08, 계획서 docs/Track02_실험추가계획서_20261208_관계중심코퍼스추가.md).
+    민사 판례 11,364건, 본문 = 사건 표시 + 판시사항 + 판결요지 + 참조판례(data/law_ko/chunks_law.json).
+    질문 = 다중 도약 422문항(questions_law_multi.json, 원고 쪽 작성, 공유 문서 78·79절) 또는 단일 도약 300문항(single=True).
+    qfile: 다른 질문 파일(다중 도약 hard questions_law_multi_hard.json). 코퍼스는 같다.
+    처음 만든 다중 도약 424문항과 그 hard 141문항은 data/law_ko/_v1_archive/ 로 옮겼다(12-09 사용자 결정, 공유 문서 84절)."""
+    chunks = json.load(open(DATA / "law_ko" / "chunks_law.json", encoding="utf-8"))
+    passages = [{"id": str(c["passage_id"]), "text": c["text"]} for c in chunks]
+    qf = DATA / "law_ko" / (qfile or ("questions_law_single.json" if single else "questions_law_multi.json"))
+    if not qf.exists():
+        raise FileNotFoundError(f"{qf} 가 아직 없다(질문 합성·선택 전)")
+    qs = json.load(open(qf, encoding="utf-8"))
+    # 단일 도약의 정답은 answer + 해설(commentary) (공유 문서 70절). 정답 문자열 포함 지표는 참고값이다.
+    questions = [{"id": q["id"], "question": q["question"],
+                  "answer": (q["answer"] + ("\n(해설) " + q["commentary"] if single and q.get("commentary") else "")),
+                  "supporting": [str(p) for p in q.get("supporting_facts", [])]} for q in qs]
+    return passages, questions
+
+
+def _load_finlaw(corpus, qfile):
+    """금융·법률 문서(AI 허브 151) 코퍼스 (2026-12-09, 공유 문서 86절). 원고 쪽 tools/multi151/full/ 의 다섯 파일을 data/finlaw_ko/ 로 복사.
+    문단 본문 = text 만(제목 제외). 원고 쪽 hard 표시(bge-m3)와 같은 입력이다.
+    corpus: "multi"(정답 598 + 방해 10,000 = 10,598, finlaw_full·finlaw_hard 공용) | "single"(정답 300 + 방해 10,000 = 10,300)
+            | "union"(두 코퍼스의 합 10,898, 문단별 OpenIE 추출을 한 번만 하려는 용도, 질문 없음)."""
+    D = DATA / "finlaw_ko"
+    if corpus == "union":
+        m = json.load(open(D / "corpus_multi151.json", encoding="utf-8")); s = json.load(open(D / "corpus_single151.json", encoding="utf-8"))
+        seen = {c["chunk_id"] for c in m}
+        chunks = m + [c for c in s if c["chunk_id"] not in seen]
+    else:
+        chunks = json.load(open(D / f"corpus_{corpus}151.json", encoding="utf-8"))
+    passages = [{"id": str(c["chunk_id"]), "text": c["text"]} for c in chunks]
+    if qfile is None:
+        return passages, []
+    qs = json.load(open(D / qfile, encoding="utf-8"))
+    questions = [{"id": q["id"], "question": q["question"], "answer": q["answer"], "supporting": [str(p) for p in q["docs"]]} for q in qs]
+    return passages, questions
+
+
 def load_dataset(name: str):
+    if name == "finlaw_full":    # 다중 도약 303문항 (86.1)
+        return _load_finlaw("multi", "questions_multi151_full.json")
+    if name == "finlaw_hard":    # 다중 도약 가운데 bge-m3 상위 5에 문단 B가 없는 104문항, 코퍼스는 finlaw_full 과 같다
+        return _load_finlaw("multi", "questions_multi151_hard.json")
+    if name == "finlaw_single":  # 단일 도약 300문항 (사람이 쓴 원 질문)
+        return _load_finlaw("single", "questions_single151.json")
+    if name == "finlaw_union":   # 추출용 합 코퍼스(질문 없음)
+        return _load_finlaw("union", None)
     if name == "wiki_ko":
         return _load_wiki_ko()
     if name == "wiki_ko_v2":
@@ -111,4 +158,15 @@ def load_dataset(name: str):
         return _load_admin_neutral("questions_neutral_v2.json", "chunks_sub111.json")
     if name == "admin_hard2k":
         return _load_admin_hard2k()
+    if name == "law_full":  # 법률 코퍼스의 이름(색인·그래프 캐시 linrag_*_law_full, hipporag2_*_law_full 의 키). 질문은 law_multi 와 같다
+        return _load_law()
+    if name == "law_single":  # 사람이 쓴 상황형 질문(Other.zip QA데이터), 정답 문서 1건(공유 문서 70·73절)
+        return _load_law(single=True)
+    if name == "law_multi":  # 다중 도약 422문항(원고 쪽 작성, 공유 문서 78·79절)
+        return _load_law()
+    if name == "law_multi_hard":  # [공개본] 원고의 판례 hard 260문항: 다중 도약 가운데 Vanilla RAG 상위 5에 판례 B(docs[1])가 없는 문항
+        # (data/law_ko/questions_law_hard_ids.json, scripts/law/make_law_hard.py). 실험 때의 280문항(두 판례를 다 찾지 못함)과 정의가 다르다(README 9절)
+        P, Q = _load_law()
+        keep = set(json.load(open(DATA / "law_ko" / "questions_law_hard_ids.json", encoding="utf-8")))
+        return P, [q for q in Q if q["id"] in keep]
     raise ValueError(f"unknown dataset: {name}")

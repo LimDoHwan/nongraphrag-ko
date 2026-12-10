@@ -1,0 +1,14 @@
+{
+ "dataset": "law_multi",
+ "system": "linearrag-new-gazcomp-llm4b",
+ "n": 422,
+ "topk": 5,
+ "contain_acc": 0.3246,
+ "both_at5": 0.2867,
+ "qa_prompt": "linearrag.QA_SYS",
+ "qa_max_tokens": 2000,
+ "gpt4o_acc": 0.41,
+ "gpt4o_n": 422,
+ "judge_model": "gpt-4o-2024-08-06",
+ "corpus": "law_full (민사 판례 11,364건)"
+}

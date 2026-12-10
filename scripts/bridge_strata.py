@@ -33,7 +33,8 @@ SYSTEMS = {  # 원고 표기 → (결과 폴더 접두, 엔티티 캐시)
     "gazcomp(PMI)": ("linearrag-new-gazcomp", "linrag_gazcomp_admin_full"),
     "31B 증류": ("linearrag-new-gazcomp-llm", "linrag_gazcomp_llm_admin_full"),
     "4B 증류": ("linearrag-new-gazcomp-llm4b", "linrag_gazcomp_llm4b_admin_full"),
-    "HippoRAG2(31B)": ("graphrag-org", None),
+    # 2026-12-10: 원고 <표 28>·부록 B <표 64>(33단계 번호, 32단계까지 <표 56>)는 원본 방식 질의 단계로 다시 낸 그래프 결과를 쓴다(공유 문서 60.2). 이전 구현의 폴더는 graphrag-org
+    "HippoRAG2(31B)": ("graphrag-org-fix", None),
 }
 PAIRS = [  # (A, B, 층을 나누는 기준이 되는 조건)
     ("comp", "HippoRAG2(31B)"),

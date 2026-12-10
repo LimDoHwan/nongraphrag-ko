@@ -1,0 +1,3002 @@
+[
+ {
+  "id": "sh151_001",
+  "docs": [
+   "2680669"
+  ],
+  "qid": "7596101",
+  "doc_id": "TNL042966",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_002",
+  "docs": [
+   "2690264"
+  ],
+  "qid": "7636855",
+  "doc_id": "TDF010551",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_003",
+  "docs": [
+   "2690521"
+  ],
+  "qid": "7766502",
+  "doc_id": "TDF010223",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_004",
+  "docs": [
+   "2669755"
+  ],
+  "qid": "7472955",
+  "doc_id": "TDF015363",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_005",
+  "docs": [
+   "2667755"
+  ],
+  "qid": "7687662",
+  "doc_id": "TDF015218",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_006",
+  "docs": [
+   "2667690"
+  ],
+  "qid": "7468825",
+  "doc_id": "TDF015203",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_007",
+  "docs": [
+   "2690291"
+  ],
+  "qid": "7636910",
+  "doc_id": "TDF010573",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_008",
+  "docs": [
+   "2690254"
+  ],
+  "qid": "7636835",
+  "doc_id": "TDF010544",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_009",
+  "docs": [
+   "2681137"
+  ],
+  "qid": "7597036",
+  "doc_id": "TNL042987",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_010",
+  "docs": [
+   "2679563"
+  ],
+  "qid": "7593889",
+  "doc_id": "TNL042903",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_011",
+  "docs": [
+   "2690229"
+  ],
+  "qid": "7687066",
+  "doc_id": "TDF010531",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_012",
+  "docs": [
+   "2680160"
+  ],
+  "qid": "7595082",
+  "doc_id": "TNL042936",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_013",
+  "docs": [
+   "2690841"
+  ],
+  "qid": "7767601",
+  "doc_id": "TDF031822",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_014",
+  "docs": [
+   "2690528"
+  ],
+  "qid": "7637383",
+  "doc_id": "TDF010414",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_015",
+  "docs": [
+   "2690525"
+  ],
+  "qid": "7637377",
+  "doc_id": "TDF010304",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_016",
+  "docs": [
+   "2690235"
+  ],
+  "qid": "7636797",
+  "doc_id": "TDF010537",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_017",
+  "docs": [
+   "2667677"
+  ],
+  "qid": "7468798",
+  "doc_id": "TDF015199",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_018",
+  "docs": [
+   "2667736"
+  ],
+  "qid": "7468916",
+  "doc_id": "TDF015208",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_019",
+  "docs": [
+   "2667516"
+  ],
+  "qid": "7468477",
+  "doc_id": "TDF090025",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_020",
+  "docs": [
+   "2680242"
+  ],
+  "qid": "7595246",
+  "doc_id": "TNL042943",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_021",
+  "docs": [
+   "2690522"
+  ],
+  "qid": "7637371",
+  "doc_id": "TDF010226",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_022",
+  "docs": [
+   "2679753"
+  ],
+  "qid": "7594269",
+  "doc_id": "TNL042915",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_023",
+  "docs": [
+   "2667575"
+  ],
+  "qid": "7468594",
+  "doc_id": "TDF015186",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_024",
+  "docs": [
+   "2680780"
+  ],
+  "qid": "7596322",
+  "doc_id": "TNL042971",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_025",
+  "docs": [
+   "2681787"
+  ],
+  "qid": "7598337",
+  "doc_id": "TNL043019",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_026",
+  "docs": [
+   "2690815"
+  ],
+  "qid": "7637958",
+  "doc_id": "TDF031820",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_027",
+  "docs": [
+   "2667680"
+  ],
+  "qid": "7468804",
+  "doc_id": "TDF015201",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_028",
+  "docs": [
+   "2667819"
+  ],
+  "qid": "7469083",
+  "doc_id": "TDF040106",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_029",
+  "docs": [
+   "2680138"
+  ],
+  "qid": "7595038",
+  "doc_id": "TNL042935",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_030",
+  "docs": [
+   "2669817"
+  ],
+  "qid": "7605246",
+  "doc_id": "TDF015365",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_031",
+  "docs": [
+   "2690486"
+  ],
+  "qid": "7637299",
+  "doc_id": "TDF010121",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_032",
+  "docs": [
+   "2690451"
+  ],
+  "qid": "7713756",
+  "doc_id": "TDF010586",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_033",
+  "docs": [
+   "2681737"
+  ],
+  "qid": "7598236",
+  "doc_id": "TNL043016",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_034",
+  "docs": [
+   "2690594"
+  ],
+  "qid": "7637515",
+  "doc_id": "TDF021239",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_035",
+  "docs": [
+   "2681356"
+  ],
+  "qid": "7597475",
+  "doc_id": "TNL042996",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_036",
+  "docs": [
+   "2690369"
+  ],
+  "qid": "7637065",
+  "doc_id": "TDF010583",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_037",
+  "docs": [
+   "2667675"
+  ],
+  "qid": "7468795",
+  "doc_id": "TDF015198",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_038",
+  "docs": [
+   "2690702"
+  ],
+  "qid": "7688449",
+  "doc_id": "TDF021138",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_039",
+  "docs": [
+   "2681846"
+  ],
+  "qid": "7598454",
+  "doc_id": "TNL043021",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_040",
+  "docs": [
+   "2681676"
+  ],
+  "qid": "7598115",
+  "doc_id": "TNL043013",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_041",
+  "docs": [
+   "2690933"
+  ],
+  "qid": "7638194",
+  "doc_id": "TDF031157",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_042",
+  "docs": [
+   "2690251"
+  ],
+  "qid": "7636830",
+  "doc_id": "TDF010540",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_043",
+  "docs": [
+   "2690906"
+  ],
+  "qid": "7638140",
+  "doc_id": "TDF031135",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_044",
+  "docs": [
+   "2690615"
+  ],
+  "qid": "7713443",
+  "doc_id": "TDF021241",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_045",
+  "docs": [
+   "2680262"
+  ],
+  "qid": "7595286",
+  "doc_id": "TNL042944",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_046",
+  "docs": [
+   "2668965"
+  ],
+  "qid": "7767345",
+  "doc_id": "TDF015354",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_047",
+  "docs": [
+   "2690534"
+  ],
+  "qid": "7637396",
+  "doc_id": "TDF010458",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_048",
+  "docs": [
+   "2667825"
+  ],
+  "qid": "7469094",
+  "doc_id": "TDF040118",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_049",
+  "docs": [
+   "2679461"
+  ],
+  "qid": "7593684",
+  "doc_id": "TNL042898",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_050",
+  "docs": [
+   "2690272"
+  ],
+  "qid": "7636871",
+  "doc_id": "TDF010559",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_051",
+  "docs": [
+   "2690932"
+  ],
+  "qid": "7638192",
+  "doc_id": "TDF031155",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_052",
+  "docs": [
+   "2690220"
+  ],
+  "qid": "7636767",
+  "doc_id": "TDF010521",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_053",
+  "docs": [
+   "2679592"
+  ],
+  "qid": "7593947",
+  "doc_id": "TNL042906",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_054",
+  "docs": [
+   "2669983"
+  ],
+  "qid": "7476038",
+  "doc_id": "TDF015375",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_055",
+  "docs": [
+   "2680525"
+  ],
+  "qid": "7595813",
+  "doc_id": "TNL042958",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_056",
+  "docs": [
+   "2680447"
+  ],
+  "qid": "7595657",
+  "doc_id": "TNL042953",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_057",
+  "docs": [
+   "2690912"
+  ],
+  "qid": "7718457",
+  "doc_id": "TDF031142",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_058",
+  "docs": [
+   "2679974"
+  ],
+  "qid": "7594710",
+  "doc_id": "TNL042927",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_059",
+  "docs": [
+   "2667765"
+  ],
+  "qid": "7583592",
+  "doc_id": "TDF015179",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_060",
+  "docs": [
+   "2690210"
+  ],
+  "qid": "7636748",
+  "doc_id": "TDF010515",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_061",
+  "docs": [
+   "2690535"
+  ],
+  "qid": "7637397",
+  "doc_id": "TDF010459",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_062",
+  "docs": [
+   "2667729"
+  ],
+  "qid": "7468902",
+  "doc_id": "TDF015205",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_063",
+  "docs": [
+   "2669961"
+  ],
+  "qid": "7473367",
+  "doc_id": "TDF015373",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_064",
+  "docs": [
+   "2680716"
+  ],
+  "qid": "7596194",
+  "doc_id": "TNL042969",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_065",
+  "docs": [
+   "2681583"
+  ],
+  "qid": "7597928",
+  "doc_id": "TNL043010",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_066",
+  "docs": [
+   "2690253"
+  ],
+  "qid": "7636834",
+  "doc_id": "TDF010543",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_067",
+  "docs": [
+   "2680974"
+  ],
+  "qid": "7596711",
+  "doc_id": "TNL042981",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_068",
+  "docs": [
+   "2681179"
+  ],
+  "qid": "7597121",
+  "doc_id": "TNL042988",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_069",
+  "docs": [
+   "2667822"
+  ],
+  "qid": "7469088",
+  "doc_id": "TDF040110",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_070",
+  "docs": [
+   "2690913"
+  ],
+  "qid": "7767351",
+  "doc_id": "TDF031143",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_071",
+  "docs": [
+   "2690544"
+  ],
+  "qid": "7637416",
+  "doc_id": "TDF010702",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_072",
+  "docs": [
+   "2690916"
+  ],
+  "qid": "7638160",
+  "doc_id": "TDF031147",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_073",
+  "docs": [
+   "2690682"
+  ],
+  "qid": "7637692",
+  "doc_id": "TDF021246",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_074",
+  "docs": [
+   "2667661"
+  ],
+  "qid": "7468767",
+  "doc_id": "TDF015194",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_075",
+  "docs": [
+   "2669198"
+  ],
+  "qid": "7471841",
+  "doc_id": "TDF015355",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_076",
+  "docs": [
+   "2690214"
+  ],
+  "qid": "7636755",
+  "doc_id": "TDF010516",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_077",
+  "docs": [
+   "2690553"
+  ],
+  "qid": "7637434",
+  "doc_id": "TDF010706",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_078",
+  "docs": [
+   "2679450"
+  ],
+  "qid": "7593662",
+  "doc_id": "TNL042897",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_079",
+  "docs": [
+   "2681909"
+  ],
+  "qid": "7598581",
+  "doc_id": "TNL043025",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_080",
+  "docs": [
+   "2680328"
+  ],
+  "qid": "7595418",
+  "doc_id": "TNL042947",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_081",
+  "docs": [
+   "2667826"
+  ],
+  "qid": "7603964",
+  "doc_id": "TDF040120",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_082",
+  "docs": [
+   "2680403"
+  ],
+  "qid": "7595568",
+  "doc_id": "TNL042951",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_083",
+  "docs": [
+   "2669474"
+  ],
+  "qid": "7472393",
+  "doc_id": "TDF015359",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_084",
+  "docs": [
+   "2679655"
+  ],
+  "qid": "7594072",
+  "doc_id": "TNL042910",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_085",
+  "docs": [
+   "2681398"
+  ],
+  "qid": "7597558",
+  "doc_id": "TNL042999",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_086",
+  "docs": [
+   "2690692"
+  ],
+  "qid": "7637711",
+  "doc_id": "TDF021117",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_087",
+  "docs": [
+   "2690196"
+  ],
+  "qid": "7636719",
+  "doc_id": "TDF010507",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_088",
+  "docs": [
+   "2667730"
+  ],
+  "qid": "7468905",
+  "doc_id": "TDF015206",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_089",
+  "docs": [
+   "2681710"
+  ],
+  "qid": "7598182",
+  "doc_id": "TNL043015",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_090",
+  "docs": [
+   "2670210"
+  ],
+  "qid": "7473865",
+  "doc_id": "TDF015387",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_091",
+  "docs": [
+   "2690731"
+  ],
+  "qid": "7637790",
+  "doc_id": "TDF031811",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_092",
+  "docs": [
+   "2669326"
+  ],
+  "qid": "7472097",
+  "doc_id": "TDF015356",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_093",
+  "docs": [
+   "2690203"
+  ],
+  "qid": "7636733",
+  "doc_id": "TDF010512",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_094",
+  "docs": [
+   "2667664"
+  ],
+  "qid": "7468772",
+  "doc_id": "TDF015195",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_095",
+  "docs": [
+   "2679889"
+  ],
+  "qid": "7594540",
+  "doc_id": "TNL042923",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_096",
+  "docs": [
+   "2679781"
+  ],
+  "qid": "7594324",
+  "doc_id": "TNL042916",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_097",
+  "docs": [
+   "2667348"
+  ],
+  "qid": "7468140",
+  "doc_id": "TDF090019",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_098",
+  "docs": [
+   "2690853"
+  ],
+  "qid": "7638033",
+  "doc_id": "TDF031803",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_099",
+  "docs": [
+   "2667824"
+  ],
+  "qid": "7469092",
+  "doc_id": "TDF040115",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_100",
+  "docs": [
+   "2690304"
+  ],
+  "qid": "7636936",
+  "doc_id": "TDF010576",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_101",
+  "docs": [
+   "2680857"
+  ],
+  "qid": "7596477",
+  "doc_id": "TNL042975",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_102",
+  "docs": [
+   "2681868"
+  ],
+  "qid": "7598499",
+  "doc_id": "TNL043022",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_103",
+  "docs": [
+   "2667364"
+  ],
+  "qid": "7468172",
+  "doc_id": "TDF015274",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_104",
+  "docs": [
+   "2679476"
+  ],
+  "qid": "7593714",
+  "doc_id": "TNL042899",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_105",
+  "docs": [
+   "2668938"
+  ],
+  "qid": "7471321",
+  "doc_id": "TDF015353",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_106",
+  "docs": [
+   "2667800"
+  ],
+  "qid": "7476379",
+  "doc_id": "TDF040082",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_107",
+  "docs": [
+   "2690717"
+  ],
+  "qid": "7637761",
+  "doc_id": "TDF031810",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_108",
+  "docs": [
+   "2680641"
+  ],
+  "qid": "7596045",
+  "doc_id": "TNL042964",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_109",
+  "docs": [
+   "2680035"
+  ],
+  "qid": "7594833",
+  "doc_id": "TNL042930",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_110",
+  "docs": [
+   "2690285"
+  ],
+  "qid": "7636898",
+  "doc_id": "TDF010572",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_111",
+  "docs": [
+   "2667542"
+  ],
+  "qid": "7468528",
+  "doc_id": "TDF090027",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_112",
+  "docs": [
+   "2670276"
+  ],
+  "qid": "7473997",
+  "doc_id": "TDF040151",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_113",
+  "docs": [
+   "2690234"
+  ],
+  "qid": "7636795",
+  "doc_id": "TDF010535",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_114",
+  "docs": [
+   "2690536"
+  ],
+  "qid": "7637400",
+  "doc_id": "TDF010460",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_115",
+  "docs": [
+   "2690262"
+  ],
+  "qid": "7636852",
+  "doc_id": "TDF010550",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_116",
+  "docs": [
+   "2690358"
+  ],
+  "qid": "7637044",
+  "doc_id": "TDF010582",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_117",
+  "docs": [
+   "2681333"
+  ],
+  "qid": "7597429",
+  "doc_id": "TNL042994",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_118",
+  "docs": [
+   "2681329"
+  ],
+  "qid": "7597421",
+  "doc_id": "TNL042993",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_119",
+  "docs": [
+   "2690202"
+  ],
+  "qid": "7636731",
+  "doc_id": "TDF010511",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_120",
+  "docs": [
+   "2690905"
+  ],
+  "qid": "7638137",
+  "doc_id": "TDF031191",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_121",
+  "docs": [
+   "2690934"
+  ],
+  "qid": "7638196",
+  "doc_id": "TDF031165",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_122",
+  "docs": [
+   "2667833"
+  ],
+  "qid": "7476684",
+  "doc_id": "TDF040126",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_123",
+  "docs": [
+   "2667794"
+  ],
+  "qid": "7469032",
+  "doc_id": "TDF015297",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_124",
+  "docs": [
+   "2690493"
+  ],
+  "qid": "7637313",
+  "doc_id": "TDF010186",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_125",
+  "docs": [
+   "2690265"
+  ],
+  "qid": "7636858",
+  "doc_id": "TDF010553",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_126",
+  "docs": [
+   "2680238"
+  ],
+  "qid": "7595239",
+  "doc_id": "TNL042942",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_127",
+  "docs": [
+   "2681266"
+  ],
+  "qid": "7597294",
+  "doc_id": "TNL042991",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_128",
+  "docs": [
+   "2680634"
+  ],
+  "qid": "7596030",
+  "doc_id": "TNL042963",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_129",
+  "docs": [
+   "2690323"
+  ],
+  "qid": "7636974",
+  "doc_id": "TDF010579",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_130",
+  "docs": [
+   "2681622"
+  ],
+  "qid": "7598007",
+  "doc_id": "TNL043011",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_131",
+  "docs": [
+   "2680474"
+  ],
+  "qid": "7595711",
+  "doc_id": "TNL042955",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_132",
+  "docs": [
+   "2680509"
+  ],
+  "qid": "7595781",
+  "doc_id": "TNL042957",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_133",
+  "docs": [
+   "2690473"
+  ],
+  "qid": "7637274",
+  "doc_id": "TDF010013",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_134",
+  "docs": [
+   "2667839"
+  ],
+  "qid": "7469122",
+  "doc_id": "TDF040138",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_135",
+  "docs": [
+   "2690911"
+  ],
+  "qid": "7638150",
+  "doc_id": "TDF031139",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_136",
+  "docs": [
+   "2667812"
+  ],
+  "qid": "7469068",
+  "doc_id": "TDF040101",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_137",
+  "docs": [
+   "2667860"
+  ],
+  "qid": "7633712",
+  "doc_id": "TDF040146",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_138",
+  "docs": [
+   "2690278"
+  ],
+  "qid": "7636884",
+  "doc_id": "TDF010566",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_139",
+  "docs": [
+   "2667524"
+  ],
+  "qid": "7468492",
+  "doc_id": "TDF090026",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_140",
+  "docs": [
+   "2667552"
+  ],
+  "qid": "7468549",
+  "doc_id": "TDF090029",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_141",
+  "docs": [
+   "2690230"
+  ],
+  "qid": "7636788",
+  "doc_id": "TDF010533",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_142",
+  "docs": [
+   "2667795"
+  ],
+  "qid": "7469035",
+  "doc_id": "TDF015300",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_143",
+  "docs": [
+   "2667823"
+  ],
+  "qid": "7469090",
+  "doc_id": "TDF040111",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_144",
+  "docs": [
+   "2690193"
+  ],
+  "qid": "7636712",
+  "doc_id": "TDF010506",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_145",
+  "docs": [
+   "2667808"
+  ],
+  "qid": "7469060",
+  "doc_id": "TDF040096",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_146",
+  "docs": [
+   "2670196"
+  ],
+  "qid": "7473836",
+  "doc_id": "TDF015386",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_147",
+  "docs": [
+   "2690324"
+  ],
+  "qid": "7636976",
+  "doc_id": "TDF010580",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_148",
+  "docs": [
+   "2690829"
+  ],
+  "qid": "7713775",
+  "doc_id": "TDF031821",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_149",
+  "docs": [
+   "2668676"
+  ],
+  "qid": "7470797",
+  "doc_id": "TDF015394",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_150",
+  "docs": [
+   "2667835"
+  ],
+  "qid": "7469114",
+  "doc_id": "TDF040127",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_151",
+  "docs": [
+   "2670115"
+  ],
+  "qid": "7473675",
+  "doc_id": "TDF015381",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_152",
+  "docs": [
+   "2690252"
+  ],
+  "qid": "7636832",
+  "doc_id": "TDF010541",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_153",
+  "docs": [
+   "2690219"
+  ],
+  "qid": "7636766",
+  "doc_id": "TDF010519",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_154",
+  "docs": [
+   "2690565"
+  ],
+  "qid": "7713010",
+  "doc_id": "TDF010716",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_155",
+  "docs": [
+   "2667837"
+  ],
+  "qid": "7469118",
+  "doc_id": "TDF040131",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_156",
+  "docs": [
+   "2690221"
+  ],
+  "qid": "7636769",
+  "doc_id": "TDF010523",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_157",
+  "docs": [
+   "2680095"
+  ],
+  "qid": "7594952",
+  "doc_id": "TNL042933",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_158",
+  "docs": [
+   "2690891"
+  ],
+  "qid": "7687307",
+  "doc_id": "TDF031196",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_159",
+  "docs": [
+   "2679588"
+  ],
+  "qid": "7593938",
+  "doc_id": "TNL042905",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_160",
+  "docs": [
+   "2667866"
+  ],
+  "qid": "7687115",
+  "doc_id": "TDF040148",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_161",
+  "docs": [
+   "2670020"
+  ],
+  "qid": "7473484",
+  "doc_id": "TDF015378",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_162",
+  "docs": [
+   "2690457"
+  ],
+  "qid": "7637242",
+  "doc_id": "TDF010587",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_163",
+  "docs": [
+   "2680175"
+  ],
+  "qid": "7595113",
+  "doc_id": "TNL042937",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_164",
+  "docs": [
+   "2690489"
+  ],
+  "qid": "7637306",
+  "doc_id": "TDF010133",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_165",
+  "docs": [
+   "2670310"
+  ],
+  "qid": "7605406",
+  "doc_id": "TDF040153",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_166",
+  "docs": [
+   "2690562"
+  ],
+  "qid": "7637452",
+  "doc_id": "TDF010713",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_167",
+  "docs": [
+   "2690803"
+  ],
+  "qid": "7637934",
+  "doc_id": "TDF031818",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_168",
+  "docs": [
+   "2690747"
+  ],
+  "qid": "7637822",
+  "doc_id": "TDF031812",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_169",
+  "docs": [
+   "2668072"
+  ],
+  "qid": "7469589",
+  "doc_id": "TDF090103",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_170",
+  "docs": [
+   "2690269"
+  ],
+  "qid": "7636865",
+  "doc_id": "TDF010557",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_171",
+  "docs": [
+   "2690524"
+  ],
+  "qid": "7637376",
+  "doc_id": "TDF010291",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_172",
+  "docs": [
+   "2679616"
+  ],
+  "qid": "7593994",
+  "doc_id": "TNL042907",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_173",
+  "docs": [
+   "2669910"
+  ],
+  "qid": "7473264",
+  "doc_id": "TDF015370",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_174",
+  "docs": [
+   "2690532"
+  ],
+  "qid": "7637392",
+  "doc_id": "TDF010456",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_175",
+  "docs": [
+   "2690533"
+  ],
+  "qid": "7637393",
+  "doc_id": "TDF010457",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_176",
+  "docs": [
+   "2690914"
+  ],
+  "qid": "7638156",
+  "doc_id": "TDF031144",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_177",
+  "docs": [
+   "2667749"
+  ],
+  "qid": "7468942",
+  "doc_id": "TDF015217",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_178",
+  "docs": [
+   "2690529"
+  ],
+  "qid": "7637386",
+  "doc_id": "TDF010416",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_179",
+  "docs": [
+   "2680111"
+  ],
+  "qid": "7594985",
+  "doc_id": "TNL042934",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_180",
+  "docs": [
+   "2667497"
+  ],
+  "qid": "7468438",
+  "doc_id": "TDF090023",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_181",
+  "docs": [
+   "2690937"
+  ],
+  "qid": "7638202",
+  "doc_id": "TDF031180",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_182",
+  "docs": [
+   "2667954"
+  ],
+  "qid": "7469352",
+  "doc_id": "TDF090100",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_183",
+  "docs": [
+   "2690878"
+  ],
+  "qid": "7638083",
+  "doc_id": "TDF031202",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_184",
+  "docs": [
+   "2690695"
+  ],
+  "qid": "7637718",
+  "doc_id": "TDF021123",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_185",
+  "docs": [
+   "2667743"
+  ],
+  "qid": "7635141",
+  "doc_id": "TDF015211",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_186",
+  "docs": [
+   "2681938"
+  ],
+  "qid": "7598639",
+  "doc_id": "TNL043026",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_187",
+  "docs": [
+   "2690222"
+  ],
+  "qid": "7636771",
+  "doc_id": "TDF010524",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_188",
+  "docs": [
+   "2667863"
+  ],
+  "qid": "7469171",
+  "doc_id": "TDF040147",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_189",
+  "docs": [
+   "2667811"
+  ],
+  "qid": "7469066",
+  "doc_id": "TDF040098",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_190",
+  "docs": [
+   "2667821"
+  ],
+  "qid": "7469087",
+  "doc_id": "TDF040109",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_191",
+  "docs": [
+   "2679709"
+  ],
+  "qid": "7594180",
+  "doc_id": "TNL042913",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_192",
+  "docs": [
+   "2690259"
+  ],
+  "qid": "7636846",
+  "doc_id": "TDF010546",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_193",
+  "docs": [
+   "2667813"
+  ],
+  "qid": "7469071",
+  "doc_id": "TDF040102",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_194",
+  "docs": [
+   "2680346"
+  ],
+  "qid": "7595454",
+  "doc_id": "TNL042948",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_195",
+  "docs": [
+   "2680915"
+  ],
+  "qid": "7596592",
+  "doc_id": "TNL042978",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_196",
+  "docs": [
+   "2680658"
+  ],
+  "qid": "7596078",
+  "doc_id": "TNL042965",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_197",
+  "docs": [
+   "2667756"
+  ],
+  "qid": "7468957",
+  "doc_id": "TDF022369",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_198",
+  "docs": [
+   "2681809"
+  ],
+  "qid": "7598381",
+  "doc_id": "TNL043020",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_199",
+  "docs": [
+   "2667603"
+  ],
+  "qid": "7468651",
+  "doc_id": "TDF015187",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_200",
+  "docs": [
+   "2690701"
+  ],
+  "qid": "7637730",
+  "doc_id": "TDF021133",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_201",
+  "docs": [
+   "2680005"
+  ],
+  "qid": "7594772",
+  "doc_id": "TNL042928",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_202",
+  "docs": [
+   "2667816"
+  ],
+  "qid": "7469076",
+  "doc_id": "TDF040105",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_203",
+  "docs": [
+   "2680184"
+  ],
+  "qid": "7595131",
+  "doc_id": "TNL042939",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_204",
+  "docs": [
+   "2667798"
+  ],
+  "qid": "7469041",
+  "doc_id": "TDF015323",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_205",
+  "docs": [
+   "2667713"
+  ],
+  "qid": "7468871",
+  "doc_id": "TDF015204",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_206",
+  "docs": [
+   "2690200"
+  ],
+  "qid": "7636728",
+  "doc_id": "TDF010509",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_207",
+  "docs": [
+   "2681438"
+  ],
+  "qid": "7597638",
+  "doc_id": "TNL043002",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_208",
+  "docs": [
+   "2681974"
+  ],
+  "qid": "7598711",
+  "doc_id": "TNL043028",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_209",
+  "docs": [
+   "2679924"
+  ],
+  "qid": "7594610",
+  "doc_id": "TNL042924",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_210",
+  "docs": [
+   "2690552"
+  ],
+  "qid": "7637432",
+  "doc_id": "TDF010705",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_211",
+  "docs": [
+   "2681542"
+  ],
+  "qid": "7597847",
+  "doc_id": "TNL043008",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_212",
+  "docs": [
+   "2680694"
+  ],
+  "qid": "7596150",
+  "doc_id": "TNL042967",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_213",
+  "docs": [
+   "2669768"
+  ],
+  "qid": "7472981",
+  "doc_id": "TDF015364",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_214",
+  "docs": [
+   "2667503"
+  ],
+  "qid": "7468450",
+  "doc_id": "TDF090024",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_215",
+  "docs": [
+   "2690700"
+  ],
+  "qid": "7637728",
+  "doc_id": "TDF021129",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_216",
+  "docs": [
+   "2668209"
+  ],
+  "qid": "7603730",
+  "doc_id": "TDF090105",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_217",
+  "docs": [
+   "2690475"
+  ],
+  "qid": "7637278",
+  "doc_id": "TDF010066",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_218",
+  "docs": [
+   "2690530"
+  ],
+  "qid": "7637387",
+  "doc_id": "TDF010417",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_219",
+  "docs": [
+   "2681482"
+  ],
+  "qid": "7597726",
+  "doc_id": "TNL043004",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_220",
+  "docs": [
+   "2681686"
+  ],
+  "qid": "7598135",
+  "doc_id": "TNL043014",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_221",
+  "docs": [
+   "2690888"
+  ],
+  "qid": "7638103",
+  "doc_id": "TDF031195",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_222",
+  "docs": [
+   "2679537"
+  ],
+  "qid": "7593837",
+  "doc_id": "TNL042902",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_223",
+  "docs": [
+   "2690503"
+  ],
+  "qid": "7637334",
+  "doc_id": "TDF010214",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_224",
+  "docs": [
+   "2690545"
+  ],
+  "qid": "7637417",
+  "doc_id": "TDF010703",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_225",
+  "docs": [
+   "2690690"
+  ],
+  "qid": "7637708",
+  "doc_id": "TDF021113",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_226",
+  "docs": [
+   "2667797"
+  ],
+  "qid": "7469038",
+  "doc_id": "TDF015308",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_227",
+  "docs": [
+   "2690268"
+  ],
+  "qid": "7636863",
+  "doc_id": "TDF010556",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_228",
+  "docs": [
+   "2679568"
+  ],
+  "qid": "7593899",
+  "doc_id": "TNL042904",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_229",
+  "docs": [
+   "2679879"
+  ],
+  "qid": "7594521",
+  "doc_id": "TNL042922",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_230",
+  "docs": [
+   "2690917"
+  ],
+  "qid": "7638162",
+  "doc_id": "TDF031148",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_231",
+  "docs": [
+   "2680294"
+  ],
+  "qid": "7595351",
+  "doc_id": "TNL042945",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_232",
+  "docs": [
+   "2679852"
+  ],
+  "qid": "7594466",
+  "doc_id": "TNL042920",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_233",
+  "docs": [
+   "2669938"
+  ],
+  "qid": "7473320",
+  "doc_id": "TDF015371",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_234",
+  "docs": [
+   "2669943"
+  ],
+  "qid": "7473330",
+  "doc_id": "TDF015372",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_235",
+  "docs": [
+   "2667932"
+  ],
+  "qid": "7469309",
+  "doc_id": "TDF090099",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_236",
+  "docs": [
+   "2690271"
+  ],
+  "qid": "7636870",
+  "doc_id": "TDF010558",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_237",
+  "docs": [
+   "2680493"
+  ],
+  "qid": "7595749",
+  "doc_id": "TNL042956",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_238",
+  "docs": [
+   "2667622"
+  ],
+  "qid": "7468689",
+  "doc_id": "TDF015189",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_239",
+  "docs": [
+   "2690240"
+  ],
+  "qid": "7636808",
+  "doc_id": "TDF010538",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_240",
+  "docs": [
+   "2668232"
+  ],
+  "qid": "7469908",
+  "doc_id": "TDF090106",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_241",
+  "docs": [
+   "2680382"
+  ],
+  "qid": "7595526",
+  "doc_id": "TNL042950",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_242",
+  "docs": [
+   "2681102"
+  ],
+  "qid": "7596967",
+  "doc_id": "TNL042986",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_243",
+  "docs": [
+   "2690558"
+  ],
+  "qid": "7637444",
+  "doc_id": "TDF010709",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_244",
+  "docs": [
+   "2690923"
+  ],
+  "qid": "7638174",
+  "doc_id": "TDF031149",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_245",
+  "docs": [
+   "2667658"
+  ],
+  "qid": "7468761",
+  "doc_id": "TDF015191",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_246",
+  "docs": [
+   "2680469"
+  ],
+  "qid": "7595701",
+  "doc_id": "TNL042954",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_247",
+  "docs": [
+   "2681502"
+  ],
+  "qid": "7597767",
+  "doc_id": "TNL043006",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_248",
+  "docs": [
+   "2690539"
+  ],
+  "qid": "7637405",
+  "doc_id": "TDF010469",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_249",
+  "docs": [
+   "2668573"
+  ],
+  "qid": "7476235",
+  "doc_id": "TDF015389",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_250",
+  "docs": [
+   "2667605"
+  ],
+  "qid": "7468654",
+  "doc_id": "TDF015188",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_251",
+  "docs": [
+   "2681090"
+  ],
+  "qid": "7596942",
+  "doc_id": "TNL042985",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_252",
+  "docs": [
+   "2667832"
+  ],
+  "qid": "7469109",
+  "doc_id": "TDF040123",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_253",
+  "docs": [
+   "2690602"
+  ],
+  "qid": "7637532",
+  "doc_id": "TDF021240",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_254",
+  "docs": [
+   "2680968"
+  ],
+  "qid": "7596698",
+  "doc_id": "TNL042980",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_255",
+  "docs": [
+   "2669876"
+  ],
+  "qid": "7713596",
+  "doc_id": "TDF015368",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_256",
+  "docs": [
+   "2690280"
+  ],
+  "qid": "7636888",
+  "doc_id": "TDF010567",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_257",
+  "docs": [
+   "2680063"
+  ],
+  "qid": "7594888",
+  "doc_id": "TNL042931",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_258",
+  "docs": [
+   "2681372"
+  ],
+  "qid": "7597507",
+  "doc_id": "TNL042997",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_259",
+  "docs": [
+   "2670015"
+  ],
+  "qid": "7473475",
+  "doc_id": "TDF015377",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_260",
+  "docs": [
+   "2681994"
+  ],
+  "qid": "7598751",
+  "doc_id": "TNL043029",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_261",
+  "docs": [
+   "2680550"
+  ],
+  "qid": "7595862",
+  "doc_id": "TNL042959",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_262",
+  "docs": [
+   "2690267"
+  ],
+  "qid": "7636861",
+  "doc_id": "TDF010555",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_263",
+  "docs": [
+   "2690201"
+  ],
+  "qid": "7636730",
+  "doc_id": "TDF010510",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_264",
+  "docs": [
+   "2668310"
+  ],
+  "qid": "7636653",
+  "doc_id": "TDF090108",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_265",
+  "docs": [
+   "2690509"
+  ],
+  "qid": "7637345",
+  "doc_id": "TDF010217",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_266",
+  "docs": [
+   "2680894"
+  ],
+  "qid": "7596551",
+  "doc_id": "TNL042977",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_267",
+  "docs": [
+   "2690633"
+  ],
+  "qid": "7637593",
+  "doc_id": "TDF021243",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_268",
+  "docs": [
+   "2690866"
+  ],
+  "qid": "7714505",
+  "doc_id": "TDF031206",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_269",
+  "docs": [
+   "2667673"
+  ],
+  "qid": "7468790",
+  "doc_id": "TDF015197",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_270",
+  "docs": [
+   "2679444"
+  ],
+  "qid": "7593651",
+  "doc_id": "TNL042896",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_271",
+  "docs": [
+   "2681959"
+  ],
+  "qid": "7598680",
+  "doc_id": "TNL043027",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_272",
+  "docs": [
+   "2690497"
+  ],
+  "qid": "7637322",
+  "doc_id": "TDF010194",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_273",
+  "docs": [
+   "2681752"
+  ],
+  "qid": "7598267",
+  "doc_id": "TNL043017",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_274",
+  "docs": [
+   "2690282"
+  ],
+  "qid": "7636892",
+  "doc_id": "TDF010568",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_275",
+  "docs": [
+   "2681519"
+  ],
+  "qid": "7597800",
+  "doc_id": "TNL043007",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_276",
+  "docs": [
+   "2690691"
+  ],
+  "qid": "7637710",
+  "doc_id": "TDF021114",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_277",
+  "docs": [
+   "2690518"
+  ],
+  "qid": "7637363",
+  "doc_id": "TDF010220",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_278",
+  "docs": [
+   "2690566"
+  ],
+  "qid": "7637460",
+  "doc_id": "TDF010717",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_279",
+  "docs": [
+   "2681411"
+  ],
+  "qid": "7597585",
+  "doc_id": "TNL043000",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_280",
+  "docs": [
+   "2690755"
+  ],
+  "qid": "7637837",
+  "doc_id": "TDF031813",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_281",
+  "docs": [
+   "2681080"
+  ],
+  "qid": "7596922",
+  "doc_id": "TNL042984",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_282",
+  "docs": [
+   "2669966"
+  ],
+  "qid": "7473377",
+  "doc_id": "TDF015374",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_283",
+  "docs": [
+   "2690775"
+  ],
+  "qid": "7687804",
+  "doc_id": "TDF031816",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_284",
+  "docs": [
+   "2667796"
+  ],
+  "qid": "7469036",
+  "doc_id": "TDF015304",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_285",
+  "docs": [
+   "2690915"
+  ],
+  "qid": "7638157",
+  "doc_id": "TDF031145",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_286",
+  "docs": [
+   "2690502"
+  ],
+  "qid": "7637332",
+  "doc_id": "TDF010202",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_287",
+  "docs": [
+   "2680934"
+  ],
+  "qid": "7596631",
+  "doc_id": "TNL042979",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_288",
+  "docs": [
+   "2667428"
+  ],
+  "qid": "7468301",
+  "doc_id": "TDF015280",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_289",
+  "docs": [
+   "2667827"
+  ],
+  "qid": "7469099",
+  "doc_id": "TDF040122",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_290",
+  "docs": [
+   "2667838"
+  ],
+  "qid": "7583666",
+  "doc_id": "TDF040134",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_291",
+  "docs": [
+   "2690694"
+  ],
+  "qid": "7687326",
+  "doc_id": "TDF021119",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_292",
+  "docs": [
+   "2679414"
+  ],
+  "qid": "7593590",
+  "doc_id": "TNL042894",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_293",
+  "docs": [
+   "2680223"
+  ],
+  "qid": "7595208",
+  "doc_id": "TNL042941",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_294",
+  "docs": [
+   "2667747"
+  ],
+  "qid": "7468939",
+  "doc_id": "TDF015216",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_295",
+  "docs": [
+   "2670076"
+  ],
+  "qid": "7473596",
+  "doc_id": "TDF015380",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_296",
+  "docs": [
+   "2670169"
+  ],
+  "qid": "7473783",
+  "doc_id": "TDF015384",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_297",
+  "docs": [
+   "2667554"
+  ],
+  "qid": "7468553",
+  "doc_id": "TDF015184",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_298",
+  "docs": [
+   "2690531"
+  ],
+  "qid": "7718059",
+  "doc_id": "TDF010455",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_299",
+  "docs": [
+   "2690698"
+  ],
+  "qid": "7637723",
+  "doc_id": "TDF021128",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ },
+ {
+  "id": "sh151_300",
+  "docs": [
+   "2690216"
+  ],
+  "qid": "7636759",
+  "doc_id": "TDF010517",
+  "question_type": "single-hop",
+  "source": "AI Hub 151 검증 분할 정답경계 추출형 원 질문(문서당 1문항, 시드 42)"
+ }
+]

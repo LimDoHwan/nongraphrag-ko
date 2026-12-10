@@ -1,0 +1,173 @@
+{
+ "dataset": "law_full",
+ "documents": 11364,
+ "device": "cuda",
+ "torch_threads": 4,
+ "runs": [
+  {
+   "system": "comp (comp + dense0.5 + PRF(문장)도 이 색인)",
+   "cache": "linrag_comp_law_full",
+   "entities": 72520,
+   "sentences": 35676,
+   "graph_vertices": 83884,
+   "graph_edges": 610342,
+   "index_seconds_total": 575.4,
+   "embedding_calls": [
+    {
+     "items": 11364,
+     "seconds": 136.6,
+     "chars": 10194221
+    },
+    {
+     "items": 35676,
+     "seconds": 131.1,
+     "chars": 10148708
+    },
+    {
+     "items": 72520,
+     "seconds": 27.3,
+     "chars": 380775
+    }
+   ],
+   "embedding_seconds": 295.0,
+   "non_embedding_seconds(Kiwi 추출·그래프)": 280.4,
+   "note": "문서 임베딩은 첫 실행(comp)에서 만들어 emb_law_full.npy 로 공유(Vanilla RAG도 같은 파일). compsp 의 문장 임베딩은 comp 것을 복사(문장 목록 같음)."
+  },
+  {
+   "system": "compsp(탐색)",
+   "cache": "linrag_compsp_law_full",
+   "entities": 76878,
+   "sentences": 35676,
+   "graph_vertices": 88242,
+   "graph_edges": 693971,
+   "index_seconds_total": 314.5,
+   "embedding_calls": [
+    {
+     "items": 76878,
+     "seconds": 28.6,
+     "chars": 399057
+    }
+   ],
+   "embedding_seconds": 28.6,
+   "non_embedding_seconds(Kiwi 추출·그래프)": 285.9,
+   "note": "문서 임베딩은 첫 실행(comp)에서 만들어 emb_law_full.npy 로 공유(Vanilla RAG도 같은 파일). compsp 의 문장 임베딩은 comp 것을 복사(문장 목록 같음)."
+  },
+  {
+   "system": "noun",
+   "cache": "linrag_noun_law_full",
+   "entities": 12560,
+   "sentences": 35676,
+   "graph_vertices": 23924,
+   "graph_edges": 725089,
+   "index_seconds_total": 414.8,
+   "embedding_calls": [
+    {
+     "items": 35676,
+     "seconds": 131.3,
+     "chars": 10148708
+    },
+    {
+     "items": 12560,
+     "seconds": 4.7,
+     "chars": 32727
+    }
+   ],
+   "embedding_seconds": 136.0,
+   "non_embedding_seconds(Kiwi 추출·그래프)": 278.8,
+   "note": "문서 임베딩은 첫 실행(comp)에서 만들어 emb_law_full.npy 로 공유(Vanilla RAG도 같은 파일). compsp 의 문장 임베딩은 comp 것을 복사(문장 목록 같음)."
+  },
+  {
+   "system": "nnp",
+   "cache": "linrag_nnp_law_full",
+   "entities": 2260,
+   "sentences": 13625,
+   "graph_vertices": 13624,
+   "graph_edges": 16434,
+   "index_seconds_total": 357.5,
+   "embedding_calls": [
+    {
+     "items": 13625,
+     "seconds": 70.8,
+     "chars": 5436941
+    },
+    {
+     "items": 2260,
+     "seconds": 0.9,
+     "chars": 8292
+    }
+   ],
+   "embedding_seconds": 71.7,
+   "non_embedding_seconds(Kiwi 추출·그래프)": 285.8,
+   "note": "문서 임베딩은 첫 실행(comp)에서 만들어 emb_law_full.npy 로 공유(Vanilla RAG도 같은 파일). compsp 의 문장 임베딩은 comp 것을 복사(문장 목록 같음)."
+  },
+  {
+   "system": "gazcomp(통계 사전)",
+   "cache": "linrag_gazcomp_law_full",
+   "glossary": "data/law_ko/glossary.json",
+   "glossary_size": 5766,
+   "entities": 56586,
+   "sentences": 35671,
+   "graph_vertices": 67950,
+   "graph_edges": 632987,
+   "index_seconds_total": 699.7,
+   "embedding_calls": [
+    {
+     "items": 35671,
+     "seconds": 130.4
+    },
+    {
+     "items": 56586,
+     "seconds": 20.8
+    }
+   ],
+   "embedding_seconds": 151.2,
+   "non_embedding_seconds(Kiwi 추출·그래프)": 548.5
+  },
+  {
+   "system": "gazcomp(4B 증류 NER+RE)",
+   "cache": "linrag_gazcomp_llm4b_law_full",
+   "glossary": "data/law_ko/glossary_llm4b.json",
+   "glossary_size": 3507,
+   "entities": 44276,
+   "sentences": 35671,
+   "graph_vertices": 55640,
+   "graph_edges": 659548,
+   "index_seconds_total": 952.8,
+   "embedding_calls": [
+    {
+     "items": 35671,
+     "seconds": 133.1
+    },
+    {
+     "items": 44276,
+     "seconds": 16.9
+    }
+   ],
+   "embedding_seconds": 150.0,
+   "non_embedding_seconds(Kiwi 추출·그래프)": 802.8
+  },
+  {
+   "system": "gazcomp(31B 증류 NER+RE)",
+   "cache": "linrag_gazcomp_llm_law_full",
+   "glossary": "data/law_ko/glossary_llm.json",
+   "glossary_size": 4171,
+   "entities": 53897,
+   "sentences": 35671,
+   "graph_vertices": 65261,
+   "graph_edges": 640621,
+   "index_seconds_total": 950.4,
+   "embedding_calls": [
+    {
+     "items": 35671,
+     "seconds": 131.0
+    },
+    {
+     "items": 53897,
+     "seconds": 25.5
+    }
+   ],
+   "embedding_seconds": 156.5,
+   "non_embedding_seconds(Kiwi 추출·그래프)": 793.9
+  }
+ ]
+}

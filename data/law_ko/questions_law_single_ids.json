@@ -1,0 +1,6002 @@
+[
+ {
+  "id": "lsg_QA_12742",
+  "docs": [
+   "172533"
+  ],
+  "supporting_facts": [
+   "172533"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_12742",
+  "case_no": "2013다71180",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07567",
+  "docs": [
+   "200226"
+  ],
+  "supporting_facts": [
+   "200226"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07567",
+  "case_no": "93다25417",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07218",
+  "docs": [
+   "126486"
+  ],
+  "supporting_facts": [
+   "126486"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07218",
+  "case_no": "2003다17774",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07508",
+  "docs": [
+   "215739"
+  ],
+  "supporting_facts": [
+   "215739"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07508",
+  "case_no": "2009다32324",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07462",
+  "docs": [
+   "139619"
+  ],
+  "supporting_facts": [
+   "139619"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07462",
+  "case_no": "2009다40684",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10760",
+  "docs": [
+   "197432"
+  ],
+  "supporting_facts": [
+   "197432"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10760",
+  "case_no": "96다13682",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16475",
+  "docs": [
+   "191468"
+  ],
+  "supporting_facts": [
+   "191468"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16475",
+  "case_no": "2001다23928",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09157",
+  "docs": [
+   "189176"
+  ],
+  "supporting_facts": [
+   "189176"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09157",
+  "case_no": "86다카1936",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16682",
+  "docs": [
+   "82824"
+  ],
+  "supporting_facts": [
+   "82824"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16682",
+  "case_no": "2002다65073",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07542",
+  "docs": [
+   "83346"
+  ],
+  "supporting_facts": [
+   "83346"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07542",
+  "case_no": "2003다27160",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14463",
+  "docs": [
+   "143907"
+  ],
+  "supporting_facts": [
+   "143907"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14463",
+  "case_no": "2009가합1761",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07535",
+  "docs": [
+   "196924"
+  ],
+  "supporting_facts": [
+   "196924"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07535",
+  "case_no": "97다12990",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07006",
+  "docs": [
+   "193926"
+  ],
+  "supporting_facts": [
+   "193926"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07006",
+  "case_no": "2004다1691",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07530",
+  "docs": [
+   "141339"
+  ],
+  "supporting_facts": [
+   "141339"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07530",
+  "case_no": "2008다64478",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07307",
+  "docs": [
+   "197167"
+  ],
+  "supporting_facts": [
+   "197167"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07307",
+  "case_no": "96다29335",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_13464",
+  "docs": [
+   "80438"
+  ],
+  "supporting_facts": [
+   "80438"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_13464",
+  "case_no": "99다39531",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_15337",
+  "docs": [
+   "193668"
+  ],
+  "supporting_facts": [
+   "193668"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_15337",
+  "case_no": "2005다24981",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07467",
+  "docs": [
+   "184397"
+  ],
+  "supporting_facts": [
+   "184397"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07467",
+  "case_no": "2014다52087",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07071",
+  "docs": [
+   "199412"
+  ],
+  "supporting_facts": [
+   "199412"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07071",
+  "case_no": "93다47745",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07665",
+  "docs": [
+   "196364"
+  ],
+  "supporting_facts": [
+   "196364"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07665",
+  "case_no": "97다4005",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07299",
+  "docs": [
+   "194745"
+  ],
+  "supporting_facts": [
+   "194745"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07299",
+  "case_no": "2001다6213",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_11045",
+  "docs": [
+   "80348"
+  ],
+  "supporting_facts": [
+   "80348"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_11045",
+  "case_no": "99다13157",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07335",
+  "docs": [
+   "82904"
+  ],
+  "supporting_facts": [
+   "82904"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07335",
+  "case_no": "2001다61869",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07376",
+  "docs": [
+   "175412"
+  ],
+  "supporting_facts": [
+   "175412"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07376",
+  "case_no": "2011다13463",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07008",
+  "docs": [
+   "200827"
+  ],
+  "supporting_facts": [
+   "200827"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07008",
+  "case_no": "93다41792",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16718",
+  "docs": [
+   "83160"
+  ],
+  "supporting_facts": [
+   "83160"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16718",
+  "case_no": "2003다64688",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09151",
+  "docs": [
+   "194480"
+  ],
+  "supporting_facts": [
+   "194480"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09151",
+  "case_no": "2003다2918",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07313",
+  "docs": [
+   "161025"
+  ],
+  "supporting_facts": [
+   "161025"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07313",
+  "case_no": "2011다61424",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14688",
+  "docs": [
+   "112653"
+  ],
+  "supporting_facts": [
+   "112653"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14688",
+  "case_no": "95다30253",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07396",
+  "docs": [
+   "199392"
+  ],
+  "supporting_facts": [
+   "199392"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07396",
+  "case_no": "94다39925",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09279",
+  "docs": [
+   "196210"
+  ],
+  "supporting_facts": [
+   "196210"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09279",
+  "case_no": "98다2754",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09122",
+  "docs": [
+   "197954"
+  ],
+  "supporting_facts": [
+   "197954"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09122",
+  "case_no": "95다23996",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16518",
+  "docs": [
+   "179210"
+  ],
+  "supporting_facts": [
+   "179210"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16518",
+  "case_no": "2015다213308",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10770",
+  "docs": [
+   "216081"
+  ],
+  "supporting_facts": [
+   "216081"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10770",
+  "case_no": "2005다71949",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09207",
+  "docs": [
+   "144686"
+  ],
+  "supporting_facts": [
+   "144686"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09207",
+  "case_no": "2009다40790",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09159",
+  "docs": [
+   "194767"
+  ],
+  "supporting_facts": [
+   "194767"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09159",
+  "case_no": "2001다51725",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07393",
+  "docs": [
+   "202648"
+  ],
+  "supporting_facts": [
+   "202648"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07393",
+  "case_no": "92다3984",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07680",
+  "docs": [
+   "191230"
+  ],
+  "supporting_facts": [
+   "191230"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07680",
+  "case_no": "2000다20465",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07625",
+  "docs": [
+   "83317"
+  ],
+  "supporting_facts": [
+   "83317"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07625",
+  "case_no": "2001다2426",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16546",
+  "docs": [
+   "193833"
+  ],
+  "supporting_facts": [
+   "193833"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16546",
+  "case_no": "2005다3649",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16658",
+  "docs": [
+   "112792"
+  ],
+  "supporting_facts": [
+   "112792"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16658",
+  "case_no": "94다50908",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07157",
+  "docs": [
+   "193868"
+  ],
+  "supporting_facts": [
+   "193868"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07157",
+  "case_no": "2003다40651",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09345",
+  "docs": [
+   "83626"
+  ],
+  "supporting_facts": [
+   "83626"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09345",
+  "case_no": "2004다56554",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07397",
+  "docs": [
+   "83182"
+  ],
+  "supporting_facts": [
+   "83182"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07397",
+  "case_no": "2003마1753",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09342",
+  "docs": [
+   "135844"
+  ],
+  "supporting_facts": [
+   "135844"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09342",
+  "case_no": "2009다13170",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07494",
+  "docs": [
+   "143559"
+  ],
+  "supporting_facts": [
+   "143559"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07494",
+  "case_no": "2009다96953",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07315",
+  "docs": [
+   "195169"
+  ],
+  "supporting_facts": [
+   "195169"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07315",
+  "case_no": "98다29834",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_19517",
+  "docs": [
+   "199426"
+  ],
+  "supporting_facts": [
+   "199426"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_19517",
+  "case_no": "94다47728",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07235",
+  "docs": [
+   "146170"
+  ],
+  "supporting_facts": [
+   "146170"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07235",
+  "case_no": "2010다37905",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07670",
+  "docs": [
+   "106942"
+  ],
+  "supporting_facts": [
+   "106942"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07670",
+  "case_no": "88다카20392",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07466",
+  "docs": [
+   "124870"
+  ],
+  "supporting_facts": [
+   "124870"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07466",
+  "case_no": "2008다70763",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07122",
+  "docs": [
+   "194597"
+  ],
+  "supporting_facts": [
+   "194597"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07122",
+  "case_no": "2003다5917",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07170",
+  "docs": [
+   "197010"
+  ],
+  "supporting_facts": [
+   "197010"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07170",
+  "case_no": "97다1730",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07227",
+  "docs": [
+   "196374"
+  ],
+  "supporting_facts": [
+   "196374"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07227",
+  "case_no": "97다56495",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07302",
+  "docs": [
+   "191162"
+  ],
+  "supporting_facts": [
+   "191162"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07302",
+  "case_no": "2000다55645",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10878",
+  "docs": [
+   "83968"
+  ],
+  "supporting_facts": [
+   "83968"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10878",
+  "case_no": "2003다43681",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_15626",
+  "docs": [
+   "203766"
+  ],
+  "supporting_facts": [
+   "203766"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_15626",
+  "case_no": "2017다221501",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07066",
+  "docs": [
+   "196293"
+  ],
+  "supporting_facts": [
+   "196293"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07066",
+  "case_no": "97다8496",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07531",
+  "docs": [
+   "200893"
+  ],
+  "supporting_facts": [
+   "200893"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07531",
+  "case_no": "92다24950",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07445",
+  "docs": [
+   "196132"
+  ],
+  "supporting_facts": [
+   "196132"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07445",
+  "case_no": "98다20981",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16710",
+  "docs": [
+   "147595"
+  ],
+  "supporting_facts": [
+   "147595"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16710",
+  "case_no": "2009다37718",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07217",
+  "docs": [
+   "198373"
+  ],
+  "supporting_facts": [
+   "198373"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07217",
+  "case_no": "94다44675",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10677",
+  "docs": [
+   "85361"
+  ],
+  "supporting_facts": [
+   "85361"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10677",
+  "case_no": "2007다51550",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07404",
+  "docs": [
+   "149530"
+  ],
+  "supporting_facts": [
+   "149530"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07404",
+  "case_no": "2011다6342",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07602",
+  "docs": [
+   "117174"
+  ],
+  "supporting_facts": [
+   "117174"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07602",
+  "case_no": "98다34126",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16419",
+  "docs": [
+   "84822"
+  ],
+  "supporting_facts": [
+   "84822"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16419",
+  "case_no": "2004다49570",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07049",
+  "docs": [
+   "200435"
+  ],
+  "supporting_facts": [
+   "200435"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07049",
+  "case_no": "93다42016",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14633",
+  "docs": [
+   "186269"
+  ],
+  "supporting_facts": [
+   "186269"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14633",
+  "case_no": "2017마5687",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07221",
+  "docs": [
+   "201600"
+  ],
+  "supporting_facts": [
+   "201600"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07221",
+  "case_no": "93다4250",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_20092",
+  "docs": [
+   "202827"
+  ],
+  "supporting_facts": [
+   "202827"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_20092",
+  "case_no": "91다33087",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09332",
+  "docs": [
+   "194974"
+  ],
+  "supporting_facts": [
+   "194974"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09332",
+  "case_no": "97다28407",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07216",
+  "docs": [
+   "194679"
+  ],
+  "supporting_facts": [
+   "194679"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07216",
+  "case_no": "2002다45284",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_20079",
+  "docs": [
+   "115191"
+  ],
+  "supporting_facts": [
+   "115191"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_20079",
+  "case_no": "95다5790",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_15301",
+  "docs": [
+   "194353"
+  ],
+  "supporting_facts": [
+   "194353"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_15301",
+  "case_no": "2001다44109",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07079",
+  "docs": [
+   "216095"
+  ],
+  "supporting_facts": [
+   "216095"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07079",
+  "case_no": "2005다75910",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16819",
+  "docs": [
+   "85537"
+  ],
+  "supporting_facts": [
+   "85537"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16819",
+  "case_no": "2006다82601",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07593",
+  "docs": [
+   "112066"
+  ],
+  "supporting_facts": [
+   "112066"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07593",
+  "case_no": "94다6345",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14630",
+  "docs": [
+   "215725"
+  ],
+  "supporting_facts": [
+   "215725"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14630",
+  "case_no": "2009마1137",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_15375",
+  "docs": [
+   "184693"
+  ],
+  "supporting_facts": [
+   "184693"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_15375",
+  "case_no": "2013다80627",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07474",
+  "docs": [
+   "85287"
+  ],
+  "supporting_facts": [
+   "85287"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07474",
+  "case_no": "2005다16942",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16730",
+  "docs": [
+   "107498"
+  ],
+  "supporting_facts": [
+   "107498"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16730",
+  "case_no": "90마745",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07072",
+  "docs": [
+   "216327"
+  ],
+  "supporting_facts": [
+   "216327"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07072",
+  "case_no": "2006다64573",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07406",
+  "docs": [
+   "201806"
+  ],
+  "supporting_facts": [
+   "201806"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07406",
+  "case_no": "93다10781",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_11028",
+  "docs": [
+   "199455"
+  ],
+  "supporting_facts": [
+   "199455"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_11028",
+  "case_no": "94다16571",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09152",
+  "docs": [
+   "167474"
+  ],
+  "supporting_facts": [
+   "167474"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09152",
+  "case_no": "2011다49523",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07142",
+  "docs": [
+   "191754"
+  ],
+  "supporting_facts": [
+   "191754"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07142",
+  "case_no": "2000다33638",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09349",
+  "docs": [
+   "190338"
+  ],
+  "supporting_facts": [
+   "190338"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09349",
+  "case_no": "99다50729",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14468",
+  "docs": [
+   "179110"
+  ],
+  "supporting_facts": [
+   "179110"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14468",
+  "case_no": "2015다204762",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16557",
+  "docs": [
+   "83100"
+  ],
+  "supporting_facts": [
+   "83100"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16557",
+  "case_no": "2002다19797",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16057",
+  "docs": [
+   "175438"
+  ],
+  "supporting_facts": [
+   "175438"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16057",
+  "case_no": "2013다40858",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07411",
+  "docs": [
+   "196044"
+  ],
+  "supporting_facts": [
+   "196044"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07411",
+  "case_no": "96다34665",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07434",
+  "docs": [
+   "191549"
+  ],
+  "supporting_facts": [
+   "191549"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07434",
+  "case_no": "2001마212",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07281",
+  "docs": [
+   "201621"
+  ],
+  "supporting_facts": [
+   "201621"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07281",
+  "case_no": "92다43975",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07036",
+  "docs": [
+   "182948"
+  ],
+  "supporting_facts": [
+   "182948"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07036",
+  "case_no": "2016다1854",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07357",
+  "docs": [
+   "192177"
+  ],
+  "supporting_facts": [
+   "192177"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07357",
+  "case_no": "99다24874",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07377",
+  "docs": [
+   "82994"
+  ],
+  "supporting_facts": [
+   "82994"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07377",
+  "case_no": "2002다61934",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07487",
+  "docs": [
+   "176501"
+  ],
+  "supporting_facts": [
+   "176501"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07487",
+  "case_no": "2011다62618",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07054",
+  "docs": [
+   "138128"
+  ],
+  "supporting_facts": [
+   "138128"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07054",
+  "case_no": "2007다15172",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10769",
+  "docs": [
+   "84792"
+  ],
+  "supporting_facts": [
+   "84792"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10769",
+  "case_no": "2006다46346",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_08327",
+  "docs": [
+   "127243"
+  ],
+  "supporting_facts": [
+   "127243"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_08327",
+  "case_no": "2002다42605",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_08147",
+  "docs": [
+   "111184"
+  ],
+  "supporting_facts": [
+   "111184"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_08147",
+  "case_no": "94다41454",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09141",
+  "docs": [
+   "85674"
+  ],
+  "supporting_facts": [
+   "85674"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09141",
+  "case_no": "2007다23203",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_12204",
+  "docs": [
+   "205791"
+  ],
+  "supporting_facts": [
+   "205791"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_12204",
+  "case_no": "2018다248909",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09274",
+  "docs": [
+   "197481"
+  ],
+  "supporting_facts": [
+   "197481"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09274",
+  "case_no": "94다37646",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09351",
+  "docs": [
+   "193797"
+  ],
+  "supporting_facts": [
+   "193797"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09351",
+  "case_no": "2005다4529",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10786",
+  "docs": [
+   "198310"
+  ],
+  "supporting_facts": [
+   "198310"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10786",
+  "case_no": "95다17885",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16098",
+  "docs": [
+   "85446"
+  ],
+  "supporting_facts": [
+   "85446"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16098",
+  "case_no": "2007다60080",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07063",
+  "docs": [
+   "111482"
+  ],
+  "supporting_facts": [
+   "111482"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07063",
+  "case_no": "94다28468",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07022",
+  "docs": [
+   "196946"
+  ],
+  "supporting_facts": [
+   "196946"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07022",
+  "case_no": "97다6063",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07064",
+  "docs": [
+   "200308"
+  ],
+  "supporting_facts": [
+   "200308"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07064",
+  "case_no": "93다50666",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07624",
+  "docs": [
+   "193655"
+  ],
+  "supporting_facts": [
+   "193655"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07624",
+  "case_no": "2006다31887",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07014",
+  "docs": [
+   "196450"
+  ],
+  "supporting_facts": [
+   "196450"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07014",
+  "case_no": "97다47118",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07200",
+  "docs": [
+   "197434"
+  ],
+  "supporting_facts": [
+   "197434"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07200",
+  "case_no": "96다18656",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07139",
+  "docs": [
+   "83394"
+  ],
+  "supporting_facts": [
+   "83394"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07139",
+  "case_no": "2004다10183",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07211",
+  "docs": [
+   "186645"
+  ],
+  "supporting_facts": [
+   "186645"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07211",
+  "case_no": "2011다66610",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07003",
+  "docs": [
+   "182996"
+  ],
+  "supporting_facts": [
+   "182996"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07003",
+  "case_no": "2016다1793",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07543",
+  "docs": [
+   "134314"
+  ],
+  "supporting_facts": [
+   "134314"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07543",
+  "case_no": "2008다17656",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_15062",
+  "docs": [
+   "194088"
+  ],
+  "supporting_facts": [
+   "194088"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_15062",
+  "case_no": "2004마1022",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_18612",
+  "docs": [
+   "173151"
+  ],
+  "supporting_facts": [
+   "173151"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_18612",
+  "case_no": "2013다212066",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_18366",
+  "docs": [
+   "149811"
+  ],
+  "supporting_facts": [
+   "149811"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_18366",
+  "case_no": "2010다94953",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10759",
+  "docs": [
+   "112075"
+  ],
+  "supporting_facts": [
+   "112075"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10759",
+  "case_no": "93다11715",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14624",
+  "docs": [
+   "173635"
+  ],
+  "supporting_facts": [
+   "173635"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14624",
+  "case_no": "2014마244",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07255",
+  "docs": [
+   "131319"
+  ],
+  "supporting_facts": [
+   "131319"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07255",
+  "case_no": "2009다228",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_08477",
+  "docs": [
+   "192303"
+  ],
+  "supporting_facts": [
+   "192303"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_08477",
+  "case_no": "98다30834",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07608",
+  "docs": [
+   "193801"
+  ],
+  "supporting_facts": [
+   "193801"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07608",
+  "case_no": "2002다15412",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07138",
+  "docs": [
+   "161661"
+  ],
+  "supporting_facts": [
+   "161661"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07138",
+  "case_no": "2011다74932",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10693",
+  "docs": [
+   "116730"
+  ],
+  "supporting_facts": [
+   "116730"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10693",
+  "case_no": "97다38503",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07632",
+  "docs": [
+   "194340"
+  ],
+  "supporting_facts": [
+   "194340"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07632",
+  "case_no": "2001다66291",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07009",
+  "docs": [
+   "201963"
+  ],
+  "supporting_facts": [
+   "201963"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07009",
+  "case_no": "92다48918",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07651",
+  "docs": [
+   "194013"
+  ],
+  "supporting_facts": [
+   "194013"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07651",
+  "case_no": "2005다61140",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07649",
+  "docs": [
+   "193821"
+  ],
+  "supporting_facts": [
+   "193821"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07649",
+  "case_no": "2003다46963",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07204",
+  "docs": [
+   "194777"
+  ],
+  "supporting_facts": [
+   "194777"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07204",
+  "case_no": "2002다23840",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_15989",
+  "docs": [
+   "194360"
+  ],
+  "supporting_facts": [
+   "194360"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_15989",
+  "case_no": "2000다42786",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09335",
+  "docs": [
+   "195296"
+  ],
+  "supporting_facts": [
+   "195296"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09335",
+  "case_no": "98다1560",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07342",
+  "docs": [
+   "83760"
+  ],
+  "supporting_facts": [
+   "83760"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07342",
+  "case_no": "2004다23899",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07141",
+  "docs": [
+   "140072"
+  ],
+  "supporting_facts": [
+   "140072"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07141",
+  "case_no": "2007다83632",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07512",
+  "docs": [
+   "173325"
+  ],
+  "supporting_facts": [
+   "173325"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07512",
+  "case_no": "2013다76192",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07637",
+  "docs": [
+   "201921"
+  ],
+  "supporting_facts": [
+   "201921"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07637",
+  "case_no": "93다6362",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07048",
+  "docs": [
+   "201916"
+  ],
+  "supporting_facts": [
+   "201916"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07048",
+  "case_no": "92다51280",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09380",
+  "docs": [
+   "196960"
+  ],
+  "supporting_facts": [
+   "196960"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09380",
+  "case_no": "96다53628",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07333",
+  "docs": [
+   "81471"
+  ],
+  "supporting_facts": [
+   "81471"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07333",
+  "case_no": "2001다8097",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07104",
+  "docs": [
+   "105786"
+  ],
+  "supporting_facts": [
+   "105786"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07104",
+  "case_no": "88다카23506",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_18231",
+  "docs": [
+   "97426"
+  ],
+  "supporting_facts": [
+   "97426"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_18231",
+  "case_no": "82다카1810",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09204",
+  "docs": [
+   "195365"
+  ],
+  "supporting_facts": [
+   "195365"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09204",
+  "case_no": "98마1031",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07414",
+  "docs": [
+   "115193"
+  ],
+  "supporting_facts": [
+   "115193"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07414",
+  "case_no": "95다29086",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10997",
+  "docs": [
+   "196549"
+  ],
+  "supporting_facts": [
+   "196549"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10997",
+  "case_no": "97다8809",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09383",
+  "docs": [
+   "196187"
+  ],
+  "supporting_facts": [
+   "196187"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09383",
+  "case_no": "98다15545",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_08549",
+  "docs": [
+   "83900"
+  ],
+  "supporting_facts": [
+   "83900"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_08549",
+  "case_no": "2004다29934",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07416",
+  "docs": [
+   "203163"
+  ],
+  "supporting_facts": [
+   "203163"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07416",
+  "case_no": "92다14762",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09267",
+  "docs": [
+   "126193"
+  ],
+  "supporting_facts": [
+   "126193"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09267",
+  "case_no": "2004다26133",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16603",
+  "docs": [
+   "114675"
+  ],
+  "supporting_facts": [
+   "114675"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16603",
+  "case_no": "95마837",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14661",
+  "docs": [
+   "123618"
+  ],
+  "supporting_facts": [
+   "123618"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14661",
+  "case_no": "92다12728",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07243",
+  "docs": [
+   "85539"
+  ],
+  "supporting_facts": [
+   "85539"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07243",
+  "case_no": "2007다63690",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07209",
+  "docs": [
+   "191489"
+  ],
+  "supporting_facts": [
+   "191489"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07209",
+  "case_no": "2000다24207",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_20027",
+  "docs": [
+   "186266"
+  ],
+  "supporting_facts": [
+   "186266"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_20027",
+  "case_no": "2016다265351",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_19654",
+  "docs": [
+   "85078"
+  ],
+  "supporting_facts": [
+   "85078"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_19654",
+  "case_no": "2005다60147",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07321",
+  "docs": [
+   "123032"
+  ],
+  "supporting_facts": [
+   "123032"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07321",
+  "case_no": "92다45025",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07577",
+  "docs": [
+   "200978"
+  ],
+  "supporting_facts": [
+   "200978"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07577",
+  "case_no": "92다48567",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07272",
+  "docs": [
+   "167451"
+  ],
+  "supporting_facts": [
+   "167451"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07272",
+  "case_no": "2011다99498",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07336",
+  "docs": [
+   "194747"
+  ],
+  "supporting_facts": [
+   "194747"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07336",
+  "case_no": "2001다40381",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07643",
+  "docs": [
+   "135832"
+  ],
+  "supporting_facts": [
+   "135832"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07643",
+  "case_no": "2006다42818",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07309",
+  "docs": [
+   "81305"
+  ],
+  "supporting_facts": [
+   "81305"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07309",
+  "case_no": "99다72743",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07349",
+  "docs": [
+   "163537"
+  ],
+  "supporting_facts": [
+   "163537"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07349",
+  "case_no": "2012다2187",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16814",
+  "docs": [
+   "84885"
+  ],
+  "supporting_facts": [
+   "84885"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16814",
+  "case_no": "2004다63354",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07566",
+  "docs": [
+   "182873"
+  ],
+  "supporting_facts": [
+   "182873"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07566",
+  "case_no": "2014다231965",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07069",
+  "docs": [
+   "196294"
+  ],
+  "supporting_facts": [
+   "196294"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07069",
+  "case_no": "97다34037",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07439",
+  "docs": [
+   "216471"
+  ],
+  "supporting_facts": [
+   "216471"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07439",
+  "case_no": "2006다6072",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14702",
+  "docs": [
+   "81705"
+  ],
+  "supporting_facts": [
+   "81705"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14702",
+  "case_no": "2001다2617",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07236",
+  "docs": [
+   "205102"
+  ],
+  "supporting_facts": [
+   "205102"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07236",
+  "case_no": "91다3703",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07453",
+  "docs": [
+   "194950"
+  ],
+  "supporting_facts": [
+   "194950"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07453",
+  "case_no": "97다33997",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07076",
+  "docs": [
+   "183248"
+  ],
+  "supporting_facts": [
+   "183248"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07076",
+  "case_no": "2016다220679",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07572",
+  "docs": [
+   "192229"
+  ],
+  "supporting_facts": [
+   "192229"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07572",
+  "case_no": "99다26085",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07533",
+  "docs": [
+   "196981"
+  ],
+  "supporting_facts": [
+   "196981"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07533",
+  "case_no": "97다8403",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16602",
+  "docs": [
+   "149343"
+  ],
+  "supporting_facts": [
+   "149343"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16602",
+  "case_no": "2010다85027",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09105",
+  "docs": [
+   "197384"
+  ],
+  "supporting_facts": [
+   "197384"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09105",
+  "case_no": "94다54641",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_12748",
+  "docs": [
+   "205145"
+  ],
+  "supporting_facts": [
+   "205145"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_12748",
+  "case_no": "91다15225",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07441",
+  "docs": [
+   "143381"
+  ],
+  "supporting_facts": [
+   "143381"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07441",
+  "case_no": "2009다35743",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14676",
+  "docs": [
+   "194375"
+  ],
+  "supporting_facts": [
+   "194375"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14676",
+  "case_no": "2002다28746",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_15276",
+  "docs": [
+   "193861"
+  ],
+  "supporting_facts": [
+   "193861"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_15276",
+  "case_no": "2005다15550",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07456",
+  "docs": [
+   "81259"
+  ],
+  "supporting_facts": [
+   "81259"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07456",
+  "case_no": "2001다62091",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09738",
+  "docs": [
+   "166324"
+  ],
+  "supporting_facts": [
+   "166324"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09738",
+  "case_no": "2008다42430",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16662",
+  "docs": [
+   "202655"
+  ],
+  "supporting_facts": [
+   "202655"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16662",
+  "case_no": "92다19033",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07384",
+  "docs": [
+   "106951"
+  ],
+  "supporting_facts": [
+   "106951"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07384",
+  "case_no": "89다카24094",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14716",
+  "docs": [
+   "83000"
+  ],
+  "supporting_facts": [
+   "83000"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14716",
+  "case_no": "2003다35918",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_20077",
+  "docs": [
+   "100059"
+  ],
+  "supporting_facts": [
+   "100059"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_20077",
+  "case_no": "84다카1823",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07018",
+  "docs": [
+   "194478"
+  ],
+  "supporting_facts": [
+   "194478"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07018",
+  "case_no": "2002다53469",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07658",
+  "docs": [
+   "81601"
+  ],
+  "supporting_facts": [
+   "81601"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07658",
+  "case_no": "99다41657",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07626",
+  "docs": [
+   "147596"
+  ],
+  "supporting_facts": [
+   "147596"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07626",
+  "case_no": "2008다57746",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_12492",
+  "docs": [
+   "195278"
+  ],
+  "supporting_facts": [
+   "195278"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_12492",
+  "case_no": "98다20790",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14898",
+  "docs": [
+   "126135"
+  ],
+  "supporting_facts": [
+   "126135"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14898",
+  "case_no": "2007다64136",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_20093",
+  "docs": [
+   "200221"
+  ],
+  "supporting_facts": [
+   "200221"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_20093",
+  "case_no": "94다323",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_13993",
+  "docs": [
+   "229555"
+  ],
+  "supporting_facts": [
+   "229555"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_13993",
+  "case_no": "2000다2023",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07429",
+  "docs": [
+   "83755"
+  ],
+  "supporting_facts": [
+   "83755"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07429",
+  "case_no": "2003다35659",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07258",
+  "docs": [
+   "192186"
+  ],
+  "supporting_facts": [
+   "192186"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07258",
+  "case_no": "2012다54133",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16741",
+  "docs": [
+   "126214"
+  ],
+  "supporting_facts": [
+   "126214"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16741",
+  "case_no": "2005다4284",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09378",
+  "docs": [
+   "81749"
+  ],
+  "supporting_facts": [
+   "81749"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09378",
+  "case_no": "2001다68839",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14458",
+  "docs": [
+   "171492"
+  ],
+  "supporting_facts": [
+   "171492"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14458",
+  "case_no": "2012다12870",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07610",
+  "docs": [
+   "199704"
+  ],
+  "supporting_facts": [
+   "199704"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07610",
+  "case_no": "94마417",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07667",
+  "docs": [
+   "197197"
+  ],
+  "supporting_facts": [
+   "197197"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07667",
+  "case_no": "96다31116",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07233",
+  "docs": [
+   "105471"
+  ],
+  "supporting_facts": [
+   "105471"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07233",
+  "case_no": "88다카24868",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07059",
+  "docs": [
+   "194605"
+  ],
+  "supporting_facts": [
+   "194605"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07059",
+  "case_no": "2002다72781",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07144",
+  "docs": [
+   "193771"
+  ],
+  "supporting_facts": [
+   "193771"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07144",
+  "case_no": "2005다1827",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07039",
+  "docs": [
+   "215549"
+  ],
+  "supporting_facts": [
+   "215549"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07039",
+  "case_no": "2009그196",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07242",
+  "docs": [
+   "195110"
+  ],
+  "supporting_facts": [
+   "195110"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07242",
+  "case_no": "99다1284",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07392",
+  "docs": [
+   "191829"
+  ],
+  "supporting_facts": [
+   "191829"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07392",
+  "case_no": "2000다1976",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07401",
+  "docs": [
+   "200977"
+  ],
+  "supporting_facts": [
+   "200977"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07401",
+  "case_no": "92다44749",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07509",
+  "docs": [
+   "140057"
+  ],
+  "supporting_facts": [
+   "140057"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07509",
+  "case_no": "2009다43621",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07600",
+  "docs": [
+   "113416"
+  ],
+  "supporting_facts": [
+   "113416"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07600",
+  "case_no": "95다55184",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07598",
+  "docs": [
+   "83498"
+  ],
+  "supporting_facts": [
+   "83498"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07598",
+  "case_no": "2004다36604",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14649",
+  "docs": [
+   "193896"
+  ],
+  "supporting_facts": [
+   "193896"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14649",
+  "case_no": "2003다271",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14703",
+  "docs": [
+   "194043"
+  ],
+  "supporting_facts": [
+   "194043"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14703",
+  "case_no": "2005다59307",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07635",
+  "docs": [
+   "191301"
+  ],
+  "supporting_facts": [
+   "191301"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07635",
+  "case_no": "2000다49015",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07135",
+  "docs": [
+   "199593"
+  ],
+  "supporting_facts": [
+   "199593"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07135",
+  "case_no": "94다30348",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07383",
+  "docs": [
+   "194456"
+  ],
+  "supporting_facts": [
+   "194456"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07383",
+  "case_no": "2003다26051",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07675",
+  "docs": [
+   "194695"
+  ],
+  "supporting_facts": [
+   "194695"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07675",
+  "case_no": "2002다50484",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07511",
+  "docs": [
+   "171141"
+  ],
+  "supporting_facts": [
+   "171141"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07511",
+  "case_no": "2013다32574",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07583",
+  "docs": [
+   "196411"
+  ],
+  "supporting_facts": [
+   "196411"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07583",
+  "case_no": "97다56242",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16647",
+  "docs": [
+   "230005"
+  ],
+  "supporting_facts": [
+   "230005"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16647",
+  "case_no": "99다30039",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07423",
+  "docs": [
+   "215863"
+  ],
+  "supporting_facts": [
+   "215863"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07423",
+  "case_no": "2015다206850",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07127",
+  "docs": [
+   "191264"
+  ],
+  "supporting_facts": [
+   "191264"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07127",
+  "case_no": "98다51169",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09210",
+  "docs": [
+   "193958"
+  ],
+  "supporting_facts": [
+   "193958"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09210",
+  "case_no": "2005다21166",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_19845",
+  "docs": [
+   "196632"
+  ],
+  "supporting_facts": [
+   "196632"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_19845",
+  "case_no": "95다49646",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07081",
+  "docs": [
+   "81346"
+  ],
+  "supporting_facts": [
+   "81346"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07081",
+  "case_no": "2001다77352",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10779",
+  "docs": [
+   "81075"
+  ],
+  "supporting_facts": [
+   "81075"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10779",
+  "case_no": "2001다6947",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07544",
+  "docs": [
+   "200289"
+  ],
+  "supporting_facts": [
+   "200289"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07544",
+  "case_no": "93다19047",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_13382",
+  "docs": [
+   "204265"
+  ],
+  "supporting_facts": [
+   "204265"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_13382",
+  "case_no": "2018다207854",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07648",
+  "docs": [
+   "83215"
+  ],
+  "supporting_facts": [
+   "83215"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07648",
+  "case_no": "2003다29968",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_12429",
+  "docs": [
+   "197234"
+  ],
+  "supporting_facts": [
+   "197234"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_12429",
+  "case_no": "96다28899",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14794",
+  "docs": [
+   "158066"
+  ],
+  "supporting_facts": [
+   "158066"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14794",
+  "case_no": "2011다38516",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16258",
+  "docs": [
+   "196391"
+  ],
+  "supporting_facts": [
+   "196391"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16258",
+  "case_no": "97다34709",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07046",
+  "docs": [
+   "64994"
+  ],
+  "supporting_facts": [
+   "64994"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07046",
+  "case_no": "2007다45777",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07295",
+  "docs": [
+   "191072"
+  ],
+  "supporting_facts": [
+   "191072"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07295",
+  "case_no": "2000다14934",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10957",
+  "docs": [
+   "95585"
+  ],
+  "supporting_facts": [
+   "95585"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_10957",
+  "case_no": "79다854",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07053",
+  "docs": [
+   "183683"
+  ],
+  "supporting_facts": [
+   "183683"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07053",
+  "case_no": "2013다206313",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07180",
+  "docs": [
+   "138391"
+  ],
+  "supporting_facts": [
+   "138391"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07180",
+  "case_no": "2009다23313",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07159",
+  "docs": [
+   "191798"
+  ],
+  "supporting_facts": [
+   "191798"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07159",
+  "case_no": "2000다13948",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07106",
+  "docs": [
+   "85158"
+  ],
+  "supporting_facts": [
+   "85158"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07106",
+  "case_no": "2006다84423",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09377",
+  "docs": [
+   "149345"
+  ],
+  "supporting_facts": [
+   "149345"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09377",
+  "case_no": "2010다95062",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07644",
+  "docs": [
+   "194897"
+  ],
+  "supporting_facts": [
+   "194897"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07644",
+  "case_no": "2017다283028",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07215",
+  "docs": [
+   "136502"
+  ],
+  "supporting_facts": [
+   "136502"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07215",
+  "case_no": "2009다26145",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09291",
+  "docs": [
+   "191129"
+  ],
+  "supporting_facts": [
+   "191129"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09291",
+  "case_no": "2000다47682",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_15085",
+  "docs": [
+   "199121"
+  ],
+  "supporting_facts": [
+   "199121"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_15085",
+  "case_no": "94다25735",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09344",
+  "docs": [
+   "194367"
+  ],
+  "supporting_facts": [
+   "194367"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09344",
+  "case_no": "2002다52657",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07297",
+  "docs": [
+   "197288"
+  ],
+  "supporting_facts": [
+   "197288"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07297",
+  "case_no": "96다19857",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16687",
+  "docs": [
+   "147259"
+  ],
+  "supporting_facts": [
+   "147259"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16687",
+  "case_no": "2010라1065",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14719",
+  "docs": [
+   "200064"
+  ],
+  "supporting_facts": [
+   "200064"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14719",
+  "case_no": "94다25155",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09972",
+  "docs": [
+   "85716"
+  ],
+  "supporting_facts": [
+   "85716"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09972",
+  "case_no": "2005스50",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16666",
+  "docs": [
+   "197006"
+  ],
+  "supporting_facts": [
+   "197006"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_16666",
+  "case_no": "96다48282",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07128",
+  "docs": [
+   "177909"
+  ],
+  "supporting_facts": [
+   "177909"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07128",
+  "case_no": "2014다233428",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07183",
+  "docs": [
+   "179195"
+  ],
+  "supporting_facts": [
+   "179195"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07183",
+  "case_no": "2013다55300",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09216",
+  "docs": [
+   "105765"
+  ],
+  "supporting_facts": [
+   "105765"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_09216",
+  "case_no": "88다카13172",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07569",
+  "docs": [
+   "203746"
+  ],
+  "supporting_facts": [
+   "203746"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07569",
+  "case_no": "2001다53264",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07252",
+  "docs": [
+   "85675"
+  ],
+  "supporting_facts": [
+   "85675"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07252",
+  "case_no": "2007다74690",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07538",
+  "docs": [
+   "113930"
+  ],
+  "supporting_facts": [
+   "113930"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07538",
+  "case_no": "96다21058",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_20089",
+  "docs": [
+   "83163"
+  ],
+  "supporting_facts": [
+   "83163"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_20089",
+  "case_no": "2002다29138",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14628",
+  "docs": [
+   "193730"
+  ],
+  "supporting_facts": [
+   "193730"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_14628",
+  "case_no": "2009다90146",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07444",
+  "docs": [
+   "192221"
+  ],
+  "supporting_facts": [
+   "192221"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07444",
+  "case_no": "98다31301",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_12214",
+  "docs": [
+   "204296"
+  ],
+  "supporting_facts": [
+   "204296"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_12214",
+  "case_no": "2016다258209",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07224",
+  "docs": [
+   "85516"
+  ],
+  "supporting_facts": [
+   "85516"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07224",
+  "case_no": "2006다32187",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07145",
+  "docs": [
+   "172745"
+  ],
+  "supporting_facts": [
+   "172745"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07145",
+  "case_no": "2011다42430",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07552",
+  "docs": [
+   "194588"
+  ],
+  "supporting_facts": [
+   "194588"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": false,
+  "select_stage": 1,
+  "qa_id": "QA_07552",
+  "case_no": "2003다3850",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": false,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07228",
+  "docs": [
+   "81340"
+  ],
+  "supporting_facts": [
+   "81340"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07228",
+  "case_no": "2000다23341",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_18411",
+  "docs": [
+   "194697"
+  ],
+  "supporting_facts": [
+   "194697"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_18411",
+  "case_no": "2002다54691",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16826",
+  "docs": [
+   "194579"
+  ],
+  "supporting_facts": [
+   "194579"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_16826",
+  "case_no": "2002다70044",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07340",
+  "docs": [
+   "200014"
+  ],
+  "supporting_facts": [
+   "200014"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07340",
+  "case_no": "94다4592",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07630",
+  "docs": [
+   "196091"
+  ],
+  "supporting_facts": [
+   "196091"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07630",
+  "case_no": "97다39780",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07131",
+  "docs": [
+   "193859"
+  ],
+  "supporting_facts": [
+   "193859"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07131",
+  "case_no": "2004다44971",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07174",
+  "docs": [
+   "110912"
+  ],
+  "supporting_facts": [
+   "110912"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07174",
+  "case_no": "93다54064",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07564",
+  "docs": [
+   "183073"
+  ],
+  "supporting_facts": [
+   "183073"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07564",
+  "case_no": "2015다230020",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07540",
+  "docs": [
+   "187432"
+  ],
+  "supporting_facts": [
+   "187432"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07540",
+  "case_no": "2012다103325",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07065",
+  "docs": [
+   "202758"
+  ],
+  "supporting_facts": [
+   "202758"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07065",
+  "case_no": "92다21258",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07367",
+  "docs": [
+   "199729"
+  ],
+  "supporting_facts": [
+   "199729"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07367",
+  "case_no": "94다5458",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10007",
+  "docs": [
+   "80454"
+  ],
+  "supporting_facts": [
+   "80454"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_10007",
+  "case_no": "2000다52943",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07587",
+  "docs": [
+   "83157"
+  ],
+  "supporting_facts": [
+   "83157"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07587",
+  "case_no": "2002다20742",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_14631",
+  "docs": [
+   "168579"
+  ],
+  "supporting_facts": [
+   "168579"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_14631",
+  "case_no": "2010다63836",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07368",
+  "docs": [
+   "199645"
+  ],
+  "supporting_facts": [
+   "199645"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07368",
+  "case_no": "94다41072",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_19515",
+  "docs": [
+   "197429"
+  ],
+  "supporting_facts": [
+   "197429"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_19515",
+  "case_no": "94다39598",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07292",
+  "docs": [
+   "195040"
+  ],
+  "supporting_facts": [
+   "195040"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07292",
+  "case_no": "98다57457",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07288",
+  "docs": [
+   "190904"
+  ],
+  "supporting_facts": [
+   "190904"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07288",
+  "case_no": "99다50705",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07171",
+  "docs": [
+   "109889"
+  ],
+  "supporting_facts": [
+   "109889"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07171",
+  "case_no": "93다39225",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16800",
+  "docs": [
+   "194014"
+  ],
+  "supporting_facts": [
+   "194014"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_16800",
+  "case_no": "2004다26119",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_12779",
+  "docs": [
+   "229773"
+  ],
+  "supporting_facts": [
+   "229773"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_12779",
+  "case_no": "99다64049",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07264",
+  "docs": [
+   "192124"
+  ],
+  "supporting_facts": [
+   "192124"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07264",
+  "case_no": "99다15146",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07683",
+  "docs": [
+   "64993"
+  ],
+  "supporting_facts": [
+   "64993"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07683",
+  "case_no": "2007다25278",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07148",
+  "docs": [
+   "215777"
+  ],
+  "supporting_facts": [
+   "215777"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07148",
+  "case_no": "2009다54294",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07486",
+  "docs": [
+   "191805"
+  ],
+  "supporting_facts": [
+   "191805"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07486",
+  "case_no": "2001다59866",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_18384",
+  "docs": [
+   "175605"
+  ],
+  "supporting_facts": [
+   "175605"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_18384",
+  "case_no": "2013다38633",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07672",
+  "docs": [
+   "202683"
+  ],
+  "supporting_facts": [
+   "202683"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07672",
+  "case_no": "92다22879",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09846",
+  "docs": [
+   "70683"
+  ],
+  "supporting_facts": [
+   "70683"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_09846",
+  "case_no": "2006가합33062",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07056",
+  "docs": [
+   "229131"
+  ],
+  "supporting_facts": [
+   "229131"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07056",
+  "case_no": "2000다21987",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_09211",
+  "docs": [
+   "97557"
+  ],
+  "supporting_facts": [
+   "97557"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_09211",
+  "case_no": "83다카116",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07164",
+  "docs": [
+   "85543"
+  ],
+  "supporting_facts": [
+   "85543"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07164",
+  "case_no": "2006다68810",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07176",
+  "docs": [
+   "194487"
+  ],
+  "supporting_facts": [
+   "194487"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07176",
+  "case_no": "2002다64780",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_16699",
+  "docs": [
+   "204676"
+  ],
+  "supporting_facts": [
+   "204676"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_16699",
+  "case_no": "89다카3677",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07029",
+  "docs": [
+   "84759"
+  ],
+  "supporting_facts": [
+   "84759"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07029",
+  "case_no": "2005다30993",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07285",
+  "docs": [
+   "215759"
+  ],
+  "supporting_facts": [
+   "215759"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07285",
+  "case_no": "2006다19177",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07645",
+  "docs": [
+   "185820"
+  ],
+  "supporting_facts": [
+   "185820"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07645",
+  "case_no": "2015다50637",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07190",
+  "docs": [
+   "83680"
+  ],
+  "supporting_facts": [
+   "83680"
+  ],
+  "answer_type": "그 밖(사실·설명형)",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07190",
+  "case_no": "2002다66922",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_07480",
+  "docs": [
+   "160197"
+  ],
+  "supporting_facts": [
+   "160197"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_07480",
+  "case_no": "2011마2380",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ },
+ {
+  "id": "lsg_QA_10761",
+  "docs": [
+   "80871"
+  ],
+  "supporting_facts": [
+   "80871"
+  ],
+  "answer_type": "예·아니오형",
+  "nodoc_correct": true,
+  "select_stage": 2,
+  "qa_id": "QA_10761",
+  "case_no": "2000다66430",
+  "question_type": "single-hop",
+  "source": "aihub71723_QA",
+  "check": {
+   "none": true,
+   "doc": true
+  }
+ }
+]

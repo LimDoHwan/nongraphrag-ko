@@ -1,0 +1,27 @@
+{
+ "model": "31b",
+ "cache": "hipporag2_finlaw_single",
+ "documents": 10300,
+ "entities": 79742,
+ "facts": 106546,
+ "graph_vertices": 90042,
+ "graph_edges": 315646,
+ "seconds_total": 210.9,
+ "embedding_calls(엔티티, 트리플, 문서 순)": [
+  {
+   "items": 79742,
+   "seconds": 32.8
+  },
+  {
+   "items": 106546,
+   "seconds": 49.7
+  },
+  {
+   "items": 10300,
+   "seconds": 77.3
+  }
+ ],
+ "embedding_seconds": 159.8,
+ "blas_threads": "4",
+ "torch_threads": 4
+}

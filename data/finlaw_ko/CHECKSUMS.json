@@ -1,0 +1,29 @@
+{
+ "corpus_multi151.json": {
+  "canon_md5": "e05d5bd50fdd2b7d058c43cbaa23dd4e",
+  "file_md5_16": "f68774b6a3aaf235",
+  "n": 10598
+ },
+ "corpus_single151.json": {
+  "canon_md5": "930c775669045443ed334cf15944d158",
+  "file_md5_16": "e58791720009f865",
+  "n": 10300
+ },
+ "questions_multi151_full.json": {
+  "canon_md5": "5e0486dea41464b4eb005ec1dc12df7a",
+  "file_md5_16": "ee744d369efd8013",
+  "n": 303,
+  "note": "hop1·hop2 의 question 을 원천에서 채운 원래 파일"
+ },
+ "questions_multi151_hard.json": {
+  "canon_md5": "37481ff5a20afe07e5b436171f186b00",
+  "file_md5_16": "86c3ad33fdb6cd6b",
+  "n": 104,
+  "note": "hop1·hop2 의 question 을 원천에서 채운 원래 파일"
+ },
+ "questions_single151.json": {
+  "canon_md5": "f5ab1989569dd630e039520bac95fb89",
+  "file_md5_16": "9947f237f1ad2f09",
+  "n": 300
+ }
+}

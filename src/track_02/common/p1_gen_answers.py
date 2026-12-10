@@ -99,6 +99,25 @@ def sources4():
     for f in sorted((RES / "p1_retrieval").glob("gsyn*_*.json")):   # 유사어 간선까지 원본 규칙으로 맞춘 두 판(scripts/p6_syn_export.py, 2026-12-07)
         d = json.load(open(f, encoding="utf-8"))
         yield "G_gsyn", d["system"], d["dataset"], [(x["id"], x["retrieved"]) for x in d["items"]]
+    for f in sorted((RES / "p1_retrieval").glob("sub2fix_*.json")):   # 229문항, 그래프를 원본 방식으로 다시 검색한 것(2026-12-08)
+        d = json.load(open(f, encoding="utf-8"))
+        yield "H_sub2fix", f"sub2-{d['system']}", "admin_sub2", [(x["id"], x["retrieved"]) for x in d["items"]]
+    for f in sorted((RES / "p1_retrieval").glob("neutralfix_*.json")):   # 300문항, 그래프를 원본 방식으로 다시 검색한 것(2026-12-08)
+        d = json.load(open(f, encoding="utf-8"))
+        yield "I_neutralfix", f"neu-{d['system']}", "admin_neutral", [(x["id"], x["retrieved"]) for x in d["items"]]
+    for f in sorted((RES / "p1_retrieval").glob("xfix_*.json")):   # 남은 탐색·초기 실험을 원본 방식으로 다시 검색한 것(scripts/p8_orig_runs.py, 2026-12-08)
+        d = json.load(open(f, encoding="utf-8"))
+        yield "J_xfix", d["system"], d["dataset"], [(x["id"], x["retrieved"]) for x in d["items"]]
+    for f in sorted((RES / "p1_retrieval").glob("law_*_law_*.json")):   # 법률 코퍼스(2026-12-08, scripts/law/l2_*.py)
+        if "linearrag-explore-" in f.name and "linearrag-explore-compcase_idf_" not in f.name:
+            continue   # 탐색 분석(scripts/law/l3_explore.py)은 C(compcase_idf)만 답 생성에 넣는다(사용자 결정 12-08 19:40). A·B는 검색 정확도까지
+        # 다중 도약(law_multi·law_multi_hard)과 단일 도약만. 처음 만든 다중 도약 424문항의 검색 결과는 p1_retrieval/_law_v1_archive/ 로 옮겨 여기 잡히지 않는다(공유 문서 84절)
+        d = json.load(open(f, encoding="utf-8"))
+        yield "L_law", d["system"], d["dataset"], [(x["id"], x["retrieved"]) for x in d["items"]]
+    for f in sorted((RES / "p1_retrieval").glob("finlaw_*_finlaw_*.json")):   # 금융·법률(AI 허브 151, 2026-12-09, 공유 문서 86절, scripts/finlaw/f2_*.py)
+        # 주의: --groups N 을 다시 돌리면 이 묶음의 답 파일을 모두 새로 써서 gpt4o 판정 필드가 지워진다. 판정 뒤에는 다시 돌리지 않는다.
+        d = json.load(open(f, encoding="utf-8"))
+        yield "N_finlaw", d["system"], d["dataset"], [(x["id"], x["retrieved"]) for x in d["items"]]
     for f in sorted((RES / "p1_retrieval").glob("sub2_*.json")):   # 229문항(111 + Sonnet 작성 118), 문서 3,226개
         d = json.load(open(f, encoding="utf-8"))
         yield "C_sub2", f"sub2-{d['system']}", "admin_sub2", [(x["id"], x["retrieved"]) for x in d["items"]]
@@ -118,6 +137,20 @@ def main():
         P, Q = load_dataset(ds)
         texts[ds] = {str(p["id"]): p["text"] for p in P}
         qs[ds] = {str(q["id"]): q for q in Q}
+    if args.groups and any(g.startswith("L") for g in args.groups):   # 법률 코퍼스 세 집합(코퍼스는 같다)
+        for ds in ("law_single", "law_multi", "law_multi_hard"):
+            P, Q = load_dataset(ds)
+            texts[ds] = {str(p["id"]): p["text"] for p in P}
+            qs[ds] = {str(q["id"]): q for q in Q}
+    if args.groups and any(g.startswith("N") for g in args.groups):   # 금융·법률(151) 세 집합(full·hard 코퍼스 같음, single 은 다른 코퍼스)
+        for ds in ("finlaw_single", "finlaw_full", "finlaw_hard"):
+            P, Q = load_dataset(ds)
+            texts[ds] = {str(p["id"]): p["text"] for p in P}
+            qs[ds] = {str(q["id"]): q for q in Q}
+    if args.groups and any(g.startswith("J") for g in args.groups):   # 줄인 코퍼스 hard(admin_hard2k)
+        P, Q = load_dataset("admin_hard2k")
+        texts["admin_hard2k"] = {str(p["id"]): p["text"] for p in P}
+        qs["admin_hard2k"] = {str(q["id"]): q for q in Q}
     if args.groups and any(g.startswith(("E", "F")) for g in args.groups):   # wiki_ko 그래프 재검색분
         P, Q = load_dataset("wiki_ko")
         texts["wiki_ko"] = {str(p["id"]): p["text"] for p in P}

@@ -1,0 +1,5102 @@
+[
+ {
+  "id": "lsg_QA_12742",
+  "retrieved": [
+   "107147",
+   "172533",
+   "191535",
+   "203776",
+   "199858"
+  ],
+  "supporting": [
+   "172533"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07567",
+  "retrieved": [
+   "179594",
+   "200226",
+   "215771",
+   "199246",
+   "138225"
+  ],
+  "supporting": [
+   "200226"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07218",
+  "retrieved": [
+   "126486",
+   "120830",
+   "182323",
+   "147677",
+   "129739"
+  ],
+  "supporting": [
+   "126486"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07508",
+  "retrieved": [
+   "199672",
+   "141341",
+   "215739",
+   "175355",
+   "143974"
+  ],
+  "supporting": [
+   "215739"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07462",
+  "retrieved": [
+   "115891",
+   "199672",
+   "160204",
+   "139619",
+   "215739"
+  ],
+  "supporting": [
+   "139619"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10760",
+  "retrieved": [
+   "70766",
+   "199845",
+   "112075",
+   "197432",
+   "187693"
+  ],
+  "supporting": [
+   "197432"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16475",
+  "retrieved": [
+   "84822",
+   "83599",
+   "114675",
+   "83496",
+   "171331"
+  ],
+  "supporting": [
+   "191468"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09157",
+  "retrieved": [
+   "189176",
+   "184689",
+   "145479",
+   "196790",
+   "197481"
+  ],
+  "supporting": [
+   "189176"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16682",
+  "retrieved": [
+   "196391",
+   "100540",
+   "82824",
+   "126519",
+   "204135"
+  ],
+  "supporting": [
+   "82824"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07542",
+  "retrieved": [
+   "111026",
+   "147596",
+   "171637",
+   "83346",
+   "211311"
+  ],
+  "supporting": [
+   "83346"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14463",
+  "retrieved": [
+   "143907",
+   "69677",
+   "230141",
+   "171492",
+   "83266"
+  ],
+  "supporting": [
+   "143907"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07535",
+  "retrieved": [
+   "179594",
+   "200226",
+   "138225",
+   "199708",
+   "191443"
+  ],
+  "supporting": [
+   "196924"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07006",
+  "retrieved": [
+   "193926",
+   "81406",
+   "108334",
+   "199930",
+   "201062"
+  ],
+  "supporting": [
+   "193926"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07530",
+  "retrieved": [
+   "200444",
+   "71448",
+   "196411",
+   "138225",
+   "205139"
+  ],
+  "supporting": [
+   "141339"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07307",
+  "retrieved": [
+   "118623",
+   "202951",
+   "202776",
+   "196370",
+   "173761"
+  ],
+  "supporting": [
+   "197167"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_13464",
+  "retrieved": [
+   "80438",
+   "176307",
+   "82211",
+   "203776",
+   "194531"
+  ],
+  "supporting": [
+   "80438"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_15337",
+  "retrieved": [
+   "193668",
+   "83208",
+   "112182",
+   "81416",
+   "117174"
+  ],
+  "supporting": [
+   "193668"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07467",
+  "retrieved": [
+   "194950",
+   "184397",
+   "85287",
+   "222691",
+   "168078"
+  ],
+  "supporting": [
+   "184397"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07071",
+  "retrieved": [
+   "193783",
+   "95261",
+   "76075",
+   "105786",
+   "199234"
+  ],
+  "supporting": [
+   "199412"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07665",
+  "retrieved": [
+   "200197",
+   "80812",
+   "183589",
+   "197442",
+   "81502"
+  ],
+  "supporting": [
+   "196364"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07299",
+  "retrieved": [
+   "194745",
+   "182987",
+   "215159",
+   "197288",
+   "182872"
+  ],
+  "supporting": [
+   "194745"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_11045",
+  "retrieved": [
+   "80348",
+   "117853",
+   "184102",
+   "120974",
+   "227205"
+  ],
+  "supporting": [
+   "80348"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07335",
+  "retrieved": [
+   "141341",
+   "201005",
+   "199672",
+   "194022",
+   "82904"
+  ],
+  "supporting": [
+   "82904"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07376",
+  "retrieved": [
+   "175412",
+   "173130",
+   "199729",
+   "100475",
+   "204682"
+  ],
+  "supporting": [
+   "175412"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07008",
+  "retrieved": [
+   "196531",
+   "217327",
+   "120291",
+   "201468",
+   "200827"
+  ],
+  "supporting": [
+   "200827"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16718",
+  "retrieved": [
+   "201828",
+   "211721",
+   "185817",
+   "93958",
+   "196533"
+  ],
+  "supporting": [
+   "83160"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09151",
+  "retrieved": [
+   "81841",
+   "184646",
+   "227209",
+   "105765",
+   "167474"
+  ],
+  "supporting": [
+   "194480"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07313",
+  "retrieved": [
+   "209128",
+   "161025",
+   "230029",
+   "143383",
+   "191162"
+  ],
+  "supporting": [
+   "161025"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14688",
+  "retrieved": [
+   "211791",
+   "112653",
+   "194043",
+   "178611",
+   "217331"
+  ],
+  "supporting": [
+   "112653"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07396",
+  "retrieved": [
+   "199392",
+   "100828",
+   "196044",
+   "76438",
+   "204682"
+  ],
+  "supporting": [
+   "199392"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09279",
+  "retrieved": [
+   "81525",
+   "84274",
+   "83317",
+   "195316",
+   "81225"
+  ],
+  "supporting": [
+   "196210"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09122",
+  "retrieved": [
+   "197954",
+   "182297",
+   "199734",
+   "85609",
+   "130706"
+  ],
+  "supporting": [
+   "197954"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16518",
+  "retrieved": [
+   "179210",
+   "211293",
+   "226375",
+   "83218",
+   "107498"
+  ],
+  "supporting": [
+   "179210"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10770",
+  "retrieved": [
+   "84792",
+   "216081",
+   "167343",
+   "217325",
+   "163902"
+  ],
+  "supporting": [
+   "216081"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09207",
+  "retrieved": [
+   "69909",
+   "184689",
+   "171635",
+   "125005",
+   "176328"
+  ],
+  "supporting": [
+   "144686"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09159",
+  "retrieved": [
+   "194767",
+   "194981",
+   "126198",
+   "195162",
+   "93696"
+  ],
+  "supporting": [
+   "194767"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07393",
+  "retrieved": [
+   "71451",
+   "118351",
+   "190277",
+   "203076",
+   "104478"
+  ],
+  "supporting": [
+   "202648"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07680",
+  "retrieved": [
+   "191230",
+   "193665",
+   "145718",
+   "171453",
+   "218463"
+  ],
+  "supporting": [
+   "191230"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07625",
+  "retrieved": [
+   "83317",
+   "84274",
+   "191156",
+   "197063",
+   "191111"
+  ],
+  "supporting": [
+   "83317"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16546",
+  "retrieved": [
+   "201828",
+   "199390",
+   "126214",
+   "211721",
+   "194662"
+  ],
+  "supporting": [
+   "193833"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16658",
+  "retrieved": [
+   "196391",
+   "111297",
+   "112792",
+   "100540",
+   "196232"
+  ],
+  "supporting": [
+   "112792"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07157",
+  "retrieved": [
+   "191215",
+   "76926",
+   "196171",
+   "193783",
+   "82974"
+  ],
+  "supporting": [
+   "193868"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09345",
+  "retrieved": [
+   "168106",
+   "85609",
+   "199672",
+   "194367",
+   "83626"
+  ],
+  "supporting": [
+   "83626"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07397",
+  "retrieved": [
+   "194588",
+   "193949",
+   "103050",
+   "106804",
+   "109754"
+  ],
+  "supporting": [
+   "83182"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09342",
+  "retrieved": [
+   "105274",
+   "193938",
+   "166012",
+   "199673",
+   "135844"
+  ],
+  "supporting": [
+   "135844"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07494",
+  "retrieved": [
+   "143559",
+   "134019",
+   "182875",
+   "124870",
+   "114632"
+  ],
+  "supporting": [
+   "143559"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07315",
+  "retrieved": [
+   "76139",
+   "200923",
+   "193924",
+   "200435",
+   "145722"
+  ],
+  "supporting": [
+   "195169"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_19517",
+  "retrieved": [
+   "103350",
+   "202673",
+   "192471",
+   "197429",
+   "81416"
+  ],
+  "supporting": [
+   "199426"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07235",
+  "retrieved": [
+   "172745",
+   "81526",
+   "146170",
+   "191754",
+   "144523"
+  ],
+  "supporting": [
+   "146170"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07670",
+  "retrieved": [
+   "197593",
+   "197490",
+   "145718",
+   "200103",
+   "201425"
+  ],
+  "supporting": [
+   "106942"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07466",
+  "retrieved": [
+   "173130",
+   "153109",
+   "168078",
+   "182875",
+   "109279"
+  ],
+  "supporting": [
+   "124870"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07122",
+  "retrieved": [
+   "70684",
+   "194597",
+   "126486",
+   "195209",
+   "69684"
+  ],
+  "supporting": [
+   "194597"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07170",
+  "retrieved": [
+   "76075",
+   "215737",
+   "220239",
+   "174896",
+   "104478"
+  ],
+  "supporting": [
+   "197010"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07227",
+  "retrieved": [
+   "95261",
+   "76075",
+   "118430",
+   "193783",
+   "199305"
+  ],
+  "supporting": [
+   "196374"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07302",
+  "retrieved": [
+   "198773",
+   "195138",
+   "207117",
+   "191162",
+   "102756"
+  ],
+  "supporting": [
+   "191162"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10878",
+  "retrieved": [
+   "187661",
+   "83968",
+   "80348",
+   "152393",
+   "196159"
+  ],
+  "supporting": [
+   "83968"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_15626",
+  "retrieved": [
+   "203766",
+   "103350",
+   "197429",
+   "149811",
+   "202673"
+  ],
+  "supporting": [
+   "203766"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07066",
+  "retrieved": [
+   "199305",
+   "201422",
+   "200578",
+   "118430",
+   "227933"
+  ],
+  "supporting": [
+   "196293"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07531",
+  "retrieved": [
+   "106340",
+   "194588",
+   "189176",
+   "190277",
+   "103050"
+  ],
+  "supporting": [
+   "200893"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07445",
+  "retrieved": [
+   "189199",
+   "126198",
+   "194950",
+   "191215",
+   "196132"
+  ],
+  "supporting": [
+   "196132"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16710",
+  "retrieved": [
+   "107498",
+   "147595",
+   "226463",
+   "169182",
+   "203032"
+  ],
+  "supporting": [
+   "147595"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07217",
+  "retrieved": [
+   "219729",
+   "195255",
+   "160234",
+   "198373",
+   "85467"
+  ],
+  "supporting": [
+   "198373"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10677",
+  "retrieved": [
+   "85361",
+   "116730",
+   "118018",
+   "216123",
+   "176483"
+  ],
+  "supporting": [
+   "85361"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07404",
+  "retrieved": [
+   "84274",
+   "149530",
+   "197063",
+   "186093",
+   "194729"
+  ],
+  "supporting": [
+   "149530"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07602",
+  "retrieved": [
+   "205633",
+   "103050",
+   "83498",
+   "202951",
+   "176478"
+  ],
+  "supporting": [
+   "117174"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16419",
+  "retrieved": [
+   "84822",
+   "97078",
+   "83496",
+   "171331",
+   "114639"
+  ],
+  "supporting": [
+   "84822"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07049",
+  "retrieved": [
+   "95261",
+   "193783",
+   "105786",
+   "76075",
+   "76926"
+  ],
+  "supporting": [
+   "200435"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14633",
+  "retrieved": [
+   "71479",
+   "64771",
+   "194420",
+   "147814",
+   "223341"
+  ],
+  "supporting": [
+   "186269"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07221",
+  "retrieved": [
+   "105628",
+   "144233",
+   "172745",
+   "204109",
+   "105544"
+  ],
+  "supporting": [
+   "201600"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_20092",
+  "retrieved": [
+   "202827",
+   "200221",
+   "192618",
+   "211823",
+   "107498"
+  ],
+  "supporting": [
+   "202827"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09332",
+  "retrieved": [
+   "197481",
+   "199557",
+   "195296",
+   "190277",
+   "184689"
+  ],
+  "supporting": [
+   "194974"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07216",
+  "retrieved": [
+   "196927",
+   "197397",
+   "220879",
+   "194679",
+   "193897"
+  ],
+  "supporting": [
+   "194679"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_20079",
+  "retrieved": [
+   "100059",
+   "83163",
+   "71479",
+   "115191",
+   "227207"
+  ],
+  "supporting": [
+   "115191"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_15301",
+  "retrieved": [
+   "218433",
+   "194353",
+   "194667",
+   "199537",
+   "114931"
+  ],
+  "supporting": [
+   "194353"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07079",
+  "retrieved": [
+   "95261",
+   "76075",
+   "105786",
+   "199336",
+   "193783"
+  ],
+  "supporting": [
+   "216095"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16819",
+  "retrieved": [
+   "191749",
+   "196179",
+   "85537",
+   "171949",
+   "70505"
+  ],
+  "supporting": [
+   "85537"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07593",
+  "retrieved": [
+   "200935",
+   "112066",
+   "196807",
+   "83595",
+   "150271"
+  ],
+  "supporting": [
+   "112066"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14630",
+  "retrieved": [
+   "215725",
+   "85517",
+   "215475",
+   "194547",
+   "209925"
+  ],
+  "supporting": [
+   "215725"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_15375",
+  "retrieved": [
+   "192516",
+   "162483",
+   "124851",
+   "233997",
+   "171797"
+  ],
+  "supporting": [
+   "184693"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07474",
+  "retrieved": [
+   "85287",
+   "139619",
+   "199558",
+   "176501",
+   "138566"
+  ],
+  "supporting": [
+   "85287"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16730",
+  "retrieved": [
+   "107498",
+   "210647",
+   "71029",
+   "147678",
+   "187544"
+  ],
+  "supporting": [
+   "107498"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07072",
+  "retrieved": [
+   "193783",
+   "95261",
+   "136483",
+   "140846",
+   "105786"
+  ],
+  "supporting": [
+   "216327"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07406",
+  "retrieved": [
+   "191272",
+   "201806",
+   "200977",
+   "175342",
+   "234633"
+  ],
+  "supporting": [
+   "201806"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_11028",
+  "retrieved": [
+   "199455",
+   "70766",
+   "199845",
+   "112075",
+   "217323"
+  ],
+  "supporting": [
+   "199455"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09152",
+  "retrieved": [
+   "167474",
+   "105765",
+   "114866",
+   "173322",
+   "200361"
+  ],
+  "supporting": [
+   "167474"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07142",
+  "retrieved": [
+   "172745",
+   "81526",
+   "219811",
+   "191754",
+   "105628"
+  ],
+  "supporting": [
+   "191754"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09349",
+  "retrieved": [
+   "194367",
+   "85609",
+   "193866",
+   "168106",
+   "177910"
+  ],
+  "supporting": [
+   "190338"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14468",
+  "retrieved": [
+   "81525",
+   "220869",
+   "85413",
+   "163736",
+   "179110"
+  ],
+  "supporting": [
+   "179110"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16557",
+  "retrieved": [
+   "83100",
+   "147259",
+   "147039",
+   "215657",
+   "97426"
+  ],
+  "supporting": [
+   "83100"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16057",
+  "retrieved": [
+   "175438",
+   "179802",
+   "81742",
+   "193668",
+   "193639"
+  ],
+  "supporting": [
+   "175438"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07411",
+  "retrieved": [
+   "199672",
+   "141341",
+   "191438",
+   "95171",
+   "104243"
+  ],
+  "supporting": [
+   "196044"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07434",
+  "retrieved": [
+   "203925",
+   "162218",
+   "195411",
+   "148078",
+   "105069"
+  ],
+  "supporting": [
+   "191549"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07281",
+  "retrieved": [
+   "197518",
+   "172231",
+   "83701",
+   "165031",
+   "183595"
+  ],
+  "supporting": [
+   "201621"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07036",
+  "retrieved": [
+   "182986",
+   "182948",
+   "193199",
+   "192111",
+   "144233"
+  ],
+  "supporting": [
+   "182948"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07357",
+  "retrieved": [
+   "192177",
+   "191272",
+   "130706",
+   "198065",
+   "200977"
+  ],
+  "supporting": [
+   "192177"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07377",
+  "retrieved": [
+   "82994",
+   "191272",
+   "192177",
+   "201806",
+   "200977"
+  ],
+  "supporting": [
+   "82994"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07487",
+  "retrieved": [
+   "176501",
+   "133474",
+   "194484",
+   "110829",
+   "139619"
+  ],
+  "supporting": [
+   "176501"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07054",
+  "retrieved": [
+   "95261",
+   "76075",
+   "105786",
+   "199336",
+   "227933"
+  ],
+  "supporting": [
+   "138128"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10769",
+  "retrieved": [
+   "112075",
+   "70766",
+   "199845",
+   "84792",
+   "187693"
+  ],
+  "supporting": [
+   "84792"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_08327",
+  "retrieved": [
+   "216181",
+   "127243",
+   "173151",
+   "228269",
+   "177996"
+  ],
+  "supporting": [
+   "127243"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_08147",
+  "retrieved": [
+   "111184",
+   "200088",
+   "205031",
+   "187660",
+   "69709"
+  ],
+  "supporting": [
+   "111184"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09141",
+  "retrieved": [
+   "69715",
+   "192561",
+   "145785",
+   "201535",
+   "172085"
+  ],
+  "supporting": [
+   "85674"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_12204",
+  "retrieved": [
+   "192734",
+   "120471",
+   "227943",
+   "115018",
+   "205791"
+  ],
+  "supporting": [
+   "205791"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09274",
+  "retrieved": [
+   "197481",
+   "126198",
+   "85387",
+   "199772",
+   "195351"
+  ],
+  "supporting": [
+   "197481"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09351",
+  "retrieved": [
+   "189199",
+   "126198",
+   "194367",
+   "138971",
+   "193866"
+  ],
+  "supporting": [
+   "193797"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10786",
+  "retrieved": [
+   "199845",
+   "112075",
+   "70766",
+   "227205",
+   "217325"
+  ],
+  "supporting": [
+   "198310"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16098",
+  "retrieved": [
+   "81315",
+   "85446",
+   "83599",
+   "197225",
+   "199492"
+  ],
+  "supporting": [
+   "85446"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07063",
+  "retrieved": [
+   "95261",
+   "76075",
+   "193783",
+   "136483",
+   "105786"
+  ],
+  "supporting": [
+   "111482"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07022",
+  "retrieved": [
+   "196946",
+   "83760",
+   "108004",
+   "194478",
+   "84759"
+  ],
+  "supporting": [
+   "196946"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07064",
+  "retrieved": [
+   "95261",
+   "76075",
+   "228935",
+   "105786",
+   "193783"
+  ],
+  "supporting": [
+   "200308"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07624",
+  "retrieved": [
+   "193655",
+   "83317",
+   "152340",
+   "212121",
+   "192376"
+  ],
+  "supporting": [
+   "193655"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07014",
+  "retrieved": [
+   "76161",
+   "201189",
+   "84759",
+   "199555",
+   "110901"
+  ],
+  "supporting": [
+   "196450"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07200",
+  "retrieved": [
+   "83680",
+   "107597",
+   "146597",
+   "228299",
+   "80358"
+  ],
+  "supporting": [
+   "197434"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07139",
+  "retrieved": [
+   "200622",
+   "201602",
+   "83394",
+   "201108",
+   "177909"
+  ],
+  "supporting": [
+   "83394"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07211",
+  "retrieved": [
+   "162642",
+   "198830",
+   "186645",
+   "164522",
+   "131269"
+  ],
+  "supporting": [
+   "186645"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07003",
+  "retrieved": [
+   "200875",
+   "200901",
+   "197506",
+   "201122",
+   "194037"
+  ],
+  "supporting": [
+   "182996"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07543",
+  "retrieved": [
+   "199720",
+   "230145",
+   "146746",
+   "194562",
+   "94199"
+  ],
+  "supporting": [
+   "134314"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_15062",
+  "retrieved": [
+   "194088",
+   "126135",
+   "205305",
+   "120879",
+   "178828"
+  ],
+  "supporting": [
+   "194088"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_18612",
+  "retrieved": [
+   "173151",
+   "158500",
+   "227287",
+   "64814",
+   "82200"
+  ],
+  "supporting": [
+   "173151"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_18366",
+  "retrieved": [
+   "149811",
+   "194088",
+   "193642",
+   "223845",
+   "126135"
+  ],
+  "supporting": [
+   "149811"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10759",
+  "retrieved": [
+   "112075",
+   "70766",
+   "84792",
+   "81075",
+   "163902"
+  ],
+  "supporting": [
+   "112075"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14624",
+  "retrieved": [
+   "80267",
+   "126270",
+   "196116",
+   "80438",
+   "191409"
+  ],
+  "supporting": [
+   "173635"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07255",
+  "retrieved": [
+   "192186",
+   "235013",
+   "131319",
+   "113414",
+   "201833"
+  ],
+  "supporting": [
+   "131319"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_08477",
+  "retrieved": [
+   "192303",
+   "115778",
+   "230171",
+   "120159",
+   "144220"
+  ],
+  "supporting": [
+   "192303"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07608",
+  "retrieved": [
+   "190287",
+   "192471",
+   "190280",
+   "71367",
+   "193801"
+  ],
+  "supporting": [
+   "193801"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07138",
+  "retrieved": [
+   "105471",
+   "142980",
+   "140485",
+   "215771",
+   "203746"
+  ],
+  "supporting": [
+   "161661"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10693",
+  "retrieved": [
+   "116730",
+   "187497",
+   "183095",
+   "118018",
+   "205592"
+  ],
+  "supporting": [
+   "116730"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07632",
+  "retrieved": [
+   "194340",
+   "75762",
+   "147518",
+   "194057",
+   "186491"
+  ],
+  "supporting": [
+   "194340"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07009",
+  "retrieved": [
+   "200901",
+   "196531",
+   "200875",
+   "194037",
+   "217327"
+  ],
+  "supporting": [
+   "201963"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07651",
+  "retrieved": [
+   "201425",
+   "85138",
+   "147596",
+   "198062",
+   "194013"
+  ],
+  "supporting": [
+   "194013"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07649",
+  "retrieved": [
+   "197593",
+   "200103",
+   "81460",
+   "201425",
+   "145718"
+  ],
+  "supporting": [
+   "193821"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07204",
+  "retrieved": [
+   "81932",
+   "167451",
+   "194777",
+   "194773",
+   "83680"
+  ],
+  "supporting": [
+   "194777"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_15989",
+  "retrieved": [
+   "194360",
+   "193887",
+   "194362",
+   "197429",
+   "149727"
+  ],
+  "supporting": [
+   "194360"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09335",
+  "retrieved": [
+   "197481",
+   "194532",
+   "195296",
+   "191526",
+   "194373"
+  ],
+  "supporting": [
+   "195296"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07342",
+  "retrieved": [
+   "83760",
+   "126486",
+   "147377",
+   "76075",
+   "123036"
+  ],
+  "supporting": [
+   "83760"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07141",
+  "retrieved": [
+   "144233",
+   "215737",
+   "122933",
+   "201234",
+   "105544"
+  ],
+  "supporting": [
+   "140072"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07512",
+  "retrieved": [
+   "173325",
+   "178142",
+   "204227",
+   "83706",
+   "227235"
+  ],
+  "supporting": [
+   "173325"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07637",
+  "retrieved": [
+   "175341",
+   "202951",
+   "147596",
+   "117545",
+   "205633"
+  ],
+  "supporting": [
+   "201921"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07048",
+  "retrieved": [
+   "95261",
+   "193783",
+   "194745",
+   "104243",
+   "118430"
+  ],
+  "supporting": [
+   "201916"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09380",
+  "retrieved": [
+   "81525",
+   "202714",
+   "69909",
+   "195316",
+   "81225"
+  ],
+  "supporting": [
+   "196960"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07333",
+  "retrieved": [
+   "81471",
+   "203132",
+   "113720",
+   "222691",
+   "191354"
+  ],
+  "supporting": [
+   "81471"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07104",
+  "retrieved": [
+   "105786",
+   "95261",
+   "83680",
+   "175344",
+   "199336"
+  ],
+  "supporting": [
+   "105786"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_18231",
+  "retrieved": [
+   "97426",
+   "120949",
+   "83100",
+   "107816",
+   "97078"
+  ],
+  "supporting": [
+   "97426"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09204",
+  "retrieved": [
+   "84274",
+   "195365",
+   "196790",
+   "145479",
+   "114677"
+  ],
+  "supporting": [
+   "195365"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07414",
+  "retrieved": [
+   "115193",
+   "200032",
+   "199640",
+   "159444",
+   "191585"
+  ],
+  "supporting": [
+   "115193"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10997",
+  "retrieved": [
+   "196549",
+   "211821",
+   "110636",
+   "234693",
+   "194447"
+  ],
+  "supporting": [
+   "196549"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09383",
+  "retrieved": [
+   "199935",
+   "107917",
+   "193938",
+   "500010",
+   "166012"
+  ],
+  "supporting": [
+   "196187"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_08549",
+  "retrieved": [
+   "83900",
+   "227715",
+   "116915",
+   "117989",
+   "112652"
+  ],
+  "supporting": [
+   "83900"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07416",
+  "retrieved": [
+   "159444",
+   "197067",
+   "115193",
+   "203163",
+   "201806"
+  ],
+  "supporting": [
+   "203163"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09267",
+  "retrieved": [
+   "85387",
+   "194767",
+   "126198",
+   "126193",
+   "69909"
+  ],
+  "supporting": [
+   "126193"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16603",
+  "retrieved": [
+   "114675",
+   "191135",
+   "196751",
+   "185427",
+   "211425"
+  ],
+  "supporting": [
+   "114675"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14661",
+  "retrieved": [
+   "193664",
+   "185071",
+   "193348",
+   "143921",
+   "191104"
+  ],
+  "supporting": [
+   "123618"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07243",
+  "retrieved": [
+   "80358",
+   "122933",
+   "107682",
+   "199336",
+   "230135"
+  ],
+  "supporting": [
+   "85539"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07209",
+  "retrieved": [
+   "211787",
+   "191489",
+   "199620",
+   "171634",
+   "185754"
+  ],
+  "supporting": [
+   "191489"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_20027",
+  "retrieved": [
+   "107498",
+   "150941",
+   "105766",
+   "204034",
+   "179423"
+  ],
+  "supporting": [
+   "186266"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_19654",
+  "retrieved": [
+   "211823",
+   "84822",
+   "85078",
+   "160706",
+   "193817"
+  ],
+  "supporting": [
+   "85078"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07321",
+  "retrieved": [
+   "194022",
+   "123032",
+   "231429",
+   "133474",
+   "194131"
+  ],
+  "supporting": [
+   "123032"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07577",
+  "retrieved": [
+   "199706",
+   "107703",
+   "196557",
+   "199932",
+   "111026"
+  ],
+  "supporting": [
+   "200978"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07272",
+  "retrieved": [
+   "167451",
+   "201148",
+   "186267",
+   "194777",
+   "81932"
+  ],
+  "supporting": [
+   "167451"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07336",
+  "retrieved": [
+   "198443",
+   "194747",
+   "194330",
+   "194484",
+   "200730"
+  ],
+  "supporting": [
+   "194747"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07643",
+  "retrieved": [
+   "82901",
+   "205633",
+   "147594",
+   "83317",
+   "135832"
+  ],
+  "supporting": [
+   "135832"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07309",
+  "retrieved": [
+   "200435",
+   "105763",
+   "205202",
+   "200655",
+   "200923"
+  ],
+  "supporting": [
+   "81305"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07349",
+  "retrieved": [
+   "76139",
+   "200435",
+   "200018",
+   "200923",
+   "205202"
+  ],
+  "supporting": [
+   "163537"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16814",
+  "retrieved": [
+   "191749",
+   "196179",
+   "85537",
+   "171949",
+   "70505"
+  ],
+  "supporting": [
+   "84885"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07566",
+  "retrieved": [
+   "179594",
+   "76972",
+   "215771",
+   "199246",
+   "219781"
+  ],
+  "supporting": [
+   "182873"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07069",
+  "retrieved": [
+   "201422",
+   "196294",
+   "106058",
+   "199759",
+   "227933"
+  ],
+  "supporting": [
+   "196294"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07439",
+  "retrieved": [
+   "96795",
+   "229389",
+   "192221",
+   "201149",
+   "216471"
+  ],
+  "supporting": [
+   "216471"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14702",
+  "retrieved": [
+   "190281",
+   "204723",
+   "171797",
+   "94238",
+   "81705"
+  ],
+  "supporting": [
+   "81705"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07236",
+  "retrieved": [
+   "126090",
+   "71448",
+   "205102",
+   "104478",
+   "203134"
+  ],
+  "supporting": [
+   "205102"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07453",
+  "retrieved": [
+   "83755",
+   "194950",
+   "176271",
+   "192221",
+   "198990"
+  ],
+  "supporting": [
+   "194950"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07076",
+  "retrieved": [
+   "194945",
+   "183248",
+   "196673",
+   "64546",
+   "104478"
+  ],
+  "supporting": [
+   "183248"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07572",
+  "retrieved": [
+   "84274",
+   "179594",
+   "185820",
+   "147518",
+   "201001"
+  ],
+  "supporting": [
+   "192229"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07533",
+  "retrieved": [
+   "83498",
+   "176500",
+   "84274",
+   "196981",
+   "179594"
+  ],
+  "supporting": [
+   "196981"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16602",
+  "retrieved": [
+   "149343",
+   "228125",
+   "85161",
+   "199858",
+   "85582"
+  ],
+  "supporting": [
+   "149343"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09105",
+  "retrieved": [
+   "105274",
+   "193938",
+   "115074",
+   "197384",
+   "193906"
+  ],
+  "supporting": [
+   "197384"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_12748",
+  "retrieved": [
+   "202643",
+   "120170",
+   "71643",
+   "196073",
+   "147264"
+  ],
+  "supporting": [
+   "205145"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07441",
+  "retrieved": [
+   "143381",
+   "196662",
+   "229389",
+   "201149",
+   "205588"
+  ],
+  "supporting": [
+   "143381"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14676",
+  "retrieved": [
+   "229583",
+   "194375",
+   "201630",
+   "191551",
+   "194144"
+  ],
+  "supporting": [
+   "194375"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_15276",
+  "retrieved": [
+   "193861",
+   "81742",
+   "76959",
+   "144708",
+   "172232"
+  ],
+  "supporting": [
+   "193861"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07456",
+  "retrieved": [
+   "138971",
+   "107993",
+   "191438",
+   "229389",
+   "199672"
+  ],
+  "supporting": [
+   "81259"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09738",
+  "retrieved": [
+   "166324",
+   "168200",
+   "70789",
+   "175097",
+   "106743"
+  ],
+  "supporting": [
+   "166324"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16662",
+  "retrieved": [
+   "107498",
+   "147595",
+   "160706",
+   "203032",
+   "202655"
+  ],
+  "supporting": [
+   "202655"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07384",
+  "retrieved": [
+   "104478",
+   "100475",
+   "119106",
+   "119522",
+   "103289"
+  ],
+  "supporting": [
+   "106951"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14716",
+  "retrieved": [
+   "83000",
+   "186226",
+   "183264",
+   "193864",
+   "194737"
+  ],
+  "supporting": [
+   "83000"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_20077",
+  "retrieved": [
+   "100059",
+   "83163",
+   "107498",
+   "114880",
+   "211823"
+  ],
+  "supporting": [
+   "100059"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07018",
+  "retrieved": [
+   "194478",
+   "203059",
+   "144366",
+   "193818",
+   "84759"
+  ],
+  "supporting": [
+   "194478"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07658",
+  "retrieved": [
+   "81601",
+   "83317",
+   "120178",
+   "193698",
+   "197490"
+  ],
+  "supporting": [
+   "81601"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07626",
+  "retrieved": [
+   "147596",
+   "211311",
+   "199406",
+   "196152",
+   "127781"
+  ],
+  "supporting": [
+   "147596"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_12492",
+  "retrieved": [
+   "201274",
+   "144353",
+   "195278",
+   "215929",
+   "110911"
+  ],
+  "supporting": [
+   "195278"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14898",
+  "retrieved": [
+   "126135",
+   "178828",
+   "182983",
+   "194393",
+   "227721"
+  ],
+  "supporting": [
+   "126135"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_20093",
+  "retrieved": [
+   "200221",
+   "202827",
+   "186266",
+   "186104",
+   "100059"
+  ],
+  "supporting": [
+   "200221"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_13993",
+  "retrieved": [
+   "229555",
+   "146498",
+   "70355",
+   "118086",
+   "107187"
+  ],
+  "supporting": [
+   "229555"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07429",
+  "retrieved": [
+   "83755",
+   "198990",
+   "176271",
+   "194950",
+   "126198"
+  ],
+  "supporting": [
+   "83755"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07258",
+  "retrieved": [
+   "192186",
+   "114505",
+   "200220",
+   "200217",
+   "229515"
+  ],
+  "supporting": [
+   "192186"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16741",
+  "retrieved": [
+   "126214",
+   "211721",
+   "106658",
+   "185817",
+   "81986"
+  ],
+  "supporting": [
+   "126214"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09378",
+  "retrieved": [
+   "81749",
+   "81841",
+   "85255",
+   "149345",
+   "200748"
+  ],
+  "supporting": [
+   "81749"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14458",
+  "retrieved": [
+   "171492",
+   "143907",
+   "180333",
+   "169201",
+   "69677"
+  ],
+  "supporting": [
+   "171492"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07610",
+  "retrieved": [
+   "179594",
+   "199704",
+   "138225",
+   "199246",
+   "200226"
+  ],
+  "supporting": [
+   "199704"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07667",
+  "retrieved": [
+   "197442",
+   "200197",
+   "196364",
+   "183589",
+   "196552"
+  ],
+  "supporting": [
+   "197197"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07233",
+  "retrieved": [
+   "105471",
+   "81526",
+   "174896",
+   "172745",
+   "191754"
+  ],
+  "supporting": [
+   "105471"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07059",
+  "retrieved": [
+   "105628",
+   "200909",
+   "123030",
+   "119434",
+   "114743"
+  ],
+  "supporting": [
+   "194605"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07144",
+  "retrieved": [
+   "193771",
+   "215777",
+   "119522",
+   "191754",
+   "168433"
+  ],
+  "supporting": [
+   "193771"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07039",
+  "retrieved": [
+   "124914",
+   "215549",
+   "175346",
+   "138975",
+   "203783"
+  ],
+  "supporting": [
+   "215549"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07242",
+  "retrieved": [
+   "195110",
+   "234273",
+   "204253",
+   "187812",
+   "195171"
+  ],
+  "supporting": [
+   "195110"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07392",
+  "retrieved": [
+   "84556",
+   "203167",
+   "70857",
+   "171634",
+   "104847"
+  ],
+  "supporting": [
+   "191829"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07401",
+  "retrieved": [
+   "191272",
+   "201806",
+   "200977",
+   "82994",
+   "192177"
+  ],
+  "supporting": [
+   "200977"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07509",
+  "retrieved": [
+   "140057",
+   "185820",
+   "197182",
+   "191269",
+   "226453"
+  ],
+  "supporting": [
+   "140057"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07600",
+  "retrieved": [
+   "191454",
+   "150271",
+   "215957",
+   "196807",
+   "200935"
+  ],
+  "supporting": [
+   "113416"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07598",
+  "retrieved": [
+   "83498",
+   "199672",
+   "83341",
+   "75762",
+   "192109"
+  ],
+  "supporting": [
+   "83498"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14649",
+  "retrieved": [
+   "193896",
+   "211743",
+   "127052",
+   "85580",
+   "126343"
+  ],
+  "supporting": [
+   "193896"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14703",
+  "retrieved": [
+   "211791",
+   "231771",
+   "194043",
+   "146172",
+   "185071"
+  ],
+  "supporting": [
+   "194043"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07635",
+  "retrieved": [
+   "147596",
+   "191724",
+   "85286",
+   "69601",
+   "196808"
+  ],
+  "supporting": [
+   "191301"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07135",
+  "retrieved": [
+   "201108",
+   "81427",
+   "178848",
+   "177909",
+   "105544"
+  ],
+  "supporting": [
+   "199593"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07383",
+  "retrieved": [
+   "103050",
+   "100828",
+   "165472",
+   "104246",
+   "203167"
+  ],
+  "supporting": [
+   "194456"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07675",
+  "retrieved": [
+   "201425",
+   "197593",
+   "106942",
+   "81460",
+   "197490"
+  ],
+  "supporting": [
+   "194695"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07511",
+  "retrieved": [
+   "83706",
+   "204227",
+   "195077",
+   "178142",
+   "171141"
+  ],
+  "supporting": [
+   "171141"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07583",
+  "retrieved": [
+   "200444",
+   "147596",
+   "196411",
+   "114202",
+   "76932"
+  ],
+  "supporting": [
+   "196411"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16647",
+  "retrieved": [
+   "191537",
+   "230123",
+   "83100",
+   "97426",
+   "93958"
+  ],
+  "supporting": [
+   "230005"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07423",
+  "retrieved": [
+   "191272",
+   "215863",
+   "82994",
+   "226859",
+   "200977"
+  ],
+  "supporting": [
+   "215863"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07127",
+  "retrieved": [
+   "105544",
+   "172745",
+   "191264",
+   "198245",
+   "123030"
+  ],
+  "supporting": [
+   "191264"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09210",
+  "retrieved": [
+   "81525",
+   "202714",
+   "85387",
+   "69909",
+   "171635"
+  ],
+  "supporting": [
+   "193958"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_19845",
+  "retrieved": [
+   "199848",
+   "215485",
+   "93997",
+   "196632",
+   "183953"
+  ],
+  "supporting": [
+   "196632"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07081",
+  "retrieved": [
+   "95261",
+   "76075",
+   "193783",
+   "105786",
+   "199234"
+  ],
+  "supporting": [
+   "81346"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10779",
+  "retrieved": [
+   "81075",
+   "84792",
+   "198101",
+   "227689",
+   "80871"
+  ],
+  "supporting": [
+   "81075"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07544",
+  "retrieved": [
+   "196557",
+   "199706",
+   "107703",
+   "111026",
+   "147596"
+  ],
+  "supporting": [
+   "200289"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_13382",
+  "retrieved": [
+   "204265",
+   "69600",
+   "80160",
+   "196585",
+   "110835"
+  ],
+  "supporting": [
+   "204265"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07648",
+  "retrieved": [
+   "201425",
+   "197593",
+   "81460",
+   "106942",
+   "145718"
+  ],
+  "supporting": [
+   "83215"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_12429",
+  "retrieved": [
+   "209115",
+   "194783",
+   "197234",
+   "193340",
+   "190998"
+  ],
+  "supporting": [
+   "197234"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14794",
+  "retrieved": [
+   "69760",
+   "83421",
+   "142980",
+   "158066",
+   "107498"
+  ],
+  "supporting": [
+   "158066"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16258",
+  "retrieved": [
+   "100540",
+   "196391",
+   "204135",
+   "149176",
+   "82824"
+  ],
+  "supporting": [
+   "196391"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07046",
+  "retrieved": [
+   "80052",
+   "187432",
+   "126090",
+   "185081",
+   "179475"
+  ],
+  "supporting": [
+   "64994"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07295",
+  "retrieved": [
+   "201368",
+   "197288",
+   "120842",
+   "107878",
+   "205202"
+  ],
+  "supporting": [
+   "191072"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10957",
+  "retrieved": [
+   "95585",
+   "81471",
+   "140076",
+   "196371",
+   "215899"
+  ],
+  "supporting": [
+   "95585"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07053",
+  "retrieved": [
+   "118430",
+   "115082",
+   "199305",
+   "183583",
+   "114635"
+  ],
+  "supporting": [
+   "183683"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07180",
+  "retrieved": [
+   "105786",
+   "81503",
+   "83680",
+   "81932",
+   "175344"
+  ],
+  "supporting": [
+   "138391"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07159",
+  "retrieved": [
+   "199672",
+   "172745",
+   "70828",
+   "104243",
+   "219811"
+  ],
+  "supporting": [
+   "191798"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07106",
+  "retrieved": [
+   "95261",
+   "76075",
+   "193783",
+   "118430",
+   "105786"
+  ],
+  "supporting": [
+   "85158"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09377",
+  "retrieved": [
+   "76053",
+   "194367",
+   "189199",
+   "149345",
+   "191724"
+  ],
+  "supporting": [
+   "149345"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07644",
+  "retrieved": [
+   "99120",
+   "179594",
+   "138634",
+   "176500",
+   "194897"
+  ],
+  "supporting": [
+   "194897"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07215",
+  "retrieved": [
+   "136502",
+   "81454",
+   "85467",
+   "179475",
+   "192188"
+  ],
+  "supporting": [
+   "136502"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09291",
+  "retrieved": [
+   "191230",
+   "145718",
+   "200103",
+   "171453",
+   "218463"
+  ],
+  "supporting": [
+   "191129"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_15085",
+  "retrieved": [
+   "143822",
+   "179802",
+   "175438",
+   "71055",
+   "186266"
+  ],
+  "supporting": [
+   "199121"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09344",
+  "retrieved": [
+   "194367",
+   "168106",
+   "107917",
+   "196259",
+   "199170"
+  ],
+  "supporting": [
+   "194367"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07297",
+  "retrieved": [
+   "107878",
+   "197288",
+   "205188",
+   "198766",
+   "200276"
+  ],
+  "supporting": [
+   "197288"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16687",
+  "retrieved": [
+   "147259",
+   "114057",
+   "229225",
+   "221751",
+   "210647"
+  ],
+  "supporting": [
+   "147259"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14719",
+  "retrieved": [
+   "81236",
+   "195292",
+   "186279",
+   "185262",
+   "81460"
+  ],
+  "supporting": [
+   "200064"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09972",
+  "retrieved": [
+   "85716",
+   "71092",
+   "162582",
+   "83036",
+   "177532"
+  ],
+  "supporting": [
+   "85716"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16666",
+  "retrieved": [
+   "217309",
+   "201828",
+   "211721",
+   "107498",
+   "211823"
+  ],
+  "supporting": [
+   "197006"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07128",
+  "retrieved": [
+   "201108",
+   "139176",
+   "81427",
+   "200622",
+   "178848"
+  ],
+  "supporting": [
+   "177909"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07183",
+  "retrieved": [
+   "175344",
+   "83680",
+   "105786",
+   "146597",
+   "81503"
+  ],
+  "supporting": [
+   "179195"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09216",
+  "retrieved": [
+   "85609",
+   "105765",
+   "200361",
+   "194367",
+   "197183"
+  ],
+  "supporting": [
+   "105765"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07569",
+  "retrieved": [
+   "179594",
+   "215771",
+   "200226",
+   "199246",
+   "189176"
+  ],
+  "supporting": [
+   "203746"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07252",
+  "retrieved": [
+   "83680",
+   "175344",
+   "146597",
+   "105786",
+   "85675"
+  ],
+  "supporting": [
+   "85675"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07538",
+  "retrieved": [
+   "199720",
+   "146746",
+   "179594",
+   "136158",
+   "203126"
+  ],
+  "supporting": [
+   "113930"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_20089",
+  "retrieved": [
+   "100059",
+   "83163",
+   "216169",
+   "83271",
+   "146592"
+  ],
+  "supporting": [
+   "83163"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14628",
+  "retrieved": [
+   "131277",
+   "193731",
+   "191293",
+   "178022",
+   "81418"
+  ],
+  "supporting": [
+   "193730"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07444",
+  "retrieved": [
+   "229389",
+   "191724",
+   "83755",
+   "198990",
+   "176271"
+  ],
+  "supporting": [
+   "192221"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_12214",
+  "retrieved": [
+   "204296",
+   "168580",
+   "184152",
+   "187546",
+   "184661"
+  ],
+  "supporting": [
+   "204296"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07224",
+  "retrieved": [
+   "178555",
+   "228281",
+   "183264",
+   "71390",
+   "172536"
+  ],
+  "supporting": [
+   "85516"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07145",
+  "retrieved": [
+   "144233",
+   "182986",
+   "182948",
+   "172745",
+   "120974"
+  ],
+  "supporting": [
+   "172745"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07552",
+  "retrieved": [
+   "194588",
+   "109754",
+   "191484",
+   "117703",
+   "103050"
+  ],
+  "supporting": [
+   "194588"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07228",
+  "retrieved": [
+   "117661",
+   "76075",
+   "124443",
+   "81340",
+   "201628"
+  ],
+  "supporting": [
+   "81340"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_18411",
+  "retrieved": [
+   "147259",
+   "211721",
+   "71055",
+   "84822",
+   "204697"
+  ],
+  "supporting": [
+   "194697"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16826",
+  "retrieved": [
+   "190281",
+   "81613",
+   "101065",
+   "194579",
+   "70737"
+  ],
+  "supporting": [
+   "194579"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07340",
+  "retrieved": [
+   "194747",
+   "198443",
+   "200730",
+   "194484",
+   "194330"
+  ],
+  "supporting": [
+   "200014"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07630",
+  "retrieved": [
+   "194057",
+   "179594",
+   "173337",
+   "185820",
+   "215771"
+  ],
+  "supporting": [
+   "196091"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07131",
+  "retrieved": [
+   "193859",
+   "200183",
+   "205580",
+   "215483",
+   "110931"
+  ],
+  "supporting": [
+   "193859"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07174",
+  "retrieved": [
+   "198216",
+   "110912",
+   "108494",
+   "76165",
+   "115252"
+  ],
+  "supporting": [
+   "110912"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07564",
+  "retrieved": [
+   "70826",
+   "183073",
+   "83626",
+   "168106",
+   "177910"
+  ],
+  "supporting": [
+   "183073"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07540",
+  "retrieved": [
+   "126090",
+   "187432",
+   "223337",
+   "191198",
+   "80052"
+  ],
+  "supporting": [
+   "187432"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07065",
+  "retrieved": [
+   "95261",
+   "193783",
+   "76075",
+   "105786",
+   "119437"
+  ],
+  "supporting": [
+   "202758"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07367",
+  "retrieved": [
+   "100828",
+   "204682",
+   "106804",
+   "81711",
+   "199729"
+  ],
+  "supporting": [
+   "199729"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10007",
+  "retrieved": [
+   "215751",
+   "80454",
+   "143380",
+   "196731",
+   "110908"
+  ],
+  "supporting": [
+   "80454"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07587",
+  "retrieved": [
+   "191718",
+   "216125",
+   "186093",
+   "83157",
+   "127781"
+  ],
+  "supporting": [
+   "83157"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_14631",
+  "retrieved": [
+   "193189",
+   "114569",
+   "168579",
+   "149303",
+   "215725"
+  ],
+  "supporting": [
+   "168579"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07368",
+  "retrieved": [
+   "203167",
+   "165472",
+   "83081",
+   "103050",
+   "100828"
+  ],
+  "supporting": [
+   "199645"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_19515",
+  "retrieved": [
+   "103350",
+   "105782",
+   "197429",
+   "140177",
+   "202673"
+  ],
+  "supporting": [
+   "197429"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07292",
+  "retrieved": [
+   "104285",
+   "126486",
+   "82334",
+   "106804",
+   "104243"
+  ],
+  "supporting": [
+   "195040"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07288",
+  "retrieved": [
+   "229359",
+   "205202",
+   "199119",
+   "107878",
+   "198766"
+  ],
+  "supporting": [
+   "190904"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07171",
+  "retrieved": [
+   "114561",
+   "109889",
+   "120974",
+   "76165",
+   "85670"
+  ],
+  "supporting": [
+   "109889"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16800",
+  "retrieved": [
+   "190281",
+   "101065",
+   "194429",
+   "194579",
+   "83456"
+  ],
+  "supporting": [
+   "194014"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_12779",
+  "retrieved": [
+   "199858",
+   "233985",
+   "175395",
+   "172340",
+   "220861"
+  ],
+  "supporting": [
+   "229773"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07264",
+  "retrieved": [
+   "145963",
+   "99703",
+   "193783",
+   "166973",
+   "95261"
+  ],
+  "supporting": [
+   "192124"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07683",
+  "retrieved": [
+   "120983",
+   "202864",
+   "200103",
+   "120178",
+   "197593"
+  ],
+  "supporting": [
+   "64993"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07148",
+  "retrieved": [
+   "124914",
+   "191754",
+   "215777",
+   "193771",
+   "81526"
+  ],
+  "supporting": [
+   "215777"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07486",
+  "retrieved": [
+   "182875",
+   "139619",
+   "85287",
+   "184397",
+   "217349"
+  ],
+  "supporting": [
+   "191805"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_18384",
+  "retrieved": [
+   "175605",
+   "107498",
+   "165922",
+   "114996",
+   "220279"
+  ],
+  "supporting": [
+   "175605"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07672",
+  "retrieved": [
+   "197593",
+   "81460",
+   "145718",
+   "171453",
+   "201425"
+  ],
+  "supporting": [
+   "202683"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09846",
+  "retrieved": [
+   "70683",
+   "126454",
+   "173605",
+   "228331",
+   "139803"
+  ],
+  "supporting": [
+   "70683"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07056",
+  "retrieved": [
+   "105786",
+   "76926",
+   "83680",
+   "175344",
+   "81932"
+  ],
+  "supporting": [
+   "229131"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_09211",
+  "retrieved": [
+   "97557",
+   "189176",
+   "194111",
+   "102756",
+   "230033"
+  ],
+  "supporting": [
+   "97557"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07164",
+  "retrieved": [
+   "197438",
+   "133475",
+   "120974",
+   "191608",
+   "205102"
+  ],
+  "supporting": [
+   "85543"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07176",
+  "retrieved": [
+   "201828",
+   "198322",
+   "106801",
+   "199390",
+   "194662"
+  ],
+  "supporting": [
+   "194487"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_16699",
+  "retrieved": [
+   "203032",
+   "107498",
+   "199702",
+   "184100",
+   "204676"
+  ],
+  "supporting": [
+   "204676"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07029",
+  "retrieved": [
+   "84759",
+   "69621",
+   "215905",
+   "194478",
+   "110901"
+  ],
+  "supporting": [
+   "84759"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07285",
+  "retrieved": [
+   "76139",
+   "200018",
+   "200435",
+   "205202",
+   "198766"
+  ],
+  "supporting": [
+   "215759"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07645",
+  "retrieved": [
+   "194057",
+   "186491",
+   "84274",
+   "179594",
+   "185820"
+  ],
+  "supporting": [
+   "185820"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07190",
+  "retrieved": [
+   "83680",
+   "146597",
+   "105786",
+   "175344",
+   "85675"
+  ],
+  "supporting": [
+   "83680"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_07480",
+  "retrieved": [
+   "153109",
+   "215485",
+   "81502",
+   "191560",
+   "203080"
+  ],
+  "supporting": [
+   "160197"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": false,
+  "prediction_withheld": true
+ },
+ {
+  "id": "lsg_QA_10761",
+  "retrieved": [
+   "81075",
+   "163902",
+   "84792",
+   "80871",
+   "112075"
+  ],
+  "supporting": [
+   "80871"
+  ],
+  "prediction": null,
+  "contain": false,
+  "gpt4o": true,
+  "prediction_withheld": true
+ }
+]

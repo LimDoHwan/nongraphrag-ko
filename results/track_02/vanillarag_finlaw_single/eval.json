@@ -1,0 +1,14 @@
+{
+ "dataset": "finlaw_single",
+ "system": "vanillarag",
+ "n": 300,
+ "topk": 5,
+ "contain_acc": 0.75,
+ "both_at5": 0.8433,
+ "qa_prompt": "linearrag.QA_SYS",
+ "qa_max_tokens": 2000,
+ "gpt4o_acc": 0.8567,
+ "gpt4o_n": 300,
+ "judge_model": "gpt-4o-2024-08-06",
+ "corpus": "AI 허브 151 금융·법률 문서 단일 도약 10,300문단"
+}

@@ -13,7 +13,7 @@ admin_hard는 제외(적대적 필터의 정의상 Vanilla RAG의 R@5가 0).
 다중 비교 보정은 하지 않고 원 p값을 낸다. 판정(comp·gazcomp(PMI) × wiki_ko·admin_full GPT-Acc 4개,
 Bonferroni α = 0.05/4)은 원고 쪽이 한다.
 
-원고 대응(2026-11-22 원고 30단계 번호): 제4장 제2절 <표 21> H1 검정 결과와 추출 범위의 보조 비교의 Vanilla RAG와의 비교 행(nnp·noun·comp·gazcomp(PMI)의
+원고 대응(원고 33단계 번호, 2026-12-10): 제4장 제2절 <표 21> H1 검정 결과와 추출 범위의 보조 비교의 Vanilla RAG와의 비교 행(nnp·noun·comp·gazcomp(PMI)의
 wiki_ko GPT-Acc, admin full GPT-Acc·R@5, admin single GPT-Acc). admin single R@5와 보고용 compsp·대표 구성 블록은 원고 미수록.
 
 실행: python analysis/h1_vanilla_tests.py

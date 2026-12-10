@@ -6,6 +6,13 @@ data/admin_ko/raw/
 data/admin_ko/docs_*.json
 data/admin_ko/chunks_*.json
 data/admin_ko/questions_admin_single.json
+data/finlaw_ko/raw/
+data/finlaw_ko/corpus_*151.json
+data/finlaw_ko/questions_single151.json
+data/finlaw_ko/questions_multi151_*_with_hops.json
+data/law_ko/raw/
+data/law_ko/chunks_law.json
+data/law_ko/questions_law_single.json
 
 # 실행 중 생기는 것
 item_level/

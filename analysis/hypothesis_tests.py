@@ -5,11 +5,11 @@
   <표 25> H3 (가) 대표 조건: comp·gazcomp(PMI) 대 HippoRAG2(31B)
   <표 26> H3 (가) 사전 출처 대응쌍: gazcomp(PMI) 대 4B·31B 증류 사전
   <표 29> 구축 LLM 규모: 4B 대 31B (증류 사전, HippoRAG2 그래프)
-  부록 B <표 64> H5 관련(본문은 제4장 제5절 제3항): 검색 조정 6개 구성 대 comp (다중 도약 R@5)
-  부록 B <표 63>의 single 대 comp 열(R@5 값은 <표 65>): 검색 조정 6개 구성 대 comp (단일 도약 R@5)
+  부록 B <표 72> H4 관련(본문은 제4장 제5절 제3항): 검색 조정 6개 구성 대 comp (다중 도약 R@5)
+  부록 B <표 71>의 single 대 comp 열(R@5 값은 <표 73>): 검색 조정 6개 구성 대 comp (단일 도약 R@5)
 
-표 번호는 2026-11-22 원고 30단계 번호. noun 대 nnp는 H1의 보조 비교로 판정에 쓰지 않음(H1 판정은 h1_vanilla_tests.py, 0.05/4).
-판정 유의수준: H5 관련(부록 B <표 64>) 0.05 (보정 없음), H3 (가) 0.05 (보정 없음, 제3장 제5절).
+표 번호는 원고 33단계 번호(2026-12-10). noun 대 nnp는 H1의 보조 비교로 판정에 쓰지 않음(H1 판정은 h1_vanilla_tests.py, 0.05/4).
+판정 유의수준: H4 관련(부록 B <표 72>) 0.05 (보정 없음), H3 (가) 0.05 (보정 없음, 제3장 제5절).
 표의 "b/c"는 A만 맞힌 문항 수 / B만 맞힌 문항 수, 차이는 A − B (%p)와 95% 신뢰구간.
 
 실행: python analysis/hypothesis_tests.py
@@ -63,10 +63,10 @@ def main():
 
     configs = ["comp +dense0.5 +PRF(문장)", "comp +dense0.5", "comp +dense1.0",
                "comp +dense0.5 +PRF(문서)", "comp +dense1.0 +PRF(문서)", "comp +dense1.0 +PRF(문장)"]
-    print("\n## 부록 B <표 64> H5 관련(본문은 제4장 제5절 제3항): 검색 조정 구성 대 comp (R@5)")
+    print("\n## 부록 B <표 72> H4 관련(본문은 제4장 제5절 제3항): 검색 조정 구성 대 comp (R@5)")
     for c in configs:
         table(c, c, "comp", [(d, "r5") for d in ADMIN])
-    print("\n## 부록 B <표 63>의 single 대 comp 열(R@5 값은 <표 65>): 단일 도약 R@5, 검색 조정 구성 대 comp")
+    print("\n## 부록 B <표 71>의 single 대 comp 열(R@5 값은 <표 73>): 단일 도약 R@5, 검색 조정 구성 대 comp")
     for c in configs:
         table(c, c, "comp", [("admin_single", "r5")])
 

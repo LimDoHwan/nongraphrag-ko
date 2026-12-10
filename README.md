@@ -2,20 +2,20 @@
 
 **관계 없는 그래프 RAG의 한국어 엔티티 추출 방식별 비용-효과 분석 — LLM 색인 투자는 어디에서 성능으로 이어지는가**의 재현 저장소입니다.
 
-관계 추출 없이 엔티티만으로 그래프를 만드는 LinearRAG(Zhuang et al., 2026)를 한국어 코퍼스 두 개(영어 위키 기원 `wiki_ko`, AI-Hub 행정문서 `admin`)에 적용했습니다. 이 저장소로 다음 세 가지를 비교·재현할 수 있습니다.
+관계 추출 없이 엔티티만으로 그래프를 만드는 LinearRAG(Zhuang et al., 2026)를 한국어 코퍼스 네 개(영어 위키 기원 `wiki_ko`, AI-Hub 행정문서 `admin`, AI-Hub 금융·법률 문서 `finlaw_ko`, AI-Hub 민사 판례 `law_ko`)에 적용했습니다. 금융·법률 문서와 판례는 원고 33단계(2026-12-10)에서 더했으며 [9절](#9-금융법률-문서와-판례-2026-12-10-원고-33단계)에 따로 정리했습니다. 이 저장소로 다음 세 가지를 비교·재현할 수 있습니다.
 
 - 엔티티 추출 방식(고유명사·명사 전체·복합명사 결합·통계 사전·LLM 증류 사전)
 - LLM 관계 그래프(HippoRAG2)와의 성능·색인 비용
 - 검색 조정(dense-seed, PRF)의 효과
 
-**전체 결과는 [`RESULTS.md`](RESULTS.md)의 통합 결과표**(51개 시스템 × 4개 집합 × GPT-Acc·R@5·Contain)에서 바로 볼 수 있습니다.
+**wiki_ko와 행정문서의 전체 결과는 [`RESULTS.md`](RESULTS.md)의 통합 결과표**(51개 시스템 × 4개 집합 × GPT-Acc·R@5·Contain)에서 바로 볼 수 있습니다. 금융·법률 문서와 판례의 시스템별 결과는 `python analysis/corpora_tables.py`가 냅니다(9절).
 
 ## 재현 수준
 
 | 수준 | 무엇을 | 필요한 것 | 방법 |
 |:--|:--|:--|:--|
 | ① 표 재생성 | 논문의 결과표, 가설 검정(p값·신뢰구간), 비용 표 | Python만 (GPU·LLM·원천 데이터 불필요) | [표 재생성](#1-표-재생성) |
-| ② 검색 재실행 | R@5와 검색 결과 | 임베딩 모델(bge-m3), admin은 AI-Hub 원천 | [검색 재실행](#2-검색-재실행) |
+| ② 검색 재실행 | R@5와 검색 결과 | 임베딩 모델(bge-m3), admin·금융·법률 문서·판례는 AI-Hub 원천 | [검색 재실행](#2-검색-재실행), 9절 |
 | ③ 전체 재실행 | 응답 생성·판정, HippoRAG2 색인, 증류 사전 | vLLM 서버(gemma-4-31B-it, gemma-4-E4B-it), OpenAI API | [전체 재실행](#3-전체-재실행) |
 
 같은 코드와 설정으로 다시 실행했을 때 검색 결과는 동일하게 재현되었습니다(admin 24개 실행의 R@5 전부 일치, wiki_ko 3개 실행의 1,000문항 검색 결과 전부 일치). LLM 생성(질의 합성, 번역, 응답)은 temperature 0이어도 서빙 환경에 따라 달라질 수 있으므로, 합성 질의·번역본·문항별 결과를 파일로 함께 제공합니다.
@@ -26,14 +26,21 @@
 RESULTS.md       통합 결과표 (analysis/integrated_table.py가 생성)
 THIRD_PARTY_NOTICES.md  제3자 라이선스 고지 (HippoRAG, MIT)
 analysis/        표 재생성 스크립트, 시스템 목록(systems.csv), 논문 수록값(reference/),
-                 탐색 실험 목록(systems_explore.csv)·분석(explore_compsp.py)
+                 탐색 실험 목록(systems_explore.csv)·분석(explore_compsp.py),
+                 금융·법률 문서와 판례의 표(corpora_*.py, four_corpora.py, law_*.py)와 시스템 목록(systems_corpora.csv) (9절)
 data/
   2wiki_ko/      wiki_ko: 2WikiMultiHopQA 한국어 번역본 (Apache-2.0, LICENSE·NOTICE 참조)
   wiki_ko/       wiki_ko 엔티티 사전
   admin_ko/      admin: 합성 질의, 엔티티 사전, 코퍼스 문서 ID 목록, 체크섬 (원문 없음)
-results/track_02/  시스템×데이터셋별 eval.json, predictions.json (41개 시스템 × 4개 집합 + hard2k 5개)
+  finlaw_ko/     금융·법률 문서: 문단 ID 목록, 다중 도약 질의(원 질문 문장 제외), 단일 도약 ID 목록, 사전, 체크섬 (원문 없음)
+  law_ko/        판례: 판례 ID 목록, 다중 도약 질의, hard ID 목록, 단일 도약 ID 목록, 사전, 사건 부호, 체크섬 (원문 없음)
+results/track_02/  시스템×데이터셋별 eval.json, predictions.json (41개 시스템 × 4개 집합 + hard2k 5개,
+                 금융·법률 문서 33개, 판례 26개), 계수 11단계 시험(pnw_sweep*), 색인 사용량(index_usage)
                  LinearRAG 계열의 wiki_ko 결과는 {시스템}_wiki_ko_v2/ (아래 "wiki_ko_v2" 참조)
 scripts/         데이터 구축·복원, 시스템 실행, 보조 분석
+  finlaw/ law/   금융·법률 문서와 판례의 실행 스크립트 (9절)
+  question_construction/  금융·법률 문서와 판례 다중 도약 질의의 작성 절차와 코드 (참고 자료, 9절)
+  corpus_signals/         두 코퍼스의 문서 통계 (재현 수준 ②, 9절)
 src/track_02/    실험 코드 (LinearRAG 재구현, HippoRAG2 재구현, Vanilla RAG, 데이터 합성)
 src/track_01/    공용 모듈 (임베딩, LLM 클라이언트, 평가)
 ```
@@ -56,23 +63,23 @@ GPU와 원천 데이터 없이, 저장소에 든 문항별 결과만으로 논�
 cd analysis
 python integrated_table.py     # 통합 결과표 RESULTS.md: 41개 시스템 + 탐색 실험 10개 행 (원고 제4장 제1절이 가리키는 표)
 python master_table.py        # 통합 결과표의 41개 시스템 행 × 4개 집합, 기준값(reference/appendix_b.csv)과 자동 대조 (탐색 조건 10행은 explore_compsp.py·integrated_table.py)
-python hypothesis_tests.py    # 제4장 <표 21> H1 보조 비교(noun 대 nnp)·<표 22> 복합명사 결합과 통계 사전의 효과, <표 25>·<표 26>(H3 (가)), <표 29>, 부록 B <표 64>(H5 관련, 본문은 제4장 제5절 제3항: 검색 조정 대 comp, 다중 도약)·<표 63>의 single 대 comp 열(단일 도약, R@5 값은 <표 65>): 정확 McNemar 검정, 95% 신뢰구간
+python hypothesis_tests.py    # 제4장 <표 21> H1 보조 비교(noun 대 nnp)·<표 22> 복합명사 결합과 통계 사전의 효과, <표 25>·<표 26>(H3 (가)), <표 29>, 부록 B <표 72>(H4 관련, 본문은 제4장 제5절 제3항: 검색 조정 대 comp, 다중 도약)·<표 71>의 single 대 comp 열(단일 도약, R@5 값은 <표 73>): 정확 McNemar 검정, 95% 신뢰구간
 python h1_vanilla_tests.py   # 제4장 <표 21> H1 검정 결과와 추출 범위의 보조 비교(Vanilla RAG와의 비교 행, 2026-10-31 추가): nnp·noun·comp·gazcomp(PMI)·compsp·대표 구성 대 Vanilla RAG, 정확 McNemar, 보정 없는 원 p값
 python item_level_csv.py      # 제출용 문항별 결과 CSV 3개(통합 결과표 51행 × 4개 집합, 문단 가중 계수 스윕, 스윕 확인용)와 데이터 딕셔너리 → item_level/ (2026-11-02 추가)
-python cost.py                # 부록 D <표 73> 토큰, 제4장 <표 31> GPU-시간·화폐 환산, <표 36> ICER, <표 34> 비용 구조
-python supplementary_analysis.py  # 부록 E 보완 분석: <표 78> 필터 통과·제거 문항 대조, <표 81> 판정 비교의 지표별 검정, <표 82> GPT-Acc와 Contain의 일치, <표 83> 집합별 최고와의 격차 (2026-11-22 추가, 7절)
+python cost.py                # 부록 D <표 81> 토큰, 제4장 <표 31> GPU-시간·화폐 환산, <표 36> ICER, <표 34> 비용 구조
+python supplementary_analysis.py  # 부록 E 보완 분석: <표 86> 필터 통과·제거 문항 대조, <표 89> 판정 비교의 지표별 검정, <표 90> GPT-Acc와 Contain의 일치, <표 91> 집합별 최고와의 격차 (2026-11-22 추가, 7절)
 ```
 
-- **스크립트와 원고 표의 대응**(2026-11-22 원고 30단계 기준. 원고 29·30단계에서 표 번호를 <표 1>~<표 83>으로, 부록을 A~E로 다시 매겼습니다. 이전 번호와의 관계는 7절 끝의 "원고 판과 표 번호")
+- **스크립트와 원고 표의 대응**(2026-12-10 원고 33단계 기준. 원고 33단계에서 금융·법률 문서와 판례를 더하며 표 번호를 <표 1>~<표 98>, 부록을 A~F로 다시 매겼습니다. 이전 번호와의 관계는 7절 끝의 "원고 판과 표 번호". 금융·법률 문서와 판례의 표 재생성은 9절)
   - `integrated_table.py` → `RESULTS.md`: 통합 결과표 전체(41개 시스템 + 탐색 조건 10행). 원고는 이 표를 싣지 않고 제4장 제1절에서 이 파일을 가리킵니다
-  - `hypothesis_revision_tests.py`: <표 27>(wiki noun 행), <표 33>, <표 39>·부록 B <표 63>(H5 보조), 부록 B <표 58>, <표 60>(H5 관련 추가 분석), 제4장 제5절 제5항 본문
-  - `pnw_sweep.py`: <표 37>의 최고 계수·①·③ 열, <그림 4>, 계수별 R@5 원자료(단일 도약·다중 도약 혼합·탐색 필수 집합의 R@5 곡선. 원고에는 싣지 않고 이 스크립트의 출력이 원자료) (H5)
-  - `h5_tests.py`: H5 단일 도약 대 Vanilla 검정, H5 판정표, 정점 위치 부트스트랩 (2026-10-28 추가): <표 37>(H5 판정, ③의 2.0·5.0 비교, ④ 다중 도약 유지 포함), <표 38>(부트스트랩)
+  - `hypothesis_revision_tests.py`: <표 27>(wiki noun 행), <표 33>, <표 39>·부록 B <표 71>(H4 보조), 부록 B <표 66>, <표 68>(H4 관련 추가 분석), 제4장 제5절 제5항 본문
+  - `pnw_sweep.py`: <표 37>의 최고 계수·①·③ 열, <그림 4>, 계수별 R@5 원자료(단일 도약·다중 도약 혼합·탐색 필수 집합의 R@5 곡선. 원고에는 싣지 않고 이 스크립트의 출력이 원자료) (H4)
+  - `h5_tests.py`: H4 단일 도약 대 Vanilla 검정, H4 판정표, 정점 위치 부트스트랩 (2026-10-28 추가): <표 37>(H4 판정, ③의 2.0·5.0 비교, ④ 다중 도약 유지 포함), <표 38>(부트스트랩)
   - `h1_vanilla_tests.py`: <표 21> H1 검정 결과와 추출 범위의 보조 비교의 Vanilla RAG와의 비교 행 (2026-10-31 추가). 판정용 4개 비교는 comp·gazcomp(PMI) × wiki_ko·admin full GPT-Acc(0.05/4). 보고용 compsp·대표 구성 블록은 원고 미수록
-  - `explore_compsp.py`: <표 24> H2 검정 결과(compsp 대 comp·noun, GPT-Acc), 통합 결과표(`RESULTS.md`)의 ☆ 행, 부록 B <표 59>, <표 61>
+  - `explore_compsp.py`: <표 24> H2 검정 결과(compsp 대 comp·noun, GPT-Acc), 통합 결과표(`RESULTS.md`)의 ☆ 행, 부록 B <표 67>, <표 69>
   - `item_level_csv.py`: 문항별 결과의 긴 형식 CSV(한 행 = 집합 × 시스템 × 문항, 질의·정답 문장 없이 문항 ID로 식별). 집계하면 제4장 <표 20>, 통합 결과표(`RESULTS.md`), 문단 가중 계수 스윕의 계수별 R@5(6절)가 되며, 쓴 뒤 통합 결과표 기준값과 자동 대조. 열 설명은 `item_level_data_dictionary.md`
   - `scripts/measure_query_llm.py`(결과 `results/track_02/query_llm_usage/`): <표 32>
-  - `supplementary_analysis.py`: 부록 E <표 78>, <표 81>, <표 82>, <표 83>과 제4장 제6절의 판정 지표 교차 확인 수치 (2026-11-22 추가, 7절)
+  - `supplementary_analysis.py`: 부록 E <표 86>, <표 89>, <표 90>, <표 91>과 제4장 제6절의 판정 지표 교차 확인 수치 (2026-11-22 추가, 7절)
 - `analysis/systems.csv`: 논문의 시스템 이름과 결과 폴더, 실행 설정, 사용한 엔티티 사전 파일을 잇는 목록입니다. `wiki_dataset` 열은 wiki_ko 결과 폴더의 접미사(`wiki_ko` 또는 `wiki_ko_v2`)입니다. `main10 = 1`은 가설 검정에 쓴 10개 비교 시스템(응답 생성 조건 동일)입니다.
 - `analysis/reference/appendix_b.csv`: 통합 결과표 41개 시스템 행의 기준값입니다(원고 28단계까지 부록 B에 실었던 값이라 파일 이름에 appendix_b가 남아 있습니다). wiki_ko 재실행으로 바뀐 LinearRAG 계열 74칸과 원고의 이중 반올림 6칸을 수정한 값(2026-10-15)이며, `master_table.py`는 이 값과 모두 일치해야 합니다.
 - `results/track_02/graph_connectivity.csv`: 제4장 <표 23>의 추출 방식별 그래프 연결성 지표(고유·다리 엔티티 수, 허브 끈 비율, 끈 없는 언급 비율, 고립 문서 비율, 문서당 엔티티 수와 끈 수). `scripts/graph_connectivity.py`의 출력이며, 입력인 색인 캐시는 원문 조각이 들어 있어 공개하지 않으므로 결과를 파일로 제공합니다. wiki_ko는 `wiki_ko_v2` 색인 기준입니다.
@@ -150,7 +157,7 @@ python -m src.track_02.data.filter_adversarial --distractors 10000 --topk 5   # 
 
 ## 4. 탐색적 추가 실험: compsp·gazcompsp·compsp + 검색 조정
 
-논문의 가설 검정을 마친 뒤 결과를 보고 설계한 **탐색적 실험**입니다(2026-10-17~18). 원고에서는 제4장 H2·H3 (나)·H5와 부록 B에 **탐색적 결과로 보고**합니다(사전 등록된 확증 검정이 아님). 통합 결과표의 41개 시스템과 분리해 `analysis/systems_explore.csv`에 따로 두었고, 논문 표 재생성(`master_table.py`)에는 들어가지 않습니다.
+논문의 가설 검정을 마친 뒤 결과를 보고 설계한 **탐색적 실험**입니다(2026-10-17~18). 원고에서는 제4장 H2·H3 (나)·H4와 부록 B에 **탐색적 결과로 보고**합니다(사전 등록된 확증 검정이 아님). 통합 결과표의 41개 시스템과 분리해 `analysis/systems_explore.csv`에 따로 두었고, 논문 표 재생성(`master_table.py`)에는 들어가지 않습니다.
 
 **동기.** comp는 연속 명사를 띄어쓰기와 상관없이 묶습니다. 행정문서의 붙여 쓴 복합명사("농업재해보험심의회")에는 유리하지만, 위키의 띄어 쓴 이름("미망인 마로지아")을 "미망인마로지아"로 붙여 다른 문서의 "마로지아"와 끊어 버립니다. 그래서 wiki_ko에서 comp가 noun보다 크게 낮았습니다.
 
@@ -208,11 +215,11 @@ python explore_compsp.py      # GPT-Acc·Contain·R@5 표, 정확 McNemar 짝 �
 
 ## 5. 가설 재정리용 추가 검정·측정 (2026-10-18)
 
-논문 가설을 H1~H5로 다시 정리하면서 추가한 짝 검정과 비용 실측입니다. 원고 제4장(H3 (나)·H4·H5 보조·H5 관련 추가 분석)과 부록 B 8절에 탐색적 결과로 들어갑니다. 새 응답 생성이나 판정 없이 기존 결과만 씁니다(측정 제외).
+논문 가설을 다시 정리하면서(2026-10-18, 당시 H1~H5) 추가한 짝 검정과 비용 실측입니다. 가설 번호는 원고 33단계 번호로 적습니다(7절 끝). 원고 제4장(H3 (나)·비용 분석·H4 보조·H4 관련 추가 분석)과 부록 B 8절에 탐색적 결과로 들어갑니다. 새 응답 생성이나 판정 없이 기존 결과만 씁니다(측정 제외).
 
 ```bash
 cd analysis
-python hypothesis_revision_tests.py    # compsp·noun 대 증류 사전, 증류 사전 대 HippoRAG2, 검색 조정 대 조정 없음(H5 관련 추가 분석), comp+조정 대 HippoRAG2(H5 보조, 관계 그래프 대비)
+python hypothesis_revision_tests.py    # compsp·noun 대 증류 사전, 증류 사전 대 HippoRAG2, 검색 조정 대 조정 없음(H4 관련 추가 분석), comp+조정 대 HippoRAG2(H4 보조, 관계 그래프 대비)
 ```
 
 - 정확 McNemar(양측)와 95% 신뢰구간(짝지은 비율 차이의 정규 근사)을 냅니다. GPT-Acc는 두 조건 모두 출력 한도 2,000일 때만 내고, 256토큰 행이 끼면 "비교 불가"로 표시합니다.
@@ -229,14 +236,14 @@ python hypothesis_revision_tests.py    # compsp·noun 대 증류 사전, 증류 
 
 다시 측정하려면 OpenAI 호환 vLLM 서버(`gemma-4-31B-it`)가 필요합니다(`.env`의 `GEMMA_URL`·`GEMMA_MODEL`·`GEMMA_COOKIE`).
 
-## 6. H5: dense 가중치(pnw) 스윕 (2026-10-18~19, admin R@5)
+## 6. H4: dense 가중치(pnw) 스윕 (2026-10-18~19, admin R@5)
 
-원고 제4장 제5절 1항(<표 37>, <그림 4>)의 근거이며, 계수별 R@5 원자료는 원고에 싣지 않고 이 저장소에 둡니다(아래 `pnw_sweep.py`가 계열마다 계수 11단계의 single·full·hard R@5 표를 냅니다. 원고 28단계까지는 부록 F에 실었습니다). 2026-10-28 가설 재정의로 **H5의 주 근거**가 되었습니다(5절의 검색 조정 대 HippoRAG2 검정은 H5 보조). LinearRAG의 PPR 시작 벡터에서 문서 쪽 점수에 곱하는 가중치 `passage_node_weight`(pnw)를 0~5.0의 11개 값으로 바꿔 가며 R@5를 쟀습니다. 대상은 추출 방식 6종(comp, noun, gazcomp(PMI), 4B·31B 증류 사전, compsp)이고, PRF(문장)를 켠 스윕은 comp·4B 증류 사전만 했습니다. 검색만 하므로 LLM 호출은 없습니다. 확인용으로 comp·4B의 몇 개 점에서만 ◆ 조건 GPT-Acc를 냈습니다.
+원고 제4장 제5절 1항(<표 37>, <그림 4>)의 근거이며, 계수별 R@5 원자료는 원고에 싣지 않고 이 저장소에 둡니다(아래 `pnw_sweep.py`가 계열마다 계수 11단계의 single·full·hard R@5 표를 냅니다. 원고 28단계까지는 부록 F에 실었습니다). 2026-10-28 가설 재정의로 **H4의 주 근거**가 되었습니다(5절의 검색 조정 대 HippoRAG2 검정은 H4 보조). LinearRAG의 PPR 시작 벡터에서 문서 쪽 점수에 곱하는 가중치 `passage_node_weight`(pnw)를 0~5.0의 11개 값으로 바꿔 가며 R@5를 쟀습니다. 대상은 추출 방식 6종(comp, noun, gazcomp(PMI), 4B·31B 증류 사전, compsp)이고, PRF(문장)를 켠 스윕은 comp·4B 증류 사전만 했습니다. 검색만 하므로 LLM 호출은 없습니다. 확인용으로 comp·4B의 몇 개 점에서만 ◆ 조건 GPT-Acc를 냈습니다.
 
 ```bash
 cd analysis
 python pnw_sweep.py    # R@5 곡선, 추출 방식별 full 최고 pnw, 정확 McNemar(최고점 대비·0.05 대비), 확인용 GPT-Acc
-python h5_tests.py     # H5: pnw별 single R@5 대 Vanilla, 확인용 GPT-Acc 대 Vanilla ◆, H5 판정표, ④ full 최고점 대 0.05(full·hard, 2026-11-01 추가), full 최고 pnw 부트스트랩 분포
+python h5_tests.py     # H4: pnw별 single R@5 대 Vanilla, 확인용 GPT-Acc 대 Vanilla ◆, H4 판정표, ④ full 최고점 대 0.05(full·hard, 2026-11-01 추가), full 최고 pnw 부트스트랩 분포
 ```
 
 `h5_tests.py`(2026-10-28)는 새 검색·응답 생성 없이 위 스윕 결과와 Vanilla RAG 문항별 결과만 씁니다.
@@ -269,28 +276,36 @@ python supplementary_analysis.py
 | 출력 | 원고 | 내용 |
 |:--|:--|:--|
 | 0. 검산 | 제4장 본문 | 원고 수치 4건을 같은 함수로 다시 계산해 일치를 확인 |
-| 1. 판정 비교의 지표별 검정 | 부록 E <표 81>, 제4장 제6절 | 가설 판정에 쓴 34개 비교(비교쌍 × 집합)를 GPT-Acc, Contain, R@5(admin만)로 각각 검정. GPT-Acc와 Contain의 유의성 판정은 34개 모두 같고, 차이의 방향이 다른 3개는 두 지표 모두에서 유의하지 않음 |
-| 2. GPT-Acc와 Contain의 문항 단위 일치 | 부록 E <표 82> | 10개 비교 시스템의 응답 16,820건의 2×2 건수, 일치율 0.872, Cohen의 카파 0.723. wiki_ko의 예·아니오 정답 110문항을 빼면 0.891, 0.762 |
-| 3. 적대적 필터 통과 문항과 제거 문항 | 부록 E <표 78> | admin full 279문항을 필터 통과 103문항과 제거 176문항으로 나눈 질의 특성과 시스템별 GPT-Acc·R@5. 검정하지 않은 서술적 대조 |
-| 4. 집합별 최고 정답률과의 격차 | 부록 E <표 83> | 세 다중 도약 집합에서 10개 비교 시스템의 최고 정답률과 벌어진 격차. 검정하지 않은 서술적 관찰 |
+| 1. 판정 비교의 지표별 검정 | 부록 E <표 89>, 제4장 제6절 | 가설 판정에 쓴 34개 비교(비교쌍 × 집합)를 GPT-Acc, Contain, R@5(admin만)로 각각 검정. GPT-Acc와 Contain의 유의성 판정은 34개 모두 같고, 차이의 방향이 다른 3개는 두 지표 모두에서 유의하지 않음 |
+| 2. GPT-Acc와 Contain의 문항 단위 일치 | 부록 E <표 90> | 10개 비교 시스템의 응답 16,820건의 2×2 건수, 일치율 0.872, Cohen의 카파 0.723. wiki_ko의 예·아니오 정답 110문항을 빼면 0.891, 0.762 |
+| 3. 적대적 필터 통과 문항과 제거 문항 | 부록 E <표 86> | admin full 279문항을 필터 통과 103문항과 제거 176문항으로 나눈 질의 특성과 시스템별 GPT-Acc·R@5. 검정하지 않은 서술적 대조 |
+| 4. 집합별 최고 정답률과의 격차 | 부록 E <표 91> | 세 다중 도약 집합에서 10개 비교 시스템의 최고 정답률과 벌어진 격차. 검정하지 않은 서술적 관찰 |
 
-- **분석의 성격.** 원고는 확증적 가설 검증에 해당하는 비교가 없다고 밝히고, 비교를 두 가지로 나누어 표기합니다. 사전 지정 비교는 결과를 보기 전에 대표 조건을 정해 둔 H3 (가)의 대표 조건 비교이고, 그 밖의 비교(H1, H2, H3 (나), H4, H5)는 결과를 본 뒤 정한 탐색적 비교입니다(원고 제3장 제5절 <표 19>).
+- **분석의 성격.** 원고는 확증적 가설 검증에 해당하는 비교가 없다고 밝히고, 비교를 두 가지로 나누어 표기합니다. 사전 지정 비교는 결과를 보기 전에 대표 조건을 정해 둔 H3 (가)의 대표 조건 비교이고, 그 밖의 비교(H1, H2, H3 (나), 비용 분석, H4)는 결과를 본 뒤 정한 탐색적 비교입니다(원고 제3장 제5절 <표 19>).
 - **판정 표기.** 검정 결과는 우위 확인, 차이 미확인, 열세 확인으로 적습니다. 유의한 차이가 없다는 결과를 동등이나 비열등으로 해석하지 않으며, 95% 신뢰구간의 하한은 자료가 배제하지 못한 열세의 최대 크기로 읽습니다. 차이가 없음을 예측한 가설은 "지지"가 아니라 "기각되지 않음"으로 판정합니다. 이 저장소의 스크립트는 차이·신뢰구간·p만 내고, 판정은 원고가 합니다.
-- **비용의 범위.** `cost.py`와 `scripts/measure_query_llm.py`가 다루는 비용은 생성형 LLM 비용(호출 수, 토큰, GPU-시간)이며 조직의 총운영비용이 아닙니다(원고 부록 E <표 79>). 증류 사전의 문서 추가 비용 0은 사전을 갱신하지 않고 재사용한다는 가정에서의 값입니다.
+- **비용의 범위.** `cost.py`와 `scripts/measure_query_llm.py`가 다루는 비용은 생성형 LLM 비용(호출 수, 토큰, GPU-시간)이며 조직의 총운영비용이 아닙니다(원고 부록 E <표 87>). 증류 사전의 문서 추가 비용 0은 사전을 갱신하지 않고 재사용한다는 가정에서의 값입니다.
 - **문항 대응.** `questions_anchored.json`(admin full)과 `questions_admin_hard.json`(admin hard)에는 서로를 가리키는 ID가 없어, 문항 ID를 뺀 나머지 필드가 모두 같은 문항을 짝지었습니다. 103문항이 모두 하나씩 대응합니다.
 
 ### 원고 판과 표 번호
 
-원고 29·30단계(2026-11-21)에서 분량을 줄이며 표와 부록을 다시 매겼습니다. 이 저장소의 표 번호는 모두 30단계 번호(<표 1>~<표 83>, 부록 A~E)입니다. 이전 판의 원고나 이 저장소의 이전 커밋과 견줄 때는 다음을 참고하세요.
+이 저장소의 표 번호와 가설 번호는 모두 원고 33단계(2026-12-10) 번호(<표 1>~<표 98>, 부록 A~F, 가설 H1~H4)입니다. 이전 판의 원고나 이 저장소의 이전 커밋과 견줄 때는 다음을 참고하세요.
 
-| 28단계까지의 원고 | 30단계 원고 | 이 저장소 |
+| 원고 판 | 바뀐 것 | 이 저장소 |
+|:--|:--|:--|
+| 29·30단계 (2026-11-21) | 분량을 줄이며 표 번호를 <표 1>~<표 83>, 부록을 A~E로 다시 매김 (아래 표) | 2026-11-22 커밋부터 30단계 번호 |
+| 32단계 (2026-12-08) | 부록 E 제4절에 관계 그래프 구현 설정의 민감도 표 둘(당시 <표 84>·<표 85>, 지금 <표 92>·<표 93>)을 더함. 앞 번호는 그대로 | 8절의 (가)~(라) 표 |
+| 33단계 (2026-12-10) | 금융·법률 문서와 판례를 더함. 제4장 제6절에 새 <표 40>~<표 47>, 종합은 제7절 <표 48>, 새 부록 F(<표 94>~<표 98>). 옛 <표 40>~<표 85>가 <표 48>~<표 93>이 됨(40번 아래는 그대로). 가설이 넷이 되어 옛 H5(문단 가중 계수)가 H4, 옛 H4(관계 그래프의 비용-효과)는 가설에서 내려 "비용 분석" | 9절. 파일 이름 `analysis/h5_tests.py`는 원고가 그 이름으로 가리키므로 그대로 둠 |
+
+29·30단계에서 옮긴 표는 다음과 같습니다(33단계 번호).
+
+| 28단계까지의 원고 | 30단계 이후 원고 (33단계 번호) | 이 저장소 |
 |:--|:--|:--|
 | 부록 B 통합 결과표 (전체 시스템의 성능) | 싣지 않음. 제4장 제1절이 저장소를 가리킴 | `RESULTS.md` (`analysis/integrated_table.py`) |
 | 부록 F 문단 가중 계수 스윕의 계수별 R@5 표 3개 | 싣지 않음. 제3장 제3절이 저장소를 가리킴 | `python analysis/pnw_sweep.py`의 계열별 표, `results/track_02/pnw_sweep/` |
 | 부록 E의 구현 파일 해시 표, 데이터 체크섬 표 | 싣지 않음. 부록 D 5절이 저장소를 가리킴 | 아래 "구현 파일 해시와 데이터 체크섬", `data/admin_ko/CHECKSUMS.json` |
 | 부록 C 보조 실험, 부록 D 예비실험 상세, 부록 E 비용 원자료와 재현 정보 | 부록 B, 부록 C, 부록 D | — |
 | (없음) | 부록 E 보완 분석 | `analysis/supplementary_analysis.py` |
-| 제4장 제5절의 검색 조정 보조 결과 표 3개 | 부록 B 10절 <표 63>~<표 65> | `analysis/hypothesis_tests.py`, `analysis/hypothesis_revision_tests.py` |
+| 제4장 제5절의 검색 조정 보조 결과 표 3개 | 부록 B 10절 <표 71>~<표 73> | `analysis/hypothesis_tests.py`, `analysis/hypothesis_revision_tests.py` |
 
 ## 8. HippoRAG2 질의 단계를 원 저장소 방식에 맞춰 다시 냄 (2026-12-05~07)
 
@@ -312,7 +327,9 @@ python supplementary_analysis.py
 | HippoRAG2 (4B 그래프) | 0.750 → 0.784 | 0.917 → 0.937 / 0.923 → 0.937 | 0.649 → 0.659 / 0.509 → 0.556 | 0.262 → 0.272 / 0.175 → 0.214 |
 
 - 새 결과 폴더는 `results/track_02/graphrag-org-fix_*`, `graphrag-4b-fix_admin_*`, `graphrag-4bv2-fix_wiki_ko`이고 `analysis/systems.csv`가 이 폴더를 가리킵니다. 이전 구현의 폴더(`graphrag-org_*`, `graphrag-4b_admin_*`, `graphrag-4bv2_wiki_ko`)도 그대로 두었습니다. `analysis/reference/appendix_b.csv`의 두 행 22칸도 새 값으로 바꿨습니다(`master_table.py` 불일치 0칸).
-- 가설 검정 표(`hypothesis_tests.py`, `hypothesis_revision_tests.py`, `explore_compsp.py`, `supplementary_analysis.py`, `cost.py`)의 HippoRAG2 대비 행은 새 값으로 계산됩니다. 원고의 해당 표는 이 값으로 바꾸는 중이므로, 그 전 원고의 수치와는 다를 수 있습니다.
+- 가설 검정 표(`hypothesis_tests.py`, `hypothesis_revision_tests.py`, `explore_compsp.py`, `supplementary_analysis.py`, `cost.py`)의 HippoRAG2 대비 행은 새 값으로 계산됩니다. 원고 32단계(2026-12-08)에 반영되었습니다.
+- 줄인 코퍼스의 hard(admin hard2k)도 31B 그래프 결과를 같은 방식으로 다시 낸 `graphrag-org-fix_admin_hard2k`로 바꿨습니다(2026-12-10). R@5 0.524 → 0.553, 그래프 경로로 검색한 질의 80 → 92문항(103문항 중)이고, 원고 32단계의 hard2k 서술(제3장 제3절, 제4장 제3절, 제5장 한계)이 이 값입니다. 이전 폴더 `graphrag-org_admin_hard2k`도 그대로 둡니다.
+- `scripts/bridge_strata.py`(연결어 보유 층별 비교, 원고 <표 28>·부록 B <표 64>)의 HippoRAG2 결과 폴더도 `graphrag-org-fix`로 바꿨습니다(2026-12-10).
 - 필터 프롬프트가 길어져 질의 1건당 필터 입력 토큰이 약 232개에서 약 3,067개로 늘었습니다(5절의 표, `results/track_02/query_llm_usage/filter_orig_summary.json`).
 
 **실행 순서**(색인 캐시가 있어야 합니다).
@@ -344,6 +361,125 @@ python -m src.track_02.common.p1_judge --names graphrag-org-fix graphrag-4bv2-fi
 - 그래프 행 자체의 정답률은 (가)와 나머지 세 조건 사이에 유의한 차이가 없습니다(정확 McNemar 양측, 18개 비교 모두 p ≥ 0.125).
 - LinearRAG와의 짝 검정에서 조건에 따라 유의성이 달라지는 칸이 있습니다. LLM을 쓰지 않는 구성(comp, 통계 사전)이 hard에서 31B 그래프보다 높다는 결과는 (가)·(다)·(라)에서 유의하고(정답률 p = 0.0009~0.029) (나)에서만 유의하지 않습니다(p = 0.099~0.17). 4B 그래프에 대해서는 hard 정답률 차이가 (가)의 통계 사전에서만 유의합니다(p = 0.043). 증류 사전과 compsp가 hard에서 두 그래프보다 높다는 결과는 네 조건 모두에서 유의합니다(정답률 p ≤ 0.043).
 
+## 9. 금융·법률 문서와 판례 (2026-12-10, 원고 33단계)
+
+원고 제4장 제6절(<표 40>~<표 47>), 제7절(<표 48>), 부록 F(<표 94>~<표 98>)의 근거입니다. 행정문서와 같은 11개 시스템(10개 비교 시스템 + compsp)을 같은 설정으로 두 코퍼스에 적용했습니다. 원고가 쓰지 않은 실험(판례의 처음 다중 도약 424문항, 흔한 낱말 출발 무게 조정 등 탐색 조건, 필터를 뺀 그래프 등)은 넣지 않았습니다.
+
+| 코퍼스 | 원천 | 검색 코퍼스 | 평가 집합 |
+|:--|:--|:--|:--|
+| 금융·법률 문서 `finlaw_ko` | AI 허브 「금융, 법률 문서 기계독해 데이터」(데이터셋 번호 71610)의 라벨링 데이터 | single: 정답 300 + 방해 10,000 = 10,300문단, full·hard: 정답 598 + 방해 10,000 = 10,598문단 (방해 문단은 원천에서 무작위, 시드 42) | finlaw single 300 (AI 허브 원 질문), finlaw full 303 (Claude가 원 질문 두 개를 이어 쓴 다중 도약), finlaw hard 104 (full 가운데 Vanilla RAG 상위 5에 문단 B가 없는 문항) |
+| 판례 `law_ko` | AI 허브 「생성형AI 법률/규정 텍스트 분석 데이터 (고도화) - 상황에 따른 판례 데이터」(데이터셋 번호 71723)의 민사 판례 15,286건 | 판결요지가 있고 판시사항 + 판결요지가 200~2,000자인 판례 11,364건 전부. 본문 = 사건 표시 한 줄(법원, 선고일, 사건번호, 사건명) + 판시사항 + 판결요지 + 참조판례 | law single 300 (AI 허브 상황형 질의응답), law multi 422 (Claude가 참조판례 인용 쌍으로 쓴 다중 도약), law hard 260 |
+
+**판례 hard의 정의.** law hard는 다른 코퍼스와 같은 정의로, law multi 가운데 Vanilla RAG 상위 5개에 판례 B(`docs[1]`)가 없는 260문항입니다(`data/law_ko/questions_law_hard_ids.json`, 만드는 스크립트 `scripts/law/make_law_hard.py`). 모든 law hard 값은 `law_multi` 결과 폴더에서 이 목록으로 잘라 냅니다. 실험 중에는 Vanilla RAG가 두 판례를 다 찾지 못한 280문항(실험 쪽 이름 `law_multi_hard`)도 만들었지만 원고는 쓰지 않으므로 넣지 않았고, 이 저장소의 데이터 불러오기 이름 `law_multi_hard`는 260문항을 가리킵니다(`src/track_02/common/datasets.py`).
+
+**저장소에 든 것.**
+
+| 위치 | 내용 |
+|:--|:--|
+| `data/finlaw_ko/` | 문단 ID 목록(`corpus_ids/multi.json`, `single.json`: AI 허브 context_id와 문서 ID), 다중 도약 질의(`questions_multi151_full.json`, `questions_multi151_hard.json`. `hop1`·`hop2`는 원 질문 ID와 문서 ID만), 단일 도약 ID 목록(`questions_single151_ids.json`), 통계 사전 34,278개(`glossary.json`), 4B·31B 증류 사전(`glossary_llm4b_{single,full}.json`, `glossary_llm_{single,full}.json`), 체크섬(`CHECKSUMS.json`) |
+| `data/law_ko/` | 판례 ID 목록(`corpus_ids.json`: 판례일련번호), 다중 도약 질의(`questions_law_multi.json`), hard ID 목록, 단일 도약 ID 목록(`questions_law_single_ids.json`: 질의응답 ID, 정답 판례, 답 유형, 선택 단계, 문서 없이 맞힌 문항 표시, 선택 때의 점검 결과), 통계 사전 5,766개(`glossary.json`), 4B·31B 증류 사전(`glossary_llm4b.json`, `glossary_llm.json`), 사건 부호 51가지(`case_codes.json`), 부록 F <표 97>의 법적 판단을 묻는 203문항(`natural_multi_ids.json`), 체크섬 |
+| `results/track_02/{시스템}_{finlaw_single,finlaw_full,finlaw_hard}/` | 11개 시스템 × 3개 집합 = 33개 결과 폴더 |
+| `results/track_02/{시스템}_{law_single,law_multi}/` | 11개 시스템과 사건번호를 지운 대조 그래프 2개(`graphrag-31bnocase-fix`, `graphrag-4bnocase-fix`) × 2개 집합 = 26개 결과 폴더 |
+| `results/track_02/p1_retrieval/law_linearrag-explore-{compcase,compspcase}_{law_single,law_multi}.json` | 사건번호 규칙을 더한 두 조건(comp + 사건번호, compsp + 사건번호)의 검색 결과. 답 생성을 하지 않았다 |
+| `results/track_02/pnw_sweep_finlaw/`, `pnw_sweep_law/` | 문단 가중 계수 11단계 시험의 문항별 상위 5개 (8개 계열 × 집합. 판례 hard는 다중 도약 파일에서 잘라 쓴다) |
+| `results/track_02/index_usage/` | 추출 호출마다의 단계·토큰·시간(`*_openie_usage_{4b,31b}.jsonl`), 관계 그래프 구축 시간, LinearRAG 색인 시간 |
+| `analysis/systems_corpora.csv` | 시스템 이름, 결과 폴더, 사용한 사전 |
+
+판정은 행정문서와 같이 gpt-4o(`gpt-4o-2024-08-06`)로 했고, 응답 생성 조건도 10개 비교 시스템과 같습니다(gemma-4-31B-it, `QA_SYS`, 출력 한도 2,000, temperature 0). law single의 정답은 문장형 설명이라 Contain을 쓰지 않습니다.
+
+### ① 표 재생성
+
+```bash
+cd analysis
+python corpora_tables.py       # <표 40>·<표 41> 시스템별 성능, <표 42>~<표 45> H1·H2 (가)·(나)·H3 (가)와 증류 사전 대 그래프, 제6절 4항의 (나) 비교
+python corpora_h4.py           # <표 46>, 부록 F <표 95>·<표 96>: 세 코퍼스(행정문서, 금융·법률 문서, 판례)의 문단 가중 계수 판정(H4)을 같은 규칙으로
+python four_corpora.py         # <표 47> 밀집 검색 대비 새로 맞힘/잃음 (네 코퍼스)
+python corpora_misc.py         # 제6절 1항의 문단 B 검색 여부별 정답률(finlaw full), 제6절 2항과 본문의 p값
+python corpora_ch5.py          # 제6절 4항의 구축 모델 규모(31B 대 4B), 제5장의 일곱 집합 격차
+python law_natural_subsets.py  # 부록 F <표 97> 판례 다중 도약 질의의 두 부분집합
+python law_gain_compare.py     # 제6절 4항 끝 문단: 관계 그래프 이득의 코퍼스 사이 비교(판례 다중 도약 대 행정문서 full: −0.2%p p = .95, +0.6%p p = .87)
+python corpora_index_usage.py  # 부록 F <표 98> 색인 사용량과 처리 시간, 판례의 같은 값
+```
+
+- 원고의 표 값은 원고 쪽 스크립트에서 나왔고, 위 스크립트는 그것을 저장소의 결과 폴더를 읽도록 옮긴 것입니다(공용 경로와 검정 함수는 `corpora_common.py`). `corpora_tables.py`·`corpora_h4.py`의 출력은 원고 쪽 출력 파일과, `four_corpora.py`·`corpora_misc.py`·`corpora_ch5.py`·`law_natural_subsets.py`의 출력은 원고 쪽 스크립트의 실행 출력과 글자까지 같습니다(2026-12-10 대조).
+- 부록 F <표 94>(평가 집합의 단계별 문항 수)는 질의 구성 기록의 값입니다. finlaw full: 후보 45,638짝 → 판정 대상 2,500짝 → 합성 431 → 같은 원 질의 재사용 제외 427 → 문서 없이 맞힌 문항 제외 314 → 연결어 노출 제외 303. law multi: 씨앗 712쌍 → 작성·규칙 검증 661 → 문서 없이 또는 판례 A만으로 맞힌 문항(238)과 형식 탈락(1) 제외 422. law single: 질의응답 20,160 → 관련 판례가 코퍼스 안의 한 건인 질의 966 → 300(문서 없이는 틀리는 질의 261 + 나머지 39).
+- 금융·법률 문서의 F1~F3 판정(실험 쪽 기록)은 `scripts/finlaw/f5_results.py`, `f6_h5.py`가 냈으며 값은 위 표 스크립트의 출력과 같습니다. 두 스크립트는 공개하지 않은 응답 파일(`results/track_02/p1_answers/`)을 읽어 결과 폴더를 만들므로 이 저장소에서는 참고용입니다(판례의 `scripts/law/l5_results.py`도 같음).
+
+### ② 검색 재실행 (AI 허브 원천 필요)
+
+1. AI 허브에서 두 데이터셋을 신청해 내려받고 아래 위치에 둡니다(국외 이용 조건은 "2. 검색 재실행"의 admin과 같습니다). 금융·법률 문서는 라벨링 데이터 10개만, 판례는 원천 데이터 두 개와 질의응답 묶음(`Other.zip`)을 씁니다.
+
+   | 경로 | 바이트 | MD5 |
+   |:--|--:|:--|
+   | `data/finlaw_ko/raw/01-1.정식개방데이터/Training/02.라벨링데이터/TL_1.정답경계 추출형.zip` | 24,601,258 | `f3e5a60017b119de10c87edb624634ed` |
+   | `…/Training/02.라벨링데이터/TL_2.YesNo 단문형.zip` | 8,072,296 | `be5e4282f42b6eb90ea7dc5819bf56da` |
+   | `…/Training/02.라벨링데이터/TL_3.Table 정답 추출형.zip` | 9,349,678 | `124ebcec6f6ad7d43c6b5c63aecedcbc` |
+   | `…/Training/02.라벨링데이터/TL_4.다지선다형.zip` | 8,509,343 | `a78a386e7cee68aa1789453fadd29a5f` |
+   | `…/Training/02.라벨링데이터/TL_5.절차(방법)형.zip` | 17,295,941 | `d60791f913e03e7d4d6181cfa0f4b399` |
+   | `…/Validation/02.라벨링데이터/VL_1.정답경계 추출형.zip` | 3,427,704 | `e848b5f845dee4f0b2ac1ef63e02821a` |
+   | `…/Validation/02.라벨링데이터/VL_2.YesNo 단문형.zip` | 978,760 | `ce50426c799bcc8cbe79f747cbb5f068` |
+   | `…/Validation/02.라벨링데이터/VL_3.Table 정답 추출형.zip` | 1,121,639 | `35cc709e96866386f8b57020fe88a186` |
+   | `…/Validation/02.라벨링데이터/VL_4.다지선다형.zip` | 1,184,198 | `fa6bbefe0b83c242cd9033f031f45040` |
+   | `…/Validation/02.라벨링데이터/VL_5.절차(방법)형.zip` | 2,690,539 | `baeb0adb2b7a21107a0b8ae099b4fcfe` |
+   | `data/law_ko/raw/TS_1_판례_01_민사.zip` | 45,851,351 | `6fead96ef2f1c62088c72c4aa9610c03` |
+   | `data/law_ko/raw/VS_1_판례_01_민사.zip` | 8,088,842 | `3c33b1765ee2074cac0b5c9a6bd86d8a` |
+   | `data/law_ko/raw/Other.zip` | 17,958,801 | `05986fbeca7302b367fa782498f56878` |
+
+2. ID 목록으로 코퍼스와 원 질문을 복원합니다. 끝에 "모두 일치"가 나와야 합니다.
+
+   ```bash
+   python scripts/build_corpora_from_ids.py      # finlaw: corpus_{multi,single}151.json, questions_single151.json / law: chunks_law.json, questions_law_single.json
+   ```
+
+   금융·법률 다중 도약의 `hop1`·`hop2` 원 질문 문장은 `questions_multi151_{full,hard}_with_hops.json`에 채워 따로 씁니다(저장소의 질의 파일은 그대로 둡니다). 복원한 파일은 `.gitignore`에 들어 있습니다.
+
+3. 색인과 검색 (bge-m3, GPU 권장. 색인 캐시는 `cache/track_02/`):
+
+   | 순서 | 금융·법률 문서 | 판례 |
+   |:--|:--|:--|
+   | LLM 없는 색인 (nnp·noun·comp·compsp, Vanilla RAG 문서 임베딩. 판례는 이 단계 뒤에 아래 hard 단계를 먼저) | `python scripts/finlaw/f1_index_nollm.py finlaw_full` (그리고 `finlaw_single`) | `python scripts/law/l1_index_nollm.py` |
+   | 통계 사전과 그 색인 | `python scripts/finlaw/f1_glossary.py pmi` → `python scripts/finlaw/f1_index_gaz.py finlaw_full pmi` (그리고 `finlaw_single`) | `python scripts/law/l1_glossary.py pmi` → `python scripts/law/l1_index_gaz.py pmi` |
+   | 증류 사전의 색인 (저장소의 사전 사용) | `python scripts/finlaw/f1_index_gaz.py <집합> llm4b`, `… llm31b` | `python scripts/law/l1_index_gaz.py llm4b`, `… llm31b` |
+   | 검색 (LLM 없는 시스템) | `python scripts/finlaw/f2_retrieve_nollm.py finlaw_full` (그리고 `finlaw_single`) | `python scripts/law/l2_retrieve_nollm.py --multi` (그리고 인자 없이: 단일 도약) |
+   | 사건번호 규칙 두 조건 (판례) | — | `python scripts/law/l3_explore.py B`, `… B --multi` (comp + 사건번호, 단일 도약·다중 도약), `python scripts/law/l10_compspcase.py` (compsp + 사건번호) |
+   | 문단 가중 계수 11단계 시험 | `python scripts/finlaw/f4_pnw_sweep.py <계열> <집합>` → `python scripts/finlaw/f6_h5.py` | `python scripts/law/l4_pnw_sweep.py` (comp·comp + PRF), `python scripts/law/l11_pnw_sweep8.py <계열>` (나머지 여섯) → `python scripts/law/l12_h5.py` |
+   | Vanilla RAG 다중 도약 검색과 hard ID 목록 (판례) | — | `python scripts/law/make_law_hard.py --retrieve` (다중 도약을 검색하고 hard를 다시 세어 저장소의 목록과 대조. 단일 도약의 Vanilla RAG는 `l2_retrieve_nollm.py`가 함께 검색) |
+
+   검색 결과는 `results/track_02/p1_retrieval/`에 씁니다. 판례 스크립트는 `law_multi`를 검색한 뒤 `law_multi_hard`(이 저장소에서는 260문항)로 잘라 씁니다.
+
+- 문서 통계(원고 <표 47>의 고유명사 비율·흔한 엔티티 수·드문 엔티티 비율, 제6절 6항의 연결어·질의 통계)는 본문과 색인 캐시가 필요합니다: `python scripts/corpus_signals/corpus_signals.py`, `compare_corpora.py stats|systems|index|qent|sweep`, `compare_mech.py`, `compare_tilt.py`(원고 쪽 스크립트를 경로만 바꿔 옮김. 행정문서는 "2. 검색 재실행"의 복원 파일을 씁니다).
+
+### ③ 전체 재실행
+
+| 단계 | 금융·법률 문서 | 판례 |
+|:--|:--|:--|
+| OpenIE (31B, 4B) | `python scripts/finlaw/f1_openie.py 31b` / `4b --base <4B 서버>` (두 코퍼스의 합 10,898문단에 한 번) → `python scripts/finlaw/f1_split_openie.py <31b\|4b>` | `python scripts/law/l1_openie.py 31b` / `4b --base <4B 서버>` |
+| 관계 그래프 | `python scripts/finlaw/f1_graph.py <31b\|4b> <집합>` | `python scripts/law/l1_graph.py <31b\|4b>`, 사건번호를 지운 대조 그래프 `python scripts/law/l1_nocase.py <31b\|4b>` (31B·4B 추출의 사건번호 엔티티 집계는 `l1_casenum_check.py`) |
+| 증류 사전 | `python scripts/finlaw/f1_glossary.py <llm4b\|llm31b> <집합>` | `python scripts/law/l1_glossary.py <llm4b\|llm31b>` |
+| 그래프 검색 (31B 필터 서버) | `python scripts/finlaw/f2_retrieve_graph.py <org\|4b> <집합> --workers 8` | `python scripts/law/l2_retrieve_graph.py <org\|4b\|31bnocase\|4bnocase> [--multi] --workers 8` |
+| 응답 생성·판정 | `python -m src.track_02.common.p1_gen_answers --groups N` → `python -m src.track_02.common.p1_judge --names <시스템…> --sets 'finlaw_*'` | `python -m src.track_02.common.p1_gen_answers --groups L` → `p1_judge … --sets law_single`, `'law_multi*'` |
+
+- 4B 추출은 원격 vLLM 서버(gemma-4-E4B-it)를 `--base` 또는 환경변수 `OPENIE_4B_BASE`로, 31B는 `.env`의 `GEMMA_URL`을 씁니다. 추출 조건은 각 스크립트 머리말에 적었습니다.
+- `p1_gen_answers --groups N`이나 `--groups L`을 다시 돌리면 그 묶음의 응답 파일을 모두 새로 쓰므로 기존 판정 필드가 지워집니다. 판정 뒤에는 다시 돌리지 않습니다.
+- 실행 스크립트는 실험 때 쓴 그대로이며, 공개본에서 바꾼 곳은 각 파일 머리의 `[공개본]` 줄에 적었습니다(내부 서버 주소 삭제, 원천 위치, 계수 시험 결과 폴더를 `results/`로).
+
+### 질의 구성 (참고)
+
+질의는 Claude Code 하위 작업자(Claude Opus 5.5)가 작성하고 점검했으므로 그대로 다시 돌릴 수는 없습니다. 행정문서의 "질의 합성 (참고)"처럼 절차와 코드만 둡니다. 본문이나 원 질문 문장이 든 중간 파일(후보 풀, 작업 묶음, 작성·점검 원본)은 넣지 않았고, 작업 지침의 예시 가운데 AI 허브 원 질문·정답 문장은 가렸습니다.
+
+| 집합 | 위치 | 내용 |
+|:--|:--|:--|
+| finlaw full·hard·single | `scripts/question_construction/finlaw/` | 후보 짝 만들기(`build_pool.py`, `build_full.py`), 작업 지침(`guide_compose.md`, `guide_full.md`), 점검·병합(`check_pilot.py`, `check_full.py`), 연결어 규칙 집계(`bridge_rules.py`), 단계별 수(`final_stats.py`) |
+| law multi | `scripts/question_construction/law_multi/`, `scripts/law/l0_build.py` | 씨앗(인용 쌍) 만들기(`l0_build.py`), 규칙 검증과 점검(`q_v2.py`, `check_mine.py`), 병합(`merge_mine.py`), 작성·점검 지침(`writer_guide.md`, `checker_guide.md`) |
+| law single | `scripts/law/l0_single_survey.py`, `l0_single_haiku.py`, `l0_single_select2.py` | 후보 추리기, Claude Haiku 5.5로 문서 없이·판례를 주고 답해 보기(`.env`의 `ANTHROPIC_KEY`), 선택 |
+
+### 한계
+
+- **질의를 사람이 검수하지 않았습니다.** finlaw full과 law multi의 질의, 짝의 판정, 점검은 모두 LLM(Claude Opus 5.5, law single 선택의 점검은 Claude Haiku 5.5)이 했습니다. 두 모델은 비교하는 시스템에 쓰이지 않습니다. finlaw full의 정답과 근거 사실은 원 데이터에서 사람이 단 것입니다.
+- **판례 다중 도약 질의의 한계(원고 제3장 제2절 3항).** law multi는 형식상 두 판례가 있어야 답할 수 있지만 그래프 탐색의 필요를 재는 자료로는 약합니다. 판례는 대개 같은 법리를 따르려고 다른 판례를 인용하므로 그 법리는 인용한 판례 A에도 적혀 있고, 판례 B에만 있는 내용은 인용 이유와 무관한 사안의 사실인 경우가 많습니다(422문항 가운데 선례 사안의 사실을 묻는 질의 219문항, 부록 F <표 97>). 원천 데이터의 사람이 쓴 질의에도 코퍼스의 판례 두 건을 함께 드는 질의는 없었습니다. 원고는 판례에서 law single을 주된 근거로 삼고 law multi와 law hard를 보조로 읽습니다.
+- **판례 본문의 꼴.** 본문에 사건 표시 줄과 참조판례 줄을 넣었고(판례가 사건번호로 서로를 가리키게 하려는 설계), 참조조문은 넣지 않았습니다. 구분 꼬리표(`[판시사항]` 등)는 모든 판례에 들어가 가장 흔한 엔티티가 되므로 뺐습니다.
+- **사전의 구축 자료.** 통계 사전은 원천 전체(금융·법률은 원천 문단 전체, 판례는 민사 판례 15,286건)에서, 증류 사전은 검색 코퍼스 전체의 OpenIE 결과에서 행정문서와 같은 규칙으로 만들었습니다. 평가 집합의 정답 문서도 구축 자료에 들어 있습니다(행정문서와 같은 조건).
+
 ## 공개하지 않은 것
 
 | 항목 | 이유 | 대신 제공하는 것 |
@@ -351,7 +487,12 @@ python -m src.track_02.common.p1_judge --names graphrag-org-fix graphrag-4bv2-fi
 | AI-Hub 원문, 원문이 든 검색 코퍼스 | AI 허브 데이터 이용정책: 원본·단순 전처리본 재배포 금지 | 코퍼스별 문서 ID 목록 + 체크섬, 복원 스크립트 |
 | admin single 질의·정답 텍스트와 모델 출력 | AI-Hub 원본 질의응답의 부분집합. 맞힌 모델 출력은 원본 정답과 같은 문자열이라, 문항 ID 목록과 합치면 원본 정답이 복원됨 | (문항 ID, 문서 ID, 원본 QA 순번) 목록. 결과 파일의 정오 판정(`gpt4o`, `contain`)과 검색 결과는 그대로. 출력 12,300건은 `prediction: null`, `prediction_withheld: true` |
 | admin full·hard·hard2k 결과 중 추론 과정이 든 긴 모델 출력 (1,958건) | 출력 한도에 걸려 최종 답 없이 추론 과정만 남은 출력으로, 원문 인용이 들어 있을 수 있음. 기준: 200자 초과 또는 "Thought" 포함 | 정오 판정은 그대로. 해당 항목은 `prediction: null`, `prediction_withheld: true`. full·hard·hard2k의 나머지 단답 14,219건과 wiki_ko 출력 41,000건은 공개 |
-| 색인 캐시(OpenIE 결과, 임베딩) | 원문 조각 포함, 용량 | 재실행으로 생성 |
+| 금융·법률 문서와 판례의 원문, 원문이 든 검색 코퍼스 | AI 허브 데이터 이용정책 | 문단·판례 ID 목록 + 체크섬, 복원 스크립트(`scripts/build_corpora_from_ids.py`) |
+| finlaw single·law single 질의·정답 텍스트(판례는 해설 포함)와 모델 출력 | AI 허브 원본 질의응답. 맞힌 출력이 원본 정답과 같은 문자열일 수 있음 | 문항 ID 목록(원 질문 ID, 정답 문서). 출력 7,200건은 `prediction: null`, `prediction_withheld: true` |
+| finlaw full·hard의 `hop1`·`hop2` 원 질문 문장 | AI 허브 원본 질의 | 원 질문 ID와 문서 ID. 복원 스크립트가 원천에서 채움 |
+| finlaw full·hard, law multi 결과 중 200자를 넘거나 "Thought"가 든 모델 출력 (10건) | admin full·hard와 같은 기준 | 정오 판정은 그대로. 해당 항목은 `prediction: null`, `prediction_withheld: true` |
+| 판례 실험 중 원고가 쓰지 않은 것 | 원고 범위 밖 | 처음 다중 도약 424문항, 실험 쪽 hard 280문항의 결과 폴더와 계수 시험 파일, 탐색 조건(흔한 낱말 출발 무게 등)과 필터를 뺀 그래프의 결과는 넣지 않음 |
+| 색인 캐시(OpenIE 결과, 임베딩) | 원문 조각 포함, 용량 | 재실행으로 생성. 두 코퍼스는 추출 호출의 토큰·시간 기록과 색인 시간만(`results/track_02/index_usage/`) |
 
 ## 알려진 제약
 
@@ -365,6 +506,7 @@ python -m src.track_02.common.p1_judge --names graphrag-org-fix graphrag-4bv2-fi
   - 입력 처리: 처음 실험한 wiki_ko 로더는 문서 앞의 번호를 떼어 원 구현의 인접 문단 간선이 생기지 않았습니다. 이를 바로잡은 `wiki_ko_v2`로 LinearRAG 계열을 다시 실행했고, 논문과 이 저장소의 wiki_ko 결과는 모두 `wiki_ko_v2` 결과입니다(위 "wiki_ko_v2"). admin 문서는 번호로 시작하지 않아 원 저장소에서도 이 간선이 생기지 않으므로 영향이 없습니다.
   - 남은 차이: 원 저장소는 엔티티 등장 횟수를 셀 때 소문자로 바꿔 셉니다(한국어에는 영향이 거의 없음). 2wiki 전용 실행값(임계값 0.4·passage_ratio 0.05)은 쓰지 않았습니다.
   - 대조: 원 저장소 코드로 낸 wiki_ko 검색 결과(같은 bge-m3·고유명사 추출·2wiki 실행값)와 상위 5개 문서를 1,000문항에서 비교했습니다. `wiki_ko_v2`에서 849문항이 순서까지 같았고 평균 겹침은 96.8%입니다. 번호를 뗀 이전 로더에서는 64문항(평균 겹침 70%)이었습니다. 계산식은 원 저장소와 같고, 차이는 입력 처리에서 왔다는 뜻입니다.
+- **금융·법률 문서와 판례의 질의는 Claude가 쓰고 사람이 검수하지 않았습니다.** 판례 다중 도약 질의의 한계와 함께 9절 "한계"에 적었습니다.
 - **gpt-4o 판정자는 모델 별칭으로 호출했습니다.** 응답 모델을 확인한 것은 2026-09-14~15 판정분(`gpt-4o-2024-08-06`)뿐입니다. 판정은 문항별로 비어 있는 것만 채우고 같은 (질의, 정답, 응답)의 판정은 다시 쓰므로, 10개 비교 시스템의 최종 판정에는 2026-06-18 무렵(최초 판정), 08-15, 09-14~15, 10-14(wiki_ko 재실행, 512건)의 판정이 섞여 있습니다.
 
 ## 구현 파일 해시와 데이터 체크섬
@@ -414,6 +556,16 @@ python -m src.track_02.common.p1_judge --names graphrag-org-fix graphrag-4bv2-fi
 | | `chunks.json` (한국어 번역) | `ba623291d81319ba` |
 | | `questions.json` (한국어 번역) | `fc79bf5e7f3e5b8e` |
 
+| 금융·법률 문서 (MD5 앞 16자리) | `corpus_multi151.json` (finlaw full·hard 코퍼스) | `f68774b6a3aaf235` |
+| | `corpus_single151.json` (finlaw single 코퍼스) | `e58791720009f865` |
+| | `questions_multi151_full.json` (원 질문 문장 포함, full) | `ee744d369efd8013` |
+| | `questions_multi151_hard.json` (원 질문 문장 포함, hard) | `86c3ad33fdb6cd6b` |
+| | `questions_single151.json` (single) | `9947f237f1ad2f09` |
+| 판례 (MD5 앞 16자리) | `chunks_law.json` (검색 코퍼스) | `17ce6bd6fe234f80` |
+| | `questions_law_multi.json` (multi, 저장소의 파일과 같음) | `f93ebf7b33dec7fb` |
+| | `questions_law_single.json` (single) | `d6c104ce90d119e3` |
+
+- 금융·법률 문서와 판례의 원천 묶음(AI 허브) MD5는 9절 ②에 있습니다. 복원 스크립트(`scripts/build_corpora_from_ids.py`)는 `data/{finlaw_ko,law_ko}/CHECKSUMS.json`의 정규화 MD5로 대조하며, 2026-12-10에 실제 원천 묶음으로 복원해 7개 파일이 모두 일치함을 확인했습니다.
 - 검색 코퍼스(`chunks_*.json`)와 `questions_admin_single.json`은 AI 허브 데이터 이용정책에 따라 공개하지 않으므로, 위 값은 "2. 검색 재실행"의 절차로 복원한 파일을 확인하는 데 씁니다.
 - 복원 스크립트(`scripts/build_corpus_from_ids.py`)는 파일 MD5가 아니라 항목의 열쇠 순서와 공백에 영향을 받지 않는 정규화 MD5(`data/admin_ko/CHECKSUMS.json`)로 일치 여부를 확인합니다. 실제 원천 데이터를 내려받아 복원했을 때 정규화 MD5는 모두 일치했습니다. 복원한 `chunks_hard.json`과 `chunks_hard2k.json`은 항목의 열쇠 순서가 달라 파일 MD5는 위 값과 다릅니다.
 
@@ -439,6 +591,6 @@ python -m src.track_02.common.p1_judge --names graphrag-org-fix graphrag-4bv2-fi
 ## 데이터 출처와 라이선스
 
 - **wiki_ko**: 2WikiMultiHopQA(Ho et al., 2020, Apache-2.0)의 1,000문항 서브셋을 LinearRAG 배포본(`Zly0523/linear-rag`, 커밋 `f7971bb8`)에서 받아 한국어로 기계 번역했습니다. `data/2wiki_ko/LICENSE`와 `NOTICE`를 참조하세요.
-- **admin**: 이 연구는 과학기술정보통신부의 재원으로 한국지능정보사회진흥원의 지원을 받아 구축된 '행정 문서 대상 기계독해 데이터'를 활용하여 수행된 연구입니다. 본 연구에 활용된 데이터는 AI 허브(aihub.or.kr)에서 다운로드할 수 있습니다.
+- **admin, 금융·법률 문서, 판례**: 이 연구는 과학기술정보통신부의 재원으로 한국지능정보사회진흥원의 지원을 받아 구축된 '행정 문서 대상 기계독해 데이터', '금융, 법률 문서 기계독해 데이터', '생성형AI 법률/규정 텍스트 분석 데이터 (고도화) - 상황에 따른 판례 데이터'를 활용하여 수행된 연구입니다. 본 연구에 활용된 데이터는 AI 허브(aihub.or.kr)에서 다운로드할 수 있습니다.
   This research used datasets from 'The Open AI Dataset Project (AI-Hub, S. Korea)'. All data information can be accessed through 'AI-Hub (www.aihub.or.kr)'.
-- **코드**: Apache License 2.0 (`LICENSE`). HippoRAG(MIT)의 OpenIE·질의응답 프롬프트를 번역해 쓴 부분은 원 저작권 고지와 MIT 라이선스 전문을 `THIRD_PARTY_NOTICES.md`에 두었습니다. 데이터의 라이선스는 위 출처별 조건을 따릅니다. 특히 admin 관련 파일(합성 질의, 사전, 결과)을 쓸 때는 AI-Hub 출처 표기가 필요합니다.
+- **코드**: Apache License 2.0 (`LICENSE`). HippoRAG(MIT)의 OpenIE·질의응답 프롬프트를 번역해 쓴 부분은 원 저작권 고지와 MIT 라이선스 전문을 `THIRD_PARTY_NOTICES.md`에 두었습니다. 데이터의 라이선스는 위 출처별 조건을 따릅니다. 특히 admin, 금융·법률 문서(`finlaw_ko`), 판례(`law_ko`) 관련 파일(합성 질의, 사전, 결과)을 쓸 때는 AI-Hub 출처 표기가 필요합니다.

@@ -1,0 +1,16 @@
+name,folder,finlaw,law,extract,glossary_finlaw_single,glossary_finlaw_full,glossary_law,note
+Vanilla RAG,vanillarag,1,1,,,,,
+HippoRAG2 (31B 그래프),graphrag-org-fix,1,1,,,,,
+HippoRAG2 (4B 그래프),graphrag-4b-fix,1,1,,,,,
+nnp,linearrag-org-nnp,1,1,nnp,,,,
+noun,linearrag-new-noun,1,1,noun,,,,
+comp,linearrag-new-comp,1,1,comp,,,,
+compsp,linearrag-new-compsp,1,1,compsp,,,,
+comp +dense0.5 +PRF(문장),linearrag-new-comp-pnw0.5-prf0.6sent,1,1,comp,,,,"dense0.5 + PRF(문장, β=0.6)"
+gazcomp(PMI),linearrag-new-gazcomp,1,1,gazcomp,data/finlaw_ko/glossary.json,data/finlaw_ko/glossary.json,data/law_ko/glossary.json,
+gazcomp(4B 증류 NER+RE),linearrag-new-gazcomp-llm4b,1,1,gazcomp,data/finlaw_ko/glossary_llm4b_single.json,data/finlaw_ko/glossary_llm4b_full.json,data/law_ko/glossary_llm4b.json,
+gazcomp(31B 증류 NER+RE),linearrag-new-gazcomp-llm,1,1,gazcomp,data/finlaw_ko/glossary_llm_single.json,data/finlaw_ko/glossary_llm_full.json,data/law_ko/glossary_llm.json,
+"HippoRAG2 (31B 그래프, 사건번호 지움)",graphrag-31bnocase-fix,0,1,,,,,그래프에서 사건번호 엔티티를 지운 대조(scripts/law/l1_nocase.py)
+"HippoRAG2 (4B 그래프, 사건번호 지움)",graphrag-4bnocase-fix,0,1,,,,,그래프에서 사건번호 엔티티를 지운 대조(scripts/law/l1_nocase.py)
+comp + 사건번호 규칙 (검색만),linearrag-explore-compcase,0,1,comp,,,,"검색만(results/track_02/p1_retrieval/law_{폴더}_{집합}.json), 사건 부호 data/law_ko/case_codes.json"
+compsp + 사건번호 규칙 (검색만),linearrag-explore-compspcase,0,1,compsp,,,,"검색만(results/track_02/p1_retrieval/law_{폴더}_{집합}.json), 사건 부호 data/law_ko/case_codes.json"
