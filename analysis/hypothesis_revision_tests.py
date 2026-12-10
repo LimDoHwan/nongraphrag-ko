@@ -2,9 +2,9 @@
 
 요청 1 (H3) compsp·noun 대 LLM 증류 사전
 요청 2 (비용 분석) 증류 사전 대 HippoRAG2 관계 그래프
-요청 4 (H4 관련 추가 분석) 검색 조정 대 조정 없음: 사전 계열 admin은 부록 B <표 68>, comp wiki_ko는 제4장 제5절 제5항 본문
+요청 4 (H4 관련 추가 분석) 검색 조정 대 조정 없음: 사전 계열 admin은 부록 A <표 42>, comp wiki_ko는 제4장 제5절 제2항 본문
 추가 (H4 보조, 관계 그래프 대비) comp + 검색 조정 6종 대 HippoRAG2 31B·4B 그래프 (admin)
-2026-10-28 가설 재정의로 당시 H5(원고 33단계의 H4)는 dense 가중치 스윕(pnw_sweep.py, h5_tests.py)이 되었다. 이 파일에서 "H4 보조"는 관계 그래프 대비 검정(<표 39>, 부록 B <표 71>)만 가리키고, 요청 4는 "H4 관련 추가 분석"이다.
+2026-10-28 가설 재정의로 당시 H5(원고 33단계의 H4)는 dense 가중치 스윕(pnw_sweep.py, h5_tests.py)이 되었다. 이 파일에서 "H4 보조"는 관계 그래프 대비 검정(제4장 제5절 2항, 부록 A <표 45>)만 가리키고, 요청 4는 "H4 관련 추가 분석"이다.
 
 검정은 문항 단위 정확 McNemar(양측), 95% 신뢰구간은 짝지은 비율 차이의 정규 근사
 (차이 ± 1.96 × √(b + c − (b − c)²/n) / n). 지표는 admin R@5·GPT-Acc, wiki_ko GPT-Acc.
@@ -12,7 +12,7 @@ GPT-Acc는 두 조건의 응답 조건이 모두 출력 한도 2,000(◆ 또는 
 한쪽이라도 256토큰 행이면 "비교 불가"로 표시한다(R@5는 응답과 무관해 항상 비교 가능).
 다중 비교 보정은 하지 않았다(원고의 다른 검정과 같음).
 
-원고 대응(원고 33단계 번호, 2026-12-10): <표 27>(wiki noun 행), <표 33>, <표 39>·부록 B <표 71>(H4 보조), 부록 B <표 66>, <표 68>(H4 관련 추가 분석), 제4장 제5절 제5항 본문(wiki_ko comp 검색 조정).
+원고 대응(원고 34단계 번호, 2026-12-10): <표 24>(wiki noun 행), 증류 사전 대 HippoRAG2 그래프(제4장 제4절 3항, 원고에서 빠진 표), 대표 구성과 관계 그래프의 비교(제4장 제5절 2항, 원고에서 빠진 표)·부록 A <표 45>(H4 보조), 부록 A <표 40>, <표 42>(H4 관련 추가 분석), 제4장 제5절 제2항 본문(wiki_ko comp 검색 조정).
 
 실행: python analysis/hypothesis_revision_tests.py
 """
@@ -77,12 +77,12 @@ def main():
           [(D4B, H31B), (D4B, H4B), (D31B, H31B)], DATASETS, ["r5", "acc"])
     pairs = ([(f"{D4B} {s}", D4B) for s in STACK4] + [(f"{D31B} {s}", D31B) for s in STACK4]
              + [(f"gazcomp(PMI) {s}", "gazcomp(PMI)") for s in STACK_PMI])
-    block("요청 4 (H4 관련 추가 분석, 부록 B <표 68>). 검색 조정 대 조정 없음 — 사전 계열 (admin)", pairs, ADMIN, ["r5"])
-    block("요청 4 (H4 관련 추가 분석, 제4장 제5절 제5항 본문). 검색 조정 대 조정 없음 — comp (wiki_ko)",
+    block("요청 4 (H4 관련 추가 분석, 부록 A <표 42>). 검색 조정 대 조정 없음 — 사전 계열 (admin)", pairs, ADMIN, ["r5"])
+    block("요청 4 (H4 관련 추가 분석, 제4장 제5절 제2항 본문). 검색 조정 대 조정 없음 — comp (wiki_ko)",
           [(f"comp {s}", "comp") for s in STACK_COMP], ["wiki_ko"], ["acc"])
     # 추가 요청(2026-10-18): GPT-Acc는 ◆ 쌍(comp +dense0.5 +PRF(문장))만 내고, 256토큰 행은 생략
     for g in (H31B, H4B):
-        block(f"추가 (H4 보조, 관계 그래프 대비, <표 39>·부록 B <표 71>). comp + 검색 조정 6종 대 {g} (admin)",
+        block(f"추가 (H4 보조, 관계 그래프 대비, 제4장 제5절 2항·부록 A <표 45>). comp + 검색 조정 6종 대 {g} (admin)",
               [(f"comp {s}", g) for s in STACK_COMP], ADMIN, ["r5", "acc"], skip_incomparable=True)
 
 

@@ -1,14 +1,14 @@
-"""부록 E 보완 분석 (2026-11-21 심사 의견 반영, 원고 33단계 번호, 2026-12-10).
+"""부록 D 보완 분석 (2026-11-21 심사 의견 반영, 원고 34단계 번호, 2026-12-10).
 
 새 실험·모델 호출·판정 호출 없이 저장소의 문항별 결과(results/track_02/*/predictions.json)와
 공개된 질의 파일만 쓴다. 검정은 다른 스크립트와 같은 common.mcnemar(정확 McNemar 양측, 95% 신뢰구간)이다.
 
   0  검산: 원고 본문의 수치 4건을 같은 함수로 재현
-  1  부록 E <표 89> 판정 비교 34개(비교쌍 × 집합)의 지표별 검정: GPT-Acc, Contain, R@5(admin만).
-     GPT-Acc와 Contain의 방향·유의성 판정이 같은 비교의 수(제4장 제7절, 부록 E 3.1)
-  2  부록 E <표 90> GPT-Acc와 Contain의 문항 단위 일치(10개 비교 시스템): 2×2 건수, 일치율, Cohen의 카파
-  3  부록 E <표 86> 적대적 필터 통과 103문항 대 제거 176문항(admin full 실행의 문항별 결과를 문항 ID로 나눔)
-  4  부록 E <표 91> 집합별 최고 정답률과의 격차(제4장 <표 20>의 값에서 계산한 서술적 관찰)
+  1  부록 D <표 62> 판정 비교 34개(비교쌍 × 집합)의 지표별 검정: GPT-Acc, Contain, R@5(admin만).
+     GPT-Acc와 Contain의 방향·유의성 판정이 같은 비교의 수(제4장 제7절, 부록 D 3.1)
+  2  부록 D 3.2절(원고에서 빠진 표) GPT-Acc와 Contain의 문항 단위 일치(10개 비교 시스템): 2×2 건수, 일치율, Cohen의 카파
+  3  부록 D <표 60> 적대적 필터 통과 103문항 대 제거 176문항(admin full 실행의 문항별 결과를 문항 ID로 나눔)
+  4  부록 D 3.3절(원고에서 빠진 표) 집합별 최고 정답률과의 격차(제4장 <표 19>의 값에서 계산한 서술적 관찰)
 
 유의수준은 양측 0.05, H1만 0.05/4 = 0.0125(원고 제3장 제5절). 이 스크립트는 차이·신뢰구간·p만 내고,
 가설의 판정(우위 확인 / 차이 미확인 / 열세 확인, 기각되지 않음)은 원고가 한다. 유의하지 않은 차이를
@@ -36,7 +36,7 @@ with open(ROOT / "analysis" / "systems_explore.csv", encoding="utf-8") as _f:
     EXPLORE = {r["name"]: r for r in csv.DictReader(_f)}
 MAIN10 = [s["name"] for s in systems() if s["main10"] == "1"]
 
-# (가설, 유의수준, 비교쌍 A 대 B, 집합) — 원고 <표 19>의 판정 비교
+# (가설, 유의수준, 비교쌍 A 대 B, 집합) — 원고 <표 18>의 판정 비교
 PLAN = [
     ("H1", 0.0125, [("comp", VAN), (PMI, VAN)], ["wiki_ko", "admin_full"]),
     ("H2", 0.05, [("compsp", "comp"), ("compsp", "noun")], MULTI),
@@ -81,9 +81,9 @@ def verify():
         print(f"| {a} 대 {b} | {ds} | {paper} | {got} | {'일치' if got == paper else '불일치'} |")
 
 
-# ------------------------------------------------------------------ 1. <표 89>
+# ------------------------------------------------------------------ 1. <표 62>
 def metric_crosscheck():
-    print("\n## 1. 부록 E <표 89> 판정 비교의 지표별 검정: 차이(%p) [95% 신뢰구간] (p)\n")
+    print("\n## 1. 부록 D <표 62> 판정 비교의 지표별 검정: 차이(%p) [95% 신뢰구간] (p)\n")
     print("차이는 A − B. 굵은 글씨는 유의(양측 0.05, H1만 0.0125). wiki_ko는 R@5를 산출하지 않는다.\n")
     print("| 가설 | 비교 (A 대 B) | 집합 | GPT-Acc | Contain | R@5 | 방향: GPT-Acc와 Contain | 유의성 판정: GPT-Acc와 Contain | 유의성 판정: GPT-Acc와 R@5 |")
     print("|:--|:--|:--|:--|:--|:--|:--:|:--:|:--:|")
@@ -116,7 +116,7 @@ def metric_crosscheck():
           f"{r5_n - r5_same}개.")
 
 
-# ------------------------------------------------------------------ 2. <표 90>
+# ------------------------------------------------------------------ 2. 부록 D 3.2절
 YESNO = {"예", "아니오", "아니요", "네", "아니"}
 
 
@@ -138,7 +138,7 @@ def agreement():
     def pairs(ds, keep=lambda i: True):
         return [(v["acc"], v["contain"]) for name in MAIN10 for i, v in load(name, ds).items() if keep(i)]
 
-    print("\n## 2. 부록 E <표 90> 정답률(GPT-Acc)과 Contain의 문항 단위 일치 (10개 비교 시스템)\n")
+    print("\n## 2. 부록 D 3.2절 정답률(GPT-Acc)과 Contain의 문항 단위 일치 (10개 비교 시스템, 원고에서 빠진 표)\n")
     print(f"예·아니오 정답: `data/2wiki_ko/questions.json`의 정답이 {sorted(YESNO)} 가운데 하나인 {len(yn)}문항.\n")
     print("| 집합 | 응답 수 | 둘 다 정답 | GPT-Acc만 정답 | Contain만 정답 | 둘 다 오답 | 일치율 | 카파 |")
     print("|:--|--:|--:|--:|--:|--:|--:|--:|")
@@ -153,7 +153,7 @@ def agreement():
     print("\n합계 행은 10개 시스템의 응답을 한데 모아 계산한 값이다(같은 문항이 시스템마다 한 번씩 들어가므로 독립 표본이 아니다).")
 
 
-# ------------------------------------------------------------------ 3. <표 86>
+# ------------------------------------------------------------------ 3. <표 60>
 def filter_contrast():
     with open(ROOT / "data" / "admin_ko" / "questions_anchored.json", encoding="utf-8") as f:
         full = json.load(f)
@@ -168,7 +168,7 @@ def filter_contrast():
     passed = [q for q in full if q["id"] in passed_ids]
     removed = [q for q in full if q["id"] not in passed_ids]
 
-    print(f"\n## 3. 부록 E <표 86> 적대적 필터 통과 문항과 제거 문항의 대조 (admin full 실행 기준)\n")
+    print(f"\n## 3. 부록 D <표 60> 적대적 필터 통과 문항과 제거 문항의 대조 (admin full 실행 기준)\n")
     print(f"| 구분 | 통과 {len(passed)}문항 | 제거 {len(removed)}문항 |\n|:--|--:|--:|")
     for label, f in [("질의 글자 수", lambda q: len(q["question"])), ("연결어 글자 수", lambda q: len(q["bridge"])),
                      ("정답 글자 수", lambda q: len(q["answer"]))]:
@@ -187,11 +187,11 @@ def filter_contrast():
           f"GPT-Acc에서 최대 {worst[0]}문항, R@5에서 최대 {worst[1]}문항 다르다.")
 
 
-# ------------------------------------------------------------------ 4. <표 91>
+# ------------------------------------------------------------------ 4. 부록 D 3.3절
 def gap_to_best():
     rate = lambda name, ds: round(sum(v["acc"] for v in load(name, ds).values()) / len(load(name, ds)), 3)
     best = {ds: max(rate(n, ds) for n in MAIN10) for ds in MULTI}
-    print("\n## 4. 부록 E <표 91> 집합별 최고 정답률과의 격차 (%p)\n")
+    print("\n## 4. 부록 D 3.3절 집합별 최고 정답률과의 격차 (%p, 원고에서 빠진 표)\n")
     print("| 시스템 | " + " | ".join(f"{ds} (최고 {best[ds]:.3f})" for ds in MULTI) + " | 가장 큰 격차 |")
     print("|:--|--:|--:|--:|--:|")
     for name in MAIN10 + ["compsp"]:
@@ -199,11 +199,11 @@ def gap_to_best():
         gaps = [max(g, 0.0) for g in gaps]          # 탐색 조건이 최고를 넘으면 0으로 둔다
         label = "(탐색 조건) compsp" if name == "compsp" else name
         print(f"| {label} | " + " | ".join(f"{g:.1f}" for g in gaps) + f" | {max(gaps):.1f} |")
-    print("\n최고는 10개 비교 시스템 안에서의 값이며, 소수 셋째 자리로 반올림한 정답률(원고 <표 20>)에서 계산하였다. 검정하지 않은 서술적 관찰이다.")
+    print("\n최고는 10개 비교 시스템 안에서의 값이며, 소수 셋째 자리로 반올림한 정답률(원고 <표 19>)에서 계산하였다. 검정하지 않은 서술적 관찰이다.")
 
 
 if __name__ == "__main__":
-    print("# 부록 E 보완 분석 (기존 문항별 결과만 사용)\n")
+    print("# 부록 D 보완 분석 (기존 문항별 결과만 사용)\n")
     verify()
     metric_crosscheck()
     agreement()

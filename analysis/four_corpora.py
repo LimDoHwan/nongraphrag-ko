@@ -1,6 +1,6 @@
 """네 코퍼스(위키, 행정문서, 금융·법률, 판례)의 다중 도약 집합에서, 밀집 검색 대비
 '정답 문서를 모두 찾음'을 새로 얻은 문항 수와 잃은 문항 수를 같은 방식으로 센다(읽기만, 탐색).
-원고 제4장 제6절 <표 47>(밀집 검색 대비 새로 맞힘/잃음). 원고 쪽 tools/multi151/four_corpora.py 를 저장소 경로로 옮긴 것이다(README 9절).
+원고 제4장 제6절 6항의 밀집 검색 대비 새로 맞힘/잃음(원고 33단계 <표 47>, 34단계에서 원고에서 빠진 표). 원고 쪽 tools/multi151/four_corpora.py 를 저장소 경로로 옮긴 것이다(README 9절).
 실행: cd analysis && python four_corpora.py"""
 import json
 from corpora_common import RES
