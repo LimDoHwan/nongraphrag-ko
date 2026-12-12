@@ -1,4 +1,4 @@
-"""부록 E <표 65>(판례 질문의 두 부분집합). 원고 쪽 tools/law_v2/natural_check.py 를 저장소 경로로 옮긴 것이다(README 9절).
+"""부록 D <표 54>(판례 질문의 두 부분집합). 원고 쪽 tools/law_v2/natural_check.py 를 저장소 경로로 옮긴 것이다(README 9절).
 (읽기만 함) 실험 쪽 '자연/억지' 구분(data/law_ko/natural_multi_ids.json, 실험 때 logs/l8_natural_multi_ids.json)에서
 판례 B를 상위 5에 찾지 못했는데도 맞힌 비율을 시스템별로 센다. 자연 문항이 B 없이 풀리는지 보기 위함."""
 import json, os

@@ -11,9 +11,10 @@ admin_hard는 제외(적대적 필터의 정의상 Vanilla RAG의 R@5가 0).
 
 검정은 문항 단위 정확 McNemar(양측), 95% 신뢰구간은 짝지은 비율 차이의 정규 근사.
 다중 비교 보정은 하지 않고 원 p값을 낸다. 판정(comp·gazcomp(PMI) × wiki_ko·admin_full GPT-Acc 4개,
-Bonferroni α = 0.05/4)은 원고 쪽이 한다.
+코퍼스마다 2개 비교에 Bonferroni α = 0.05/2 = 0.025. 원고 39단계 <표 20>·<표 29>. 34단계까지는 0.05/4)은 원고 쪽이 한다.
+admin_full 은 행정문서 다중 도약의 새 집합(312문항, 2026-12-12)이다.
 
-원고 대응(원고 34단계 번호, 2026-12-10): 제4장 제2절 <표 20> H1 검정 결과와 추출 범위의 보조 비교의 Vanilla RAG와의 비교 행(nnp·noun·comp·gazcomp(PMI)의
+원고 대응(원고 39단계 번호, 2026-12-12): 제4장 제2절 <표 20> H1 검정 결과와 추출 범위의 보조 비교의 Vanilla RAG와의 비교 행(nnp·noun·comp·gazcomp(PMI)의
 wiki_ko GPT-Acc, admin full GPT-Acc·R@5, admin single GPT-Acc). admin single R@5와 보고용 compsp·대표 구성 블록은 원고 미수록.
 
 실행: python analysis/h1_vanilla_tests.py
@@ -57,7 +58,7 @@ def block(title, names, plan):
 
 def main():
     print(f"# <표 20> H1 검정 결과와 추출 범위의 보조 비교: Vanilla RAG와의 비교 (정확 McNemar 양측, 보정 없는 원 p값, B = {B})")
-    block("판정용 4개 비교 (comp·gazcomp(PMI) × wiki_ko·admin_full GPT-Acc, 판정은 원고 쪽, α = 0.05/4)",
+    block("판정용 4개 비교 (comp·gazcomp(PMI) × wiki_ko·admin_full GPT-Acc, 판정은 원고 쪽, 코퍼스마다 α = 0.05/2)",
           PRIMARY, [("wiki_ko", "acc"), ("admin_full", "acc")])
     block("호출 0회 후보 4개 조건 대 Vanilla RAG (전체)", ZERO_CALL, PLAN)
     block("보고용(원고 미수록): compsp(탐색), 대표 구성(검색 조정 포함) 대 Vanilla RAG", REPORT, PLAN)

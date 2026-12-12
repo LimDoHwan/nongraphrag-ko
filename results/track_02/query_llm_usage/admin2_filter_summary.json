@@ -1,0 +1,118 @@
+{
+ "dataset": "admin2_full",
+ "n_sample": 50,
+ "seed": 42,
+ "model": "gemma-4-31B-it",
+ "concurrency": 1,
+ "started": "2026-12-12 10:37:15",
+ "filter_prompt": "원본 HippoRAG2(지시문 + 예시 10개)",
+ "retrieval": "원본 출발 가중치 + 사실 간선 2배",
+ "filter": {
+  "graphrag-org-fix": {
+   "calls_per_query": 1,
+   "prompt_tokens": {
+    "n": 50,
+    "mean": 3092.26,
+    "median": 3088.0,
+    "min": 3060,
+    "max": 3158
+   },
+   "completion_tokens": {
+    "n": 50,
+    "mean": 59.9,
+    "median": 61.5,
+    "min": 22,
+    "max": 155
+   },
+   "seconds": {
+    "n": 50,
+    "mean": 2.75,
+    "median": 2.81,
+    "min": 1.03,
+    "max": 7.03
+   },
+   "top5_same_as_stored": 49,
+   "ppr_mode": 40
+  },
+  "graphrag-4b-fix": {
+   "calls_per_query": 1,
+   "prompt_tokens": {
+    "n": 50,
+    "mean": 3092.82,
+    "median": 3089.0,
+    "min": 3056,
+    "max": 3156
+   },
+   "completion_tokens": {
+    "n": 50,
+    "mean": 61.88,
+    "median": 64.5,
+    "min": 22,
+    "max": 122
+   },
+   "seconds": {
+    "n": 50,
+    "mean": 2.82,
+    "median": 2.94,
+    "min": 1.02,
+    "max": 5.53
+   },
+   "top5_same_as_stored": 49,
+   "ppr_mode": 43
+  }
+ },
+ "qa": {},
+ "sample_ids": [
+  "adm2_004",
+  "adm2_013",
+  "adm2_014",
+  "adm2_016",
+  "adm2_017",
+  "adm2_023",
+  "adm2_036",
+  "adm2_041",
+  "adm2_045",
+  "adm2_048",
+  "adm2_050",
+  "adm2_053",
+  "adm2_058",
+  "adm2_064",
+  "adm2_072",
+  "adm2_080",
+  "adm2_082",
+  "adm2_099",
+  "adm2_102",
+  "adm2_111",
+  "adm2_112",
+  "adm2_113",
+  "adm2_115",
+  "adm2_120",
+  "adm2_126",
+  "adm2_136",
+  "adm2_141",
+  "adm2_143",
+  "adm2_151",
+  "adm2_173",
+  "adm2_175",
+  "adm2_177",
+  "adm2_184",
+  "adm2_186",
+  "adm2_194",
+  "adm2_195",
+  "adm2_215",
+  "adm2_217",
+  "adm2_230",
+  "adm2_236",
+  "adm2_259",
+  "adm2_275",
+  "adm2_280",
+  "adm2_283",
+  "adm2_288",
+  "adm2_296",
+  "adm2_302",
+  "adm2_303",
+  "adm2_309",
+  "adm2_310"
+ ],
+ "finished": "2026-12-12 10:42:12"
+}

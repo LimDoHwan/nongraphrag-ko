@@ -2,13 +2,15 @@
 
 문항별 결과에서 지표를 다시 계산하고, analysis/reference/appendix_b.csv(논문 수록값)와 비교한다.
 불일치가 있으면 종료 코드 1.
+admin full·hard 는 새 집합(312·87문항, 2026-12-12)이다. 기준값은 원고 39단계 <표 19>와 공유 문서 128.4(Contain)의 10개 비교 시스템 값이고,
+새 집합에서 실행하지 않은 시스템의 칸은 —(대조 없음), 응답 없이 검색만 있는 comp 검색 조정 구성은 R@5 만 낸다.
 
 실행: python analysis/master_table.py
 """
 import csv
 import sys
 
-from common import DATASETS, ROOT, load, rate, systems
+from common import DATASETS, ROOT, has, load, rate, systems
 
 COLS = [("wiki_ko", "acc"), ("wiki_ko", "contain"),
         ("admin_single", "acc"), ("admin_single", "r5"), ("admin_single", "contain"),
@@ -26,12 +28,16 @@ def main():
     print("|:--|" + "--:|" * len(COLS))
     bad = rounding = 0
     for s in systems():
-        res = {d: load(s, d) for d in DATASETS}
+        res = {d: load(s, d) for d in DATASETS if has(s, d, answers=False)}
         cells = []
         for d, m in COLS:
-            v = f"{rate(res[d], m):.3f}"
+            x = rate(res[d], m) if d in res else None
+            if x is None:
+                cells.append("—")
+                continue
+            v = f"{x:.3f}"
             r = ref.get(s["name"], {}).get(f"{d}_{m}")
-            if r is not None and r != v:
+            if r and r != v:
                 if abs(float(r) - float(v)) <= 0.0011:
                     rounding += 1
                     v += f" (논문 {r}, 반올림)"

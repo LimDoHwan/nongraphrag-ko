@@ -1,0 +1,2612 @@
+[
+ {
+  "id": "adm2_002",
+  "src_id": "adm2_0103",
+  "hops": 2,
+  "question": "이낙연 국무총리가 제2차 규제혁파를 위한 현장대화를 주재한 차세대융합기술연구원이 있는 기초자치단체는 관내 몇 곳의 205개 자원을 공유하고 있는가?",
+  "answer": "97개소",
+  "docs": [
+   "736411",
+   "890006"
+  ],
+  "supporting_facts": [
+   "736411",
+   "890006"
+  ],
+  "bridge": "경기도 수원시",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5393497",
+   "passage_id": "736411"
+  },
+  "hop2": {
+   "qid": "5609626",
+   "passage_id": "890006"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_003",
+  "src_id": "adm2_0104",
+  "hops": 2,
+  "question": "미세먼지 종합대책에서 실제 주행조건을 반영하고 실도로 측정방법을 도입해 오염물질 감축을 유도하기로 한 자동차 검사의 대행기관은 누가 지정하는가?",
+  "answer": "환경부장관",
+  "docs": [
+   "897211",
+   "1029218"
+  ],
+  "supporting_facts": [
+   "897211",
+   "1029218"
+  ],
+  "bridge": "배출가스 인증시험",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5625367",
+   "passage_id": "897211"
+  },
+  "hop2": {
+   "qid": "5721938",
+   "passage_id": "1029218"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_005",
+  "src_id": "adm2_0109",
+  "hops": 2,
+  "question": "취임식에서 '무역 1조불 행정'을 언급한 지식경제부 수장이 찾아간 대표적인 수출 주력업체는 어디인가?",
+  "answer": "와이지원",
+  "docs": [
+   "751775",
+   "736015"
+  ],
+  "supporting_facts": [
+   "751775",
+   "736015"
+  ],
+  "bridge": "홍석우 장관",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5405505",
+   "passage_id": "751775"
+  },
+  "hop2": {
+   "qid": "5433912",
+   "passage_id": "736015"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_006",
+  "src_id": "adm2_0111",
+  "hops": 2,
+  "question": "6월 30일 과학기술정보통신부 및 소속기관 전 직원에게 자신의 명의로 청렴서한문을 보낸 장관은 2014년 올해의 여성과학기술자상에서 어느 분야 수상자인가?",
+  "answer": "공학 부문",
+  "docs": [
+   "824664",
+   "893638"
+  ],
+  "supporting_facts": [
+   "824664",
+   "893638"
+  ],
+  "bridge": "임혜숙",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5551728",
+   "passage_id": "824664"
+  },
+  "hop2": {
+   "qid": "5610740",
+   "passage_id": "893638"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_008",
+  "src_id": "adm2_0133",
+  "hops": 2,
+  "question": "과학벨트 핵심 기초연구시설로서 세계 최고 수준으로 구축해 세계 과학자 유입을 촉진하려는 장치에서 과학기술정보통신부가 성공했다고 밝힌 실험은 무엇인가?",
+  "answer": "중이온빔 초전도가속시험",
+  "docs": [
+   "813496",
+   "816163"
+  ],
+  "supporting_facts": [
+   "813496",
+   "816163"
+  ],
+  "bridge": "중이온 가속기",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5530053",
+   "passage_id": "813496"
+  },
+  "hop2": {
+   "qid": "5515950",
+   "passage_id": "816163"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_011",
+  "src_id": "adm2_0142",
+  "hops": 2,
+  "question": "정부가 벤처·창업 자금생태계 선순환 방안에서 SW 창업 붐 조성과 전문인력 양성을 위해 개설하겠다고 한 과정의 2015년 우수 프로젝트 행사는 어디에서 열렸는가?",
+  "answer": "페럼타워 3층 페럼홀",
+  "docs": [
+   "845502",
+   "844361"
+  ],
+  "supporting_facts": [
+   "845502",
+   "844361"
+  ],
+  "bridge": "빅데이터 아카데미",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5570384",
+   "passage_id": "845502"
+  },
+  "hop2": {
+   "qid": "5582993",
+   "passage_id": "844361"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_012",
+  "src_id": "adm2_0149",
+  "hops": 2,
+  "question": "안전행정부와 환경부가 입주 중소기업 3개소를 대상으로 유해물질 유출 감시 시범사업을 추진하기로 한 국내 최대 석유화학 공업지역의 대기오염문제를 개선하려고 만들어 운영한 것은 무엇인가?",
+  "answer": "호남권 굴뚝TMS 관제센터",
+  "docs": [
+   "720874",
+   "949053"
+  ],
+  "supporting_facts": [
+   "720874",
+   "949053"
+  ],
+  "bridge": "여수산업단지",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5324267",
+   "passage_id": "720874"
+  },
+  "hop2": {
+   "qid": "5647640",
+   "passage_id": "949053"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_013",
+  "src_id": "adm2_0201",
+  "hops": 2,
+  "question": "인천시가 2021~2025년 종합계획에서 21억 원을 들여 비대면 무인정산과 휴대전화 앱 결제, 자동감면이 구현되는 첨단 환경을 만들려는 사업을 위해 업무협약을 맺은 기업은 어디인가?",
+  "answer": "티맵모빌리티",
+  "docs": [
+   "782215",
+   "886571"
+  ],
+  "supporting_facts": [
+   "782215",
+   "886571"
+  ],
+  "bridge": "스마트 주차시스템",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5454747",
+   "passage_id": "782215"
+  },
+  "hop2": {
+   "qid": "5607211",
+   "passage_id": "886571"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_014",
+  "src_id": "adm2_0205",
+  "hops": 2,
+  "question": "2013년 3월 출범해 자활의지를 가진 금융 채무 장기연체자의 신용회복을 지원해 온 곳에 채무자가 채무조정을 신청하려면 무엇을 첨부해야 하는가?",
+  "answer": "상담결과",
+  "docs": [
+   "739678",
+   "732294"
+  ],
+  "supporting_facts": [
+   "739678",
+   "732294"
+  ],
+  "bridge": "국민행복기금",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5347411",
+   "passage_id": "739678"
+  },
+  "hop2": {
+   "qid": "5367062",
+   "passage_id": "732294"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_015",
+  "src_id": "adm2_0214",
+  "hops": 2,
+  "question": "‘민속주의 품질향상을 위한 전용누룩 제조 및 고품질 민속주 개발’ 과제를 맡아 전통주 전용 누룩 17종을 개발한 곳은 2017년에 무엇으로 선정되었는가?",
+  "answer": "우수 CCFO 기관",
+  "docs": [
+   "889239",
+   "840805"
+  ],
+  "supporting_facts": [
+   "889239",
+   "840805"
+  ],
+  "bridge": "한국식품연구원",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5619259",
+   "passage_id": "889239"
+  },
+  "hop2": {
+   "qid": "5575504",
+   "passage_id": "840805"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_017",
+  "src_id": "adm2_0236",
+  "hops": 2,
+  "question": "2016년 제27회 국제생물올림피아드가 열린 도시에서 경제협력 방안 모색과 검역 논의를 위해 모임을 연 기관은 어디인가?",
+  "answer": "산업통상자원부",
+  "docs": [
+   "881410",
+   "752360"
+  ],
+  "supporting_facts": [
+   "881410",
+   "752360"
+  ],
+  "bridge": "베트남 하노이",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5607021",
+   "passage_id": "881410"
+  },
+  "hop2": {
+   "qid": "5410648",
+   "passage_id": "752360"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_022",
+  "src_id": "adm2_0302",
+  "hops": 2,
+  "question": "미세먼지·재난안전 등 사회문제 해결을 위해 투자 건수를 2018년 8건에서 2022년 25건으로 늘리기로 한 사업의 공모안내서는 어디에서 확인할 수 있는가?",
+  "answer": "한국정보화진흥원 홈페이지(www.nia.or.kr)",
+  "docs": [
+   "886547",
+   "839787"
+  ],
+  "supporting_facts": [
+   "886547",
+   "839787"
+  ],
+  "bridge": "빅데이터 플래그십 프로젝트",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5601391",
+   "passage_id": "886547"
+  },
+  "hop2": {
+   "qid": "5567710",
+   "passage_id": "839787"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_025",
+  "src_id": "adm2_0310",
+  "hops": 2,
+  "question": "낙동강 강정고령보 구간 조류경보 발령 때 수질예보가 '관심'에서 '주의' 단계로 격상된 보에 대해 4대강사업 조사평가위원회는 제방에 무엇이 필요하다고 판단했는가?",
+  "answer": "물막이",
+  "docs": [
+   "953524",
+   "1046887"
+  ],
+  "supporting_facts": [
+   "953524",
+   "1046887"
+  ],
+  "bridge": "달성보",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5650882",
+   "passage_id": "953524"
+  },
+  "hop2": {
+   "qid": "5724512",
+   "passage_id": "1046887"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_026",
+  "src_id": "adm2_0313",
+  "hops": 2,
+  "question": "미래창조과학부와 한국과학창의재단이 '생각 쑥쑥' 등 초중등 교재와 교사용 지도자료 각 4종을 중심적으로 배포한 곳들의 제1차 워크숍은 어디에서 열리는가?",
+  "answer": "엘타워 7층 그랜드 홀",
+  "docs": [
+   "846802",
+   "844670"
+  ],
+  "supporting_facts": [
+   "846802",
+   "844670"
+  ],
+  "bridge": "SW교육 선도학교",
+  "hard": true,
+  "bridge_required": true,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5588278",
+   "passage_id": "846802"
+  },
+  "hop2": {
+   "qid": "5580357",
+   "passage_id": "844670"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_027",
+  "src_id": "adm2_0315",
+  "hops": 2,
+  "question": "국내 자생종 및 근연종과의 교잡 등의 우려로 LMO 모니터링과 사후관리를 하는 두 기관이 2015년 11월부터 공동 추진 중인 사업은 무엇인가?",
+  "answer": "야생조류의 유리창 충돌방지 사업",
+  "docs": [
+   "886979",
+   "1030244"
+  ],
+  "supporting_facts": [
+   "886979",
+   "1030244"
+  ],
+  "bridge": "환경부와 국립생태원",
+  "hard": true,
+  "bridge_required": true,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5608002",
+   "passage_id": "886979"
+  },
+  "hop2": {
+   "qid": "5712738",
+   "passage_id": "1030244"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_029",
+  "src_id": "adm2_0322",
+  "hops": 2,
+  "question": "2006년 12월 북경에서 열린 제8차 TEMM에서 한·중·일 3국 장관이 공동연구 등 구체적 방안을 마련하려고 열기로 합의한 협의체의 제3차 모임은 어디에서 개최되었는가?",
+  "answer": "서울 라마다 호텔",
+  "docs": [
+   "845059",
+   "983879"
+  ],
+  "supporting_facts": [
+   "845059",
+   "983879"
+  ],
+  "bridge": "황사대응 국장급회의",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5580507",
+   "passage_id": "845059"
+  },
+  "hop2": {
+   "qid": "5711765",
+   "passage_id": "983879"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_031",
+  "src_id": "adm2_0337",
+  "hops": 2,
+  "question": "우주핵심기술개발사업 지원으로 비행모델급 고속/고정밀 별추적기를 개발한 회사가 인력양성과 기술이전 등 협력을 토대로 수출한 소형위성은 몇 기인가?",
+  "answer": "3기",
+  "docs": [
+   "859015",
+   "880064"
+  ],
+  "supporting_facts": [
+   "859015",
+   "880064"
+  ],
+  "bridge": "쎄트렉아이",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5596843",
+   "passage_id": "859015"
+  },
+  "hop2": {
+   "qid": "5601588",
+   "passage_id": "880064"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_036",
+  "src_id": "adm2_0410",
+  "hops": 2,
+  "question": "특허청과 함께 IP 파노라마를 활용한 영문 교육과정을 운영하는 기관이 특허청과 공동 주최하고 외교부가 후원하여 열리는 행사의 이름은 무엇인가?",
+  "answer": "KIPO-WIPO 적정기술 그랜드 심포지엄’",
+  "docs": [
+   "729464",
+   "426406"
+  ],
+  "supporting_facts": [
+   "729464",
+   "426406"
+  ],
+  "bridge": "세계지식재산기구",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5336445",
+   "passage_id": "729464"
+  },
+  "hop2": {
+   "qid": "5309836",
+   "passage_id": "426406"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_038",
+  "src_id": "adm2_0418",
+  "hops": 2,
+  "question": "회원제 골프장 이용행위에만 부과되는 기금의 근거 법령에 대한 일부개정법률안은 과잉금지원칙 위반가능성 검토를 위해 어디로 회부되었는가?",
+  "answer": "법안심사제2소위원회",
+  "docs": [
+   "791378",
+   "888057"
+  ],
+  "supporting_facts": [
+   "791378",
+   "888057"
+  ],
+  "bridge": "국민체육진흥법",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5515363",
+   "passage_id": "791378"
+  },
+  "hop2": {
+   "qid": "5620283",
+   "passage_id": "888057"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_044",
+  "src_id": "adm2_0504",
+  "hops": 2,
+  "question": "KT와 한국정보화진흥원이 파스-타 기반 공공 클라우드 활성화 양해각서를 체결한 곳에서 2016년 5월 20일 미래창조과학부가 개최한 행사는 무엇인가?",
+  "answer": "제16차 ICT 정책 해우소",
+  "docs": [
+   "841746",
+   "803449"
+  ],
+  "supporting_facts": [
+   "841746",
+   "803449"
+  ],
+  "bridge": "서울사무소",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5567989",
+   "passage_id": "841746"
+  },
+  "hop2": {
+   "qid": "5521614",
+   "passage_id": "803449"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_045",
+  "src_id": "adm2_0507",
+  "hops": 2,
+  "question": "2018년 7월과 11월 두 차례 성평등 현안 인식조사를 실시한 기관은 무엇과 관련된 학술 과제를 수행하고 있는가?",
+  "answer": "여성의 정치대표성",
+  "docs": [
+   "786972",
+   "846219"
+  ],
+  "supporting_facts": [
+   "786972",
+   "846219"
+  ],
+  "bridge": "한국여성정책연구원",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5467621",
+   "passage_id": "786972"
+  },
+  "hop2": {
+   "qid": "5570173",
+   "passage_id": "846219"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_046",
+  "src_id": "adm2_0509",
+  "hops": 2,
+  "question": "‘2030 미래도시’ 특별전의 1차 전시가 열린 곳에서 개최하는 특별전은 달탐사 몇 돌을 기념하는가?",
+  "answer": "50주년",
+  "docs": [
+   "880927",
+   "882897"
+  ],
+  "supporting_facts": [
+   "880927",
+   "882897"
+  ],
+  "bridge": "국립광주과학관",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5604461",
+   "passage_id": "880927"
+  },
+  "hop2": {
+   "qid": "5602398",
+   "passage_id": "882897"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_050",
+  "src_id": "adm2_0522",
+  "hops": 2,
+  "question": "2019년 시행하는 e-Navigation 전략이행계획을 2014년 11월 승인한 기관의 환경규제로 선주들의 선박발주 기준은 무엇에서 환경과 기술로 옮겨가고 있는가?",
+  "answer": "비용",
+  "docs": [
+   "755293",
+   "738307"
+  ],
+  "supporting_facts": [
+   "755293",
+   "738307"
+  ],
+  "bridge": "국제해사기구",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5449505",
+   "passage_id": "755293"
+  },
+  "hop2": {
+   "qid": "5400908",
+   "passage_id": "738307"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_051",
+  "src_id": "adm2_0532",
+  "hops": 2,
+  "question": "2019년 12월 이달의 과학기술인상을 받은 박종혁 교수가 근무하는 곳은 기술 분석 능력을 높이기 위해 무엇에 기반한 모의 훈련 시스템을 구축하는가?",
+  "answer": "시나리오",
+  "docs": [
+   "842128",
+   "1030012"
+  ],
+  "supporting_facts": [
+   "842128",
+   "1030012"
+  ],
+  "bridge": "충북대학교",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5568585",
+   "passage_id": "842128"
+  },
+  "hop2": {
+   "qid": "5710463",
+   "passage_id": "1030012"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_054",
+  "src_id": "adm2_0546",
+  "hops": 2,
+  "question": "비메모리 반도체·미래형 자동차와 함께 차세대 주력으로 선정된 분야의 세계 시장 점유율을 2030년 6%로 높이려는 정부 계획은 어느 곳에서 발표되었는가?",
+  "answer": "오송첨단의료산업진흥재단 C&V센터",
+  "docs": [
+   "429108",
+   "836712"
+  ],
+  "supporting_facts": [
+   "429108",
+   "836712"
+  ],
+  "bridge": "바이오헬스 산업 혁신전략",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5310839",
+   "passage_id": "429108"
+  },
+  "hop2": {
+   "qid": "5561991",
+   "passage_id": "836712"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_055",
+  "src_id": "adm2_0601",
+  "hops": 2,
+  "question": "2014년 4월 22일 한국과학기술지주회사와 강소 스타트업 육성을 위한 업무협약을 맺은 사단법인이 청년창업 활성화를 위해 중기청과 함께 추진하는 것은 무엇인가?",
+  "answer": "YES리더양성사업",
+  "docs": [
+   "837026",
+   "776161"
+  ],
+  "supporting_facts": [
+   "837026",
+   "776161"
+  ],
+  "bridge": "벤처기업협회",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5570974",
+   "passage_id": "837026"
+  },
+  "hop2": {
+   "qid": "5497699",
+   "passage_id": "776161"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_058",
+  "src_id": "adm2_0615",
+  "hops": 2,
+  "question": "미세먼지 비상저감조치가 발령되면 수도권 모든 행정기관과 공공기관이 시행하는 조치가 처음 시행된 날은 언제인가?",
+  "answer": "1월 15일",
+  "docs": [
+   "791614",
+   "896985"
+  ],
+  "supporting_facts": [
+   "791614",
+   "896985"
+  ],
+  "bridge": "차량 2부제",
+  "hard": true,
+  "bridge_required": true,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5475301",
+   "passage_id": "791614"
+  },
+  "hop2": {
+   "qid": "5636278",
+   "passage_id": "896985"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_059",
+  "src_id": "adm2_0621",
+  "hops": 2,
+  "question": "ICT 전략산업 육성을 위해 2015년 3월 제정되어 공공부문 우선 도입과 민간 이용·확산의 기틀을 마련한 법의 제21조 적용 대상을 포괄하는 해설서를 만든 부처는 어디인가?",
+  "answer": "과기정통부",
+  "docs": [
+   "820135",
+   "855646"
+  ],
+  "supporting_facts": [
+   "820135",
+   "855646"
+  ],
+  "bridge": "클라우드컴퓨팅법",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5514916",
+   "passage_id": "820135"
+  },
+  "hop2": {
+   "qid": "5589764",
+   "passage_id": "855646"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_060",
+  "src_id": "adm2_0622",
+  "hops": 2,
+  "question": "미래부와 안행부가 연 제2회 협의회에서 각 부처의 관심을 요청한, 6월 23일부터 26일까지 일산 킨텍스에서 열리는 국제 행사에서 대한민국이 1등상을 받는 부문은 무엇인가?",
+  "answer": "정보화시대의 범정부적 접근방식",
+  "docs": [
+   "883942",
+   "721493"
+  ],
+  "supporting_facts": [
+   "883942",
+   "721493"
+  ],
+  "bridge": "UN공공행정포럼",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5605936",
+   "passage_id": "883942"
+  },
+  "hop2": {
+   "qid": "5329045",
+   "passage_id": "721493"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_061",
+  "src_id": "adm2_0625",
+  "hops": 2,
+  "question": "도로교통공단이 빅데이터 기반 교통사고 위험예측 서비스로 성공 개최를 지원하고자 9월 12일 조직위와 업무협약을 맺은 국가적 행사를 성공적으로 추진하기 위해 과기정통부가 현장점검을 실시한 때는 언제인가?",
+  "answer": "1월 23일 오후",
+  "docs": [
+   "821746",
+   "1029902"
+  ],
+  "supporting_facts": [
+   "821746",
+   "1029902"
+  ],
+  "bridge": "2018 평창 동계올림픽대회",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5529731",
+   "passage_id": "821746"
+  },
+  "hop2": {
+   "qid": "5710321",
+   "passage_id": "1029902"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_065",
+  "src_id": "adm2_0643",
+  "hops": 2,
+  "question": "공공 사업 발주자가 제안서 작성비의 일부를 보상하도록 노력해야 한다는 근거 조항인 제21조를 둔 법률의 제20조 제2항은 언제 개정되었는가?",
+  "answer": "2009년",
+  "docs": [
+   "743641",
+   "854220"
+  ],
+  "supporting_facts": [
+   "743641",
+   "854220"
+  ],
+  "bridge": "소프트웨어산업 진흥법",
+  "hard": true,
+  "bridge_required": true,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5410367",
+   "passage_id": "743641"
+  },
+  "hop2": {
+   "qid": "5606880",
+   "passage_id": "854220"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_072",
+  "src_id": "adm2_0716",
+  "hops": 2,
+  "question": "경상남도 사회혁신 토론회에서 최상한 경상대 교수가 대의민주주의를 보완하는 중요한 방법이라고 한 제도의 발전방안 워크숍에 참가한 행정안전부 직원은 몇 명인가?",
+  "answer": "5명",
+  "docs": [
+   "830184",
+   "880005"
+  ],
+  "supporting_facts": [
+   "830184",
+   "880005"
+  ],
+  "bridge": "주민참여예산제",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5557977",
+   "passage_id": "830184"
+  },
+  "hop2": {
+   "qid": "5581820",
+   "passage_id": "880005"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_073",
+  "src_id": "adm2_0739",
+  "hops": 2,
+  "question": "산업부와 문체부가 내수 진작과 외래관광객 유치를 위해 2016년 9월 29일부터 10월 31일까지 여는 대규모 쇼핑관광축제의 홍보에 활용하려고 정부가 개발하기로 한 것은 무엇인가?",
+  "answer": "브랜드아이덴티티",
+  "docs": [
+   "737888",
+   "747420"
+  ],
+  "supporting_facts": [
+   "737888",
+   "747420"
+  ],
+  "bridge": "코리아 세일 페스타",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5401648",
+   "passage_id": "737888"
+  },
+  "hop2": {
+   "qid": "5427935",
+   "passage_id": "747420"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_093",
+  "src_id": "adm2_0908",
+  "hops": 2,
+  "question": "피크전력 사용시간에 아낀 전기를 수요자원 거래시장에 팔아 연 2,300만원의 세외수입을 올린 군의 정부3.0 국민디자인과제 추진대상은 누구인가?",
+  "answer": "고령특성화고등학교 조리과, 실내장식디자인과 3학년",
+  "docs": [
+   "440893",
+   "457622"
+  ],
+  "supporting_facts": [
+   "440893",
+   "457622"
+  ],
+  "bridge": "경북 고령군",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5315686",
+   "passage_id": "440893"
+  },
+  "hop2": {
+   "qid": "5347480",
+   "passage_id": "457622"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_095",
+  "src_id": "adm2_0915",
+  "hops": 2,
+  "question": "최재유 2차관이 지능정보산업 정책 해우소에 앞서 사이버 대응태세를 현장점검한 기관은 비중요 정보처리시스템의 지정기준 등을 어떤 지침서에서 안내하는가?",
+  "answer": "금융권 클라우드 서비스 이용 가이드",
+  "docs": [
+   "808206",
+   "855799"
+  ],
+  "supporting_facts": [
+   "808206",
+   "855799"
+  ],
+  "bridge": "금융보안원",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5511887",
+   "passage_id": "808206"
+  },
+  "hop2": {
+   "qid": "5589793",
+   "passage_id": "855799"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_096",
+  "src_id": "adm2_0940",
+  "hops": 2,
+  "question": "서울 창조경제혁신센터에서 입주·보육기업의 판로지원을 맡은 전담기업 계열사의 2017년 기준 매출액은 얼마인가?",
+  "answer": "약 1조 8천 2백억 원",
+  "docs": [
+   "809777",
+   "877507"
+  ],
+  "supporting_facts": [
+   "809777",
+   "877507"
+  ],
+  "bridge": "CJ올리브네트웍스",
+  "hard": true,
+  "bridge_required": true,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5512663",
+   "passage_id": "809777"
+  },
+  "hop2": {
+   "qid": "5581543",
+   "passage_id": "877507"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_097",
+  "src_id": "adm2_0943",
+  "hops": 2,
+  "question": "전기사용자가 일상에서 아낀 만큼의 전기를 팔고 금전으로 보상받는 제도에 2015년 6월 기준으로 등록된 용량은 얼마인가?",
+  "answer": "245만kW",
+  "docs": [
+   "766518",
+   "752225"
+  ],
+  "supporting_facts": [
+   "766518",
+   "752225"
+  ],
+  "bridge": "수요자원 거래시장",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5428111",
+   "passage_id": "766518"
+  },
+  "hop2": {
+   "qid": "5405531",
+   "passage_id": "752225"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_105",
+  "src_id": "adm2_1039",
+  "hops": 2,
+  "question": "관리자 이력이 없어도 10년 이상 근무했으면 응시할 수 있도록 요건이 확대된 공무원 선발 제도에서 1차 필기 평가는 어떤 과목으로 구성되는가?",
+  "answer": "언어논리 자료해석 상황판단",
+  "docs": [
+   "727762",
+   "727241"
+  ],
+  "supporting_facts": [
+   "727762",
+   "727241"
+  ],
+  "bridge": "민간경력자 5급 일괄채용시험",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5333843",
+   "passage_id": "727762"
+  },
+  "hop2": {
+   "qid": "5356227",
+   "passage_id": "727241"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_116",
+  "src_id": "adm2_1208",
+  "hops": 2,
+  "question": "환경부가 도시 생물다양성 증진을 위해 습지·초지·숲 등 서식처를 조성하고 서식 안정성 확보를 목표로 추진하는 생태공간은 2017년까지 총 몇 곳에 조성될 계획인가?",
+  "answer": "20곳",
+  "docs": [
+   "955935",
+   "1030105"
+  ],
+  "supporting_facts": [
+   "955935",
+   "1030105"
+  ],
+  "bridge": "자연마당",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5656005",
+   "passage_id": "955935"
+  },
+  "hop2": {
+   "qid": "5710647",
+   "passage_id": "1030105"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_118",
+  "src_id": "adm2_1228",
+  "hops": 2,
+  "question": "기초연구 역량을 키워 국가 신성장 동력으로 삼기 위해 미래부 장관이 위원장인 위원회가 기본계획을 심의·확정하는 구상에서, 그 거점지구의 부지 문제로 추진이 부진했던 것은 무엇인가?",
+  "answer": "중이온가속기 건립사업",
+  "docs": [
+   "881531",
+   "846905"
+  ],
+  "supporting_facts": [
+   "881531",
+   "846905"
+  ],
+  "bridge": "국제과학비즈니스벨트",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5590451",
+   "passage_id": "881531"
+  },
+  "hop2": {
+   "qid": "5583955",
+   "passage_id": "846905"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_121",
+  "src_id": "adm2_1250",
+  "hops": 2,
+  "question": "2020년 청년창업농 선발에 지원하려는 청년들이 접속해 신청서를 제출하는 누리집에 일제 보완실태 조사 결과를 실시간 제공하려고 신설한 코너는 무엇인가?",
+  "answer": "적법화 추진 상황",
+  "docs": [
+   "449625",
+   "818454"
+  ],
+  "supporting_facts": [
+   "449625",
+   "818454"
+  ],
+  "bridge": "농림사업정보시스템",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5348461",
+   "passage_id": "449625"
+  },
+  "hop2": {
+   "qid": "5513319",
+   "passage_id": "818454"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_123",
+  "src_id": "adm2_1303",
+  "hops": 2,
+  "question": "아시아태평양무역협정 5라운드 협상 공청회 토론에 참여한 김한성 교수가 소속된 기관의 SW학과는 2018학년도부터 어떤 신입생 선발 방식을 신설할 예정인가?",
+  "answer": "과학정보우수인재전형",
+  "docs": [
+   "766257",
+   "886084"
+  ],
+  "supporting_facts": [
+   "766257",
+   "886084"
+  ],
+  "bridge": "아주대학교",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5449684",
+   "passage_id": "766257"
+  },
+  "hop2": {
+   "qid": "5596466",
+   "passage_id": "886084"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_126",
+  "src_id": "adm2_1319",
+  "hops": 2,
+  "question": "도쿄에서 열린 4차 LNG 생산국·소비국 국제 행사에서 LNG 시장의 공정성·효율성 향상을 주문하는 기조연설을 한 차관이 2015년 5월 13일 참석할 예정이던 행사는 무엇인가?",
+  "answer": "제47회 한일 경제인회의",
+  "docs": [
+   "746937",
+   "759535"
+  ],
+  "supporting_facts": [
+   "746937",
+   "759535"
+  ],
+  "bridge": "문재도",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5423164",
+   "passage_id": "746937"
+  },
+  "hop2": {
+   "qid": "5429961",
+   "passage_id": "759535"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_127",
+  "src_id": "adm2_1339",
+  "hops": 2,
+  "question": "2013년도 국가DB사업 성과보고회 및 국가데이터 전략 콘퍼런스가 열린 기관에 작가 기념관 자료의 종합 목록 작성과 디지털화를 지원하려고 개설하는 것은 무엇인가?",
+  "answer": "근대문학정보센터",
+  "docs": [
+   "840646",
+   "441229"
+  ],
+  "supporting_facts": [
+   "840646",
+   "441229"
+  ],
+  "bridge": "국립중앙도서관",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5567259",
+   "passage_id": "840646"
+  },
+  "hop2": {
+   "qid": "5345135",
+   "passage_id": "441229"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_132",
+  "src_id": "adm2_1422",
+  "hops": 2,
+  "question": "경상남도와 함께 첨단 스마트제조기술을 활용한 표준제조혁신공정모듈 구축사업을 추진하는 기관이 SK텔레콤 등과 공동주관하고 미래부와 정보통신기술진흥센터가 공동주최한 행사는 무엇인가?",
+  "answer": "오픈소스 사물인터넷 개발자 포럼 2014",
+  "docs": [
+   "812416",
+   "854131"
+  ],
+  "supporting_facts": [
+   "812416",
+   "854131"
+  ],
+  "bridge": "전자부품연구원",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5529103",
+   "passage_id": "812416"
+  },
+  "hop2": {
+   "qid": "5591052",
+   "passage_id": "854131"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_133",
+  "src_id": "adm2_1430",
+  "hops": 2,
+  "question": "민간부문 침해사고 대응 안내서가 침해사고 미신고 시 과태료 부과 근거로 든 법의 개념 정의 제6호와 사실상 같은 내용을 규정한 다른 법의 조항은 무엇인가?",
+  "answer": "개인정보 보호법 제2조제1호",
+  "docs": [
+   "844456",
+   "461544"
+  ],
+  "supporting_facts": [
+   "844456",
+   "461544"
+  ],
+  "bridge": "정보통신망법",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5579037",
+   "passage_id": "844456"
+  },
+  "hop2": {
+   "qid": "5359971",
+   "passage_id": "461544"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_134",
+  "src_id": "adm2_1433",
+  "hops": 2,
+  "question": "2006년 당시 직원운영규정에 육아휴직 중인 자는 승진에서 제외한다고 명시했던 기관이 국립과천과학관과 공동으로 협력해 설치한 코너는 무엇인가?",
+  "answer": "ABO 혈액 탐구",
+  "docs": [
+   "801671",
+   "825070"
+  ],
+  "supporting_facts": [
+   "801671",
+   "825070"
+  ],
+  "bridge": "대한적십자사",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5494490",
+   "passage_id": "801671"
+  },
+  "hop2": {
+   "qid": "5556581",
+   "passage_id": "825070"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_139",
+  "src_id": "adm2_1510",
+  "hops": 2,
+  "question": "니코틴과 그 염류 중 하나를 2% 이하 함유한 혼합물을 담배용도로 판매하려는 자에게 면제해 준 인가의 대상이 아닌 취급시설은 정기검사를 몇 년 단위로 받는가?",
+  "answer": "2년",
+  "docs": [
+   "980522",
+   "858143"
+  ],
+  "supporting_facts": [
+   "980522",
+   "858143"
+  ],
+  "bridge": "유해화학물질 영업허가",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5698478",
+   "passage_id": "980522"
+  },
+  "hop2": {
+   "qid": "5591945",
+   "passage_id": "858143"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_140",
+  "src_id": "adm2_1519",
+  "hops": 2,
+  "question": "2012년 설립된 국내 최초 자립형 공공 건축물로 상암동 평화의 공원 안에 있는 시설의 리뉴얼 타당성 조사와 기본계획 수립 용역은 언제 수행하는가?",
+  "answer": "21.6 ~ 8월",
+  "docs": [
+   "966210",
+   "399072"
+  ],
+  "supporting_facts": [
+   "966210",
+   "399072"
+  ],
+  "bridge": "서울에너지드림센터",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5687790",
+   "passage_id": "966210"
+  },
+  "hop2": {
+   "qid": "5289580",
+   "passage_id": "399072"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_145",
+  "src_id": "adm2_1534",
+  "hops": 2,
+  "question": "9월 24일 코엑스에서 싱크홀 대책을 논의한 국민안전 포럼을 주관한 기관이 맡은 정수장 유입조류 전처리 장치 과제에 들어간 비용은 얼마인가?",
+  "answer": "4억원",
+  "docs": [
+   "838596",
+   "879262"
+  ],
+  "supporting_facts": [
+   "838596",
+   "879262"
+  ],
+  "bridge": "한국건설기술연구원",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5572596",
+   "passage_id": "838596"
+  },
+  "hop2": {
+   "qid": "5600051",
+   "passage_id": "879262"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_146",
+  "src_id": "adm2_1535",
+  "hops": 2,
+  "question": "불합리한 하도급 관행 근절을 위해 원도급 대비 하도급 금액지급 비율을 제안서에 명시하도록 의무화한 개선방안이 제안요청서 작성 가이드라인 마련으로 막으려는 것은 무엇인가?",
+  "answer": "과업변경",
+  "docs": [
+   "727912",
+   "727674"
+  ],
+  "supporting_facts": [
+   "727912",
+   "727674"
+  ],
+  "bridge": "국가정보화 수발주제도",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5363164",
+   "passage_id": "727912"
+  },
+  "hop2": {
+   "qid": "5363125",
+   "passage_id": "727674"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_151",
+  "src_id": "adm2_1610",
+  "hops": 2,
+  "question": "1994년 제1차 곰 부위 교역에 관한 국제 심포지엄이 열린 도시에 세워진 온실가스 관련 기관은 무엇인가?",
+  "answer": "세계자원연구소",
+  "docs": [
+   "960588",
+   "956020"
+  ],
+  "supporting_facts": [
+   "960588",
+   "956020"
+  ],
+  "bridge": "미국 워싱턴",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5663851",
+   "passage_id": "960588"
+  },
+  "hop2": {
+   "qid": "5659958",
+   "passage_id": "956020"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_156",
+  "src_id": "adm2_1645",
+  "hops": 2,
+  "question": "미래부 최재유 제2차관이 3월 25일 서울 동교동에서 벤처 기업 대표들과 조찬 간담회를 가진 곳의 운영 인력은 몇 명인가?",
+  "answer": "9명",
+  "docs": [
+   "846518",
+   "858544"
+  ],
+  "supporting_facts": [
+   "846518",
+   "858544"
+  ],
+  "bridge": "스마트미디어 이노베이션 센터",
+  "hard": true,
+  "bridge_required": true,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5583828",
+   "passage_id": "846518"
+  },
+  "hop2": {
+   "qid": "5589394",
+   "passage_id": "858544"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_157",
+  "src_id": "adm2_1647",
+  "hops": 2,
+  "question": "2015년 9월 25일 출범했으며 2017년도 정부연구개발 투자방향이 출범 후 처음 수립된 조직은 어떤 목적으로 설치되었는가?",
+  "answer": "국가과학기술심의 회의 사무국 기능 강화",
+  "docs": [
+   "822293",
+   "885056"
+  ],
+  "supporting_facts": [
+   "822293",
+   "885056"
+  ],
+  "bridge": "과학기술전략본부",
+  "hard": true,
+  "bridge_required": true,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5544309",
+   "passage_id": "822293"
+  },
+  "hop2": {
+   "qid": "5614970",
+   "passage_id": "885056"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_158",
+  "src_id": "adm2_1648",
+  "hops": 2,
+  "question": "한국환경산업기술원 신청사가 리모델링 건물로는 처음 최우수 등급을 받은 평가 체계의 개선을 위해 관련 법 개정안을 대표 발의한 사람은 누구인가?",
+  "answer": "송옥주 의원",
+  "docs": [
+   "952411",
+   "822884"
+  ],
+  "supporting_facts": [
+   "952411",
+   "822884"
+  ],
+  "bridge": "녹색건축 인증제도",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5655440",
+   "passage_id": "952411"
+  },
+  "hop2": {
+   "qid": "5519231",
+   "passage_id": "822884"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_159",
+  "src_id": "adm2_1708",
+  "hops": 2,
+  "question": "SW 제값주기는 무엇보다 문화 확산이 중요하다고 밝힌 미래창조과학부 인사가 전문가들과 간담회를 갖기 위해 찾아간 곳은 어디인가?",
+  "answer": "ETRI",
+  "docs": [
+   "813862",
+   "883389"
+  ],
+  "supporting_facts": [
+   "813862",
+   "883389"
+  ],
+  "bridge": "윤종록 2차관",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5512158",
+   "passage_id": "813862"
+  },
+  "hop2": {
+   "qid": "5590954",
+   "passage_id": "883389"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_161",
+  "src_id": "adm2_1712",
+  "hops": 2,
+  "question": "영유아에게 많이 발생하는 수족구병과 관련해 어린이집·유치원 등에 각별한 주의를 강조한 방역 당국 수장이 2인 이상 발생 시 가까운 보건소에 즉시 신고해 달라고 당부한 대상은 무엇인가?",
+  "answer": "설사감염병환자",
+  "docs": [
+   "456536",
+   "454300"
+  ],
+  "supporting_facts": [
+   "456536",
+   "454300"
+  ],
+  "bridge": "질병관리본부 정은경 본부장",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5356346",
+   "passage_id": "456536"
+  },
+  "hop2": {
+   "qid": "5323056",
+   "passage_id": "454300"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_176",
+  "src_id": "adm2_1835",
+  "hops": 2,
+  "question": "자성을 갖는 전자화물을 세계 최초로 발견한 연구팀이 2013년 Ca2N 전자화물을 보고한 학술지의 자매지로 2011년부터 온라인 출판하는 것은 무엇인가?",
+  "answer": "사이언티픽 리포트",
+  "docs": [
+   "1030353",
+   "820352"
+  ],
+  "supporting_facts": [
+   "1030353",
+   "820352"
+  ],
+  "bridge": "Nature지",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5712956",
+   "passage_id": "1030353"
+  },
+  "hop2": {
+   "qid": "5529277",
+   "passage_id": "820352"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_182",
+  "src_id": "adm2_1921",
+  "hops": 2,
+  "question": "경춘선과 중앙선이 지나가는 주요 거점에 위치해 1930년대 후반 이후의 유산이 많이 남아 있는 경기도 도시가 기존 인프라를 활용해 도농복합도시 특성에 맞게 도입하려는 것은 무엇인가?",
+  "answer": "U-City서비스",
+  "docs": [
+   "797690",
+   "770750"
+  ],
+  "supporting_facts": [
+   "797690",
+   "770750"
+  ],
+  "bridge": "남양주시",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5518417",
+   "passage_id": "797690"
+  },
+  "hop2": {
+   "qid": "5465942",
+   "passage_id": "770750"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_187",
+  "src_id": "adm2_1944",
+  "hops": 2,
+  "question": "2014년 공무원 정보지식인 대회에서 전국 최우수기관으로 뽑혀 대통령상을 받은 자치구의 도시재생활성화계획은 어느 곳을 대상으로 추진되는가?",
+  "answer": "가리봉동",
+  "docs": [
+   "464031",
+   "772222"
+  ],
+  "supporting_facts": [
+   "464031",
+   "772222"
+  ],
+  "bridge": "서울시 구로구",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5361040",
+   "passage_id": "464031"
+  },
+  "hop2": {
+   "qid": "5464761",
+   "passage_id": "772222"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_190",
+  "src_id": "adm2_1948",
+  "hops": 2,
+  "question": "국립환경과학원이 국제기준(GHS)에 따른 유독물 분류·표시 결과를 11월 25일부로 공개한 매체의 시스템 서비스 개선 사업을 완료한 부처는 어디인가?",
+  "answer": "행정안전부",
+  "docs": [
+   "955897",
+   "727011"
+  ],
+  "supporting_facts": [
+   "955897",
+   "727011"
+  ],
+  "bridge": "전자관보",
+  "hard": true,
+  "bridge_required": true,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5656290",
+   "passage_id": "955897"
+  },
+  "hop2": {
+   "qid": "5330857",
+   "passage_id": "727011"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_192",
+  "src_id": "adm2_2003",
+  "hops": 2,
+  "question": "국립생물자원관이 신종 곤충 한국좀뱀잠자리를 발굴한 습지에서 생태복원 사업을 추진할 계획인 해는 언제인가?",
+  "answer": "2016년",
+  "docs": [
+   "892892",
+   "1042149"
+  ],
+  "supporting_facts": [
+   "892892",
+   "1042149"
+  ],
+  "bridge": "대암산 용늪",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5625810",
+   "passage_id": "892892"
+  },
+  "hop2": {
+   "qid": "5718268",
+   "passage_id": "1042149"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_193",
+  "src_id": "adm2_2005",
+  "hops": 2,
+  "question": "도보·자전거 이용으로 온실가스를 줄이고 포인트를 적립받는 제도를 운영하는 기관이 밝힌 2014년 승용차 연평균 주행거리는 얼마인가?",
+  "answer": "1만 3,724km",
+  "docs": [
+   "880912",
+   "893436"
+  ],
+  "supporting_facts": [
+   "880912",
+   "893436"
+  ],
+  "bridge": "교통안전공단",
+  "hard": true,
+  "bridge_required": true,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5604367",
+   "passage_id": "880912"
+  },
+  "hop2": {
+   "qid": "5624996",
+   "passage_id": "893436"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_197",
+  "src_id": "adm2_2027",
+  "hops": 2,
+  "question": "맹형규 중앙재난안전대책본부장이 서울지역 집중호우 때 방문해 상류 댐 방류 뒤 수위 상승에 대비하라고 당부한 기관을 찾아 태풍 내습에 철저히 준비하라고 당부한 사람은 누구인가?",
+  "answer": "김은경 환경부장관",
+  "docs": [
+   "726822",
+   "895921"
+  ],
+  "supporting_facts": [
+   "726822",
+   "895921"
+  ],
+  "bridge": "한강홍수통제소",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5330836",
+   "passage_id": "726822"
+  },
+  "hop2": {
+   "qid": "5625779",
+   "passage_id": "895921"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_198",
+  "src_id": "adm2_2031",
+  "hops": 2,
+  "question": "공장이 없어 생산에 어려움을 겪던 카템이 중소기업 다다를 만나도록 도운 기관이 창업·벤처·중소기업 및 시니어 창업에 지원하는 사업화 자금은 총 얼마인가?",
+  "answer": "1,700억원",
+  "docs": [
+   "858268",
+   "854949"
+  ],
+  "supporting_facts": [
+   "858268",
+   "854949"
+  ],
+  "bridge": "경남센터",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5573522",
+   "passage_id": "858268"
+  },
+  "hop2": {
+   "qid": "5581246",
+   "passage_id": "854949"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_202",
+  "src_id": "adm2_2107",
+  "hops": 2,
+  "question": "산업부가 다른 부처와 2014년 4월 30일 공동 추진단 발대식을 연, 9대 전략산업과 4대 기반산업으로 이루어진 분야 중 민간 관심이 높은 것을 뽑아 추진하는 사업의 이름은 무엇인가?",
+  "answer": "플래그쉽 프로젝트",
+  "docs": [
+   "844506",
+   "844980"
+  ],
+  "supporting_facts": [
+   "844506",
+   "844980"
+  ],
+  "bridge": "13대 미래성장동력",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5580299",
+   "passage_id": "844506"
+  },
+  "hop2": {
+   "qid": "5579538",
+   "passage_id": "844980"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_207",
+  "src_id": "adm2_2137",
+  "hops": 2,
+  "question": "연구기관·대학이 보유한 특허를 기업의 신제품 아이디어와 연결해 상용화를 지원하는, 산업부와 미래부 공동 시행 정부 과제는 착수 몇 년 만에 약 2,700억 원의 매출을 달성했는가?",
+  "answer": "4년",
+  "docs": [
+   "767056",
+   "940706"
+  ],
+  "supporting_facts": [
+   "767056",
+   "940706"
+  ],
+  "bridge": "나노융합 2020사업",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5445715",
+   "passage_id": "767056"
+  },
+  "hop2": {
+   "qid": "5621482",
+   "passage_id": "940706"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_211",
+  "src_id": "adm2_2208",
+  "hops": 2,
+  "question": "2018년 11월 일어나 기반시설 노후화에 대한 관심을 높인 사고를 두고, 우리나라가 이런 재난에 대비가 부족했음을 알 수 있었다고 말한 사람은 누구인가?",
+  "answer": "과기정통부 민원기 제2차관",
+  "docs": [
+   "960191",
+   "831461"
+  ],
+  "supporting_facts": [
+   "960191",
+   "831461"
+  ],
+  "bridge": "KT 통신구 화재",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5662005",
+   "passage_id": "960191"
+  },
+  "hop2": {
+   "qid": "5551110",
+   "passage_id": "831461"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_219",
+  "src_id": "adm2_2231",
+  "hops": 2,
+  "question": "수원에 있으며 화합물반도체 분야 개발을 돕는 대표적 국가 테스트베드 기관이 2015년 2월부터 상용화 원스톱 체계로 운영한 조직은 무엇인가?",
+  "answer": "고객종합지원사업단",
+  "docs": [
+   "816082",
+   "889635"
+  ],
+  "supporting_facts": [
+   "816082",
+   "889635"
+  ],
+  "bridge": "한국나노기술원",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5527718",
+   "passage_id": "816082"
+  },
+  "hop2": {
+   "qid": "5609137",
+   "passage_id": "889635"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_225",
+  "src_id": "adm2_2250",
+  "hops": 2,
+  "question": "중소기업 적합업종·품목을 합의도출해 공표할 수 있도록 한미 FTA 보완대책에서 법제화된 기구가 올해 처음 시작해 경남에서 첫선을 보이는 행사는 무엇인가?",
+  "answer": "혁신성장 투어",
+  "docs": [
+   "963230",
+   "819897"
+  ],
+  "supporting_facts": [
+   "963230",
+   "819897"
+  ],
+  "bridge": "동반성장위원회",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5687157",
+   "passage_id": "963230"
+  },
+  "hop2": {
+   "qid": "5549866",
+   "passage_id": "819897"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_230",
+  "src_id": "adm2_2328",
+  "hops": 2,
+  "question": "IMU가 4년 주기로 개최하며 100여 개국에서 5,000명이 참가하는 기초과학 분야 최대 국제학술행사의 최초 한국인 기조강연자로서 선언문을 낭독한 사람은 누구인가?",
+  "answer": "황준묵 교수",
+  "docs": [
+   "856966",
+   "861953"
+  ],
+  "supporting_facts": [
+   "856966",
+   "861953"
+  ],
+  "bridge": "세계수학자대회",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5578093",
+   "passage_id": "856966"
+  },
+  "hop2": {
+   "qid": "5613953",
+   "passage_id": "861953"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_239",
+  "src_id": "adm2_2445",
+  "hops": 2,
+  "question": "중앙인체자원은행이 기존 통합자료에 추적 자료와 혈액 분석자료를 더해 공개하는 과제의 공개 자료는 어디에서 온라인 분양을 신청하는가?",
+  "answer": "질병관리본부 및 국립보건 연구원 홈페이지",
+  "docs": [
+   "453164",
+   "458733"
+  ],
+  "supporting_facts": [
+   "453164",
+   "458733"
+  ],
+  "bridge": "한국인유전체역학조사사업",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5389916",
+   "passage_id": "453164"
+  },
+  "hop2": {
+   "qid": "5318188",
+   "passage_id": "458733"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_244",
+  "src_id": "adm2_2513",
+  "hops": 2,
+  "question": "2000년 6월 5일 환경의 날에 동강댐 건설 백지화를 선언한 인물의 추도식이 엄수된 곳은 어디인가?",
+  "answer": "현충관",
+  "docs": [
+   "416701",
+   "816559"
+  ],
+  "supporting_facts": [
+   "416701",
+   "816559"
+  ],
+  "bridge": "김대중 대통령",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5304149",
+   "passage_id": "416701"
+  },
+  "hop2": {
+   "qid": "5543524",
+   "passage_id": "816559"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_257",
+  "src_id": "adm2_2607",
+  "hops": 2,
+  "question": "과기정통부가 「송파 모바일 클러스터」 1단계 사업으로 청사를 증축하는 기관은 지난해 무엇을 구축해 우주 주파수 자원 선점 능력을 높였는가?",
+  "answer": "비정지위성전파감시시스템",
+  "docs": [
+   "837519",
+   "835660"
+  ],
+  "supporting_facts": [
+   "837519",
+   "835660"
+  ],
+  "bridge": "중앙전파관리소",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5520305",
+   "passage_id": "837519"
+  },
+  "hop2": {
+   "qid": "5565845",
+   "passage_id": "835660"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_271",
+  "src_id": "adm2_2707",
+  "hops": 2,
+  "question": "미래부와 함께 '이공계인력 육성·활용과 처우 등에 관한 실태조사' 결과를 발표한 기관과 함께 연구자를 위한 지침서를 발간한 기관은 어디인가?",
+  "answer": "국가지식재산위원회",
+  "docs": [
+   "847068",
+   "842494"
+  ],
+  "supporting_facts": [
+   "847068",
+   "842494"
+  ],
+  "bridge": "한국과학기술기획평가원",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5576767",
+   "passage_id": "847068"
+  },
+  "hop2": {
+   "qid": "5643012",
+   "passage_id": "842494"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_272",
+  "src_id": "adm2_2711",
+  "hops": 2,
+  "question": "2010 광저우 아시아 경기대회 한국 선수촌을 방문해 '이제는 국력이 체력'이라고 말한 의장이 슈테흐 상원의장과 접견 후 함께 오찬을 한 장소는 어디인가?",
+  "answer": "국회 한옥 ‘사랑재",
+  "docs": [
+   "885126",
+   "978172"
+  ],
+  "supporting_facts": [
+   "885126",
+   "978172"
+  ],
+  "bridge": "박희태",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5616310",
+   "passage_id": "885126"
+  },
+  "hop2": {
+   "qid": "5694878",
+   "passage_id": "978172"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_276",
+  "src_id": "adm2_2722",
+  "hops": 2,
+  "question": "정부 부처와 공동으로 기활법 사업재편계획 실시지침 초안을 공개한 기관의 것으로, 총 인력 대비 분야별 인력 비율과 생산·노동의 관계를 나타내는 데 기초가 되는 것은 무엇인가?",
+  "answer": "SOMT모형",
+  "docs": [
+   "752141",
+   "739600"
+  ],
+  "supporting_facts": [
+   "752141",
+   "739600"
+  ],
+  "bridge": "산업연구원",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5445719",
+   "passage_id": "752141"
+  },
+  "hop2": {
+   "qid": "5434932",
+   "passage_id": "739600"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_277",
+  "src_id": "adm2_2727",
+  "hops": 2,
+  "question": "집단지성을 통해 정부기관과 민간이 함께 협업 방안을 마련하는 것이 협업아이디어 대국민 공모전의 취지라고 말한 인사가 설 명절을 계기로 방문한, 그의 부처와 자매결연을 맺은 곳은 어디인가?",
+  "answer": "영천시장",
+  "docs": [
+   "893445",
+   "441664"
+  ],
+  "supporting_facts": [
+   "893445",
+   "441664"
+  ],
+  "bridge": "윤종인 행정안전부 차관",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5610353",
+   "passage_id": "893445"
+  },
+  "hop2": {
+   "qid": "5356641",
+   "passage_id": "441664"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_278",
+  "src_id": "adm2_2734",
+  "hops": 2,
+  "question": "클라우드 컴퓨팅 산업 경쟁력 제고 방안에서 글로벌기업의 경험을 이전받는 수단으로 제시된 R&D 프로그램에서, 탈락한 신청 건 중 우수한 건이 재도전할 수 있게 하는 방법은 무엇인가?",
+  "answer": "과제 컨설팅(사후관리)",
+  "docs": [
+   "736907",
+   "755025"
+  ],
+  "supporting_facts": [
+   "736907",
+   "755025"
+  ],
+  "bridge": "국제공동기술개발사업",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5433263",
+   "passage_id": "736907"
+  },
+  "hop2": {
+   "qid": "5429198",
+   "passage_id": "755025"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_279",
+  "src_id": "adm2_2735",
+  "hops": 2,
+  "question": "시·군·구 통합기준을 확정·발표한 기관의 27명 구성원과 국회의원들이 함께 참석한 그 기관의 행사는 무엇인가?",
+  "answer": "현판식",
+  "docs": [
+   "435751",
+   "431278"
+  ],
+  "supporting_facts": [
+   "435751",
+   "431278"
+  ],
+  "bridge": "지방행정체제 개편추진위원회",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5356156",
+   "passage_id": "435751"
+  },
+  "hop2": {
+   "qid": "5315048",
+   "passage_id": "431278"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_281",
+  "src_id": "adm2_2738",
+  "hops": 2,
+  "question": "세계과학정상회의 준비위원회 위원장으로서 대한민국이 향후 10년간 과학기술정책이 가야 할 길을 밝히는 자리가 되길 바란다고 말한 인물이 비즈니스서밋에서 패널로 참석하는 세션은 무엇인가?",
+  "answer": "한-중남미 상호성장의 새로운 기회",
+  "docs": [
+   "884844",
+   "824430"
+  ],
+  "supporting_facts": [
+   "884844",
+   "824430"
+  ],
+  "bridge": "이석준 차관",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5611698",
+   "passage_id": "884844"
+  },
+  "hop2": {
+   "qid": "5571117",
+   "passage_id": "824430"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_282",
+  "src_id": "adm2_2803",
+  "hops": 2,
+  "question": "인천시가 사업비 3억여 원을 들여 노후 공중화장실 7개소를 개선한 장소를 관리하는 사업소가 자체 인력을 꾸려 그곳에서 실시한 일은 무엇인가?",
+  "answer": "미국자리공 제거작업",
+  "docs": [
+   "781277",
+   "776111"
+  ],
+  "supporting_facts": [
+   "781277",
+   "776111"
+  ],
+  "bridge": "월미공원",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5496235",
+   "passage_id": "781277"
+  },
+  "hop2": {
+   "qid": "5467241",
+   "passage_id": "776111"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_284",
+  "src_id": "adm2_2811",
+  "hops": 2,
+  "question": "K-Global@China 2015 투자설명회에서 우승한, 중국인 제주도 관광객을 위한 여행 정보 스타트업이 중국 등에서 유치한 투자는 얼마인가?",
+  "answer": "5억원",
+  "docs": [
+   "940769",
+   "861687"
+  ],
+  "supporting_facts": [
+   "940769",
+   "861687"
+  ],
+  "bridge": "티엔디엔",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5621577",
+   "passage_id": "940769"
+  },
+  "hop2": {
+   "qid": "5597517",
+   "passage_id": "861687"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_289",
+  "src_id": "adm2_2915",
+  "hops": 2,
+  "question": "이동엽 대표가 경영하는 3D프린터 제조업체가 입주한 곳 일대에서 우수 상품을 접하고 교구 체험과 창작 활동을 해 볼 수 있는 장소는 어디인가?",
+  "answer": "과학문화산업밸리",
+  "docs": [
+   "812237",
+   "820960"
+  ],
+  "supporting_facts": [
+   "812237",
+   "820960"
+  ],
+  "bridge": "세운상가",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5528953",
+   "passage_id": "812237"
+  },
+  "hop2": {
+   "qid": "5545674",
+   "passage_id": "820960"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_302",
+  "src_id": "adm2_3013",
+  "hops": 2,
+  "question": "웅동배후단지와 관련해 2조 원 상당의 소유권을 취득하고 국가기관 간 소유권 분쟁을 사전에 해소하게 된 기관이 9건의 시공을 맡은 해양수산부 재개발 구역은 어디인가?",
+  "answer": "부산항 북항",
+  "docs": [
+   "821858",
+   "456027"
+  ],
+  "supporting_facts": [
+   "821858",
+   "456027"
+  ],
+  "bridge": "부산항만공사",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5563279",
+   "passage_id": "821858"
+  },
+  "hop2": {
+   "qid": "5315632",
+   "passage_id": "456027"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_307",
+  "src_id": "adm2_3031",
+  "hops": 2,
+  "question": "지경부의 클라우드 컴퓨팅 산업 경쟁력 제고방안 논의 때 클라우드 전문기업을 방문하고 관련업계 간담회를 가진 인물은 철강업계 종사자들에게 스스로를 무엇이라 생각하라고 부탁했는가?",
+  "answer": "철의 영웅",
+  "docs": [
+   "737562",
+   "881524"
+  ],
+  "supporting_facts": [
+   "737562",
+   "881524"
+  ],
+  "bridge": "윤상직 차관",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5343048",
+   "passage_id": "737562"
+  },
+  "hop2": {
+   "qid": "5590437",
+   "passage_id": "881524"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ },
+ {
+  "id": "adm2_311",
+  "src_id": "adm2_3041",
+  "hops": 2,
+  "question": "행정안전부와 SBS가 공동 주관하는 민원봉사대상을 후원하는 기관과 하나바이오텍 농업회사법인이 2021년 체결한 계통계약의 금액은 얼마인가?",
+  "answer": "15억 원",
+  "docs": [
+   "401214",
+   "448411"
+  ],
+  "supporting_facts": [
+   "401214",
+   "448411"
+  ],
+  "bridge": "농협중앙회",
+  "hard": true,
+  "bridge_required": false,
+  "dense_both_top5": false,
+  "hop1": {
+   "qid": "5294851",
+   "passage_id": "401214"
+  },
+  "hop2": {
+   "qid": "5348396",
+   "passage_id": "448411"
+  },
+  "question_type": "multi-hop (bridge composition)",
+  "source": "AI 허브 행정 문서 대상 기계독해(추출형), 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합성(금융·법률 문서와 같은 방법)",
+  "writer": "claude-opus-5-5 (원고 쪽 Claude Code 하위 작업자가 판정·합성)"
+ }
+]

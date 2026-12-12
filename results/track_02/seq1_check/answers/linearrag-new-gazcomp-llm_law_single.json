@@ -1,0 +1,8402 @@
+[
+ {
+  "id": "lsg_QA_12742",
+  "retrieved_stored": [
+   "172533",
+   "229491",
+   "71466",
+   "229829",
+   "198069"
+  ],
+  "retrieved_seq": [
+   "172533",
+   "229491",
+   "71466",
+   "229829",
+   "198069"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07567",
+  "retrieved_stored": [
+   "179594",
+   "200226",
+   "191443",
+   "219781",
+   "138225"
+  ],
+  "retrieved_seq": [
+   "179594",
+   "200226",
+   "191443",
+   "219781",
+   "138225"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07218",
+  "retrieved_stored": [
+   "120830",
+   "126486",
+   "182323",
+   "147677",
+   "129739"
+  ],
+  "retrieved_seq": [
+   "120830",
+   "126486",
+   "182323",
+   "147677",
+   "129739"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07508",
+  "retrieved_stored": [
+   "199672",
+   "215739",
+   "139619",
+   "81526",
+   "95171"
+  ],
+  "retrieved_seq": [
+   "199672",
+   "215739",
+   "139619",
+   "81526",
+   "95171"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07462",
+  "retrieved_stored": [
+   "215739",
+   "139619",
+   "194368",
+   "71030",
+   "176501"
+  ],
+  "retrieved_seq": [
+   "215739",
+   "139619",
+   "194368",
+   "71030",
+   "176501"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10760",
+  "retrieved_stored": [
+   "70766",
+   "187693",
+   "197432",
+   "199845",
+   "219297"
+  ],
+  "retrieved_seq": [
+   "70766",
+   "187693",
+   "197432",
+   "199845",
+   "219297"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16475",
+  "retrieved_stored": [
+   "64812",
+   "83599",
+   "83496",
+   "171331",
+   "171809"
+  ],
+  "retrieved_seq": [
+   "64812",
+   "83599",
+   "83496",
+   "171331",
+   "171809"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09157",
+  "retrieved_stored": [
+   "189176",
+   "145479",
+   "184689",
+   "118252",
+   "195365"
+  ],
+  "retrieved_seq": [
+   "189176",
+   "145479",
+   "184689",
+   "118252",
+   "195365"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16682",
+  "retrieved_stored": [
+   "196391",
+   "100540",
+   "82824",
+   "126519",
+   "112792"
+  ],
+  "retrieved_seq": [
+   "196391",
+   "100540",
+   "82824",
+   "126519",
+   "112792"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07542",
+  "retrieved_stored": [
+   "111026",
+   "147596",
+   "171637",
+   "211311",
+   "83814"
+  ],
+  "retrieved_seq": [
+   "111026",
+   "147596",
+   "171637",
+   "211311",
+   "83814"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14463",
+  "retrieved_stored": [
+   "143907",
+   "69677",
+   "230141",
+   "171492",
+   "83266"
+  ],
+  "retrieved_seq": [
+   "143907",
+   "69677",
+   "230141",
+   "171492",
+   "83266"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07535",
+  "retrieved_stored": [
+   "200226",
+   "191443",
+   "196924",
+   "194729",
+   "179594"
+  ],
+  "retrieved_seq": [
+   "200226",
+   "191443",
+   "196924",
+   "194729",
+   "179594"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07006",
+  "retrieved_stored": [
+   "193926",
+   "81406",
+   "108334",
+   "201062",
+   "114813"
+  ],
+  "retrieved_seq": [
+   "193926",
+   "81406",
+   "108334",
+   "201062",
+   "114813"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07530",
+  "retrieved_stored": [
+   "200444",
+   "196411",
+   "80138",
+   "201227",
+   "199406"
+  ],
+  "retrieved_seq": [
+   "200444",
+   "196411",
+   "80138",
+   "201227",
+   "199406"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07307",
+  "retrieved_stored": [
+   "195130",
+   "202951",
+   "196370",
+   "173761",
+   "189176"
+  ],
+  "retrieved_seq": [
+   "195130",
+   "202951",
+   "196370",
+   "173761",
+   "189176"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_13464",
+  "retrieved_stored": [
+   "80438",
+   "69677",
+   "176307",
+   "203049",
+   "203776"
+  ],
+  "retrieved_seq": [
+   "80438",
+   "69677",
+   "176307",
+   "203049",
+   "203776"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_15337",
+  "retrieved_stored": [
+   "193668",
+   "83208",
+   "112182",
+   "117174",
+   "81416"
+  ],
+  "retrieved_seq": [
+   "193668",
+   "83208",
+   "112182",
+   "117174",
+   "81416"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07467",
+  "retrieved_stored": [
+   "85287",
+   "184397",
+   "168078",
+   "222691",
+   "194891"
+  ],
+  "retrieved_seq": [
+   "85287",
+   "184397",
+   "168078",
+   "222691",
+   "194891"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07071",
+  "retrieved_stored": [
+   "76075",
+   "200578",
+   "118430",
+   "136483",
+   "199234"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "200578",
+   "118430",
+   "136483",
+   "199234"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07665",
+  "retrieved_stored": [
+   "200197",
+   "80812",
+   "183589",
+   "197442",
+   "196364"
+  ],
+  "retrieved_seq": [
+   "200197",
+   "80812",
+   "183589",
+   "197442",
+   "196364"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07299",
+  "retrieved_stored": [
+   "215159",
+   "194745",
+   "183058",
+   "229851",
+   "226865"
+  ],
+  "retrieved_seq": [
+   "215159",
+   "194745",
+   "183058",
+   "229851",
+   "226865"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_11045",
+  "retrieved_stored": [
+   "80348",
+   "117853",
+   "184102",
+   "227205",
+   "200791"
+  ],
+  "retrieved_seq": [
+   "80348",
+   "117853",
+   "184102",
+   "227205",
+   "200791"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07335",
+  "retrieved_stored": [
+   "201005",
+   "141341",
+   "194022",
+   "82904",
+   "199672"
+  ],
+  "retrieved_seq": [
+   "201005",
+   "141341",
+   "194022",
+   "82904",
+   "199672"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07376",
+  "retrieved_stored": [
+   "175412",
+   "159468",
+   "192581",
+   "106951",
+   "203077"
+  ],
+  "retrieved_seq": [
+   "175412",
+   "159468",
+   "192581",
+   "106951",
+   "203077"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07008",
+  "retrieved_stored": [
+   "120291",
+   "196531",
+   "217327",
+   "191489",
+   "201468"
+  ],
+  "retrieved_seq": [
+   "120291",
+   "196531",
+   "217327",
+   "191489",
+   "201468"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16718",
+  "retrieved_stored": [
+   "126214",
+   "185817",
+   "194662",
+   "196533",
+   "107816"
+  ],
+  "retrieved_seq": [
+   "126214",
+   "185817",
+   "194662",
+   "196533",
+   "107816"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09151",
+  "retrieved_stored": [
+   "120169",
+   "105765",
+   "195362",
+   "200806",
+   "81841"
+  ],
+  "retrieved_seq": [
+   "120169",
+   "105765",
+   "195362",
+   "200806",
+   "81841"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07313",
+  "retrieved_stored": [
+   "209128",
+   "161025",
+   "195192",
+   "143383",
+   "133498"
+  ],
+  "retrieved_seq": [
+   "209128",
+   "161025",
+   "195192",
+   "143383",
+   "133498"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14688",
+  "retrieved_stored": [
+   "112653",
+   "194043",
+   "146172",
+   "178143",
+   "114939"
+  ],
+  "retrieved_seq": [
+   "112653",
+   "194043",
+   "146172",
+   "178143",
+   "114939"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07396",
+  "retrieved_stored": [
+   "199392",
+   "196044",
+   "76438",
+   "100828",
+   "99645"
+  ],
+  "retrieved_seq": [
+   "199392",
+   "196044",
+   "76438",
+   "100828",
+   "99645"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09279",
+  "retrieved_stored": [
+   "83317",
+   "81525",
+   "220869",
+   "171635",
+   "184689"
+  ],
+  "retrieved_seq": [
+   "83317",
+   "81525",
+   "220869",
+   "171635",
+   "184689"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09122",
+  "retrieved_stored": [
+   "197954",
+   "182297",
+   "199734",
+   "85609",
+   "139635"
+  ],
+  "retrieved_seq": [
+   "197954",
+   "182297",
+   "199734",
+   "85609",
+   "139635"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16518",
+  "retrieved_stored": [
+   "211293",
+   "179210",
+   "95245",
+   "83218",
+   "184640"
+  ],
+  "retrieved_seq": [
+   "211293",
+   "179210",
+   "95245",
+   "83218",
+   "184640"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10770",
+  "retrieved_stored": [
+   "84792",
+   "216081",
+   "217325",
+   "81075",
+   "235127"
+  ],
+  "retrieved_seq": [
+   "84792",
+   "216081",
+   "217325",
+   "81075",
+   "235127"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09207",
+  "retrieved_stored": [
+   "126198",
+   "120849",
+   "184689",
+   "171635",
+   "144686"
+  ],
+  "retrieved_seq": [
+   "126198",
+   "120849",
+   "184689",
+   "171635",
+   "144686"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09159",
+  "retrieved_stored": [
+   "194767",
+   "194981",
+   "126198",
+   "198773",
+   "145479"
+  ],
+  "retrieved_seq": [
+   "194767",
+   "194981",
+   "126198",
+   "198773",
+   "145479"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07393",
+  "retrieved_stored": [
+   "71451",
+   "203076",
+   "118351",
+   "190277",
+   "100094"
+  ],
+  "retrieved_seq": [
+   "71451",
+   "203076",
+   "118351",
+   "190277",
+   "100094"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07680",
+  "retrieved_stored": [
+   "191230",
+   "193665",
+   "197490",
+   "163125",
+   "200103"
+  ],
+  "retrieved_seq": [
+   "191230",
+   "193665",
+   "197490",
+   "163125",
+   "200103"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07625",
+  "retrieved_stored": [
+   "83317",
+   "191156",
+   "197063",
+   "191111",
+   "105908"
+  ],
+  "retrieved_seq": [
+   "83317",
+   "191156",
+   "197063",
+   "191111",
+   "105908"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16546",
+  "retrieved_stored": [
+   "194662",
+   "198322",
+   "199390",
+   "196925",
+   "193833"
+  ],
+  "retrieved_seq": [
+   "194662",
+   "198322",
+   "199390",
+   "196925",
+   "193833"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16658",
+  "retrieved_stored": [
+   "196391",
+   "112792",
+   "111297",
+   "100540",
+   "196232"
+  ],
+  "retrieved_seq": [
+   "196391",
+   "112792",
+   "111297",
+   "100540",
+   "196232"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07157",
+  "retrieved_stored": [
+   "191215",
+   "196171",
+   "76926",
+   "192967",
+   "107695"
+  ],
+  "retrieved_seq": [
+   "191215",
+   "196171",
+   "76926",
+   "192967",
+   "107695"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09345",
+  "retrieved_stored": [
+   "85609",
+   "234593",
+   "107197",
+   "70826",
+   "85255"
+  ],
+  "retrieved_seq": [
+   "85609",
+   "234593",
+   "107197",
+   "70826",
+   "85255"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07397",
+  "retrieved_stored": [
+   "193949",
+   "117703",
+   "194588",
+   "103050",
+   "109754"
+  ],
+  "retrieved_seq": [
+   "193949",
+   "117703",
+   "194588",
+   "103050",
+   "109754"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09342",
+  "retrieved_stored": [
+   "199673",
+   "166012",
+   "105274",
+   "193938",
+   "135844"
+  ],
+  "retrieved_seq": [
+   "199673",
+   "166012",
+   "105274",
+   "193938",
+   "135844"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07494",
+  "retrieved_stored": [
+   "143559",
+   "134019",
+   "182875",
+   "153109",
+   "114632"
+  ],
+  "retrieved_seq": [
+   "143559",
+   "134019",
+   "182875",
+   "153109",
+   "114632"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07315",
+  "retrieved_stored": [
+   "193924",
+   "229699",
+   "200435",
+   "205202",
+   "145722"
+  ],
+  "retrieved_seq": [
+   "193924",
+   "229699",
+   "200435",
+   "205202",
+   "145722"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_19517",
+  "retrieved_stored": [
+   "103350",
+   "192471",
+   "81416",
+   "197429",
+   "200705"
+  ],
+  "retrieved_seq": [
+   "103350",
+   "192471",
+   "81416",
+   "197429",
+   "200705"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07235",
+  "retrieved_stored": [
+   "146170",
+   "144523",
+   "81526",
+   "172745",
+   "191754"
+  ],
+  "retrieved_seq": [
+   "146170",
+   "144523",
+   "81526",
+   "172745",
+   "191754"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07670",
+  "retrieved_stored": [
+   "197490",
+   "201425",
+   "81460",
+   "197593",
+   "202864"
+  ],
+  "retrieved_seq": [
+   "197490",
+   "201425",
+   "81460",
+   "197593",
+   "202864"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07466",
+  "retrieved_stored": [
+   "182875",
+   "153109",
+   "168078",
+   "173130",
+   "124870"
+  ],
+  "retrieved_seq": [
+   "182875",
+   "153109",
+   "168078",
+   "173130",
+   "124870"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07122",
+  "retrieved_stored": [
+   "70684",
+   "194597",
+   "195209",
+   "69684",
+   "126486"
+  ],
+  "retrieved_seq": [
+   "70684",
+   "194597",
+   "195209",
+   "69684",
+   "126486"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07170",
+  "retrieved_stored": [
+   "76075",
+   "174896",
+   "220239",
+   "106872",
+   "142980"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "174896",
+   "220239",
+   "106872",
+   "142980"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07227",
+  "retrieved_stored": [
+   "118430",
+   "76075",
+   "200578",
+   "200638",
+   "199305"
+  ],
+  "retrieved_seq": [
+   "118430",
+   "76075",
+   "200578",
+   "200638",
+   "199305"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07302",
+  "retrieved_stored": [
+   "198773",
+   "195138",
+   "187509",
+   "207117",
+   "199731"
+  ],
+  "retrieved_seq": [
+   "198773",
+   "195138",
+   "187509",
+   "207117",
+   "199731"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10878",
+  "retrieved_stored": [
+   "187661",
+   "83968",
+   "80348",
+   "198980",
+   "196159"
+  ],
+  "retrieved_seq": [
+   "187661",
+   "83968",
+   "80348",
+   "198980",
+   "196159"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_15626",
+  "retrieved_stored": [
+   "203766",
+   "103350",
+   "197429",
+   "81881",
+   "190280"
+  ],
+  "retrieved_seq": [
+   "203766",
+   "103350",
+   "197429",
+   "81881",
+   "190280"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07066",
+  "retrieved_stored": [
+   "199305",
+   "118430",
+   "200578",
+   "201422",
+   "227933"
+  ],
+  "retrieved_seq": [
+   "199305",
+   "118430",
+   "200578",
+   "201422",
+   "227933"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07531",
+  "retrieved_stored": [
+   "103050",
+   "106340",
+   "175412",
+   "196844",
+   "203077"
+  ],
+  "retrieved_seq": [
+   "103050",
+   "106340",
+   "175412",
+   "196844",
+   "203077"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07445",
+  "retrieved_stored": [
+   "126198",
+   "196132",
+   "149345",
+   "191215",
+   "189199"
+  ],
+  "retrieved_seq": [
+   "126198",
+   "196132",
+   "149345",
+   "191215",
+   "189199"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16710",
+  "retrieved_stored": [
+   "226463",
+   "169182",
+   "199206",
+   "147595",
+   "106162"
+  ],
+  "retrieved_seq": [
+   "226463",
+   "169182",
+   "199206",
+   "147595",
+   "106162"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07217",
+  "retrieved_stored": [
+   "219729",
+   "160234",
+   "75920",
+   "198373",
+   "214265"
+  ],
+  "retrieved_seq": [
+   "219729",
+   "160234",
+   "75920",
+   "198373",
+   "214265"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10677",
+  "retrieved_stored": [
+   "85361",
+   "116730",
+   "232555",
+   "140506",
+   "118018"
+  ],
+  "retrieved_seq": [
+   "85361",
+   "116730",
+   "232555",
+   "140506",
+   "118018"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07404",
+  "retrieved_stored": [
+   "197063",
+   "149530",
+   "127781",
+   "191718",
+   "194729"
+  ],
+  "retrieved_seq": [
+   "197063",
+   "149530",
+   "127781",
+   "191718",
+   "194729"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07602",
+  "retrieved_stored": [
+   "83498",
+   "135832",
+   "117174",
+   "176478",
+   "173337"
+  ],
+  "retrieved_seq": [
+   "83498",
+   "135832",
+   "117174",
+   "176478",
+   "173337"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16419",
+  "retrieved_stored": [
+   "83496",
+   "171331",
+   "84822",
+   "97078",
+   "191468"
+  ],
+  "retrieved_seq": [
+   "83496",
+   "171331",
+   "84822",
+   "97078",
+   "191468"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07049",
+  "retrieved_stored": [
+   "69606",
+   "76926",
+   "76075",
+   "199336",
+   "201542"
+  ],
+  "retrieved_seq": [
+   "69606",
+   "76926",
+   "76075",
+   "199336",
+   "201542"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14633",
+  "retrieved_stored": [
+   "71479",
+   "64771",
+   "223341",
+   "194420",
+   "205305"
+  ],
+  "retrieved_seq": [
+   "71479",
+   "64771",
+   "223341",
+   "194420",
+   "205305"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07221",
+  "retrieved_stored": [
+   "196031",
+   "204109",
+   "105628",
+   "198165",
+   "172745"
+  ],
+  "retrieved_seq": [
+   "196031",
+   "204109",
+   "105628",
+   "198165",
+   "172745"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_20092",
+  "retrieved_stored": [
+   "202827",
+   "200221",
+   "192618",
+   "199701",
+   "211823"
+  ],
+  "retrieved_seq": [
+   "202827",
+   "200221",
+   "192618",
+   "199701",
+   "211823"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09332",
+  "retrieved_stored": [
+   "70787",
+   "118254",
+   "199557",
+   "120730",
+   "194974"
+  ],
+  "retrieved_seq": [
+   "70787",
+   "118254",
+   "199557",
+   "120730",
+   "194974"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07216",
+  "retrieved_stored": [
+   "197397",
+   "194679",
+   "220879",
+   "196927",
+   "120282"
+  ],
+  "retrieved_seq": [
+   "197397",
+   "194679",
+   "220879",
+   "196927",
+   "120282"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_20079",
+  "retrieved_stored": [
+   "100059",
+   "83163",
+   "71479",
+   "115191",
+   "227207"
+  ],
+  "retrieved_seq": [
+   "100059",
+   "83163",
+   "71479",
+   "115191",
+   "227207"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_15301",
+  "retrieved_stored": [
+   "218433",
+   "194667",
+   "194353",
+   "114931",
+   "84851"
+  ],
+  "retrieved_seq": [
+   "218433",
+   "194667",
+   "194353",
+   "114931",
+   "84851"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07079",
+  "retrieved_stored": [
+   "76075",
+   "199336",
+   "118430",
+   "197988",
+   "199234"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "199336",
+   "118430",
+   "197988",
+   "199234"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16819",
+  "retrieved_stored": [
+   "191749",
+   "85537",
+   "117174",
+   "216021",
+   "103036"
+  ],
+  "retrieved_seq": [
+   "191749",
+   "85537",
+   "117174",
+   "216021",
+   "103036"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07593",
+  "retrieved_stored": [
+   "200935",
+   "112066",
+   "196807",
+   "150271",
+   "83595"
+  ],
+  "retrieved_seq": [
+   "200935",
+   "112066",
+   "196807",
+   "150271",
+   "83595"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14630",
+  "retrieved_stored": [
+   "215725",
+   "85517",
+   "209925",
+   "161638",
+   "193639"
+  ],
+  "retrieved_seq": [
+   "215725",
+   "85517",
+   "209925",
+   "161638",
+   "193639"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_15375",
+  "retrieved_stored": [
+   "192516",
+   "162483",
+   "124851",
+   "233997",
+   "194430"
+  ],
+  "retrieved_seq": [
+   "192516",
+   "162483",
+   "124851",
+   "233997",
+   "194430"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07474",
+  "retrieved_stored": [
+   "85287",
+   "200275",
+   "144852",
+   "139619",
+   "199558"
+  ],
+  "retrieved_seq": [
+   "85287",
+   "200275",
+   "144852",
+   "139619",
+   "199558"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16730",
+  "retrieved_stored": [
+   "107498",
+   "210647",
+   "147678",
+   "71029",
+   "190281"
+  ],
+  "retrieved_seq": [
+   "107498",
+   "210647",
+   "147678",
+   "71029",
+   "190281"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07072",
+  "retrieved_stored": [
+   "136483",
+   "201542",
+   "104803",
+   "107700",
+   "154364"
+  ],
+  "retrieved_seq": [
+   "136483",
+   "201542",
+   "104803",
+   "107700",
+   "154364"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07406",
+  "retrieved_stored": [
+   "191272",
+   "201806",
+   "175342",
+   "200977",
+   "82994"
+  ],
+  "retrieved_seq": [
+   "191272",
+   "201806",
+   "175342",
+   "200977",
+   "82994"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_11028",
+  "retrieved_stored": [
+   "70766",
+   "199455",
+   "187693",
+   "217323",
+   "217325"
+  ],
+  "retrieved_seq": [
+   "70766",
+   "199455",
+   "187693",
+   "217323",
+   "217325"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09152",
+  "retrieved_stored": [
+   "167474",
+   "173322",
+   "105765",
+   "160686",
+   "81841"
+  ],
+  "retrieved_seq": [
+   "167474",
+   "173322",
+   "105765",
+   "160686",
+   "81841"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07142",
+  "retrieved_stored": [
+   "172745",
+   "81526",
+   "219811",
+   "191754",
+   "203166"
+  ],
+  "retrieved_seq": [
+   "172745",
+   "81526",
+   "219811",
+   "191754",
+   "203166"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09349",
+  "retrieved_stored": [
+   "193866",
+   "194367",
+   "193938",
+   "149345",
+   "190338"
+  ],
+  "retrieved_seq": [
+   "193866",
+   "194367",
+   "193938",
+   "149345",
+   "190338"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14468",
+  "retrieved_stored": [
+   "220869",
+   "81525",
+   "179110",
+   "112182",
+   "212163"
+  ],
+  "retrieved_seq": [
+   "220869",
+   "81525",
+   "179110",
+   "112182",
+   "212163"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16557",
+  "retrieved_stored": [
+   "83100",
+   "199492",
+   "147039",
+   "184632",
+   "120863"
+  ],
+  "retrieved_seq": [
+   "83100",
+   "199492",
+   "147039",
+   "184632",
+   "120863"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16057",
+  "retrieved_stored": [
+   "175438",
+   "179802",
+   "193861",
+   "169173",
+   "69863"
+  ],
+  "retrieved_seq": [
+   "175438",
+   "179802",
+   "193861",
+   "169173",
+   "69863"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07411",
+  "retrieved_stored": [
+   "199672",
+   "95171",
+   "199020",
+   "191438",
+   "141341"
+  ],
+  "retrieved_seq": [
+   "199672",
+   "95171",
+   "199020",
+   "191438",
+   "141341"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07434",
+  "retrieved_stored": [
+   "162218",
+   "195411",
+   "148078",
+   "216971",
+   "192300"
+  ],
+  "retrieved_seq": [
+   "162218",
+   "195411",
+   "148078",
+   "216971",
+   "192300"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07281",
+  "retrieved_stored": [
+   "70935",
+   "165031",
+   "114502",
+   "197518",
+   "81879"
+  ],
+  "retrieved_seq": [
+   "70935",
+   "165031",
+   "114502",
+   "197518",
+   "81879"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07036",
+  "retrieved_stored": [
+   "182986",
+   "182948",
+   "193199",
+   "162218",
+   "144233"
+  ],
+  "retrieved_seq": [
+   "182986",
+   "182948",
+   "193199",
+   "162218",
+   "144233"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07357",
+  "retrieved_stored": [
+   "71338",
+   "191272",
+   "192177",
+   "82994",
+   "200977"
+  ],
+  "retrieved_seq": [
+   "71338",
+   "191272",
+   "192177",
+   "82994",
+   "200977"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07377",
+  "retrieved_stored": [
+   "82994",
+   "191272",
+   "183796",
+   "192177",
+   "200977"
+  ],
+  "retrieved_seq": [
+   "82994",
+   "191272",
+   "183796",
+   "192177",
+   "200977"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07487",
+  "retrieved_stored": [
+   "176501",
+   "139619",
+   "133474",
+   "194484",
+   "195212"
+  ],
+  "retrieved_seq": [
+   "176501",
+   "139619",
+   "133474",
+   "194484",
+   "195212"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07054",
+  "retrieved_stored": [
+   "76075",
+   "227933",
+   "118430",
+   "200578",
+   "200638"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "227933",
+   "118430",
+   "200578",
+   "200638"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10769",
+  "retrieved_stored": [
+   "81075",
+   "70766",
+   "84792",
+   "187693",
+   "112075"
+  ],
+  "retrieved_seq": [
+   "81075",
+   "70766",
+   "84792",
+   "187693",
+   "112075"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_08327",
+  "retrieved_stored": [
+   "127243",
+   "216181",
+   "173151",
+   "222731",
+   "176518"
+  ],
+  "retrieved_seq": [
+   "127243",
+   "216181",
+   "173151",
+   "222731",
+   "176518"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_08147",
+  "retrieved_stored": [
+   "111184",
+   "200088",
+   "69709",
+   "205031",
+   "187660"
+  ],
+  "retrieved_seq": [
+   "111184",
+   "200088",
+   "69709",
+   "205031",
+   "187660"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09141",
+  "retrieved_stored": [
+   "192561",
+   "145785",
+   "85674",
+   "69715",
+   "172085"
+  ],
+  "retrieved_seq": [
+   "192561",
+   "145785",
+   "85674",
+   "69715",
+   "172085"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_12204",
+  "retrieved_stored": [
+   "192734",
+   "120471",
+   "227943",
+   "205791",
+   "115018"
+  ],
+  "retrieved_seq": [
+   "192734",
+   "120471",
+   "227943",
+   "205791",
+   "115018"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09274",
+  "retrieved_stored": [
+   "126198",
+   "126193",
+   "85387",
+   "171635",
+   "195329"
+  ],
+  "retrieved_seq": [
+   "126198",
+   "126193",
+   "85387",
+   "171635",
+   "195329"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09351",
+  "retrieved_stored": [
+   "149345",
+   "126198",
+   "193797",
+   "81752",
+   "189199"
+  ],
+  "retrieved_seq": [
+   "149345",
+   "126198",
+   "193797",
+   "81752",
+   "189199"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10786",
+  "retrieved_stored": [
+   "70766",
+   "159941",
+   "217325",
+   "227205",
+   "217323"
+  ],
+  "retrieved_seq": [
+   "70766",
+   "159941",
+   "217325",
+   "227205",
+   "217323"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16098",
+  "retrieved_stored": [
+   "81315",
+   "85446",
+   "83599",
+   "199492",
+   "199259"
+  ],
+  "retrieved_seq": [
+   "81315",
+   "85446",
+   "83599",
+   "199492",
+   "199259"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07063",
+  "retrieved_stored": [
+   "76075",
+   "136483",
+   "199336",
+   "199234",
+   "200638"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "136483",
+   "199336",
+   "199234",
+   "200638"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07022",
+  "retrieved_stored": [
+   "196946",
+   "83760",
+   "201648",
+   "194478",
+   "84759"
+  ],
+  "retrieved_seq": [
+   "196946",
+   "83760",
+   "201648",
+   "194478",
+   "84759"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07064",
+  "retrieved_stored": [
+   "76075",
+   "228935",
+   "199336",
+   "197988",
+   "199234"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "228935",
+   "199336",
+   "197988",
+   "199234"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07624",
+  "retrieved_stored": [
+   "192112",
+   "83317",
+   "193655",
+   "212121",
+   "191156"
+  ],
+  "retrieved_seq": [
+   "192112",
+   "83317",
+   "193655",
+   "212121",
+   "191156"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07014",
+  "retrieved_stored": [
+   "84759",
+   "76161",
+   "203059",
+   "176512",
+   "150859"
+  ],
+  "retrieved_seq": [
+   "84759",
+   "76161",
+   "203059",
+   "176512",
+   "150859"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07200",
+  "retrieved_stored": [
+   "80358",
+   "228299",
+   "83680",
+   "200826",
+   "183071"
+  ],
+  "retrieved_seq": [
+   "80358",
+   "228299",
+   "83680",
+   "200826",
+   "183071"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07139",
+  "retrieved_stored": [
+   "200622",
+   "201602",
+   "83394",
+   "201108",
+   "177909"
+  ],
+  "retrieved_seq": [
+   "200622",
+   "201602",
+   "83394",
+   "201108",
+   "177909"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07211",
+  "retrieved_stored": [
+   "198830",
+   "162642",
+   "84559",
+   "186645",
+   "159801"
+  ],
+  "retrieved_seq": [
+   "198830",
+   "162642",
+   "84559",
+   "186645",
+   "159801"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07003",
+  "retrieved_stored": [
+   "200875",
+   "197506",
+   "200901",
+   "201122",
+   "194037"
+  ],
+  "retrieved_seq": [
+   "200875",
+   "197506",
+   "200901",
+   "201122",
+   "194037"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07543",
+  "retrieved_stored": [
+   "199720",
+   "230145",
+   "146746",
+   "94199",
+   "134314"
+  ],
+  "retrieved_seq": [
+   "199720",
+   "230145",
+   "146746",
+   "94199",
+   "134314"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_15062",
+  "retrieved_stored": [
+   "194088",
+   "126135",
+   "205305",
+   "120879",
+   "178828"
+  ],
+  "retrieved_seq": [
+   "194088",
+   "126135",
+   "205305",
+   "120879",
+   "178828"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_18612",
+  "retrieved_stored": [
+   "173151",
+   "158500",
+   "227287",
+   "82200",
+   "64814"
+  ],
+  "retrieved_seq": [
+   "173151",
+   "158500",
+   "227287",
+   "82200",
+   "64814"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_18366",
+  "retrieved_stored": [
+   "194088",
+   "149811",
+   "126135",
+   "196032",
+   "217363"
+  ],
+  "retrieved_seq": [
+   "194088",
+   "149811",
+   "126135",
+   "196032",
+   "217363"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10759",
+  "retrieved_stored": [
+   "84792",
+   "163902",
+   "81075",
+   "70766",
+   "112075"
+  ],
+  "retrieved_seq": [
+   "84792",
+   "163902",
+   "81075",
+   "70766",
+   "112075"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14624",
+  "retrieved_stored": [
+   "71479",
+   "80267",
+   "126270",
+   "80438",
+   "191409"
+  ],
+  "retrieved_seq": [
+   "71479",
+   "80267",
+   "126270",
+   "80438",
+   "191409"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07255",
+  "retrieved_stored": [
+   "192186",
+   "235013",
+   "145723",
+   "131319",
+   "113414"
+  ],
+  "retrieved_seq": [
+   "192186",
+   "235013",
+   "145723",
+   "131319",
+   "113414"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_08477",
+  "retrieved_stored": [
+   "192303",
+   "191755",
+   "115778",
+   "230171",
+   "120159"
+  ],
+  "retrieved_seq": [
+   "192303",
+   "191755",
+   "115778",
+   "230171",
+   "120159"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07608",
+  "retrieved_stored": [
+   "190287",
+   "192471",
+   "190280",
+   "71367",
+   "198052"
+  ],
+  "retrieved_seq": [
+   "190287",
+   "192471",
+   "190280",
+   "71367",
+   "198052"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07138",
+  "retrieved_stored": [
+   "105471",
+   "142980",
+   "179594",
+   "172532",
+   "147596"
+  ],
+  "retrieved_seq": [
+   "105471",
+   "142980",
+   "179594",
+   "172532",
+   "147596"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10693",
+  "retrieved_stored": [
+   "116730",
+   "118018",
+   "187497",
+   "183095",
+   "235009"
+  ],
+  "retrieved_seq": [
+   "116730",
+   "118018",
+   "187497",
+   "183095",
+   "235009"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07632",
+  "retrieved_stored": [
+   "194340",
+   "147518",
+   "194057",
+   "186491",
+   "117914"
+  ],
+  "retrieved_seq": [
+   "194340",
+   "147518",
+   "194057",
+   "186491",
+   "117914"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07009",
+  "retrieved_stored": [
+   "200901",
+   "200875",
+   "197506",
+   "196531",
+   "194037"
+  ],
+  "retrieved_seq": [
+   "200901",
+   "200875",
+   "197506",
+   "196531",
+   "194037"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07651",
+  "retrieved_stored": [
+   "201425",
+   "147596",
+   "85138",
+   "194013",
+   "198062"
+  ],
+  "retrieved_seq": [
+   "201425",
+   "147596",
+   "85138",
+   "194013",
+   "198062"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07649",
+  "retrieved_stored": [
+   "197490",
+   "201425",
+   "81460",
+   "197593",
+   "202864"
+  ],
+  "retrieved_seq": [
+   "197490",
+   "201425",
+   "81460",
+   "197593",
+   "202864"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07204",
+  "retrieved_stored": [
+   "81932",
+   "167451",
+   "119266",
+   "194777",
+   "81876"
+  ],
+  "retrieved_seq": [
+   "81932",
+   "167451",
+   "119266",
+   "194777",
+   "81876"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_15989",
+  "retrieved_stored": [
+   "194360",
+   "143822",
+   "194362",
+   "193887",
+   "197429"
+  ],
+  "retrieved_seq": [
+   "194360",
+   "143822",
+   "194362",
+   "193887",
+   "197429"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09335",
+  "retrieved_stored": [
+   "203617",
+   "194373",
+   "70478",
+   "201794",
+   "111036"
+  ],
+  "retrieved_seq": [
+   "203617",
+   "194373",
+   "70478",
+   "201794",
+   "111036"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07342",
+  "retrieved_stored": [
+   "83760",
+   "147377",
+   "194597",
+   "126486",
+   "76075"
+  ],
+  "retrieved_seq": [
+   "83760",
+   "147377",
+   "194597",
+   "126486",
+   "76075"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07141",
+  "retrieved_stored": [
+   "144233",
+   "171634",
+   "108334",
+   "177931",
+   "201234"
+  ],
+  "retrieved_seq": [
+   "144233",
+   "171634",
+   "108334",
+   "177931",
+   "201234"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07512",
+  "retrieved_stored": [
+   "173325",
+   "178142",
+   "83706",
+   "227235",
+   "204227"
+  ],
+  "retrieved_seq": [
+   "173325",
+   "178142",
+   "83706",
+   "227235",
+   "204227"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07637",
+  "retrieved_stored": [
+   "147596",
+   "103050",
+   "219769",
+   "201921",
+   "123032"
+  ],
+  "retrieved_seq": [
+   "147596",
+   "103050",
+   "219769",
+   "201921",
+   "123032"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07048",
+  "retrieved_stored": [
+   "118430",
+   "199234",
+   "200638",
+   "199305",
+   "201916"
+  ],
+  "retrieved_seq": [
+   "118430",
+   "199234",
+   "200638",
+   "199305",
+   "201916"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09380",
+  "retrieved_stored": [
+   "184689",
+   "145479",
+   "220869",
+   "81525",
+   "171635"
+  ],
+  "retrieved_seq": [
+   "184689",
+   "145479",
+   "220869",
+   "81525",
+   "171635"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07333",
+  "retrieved_stored": [
+   "81471",
+   "194597",
+   "113720",
+   "203132",
+   "191354"
+  ],
+  "retrieved_seq": [
+   "81471",
+   "194597",
+   "113720",
+   "203132",
+   "191354"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07104",
+  "retrieved_stored": [
+   "76075",
+   "199336",
+   "197988",
+   "83680",
+   "175344"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "199336",
+   "197988",
+   "83680",
+   "175344"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_18231",
+  "retrieved_stored": [
+   "215465",
+   "201686",
+   "97426",
+   "83100",
+   "107816"
+  ],
+  "retrieved_seq": [
+   "215465",
+   "201686",
+   "97426",
+   "83100",
+   "107816"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09204",
+  "retrieved_stored": [
+   "195365",
+   "69867",
+   "147518",
+   "189176",
+   "194567"
+  ],
+  "retrieved_seq": [
+   "195365",
+   "69867",
+   "147518",
+   "189176",
+   "194567"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07414",
+  "retrieved_stored": [
+   "115193",
+   "200032",
+   "191585",
+   "199640",
+   "199269"
+  ],
+  "retrieved_seq": [
+   "115193",
+   "200032",
+   "191585",
+   "199640",
+   "199269"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10997",
+  "retrieved_stored": [
+   "196549",
+   "211821",
+   "234693",
+   "194447",
+   "200589"
+  ],
+  "retrieved_seq": [
+   "196549",
+   "211821",
+   "234693",
+   "194447",
+   "200589"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09383",
+  "retrieved_stored": [
+   "118629",
+   "500010",
+   "199935",
+   "104249",
+   "120826"
+  ],
+  "retrieved_seq": [
+   "118629",
+   "500010",
+   "199935",
+   "104249",
+   "120826"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_08549",
+  "retrieved_stored": [
+   "83900",
+   "227715",
+   "116915",
+   "229921",
+   "112652"
+  ],
+  "retrieved_seq": [
+   "83900",
+   "227715",
+   "116915",
+   "229921",
+   "112652"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07416",
+  "retrieved_stored": [
+   "159444",
+   "220905",
+   "197067",
+   "203163",
+   "115193"
+  ],
+  "retrieved_seq": [
+   "159444",
+   "220905",
+   "197067",
+   "203163",
+   "115193"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09267",
+  "retrieved_stored": [
+   "194767",
+   "126198",
+   "145479",
+   "126193",
+   "85387"
+  ],
+  "retrieved_seq": [
+   "194767",
+   "126198",
+   "145479",
+   "126193",
+   "85387"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16603",
+  "retrieved_stored": [
+   "114675",
+   "143918",
+   "191135",
+   "147259",
+   "185427"
+  ],
+  "retrieved_seq": [
+   "114675",
+   "143918",
+   "191135",
+   "147259",
+   "185427"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14661",
+  "retrieved_stored": [
+   "209125",
+   "185071",
+   "158768",
+   "193348",
+   "178143"
+  ],
+  "retrieved_seq": [
+   "209125",
+   "185071",
+   "158768",
+   "193348",
+   "178143"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07243",
+  "retrieved_stored": [
+   "80358",
+   "199336",
+   "95944",
+   "145909",
+   "197373"
+  ],
+  "retrieved_seq": [
+   "80358",
+   "199336",
+   "95944",
+   "145909",
+   "197373"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07209",
+  "retrieved_stored": [
+   "191489",
+   "196031",
+   "211787",
+   "200622",
+   "76165"
+  ],
+  "retrieved_seq": [
+   "191489",
+   "196031",
+   "211787",
+   "200622",
+   "76165"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_20027",
+  "retrieved_stored": [
+   "211721",
+   "186266",
+   "179423",
+   "150941",
+   "140177"
+  ],
+  "retrieved_seq": [
+   "211721",
+   "186266",
+   "179423",
+   "150941",
+   "140177"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_19654",
+  "retrieved_stored": [
+   "85078",
+   "211823",
+   "160706",
+   "143822",
+   "169173"
+  ],
+  "retrieved_seq": [
+   "85078",
+   "211823",
+   "160706",
+   "143822",
+   "169173"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07321",
+  "retrieved_stored": [
+   "194022",
+   "123032",
+   "201005",
+   "76146",
+   "81235"
+  ],
+  "retrieved_seq": [
+   "194022",
+   "123032",
+   "201005",
+   "76146",
+   "81235"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07577",
+  "retrieved_stored": [
+   "199706",
+   "107703",
+   "111026",
+   "199932",
+   "196557"
+  ],
+  "retrieved_seq": [
+   "199706",
+   "107703",
+   "111026",
+   "199932",
+   "196557"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07272",
+  "retrieved_stored": [
+   "167451",
+   "186267",
+   "194777",
+   "122941",
+   "81932"
+  ],
+  "retrieved_seq": [
+   "167451",
+   "186267",
+   "194777",
+   "122941",
+   "81932"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07336",
+  "retrieved_stored": [
+   "198443",
+   "194747",
+   "194330",
+   "200730",
+   "194484"
+  ],
+  "retrieved_seq": [
+   "198443",
+   "194747",
+   "194330",
+   "200730",
+   "194484"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07643",
+  "retrieved_stored": [
+   "127781",
+   "83317",
+   "135832",
+   "194729",
+   "100323"
+  ],
+  "retrieved_seq": [
+   "127781",
+   "83317",
+   "135832",
+   "194729",
+   "100323"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07309",
+  "retrieved_stored": [
+   "105763",
+   "200435",
+   "205202",
+   "200655",
+   "111018"
+  ],
+  "retrieved_seq": [
+   "105763",
+   "200435",
+   "205202",
+   "200655",
+   "111018"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07349",
+  "retrieved_stored": [
+   "200435",
+   "200018",
+   "175039",
+   "205202",
+   "145722"
+  ],
+  "retrieved_seq": [
+   "200435",
+   "200018",
+   "175039",
+   "205202",
+   "145722"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16814",
+  "retrieved_stored": [
+   "191749",
+   "85537",
+   "216021",
+   "103036",
+   "191373"
+  ],
+  "retrieved_seq": [
+   "191749",
+   "85537",
+   "216021",
+   "103036",
+   "191373"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07566",
+  "retrieved_stored": [
+   "179594",
+   "200226",
+   "219781",
+   "138225",
+   "191443"
+  ],
+  "retrieved_seq": [
+   "179594",
+   "200226",
+   "219781",
+   "138225",
+   "191443"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07069",
+  "retrieved_stored": [
+   "106058",
+   "111005",
+   "196294",
+   "112182",
+   "227933"
+  ],
+  "retrieved_seq": [
+   "106058",
+   "111005",
+   "196294",
+   "112182",
+   "227933"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07439",
+  "retrieved_stored": [
+   "229389",
+   "96795",
+   "83755",
+   "192221",
+   "216471"
+  ],
+  "retrieved_seq": [
+   "229389",
+   "96795",
+   "83755",
+   "192221",
+   "216471"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14702",
+  "retrieved_stored": [
+   "190281",
+   "204723",
+   "121004",
+   "71131",
+   "81705"
+  ],
+  "retrieved_seq": [
+   "190281",
+   "204723",
+   "121004",
+   "71131",
+   "81705"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07236",
+  "retrieved_stored": [
+   "126090",
+   "205102",
+   "174896",
+   "71448",
+   "191608"
+  ],
+  "retrieved_seq": [
+   "126090",
+   "205102",
+   "174896",
+   "71448",
+   "191608"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07453",
+  "retrieved_stored": [
+   "83755",
+   "194950",
+   "176271",
+   "192221",
+   "198990"
+  ],
+  "retrieved_seq": [
+   "83755",
+   "194950",
+   "176271",
+   "192221",
+   "198990"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07076",
+  "retrieved_stored": [
+   "183248",
+   "64546",
+   "196673",
+   "194945",
+   "123905"
+  ],
+  "retrieved_seq": [
+   "183248",
+   "64546",
+   "196673",
+   "194945",
+   "123905"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07572",
+  "retrieved_stored": [
+   "147518",
+   "185820",
+   "179594",
+   "171637",
+   "200226"
+  ],
+  "retrieved_seq": [
+   "147518",
+   "185820",
+   "179594",
+   "171637",
+   "200226"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07533",
+  "retrieved_stored": [
+   "83498",
+   "196981",
+   "138634",
+   "176500",
+   "211311"
+  ],
+  "retrieved_seq": [
+   "83498",
+   "196981",
+   "138634",
+   "176500",
+   "211311"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16602",
+  "retrieved_stored": [
+   "149343",
+   "228125",
+   "85582",
+   "139618",
+   "85161"
+  ],
+  "retrieved_seq": [
+   "149343",
+   "228125",
+   "85582",
+   "139618",
+   "85161"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09105",
+  "retrieved_stored": [
+   "193938",
+   "135844",
+   "84279",
+   "200210",
+   "197384"
+  ],
+  "retrieved_seq": [
+   "193938",
+   "135844",
+   "84279",
+   "200210",
+   "197384"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_12748",
+  "retrieved_stored": [
+   "120170",
+   "71643",
+   "201756",
+   "196073",
+   "226453"
+  ],
+  "retrieved_seq": [
+   "120170",
+   "71643",
+   "201756",
+   "196073",
+   "226453"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07441",
+  "retrieved_stored": [
+   "143381",
+   "229389",
+   "196662",
+   "144523",
+   "216471"
+  ],
+  "retrieved_seq": [
+   "143381",
+   "229389",
+   "196662",
+   "144523",
+   "216471"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14676",
+  "retrieved_stored": [
+   "201630",
+   "194375",
+   "229583",
+   "191501",
+   "191551"
+  ],
+  "retrieved_seq": [
+   "201630",
+   "194375",
+   "229583",
+   "191501",
+   "191551"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_15276",
+  "retrieved_stored": [
+   "193861",
+   "76959",
+   "81742",
+   "201277",
+   "172232"
+  ],
+  "retrieved_seq": [
+   "193861",
+   "76959",
+   "81742",
+   "201277",
+   "172232"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07456",
+  "retrieved_stored": [
+   "138971",
+   "229389",
+   "107993",
+   "194359",
+   "149345"
+  ],
+  "retrieved_seq": [
+   "138971",
+   "229389",
+   "107993",
+   "194359",
+   "149345"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09738",
+  "retrieved_stored": [
+   "166324",
+   "168200",
+   "70789",
+   "125202",
+   "175097"
+  ],
+  "retrieved_seq": [
+   "166324",
+   "168200",
+   "70789",
+   "125202",
+   "175097"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16662",
+  "retrieved_stored": [
+   "160706",
+   "147595",
+   "175360",
+   "202655",
+   "200737"
+  ],
+  "retrieved_seq": [
+   "160706",
+   "147595",
+   "175360",
+   "202655",
+   "200737"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07384",
+  "retrieved_stored": [
+   "200438",
+   "106951",
+   "234273",
+   "119522",
+   "175412"
+  ],
+  "retrieved_seq": [
+   "200438",
+   "106951",
+   "234273",
+   "119522",
+   "175412"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14716",
+  "retrieved_stored": [
+   "83000",
+   "186226",
+   "193864",
+   "183264",
+   "194737"
+  ],
+  "retrieved_seq": [
+   "83000",
+   "186226",
+   "193864",
+   "183264",
+   "194737"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_20077",
+  "retrieved_stored": [
+   "100059",
+   "83163",
+   "114880",
+   "160706",
+   "227207"
+  ],
+  "retrieved_seq": [
+   "100059",
+   "83163",
+   "114880",
+   "160706",
+   "227207"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07018",
+  "retrieved_stored": [
+   "194478",
+   "203059",
+   "84759",
+   "144366",
+   "215905"
+  ],
+  "retrieved_seq": [
+   "194478",
+   "203059",
+   "84759",
+   "144366",
+   "215905"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07658",
+  "retrieved_stored": [
+   "81601",
+   "83317",
+   "197490",
+   "197593",
+   "75639"
+  ],
+  "retrieved_seq": [
+   "81601",
+   "83317",
+   "197490",
+   "197593",
+   "75639"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07626",
+  "retrieved_stored": [
+   "147596",
+   "211311",
+   "127781",
+   "171637",
+   "199406"
+  ],
+  "retrieved_seq": [
+   "147596",
+   "211311",
+   "127781",
+   "171637",
+   "199406"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_12492",
+  "retrieved_stored": [
+   "201274",
+   "144353",
+   "195278",
+   "197970",
+   "110911"
+  ],
+  "retrieved_seq": [
+   "201274",
+   "144353",
+   "195278",
+   "197970",
+   "110911"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14898",
+  "retrieved_stored": [
+   "126135",
+   "178828",
+   "194393",
+   "227721",
+   "182983"
+  ],
+  "retrieved_seq": [
+   "126135",
+   "178828",
+   "194393",
+   "227721",
+   "182983"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_20093",
+  "retrieved_stored": [
+   "202827",
+   "200221",
+   "81988",
+   "186266",
+   "83163"
+  ],
+  "retrieved_seq": [
+   "202827",
+   "200221",
+   "81988",
+   "186266",
+   "83163"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_13993",
+  "retrieved_stored": [
+   "229555",
+   "146498",
+   "70355",
+   "118086",
+   "107187"
+  ],
+  "retrieved_seq": [
+   "229555",
+   "146498",
+   "70355",
+   "118086",
+   "107187"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07429",
+  "retrieved_stored": [
+   "83755",
+   "198990",
+   "176271",
+   "192221",
+   "179544"
+  ],
+  "retrieved_seq": [
+   "83755",
+   "198990",
+   "176271",
+   "192221",
+   "179544"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07258",
+  "retrieved_stored": [
+   "192186",
+   "200217",
+   "114505",
+   "200220",
+   "229515"
+  ],
+  "retrieved_seq": [
+   "192186",
+   "200217",
+   "114505",
+   "200220",
+   "229515"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16741",
+  "retrieved_stored": [
+   "126214",
+   "106658",
+   "185817",
+   "81986",
+   "216417"
+  ],
+  "retrieved_seq": [
+   "126214",
+   "106658",
+   "185817",
+   "81986",
+   "216417"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09378",
+  "retrieved_stored": [
+   "500010",
+   "194367",
+   "173639",
+   "118629",
+   "81316"
+  ],
+  "retrieved_seq": [
+   "500010",
+   "194367",
+   "173639",
+   "118629",
+   "81316"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14458",
+  "retrieved_stored": [
+   "143907",
+   "171492",
+   "180333",
+   "69677",
+   "169201"
+  ],
+  "retrieved_seq": [
+   "143907",
+   "171492",
+   "180333",
+   "69677",
+   "169201"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07610",
+  "retrieved_stored": [
+   "179594",
+   "200226",
+   "191443",
+   "138225",
+   "118252"
+  ],
+  "retrieved_seq": [
+   "179594",
+   "200226",
+   "191443",
+   "138225",
+   "118252"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07667",
+  "retrieved_stored": [
+   "200197",
+   "196552",
+   "183589",
+   "196364",
+   "201835"
+  ],
+  "retrieved_seq": [
+   "200197",
+   "196552",
+   "183589",
+   "196364",
+   "201835"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07233",
+  "retrieved_stored": [
+   "105471",
+   "201108",
+   "81526",
+   "174896",
+   "172745"
+  ],
+  "retrieved_seq": [
+   "105471",
+   "201108",
+   "81526",
+   "174896",
+   "172745"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07059",
+  "retrieved_stored": [
+   "200909",
+   "114497",
+   "123030",
+   "119434",
+   "105628"
+  ],
+  "retrieved_seq": [
+   "200909",
+   "114497",
+   "123030",
+   "119434",
+   "105628"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07144",
+  "retrieved_stored": [
+   "193771",
+   "215777",
+   "71338",
+   "191754",
+   "215501"
+  ],
+  "retrieved_seq": [
+   "193771",
+   "215777",
+   "71338",
+   "191754",
+   "215501"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07039",
+  "retrieved_stored": [
+   "124914",
+   "215549",
+   "203783",
+   "138975",
+   "175346"
+  ],
+  "retrieved_seq": [
+   "124914",
+   "215549",
+   "203783",
+   "138975",
+   "175346"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07242",
+  "retrieved_stored": [
+   "204253",
+   "195171",
+   "187812",
+   "113424",
+   "199513"
+  ],
+  "retrieved_seq": [
+   "204253",
+   "195171",
+   "187812",
+   "113424",
+   "199513"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07392",
+  "retrieved_stored": [
+   "216971",
+   "203167",
+   "70857",
+   "198373",
+   "171634"
+  ],
+  "retrieved_seq": [
+   "216971",
+   "203167",
+   "70857",
+   "198373",
+   "171634"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07401",
+  "retrieved_stored": [
+   "191272",
+   "200977",
+   "201806",
+   "175342",
+   "82994"
+  ],
+  "retrieved_seq": [
+   "191272",
+   "200977",
+   "201806",
+   "175342",
+   "82994"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07509",
+  "retrieved_stored": [
+   "185820",
+   "140057",
+   "171637",
+   "194136",
+   "234789"
+  ],
+  "retrieved_seq": [
+   "185820",
+   "140057",
+   "171637",
+   "194136",
+   "234789"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07600",
+  "retrieved_stored": [
+   "150271",
+   "191454",
+   "196807",
+   "200935",
+   "82028"
+  ],
+  "retrieved_seq": [
+   "150271",
+   "191454",
+   "196807",
+   "200935",
+   "82028"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07598",
+  "retrieved_stored": [
+   "83498",
+   "201908",
+   "83341",
+   "103050",
+   "75762"
+  ],
+  "retrieved_seq": [
+   "83498",
+   "201908",
+   "83341",
+   "103050",
+   "75762"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14649",
+  "retrieved_stored": [
+   "193896",
+   "127052",
+   "211743",
+   "126343",
+   "85580"
+  ],
+  "retrieved_seq": [
+   "193896",
+   "127052",
+   "211743",
+   "126343",
+   "85580"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14703",
+  "retrieved_stored": [
+   "194043",
+   "112653",
+   "146172",
+   "178143",
+   "185071"
+  ],
+  "retrieved_seq": [
+   "194043",
+   "112653",
+   "146172",
+   "178143",
+   "185071"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07635",
+  "retrieved_stored": [
+   "147596",
+   "216087",
+   "197348",
+   "191158",
+   "199932"
+  ],
+  "retrieved_seq": [
+   "147596",
+   "216087",
+   "197348",
+   "191158",
+   "199932"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07135",
+  "retrieved_stored": [
+   "178848",
+   "199593",
+   "81427",
+   "201108",
+   "142980"
+  ],
+  "retrieved_seq": [
+   "178848",
+   "199593",
+   "81427",
+   "201108",
+   "142980"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07383",
+  "retrieved_stored": [
+   "103050",
+   "203167",
+   "70857",
+   "83081",
+   "100828"
+  ],
+  "retrieved_seq": [
+   "103050",
+   "203167",
+   "70857",
+   "83081",
+   "100828"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07675",
+  "retrieved_stored": [
+   "201425",
+   "106942",
+   "197490",
+   "194013",
+   "199340"
+  ],
+  "retrieved_seq": [
+   "201425",
+   "106942",
+   "197490",
+   "194013",
+   "199340"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07511",
+  "retrieved_stored": [
+   "83706",
+   "178142",
+   "195077",
+   "171141",
+   "204227"
+  ],
+  "retrieved_seq": [
+   "83706",
+   "178142",
+   "195077",
+   "171141",
+   "204227"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07583",
+  "retrieved_stored": [
+   "200444",
+   "147596",
+   "196411",
+   "114202",
+   "194724"
+  ],
+  "retrieved_seq": [
+   "200444",
+   "147596",
+   "196411",
+   "114202",
+   "194724"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16647",
+  "retrieved_stored": [
+   "120949",
+   "70988",
+   "191537",
+   "230123",
+   "194662"
+  ],
+  "retrieved_seq": [
+   "120949",
+   "70988",
+   "191537",
+   "230123",
+   "194662"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07423",
+  "retrieved_stored": [
+   "226859",
+   "191272",
+   "215863",
+   "82994",
+   "216713"
+  ],
+  "retrieved_seq": [
+   "226859",
+   "191272",
+   "215863",
+   "82994",
+   "216713"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07127",
+  "retrieved_stored": [
+   "105544",
+   "201108",
+   "198245",
+   "172745",
+   "106952"
+  ],
+  "retrieved_seq": [
+   "105544",
+   "201108",
+   "198245",
+   "172745",
+   "106952"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09210",
+  "retrieved_stored": [
+   "126198",
+   "144218",
+   "145479",
+   "85387",
+   "171635"
+  ],
+  "retrieved_seq": [
+   "126198",
+   "144218",
+   "145479",
+   "85387",
+   "171635"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_19845",
+  "retrieved_stored": [
+   "93997",
+   "199848",
+   "196632",
+   "197429",
+   "215485"
+  ],
+  "retrieved_seq": [
+   "93997",
+   "199848",
+   "196632",
+   "197429",
+   "215485"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07081",
+  "retrieved_stored": [
+   "76075",
+   "199234",
+   "200308",
+   "201542",
+   "198793"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "199234",
+   "200308",
+   "201542",
+   "198793"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10779",
+  "retrieved_stored": [
+   "81075",
+   "84792",
+   "198101",
+   "227689",
+   "80871"
+  ],
+  "retrieved_seq": [
+   "81075",
+   "84792",
+   "198101",
+   "227689",
+   "80871"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07544",
+  "retrieved_stored": [
+   "196557",
+   "107703",
+   "199932",
+   "147596",
+   "191158"
+  ],
+  "retrieved_seq": [
+   "196557",
+   "107703",
+   "199932",
+   "147596",
+   "191158"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_13382",
+  "retrieved_stored": [
+   "204265",
+   "190288",
+   "196585",
+   "71151",
+   "157331"
+  ],
+  "retrieved_seq": [
+   "204265",
+   "190288",
+   "196585",
+   "71151",
+   "157331"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07648",
+  "retrieved_stored": [
+   "201425",
+   "197490",
+   "106942",
+   "81460",
+   "83215"
+  ],
+  "retrieved_seq": [
+   "201425",
+   "197490",
+   "106942",
+   "81460",
+   "83215"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_12429",
+  "retrieved_stored": [
+   "209115",
+   "197234",
+   "194783",
+   "197385",
+   "191151"
+  ],
+  "retrieved_seq": [
+   "209115",
+   "197234",
+   "194783",
+   "197385",
+   "191151"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14794",
+  "retrieved_stored": [
+   "142980",
+   "83421",
+   "69760",
+   "158066",
+   "204676"
+  ],
+  "retrieved_seq": [
+   "142980",
+   "83421",
+   "69760",
+   "158066",
+   "204676"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16258",
+  "retrieved_stored": [
+   "100540",
+   "196391",
+   "112792",
+   "82824",
+   "126519"
+  ],
+  "retrieved_seq": [
+   "100540",
+   "196391",
+   "112792",
+   "82824",
+   "126519"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07046",
+  "retrieved_stored": [
+   "126090",
+   "179475",
+   "80052",
+   "185081",
+   "120281"
+  ],
+  "retrieved_seq": [
+   "126090",
+   "179475",
+   "80052",
+   "185081",
+   "120281"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07295",
+  "retrieved_stored": [
+   "205202",
+   "120842",
+   "201368",
+   "199483",
+   "197208"
+  ],
+  "retrieved_seq": [
+   "205202",
+   "120842",
+   "201368",
+   "199483",
+   "197208"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10957",
+  "retrieved_stored": [
+   "95585",
+   "194007",
+   "140076",
+   "215899",
+   "85360"
+  ],
+  "retrieved_seq": [
+   "95585",
+   "194007",
+   "140076",
+   "215899",
+   "85360"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07053",
+  "retrieved_stored": [
+   "118430",
+   "183583",
+   "199305",
+   "106058",
+   "191132"
+  ],
+  "retrieved_seq": [
+   "118430",
+   "183583",
+   "199305",
+   "106058",
+   "191132"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07180",
+  "retrieved_stored": [
+   "81503",
+   "81932",
+   "195248",
+   "167451",
+   "115178"
+  ],
+  "retrieved_seq": [
+   "81503",
+   "81932",
+   "195248",
+   "167451",
+   "115178"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07159",
+  "retrieved_stored": [
+   "172745",
+   "199672",
+   "200217",
+   "219811",
+   "81526"
+  ],
+  "retrieved_seq": [
+   "172745",
+   "199672",
+   "200217",
+   "219811",
+   "81526"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07106",
+  "retrieved_stored": [
+   "76075",
+   "136483",
+   "118430",
+   "199234",
+   "200638"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "136483",
+   "118430",
+   "199234",
+   "200638"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09377",
+  "retrieved_stored": [
+   "149345",
+   "76053",
+   "193797",
+   "126198",
+   "118629"
+  ],
+  "retrieved_seq": [
+   "149345",
+   "76053",
+   "193797",
+   "126198",
+   "118629"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07644",
+  "retrieved_stored": [
+   "138634",
+   "194897",
+   "211311",
+   "179594",
+   "200226"
+  ],
+  "retrieved_seq": [
+   "138634",
+   "194897",
+   "211311",
+   "179594",
+   "200226"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07215",
+  "retrieved_stored": [
+   "136502",
+   "81454",
+   "192188",
+   "229613",
+   "179475"
+  ],
+  "retrieved_seq": [
+   "136502",
+   "81454",
+   "192188",
+   "229613",
+   "179475"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09291",
+  "retrieved_stored": [
+   "81460",
+   "191230",
+   "201425",
+   "197442",
+   "171453"
+  ],
+  "retrieved_seq": [
+   "81460",
+   "191230",
+   "201425",
+   "197442",
+   "171453"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_15085",
+  "retrieved_stored": [
+   "143822",
+   "175438",
+   "71055",
+   "179802",
+   "169173"
+  ],
+  "retrieved_seq": [
+   "143822",
+   "175438",
+   "71055",
+   "179802",
+   "169173"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09344",
+  "retrieved_stored": [
+   "194367",
+   "196259",
+   "193866",
+   "199170",
+   "194725"
+  ],
+  "retrieved_seq": [
+   "194367",
+   "196259",
+   "193866",
+   "199170",
+   "194725"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07297",
+  "retrieved_stored": [
+   "193862",
+   "183058",
+   "205188",
+   "197288",
+   "199671"
+  ],
+  "retrieved_seq": [
+   "193862",
+   "183058",
+   "205188",
+   "197288",
+   "199671"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16687",
+  "retrieved_stored": [
+   "147259",
+   "199379",
+   "229225",
+   "210647",
+   "211819"
+  ],
+  "retrieved_seq": [
+   "147259",
+   "199379",
+   "229225",
+   "210647",
+   "211819"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14719",
+  "retrieved_stored": [
+   "81236",
+   "186279",
+   "197490",
+   "81460",
+   "194710"
+  ],
+  "retrieved_seq": [
+   "81236",
+   "186279",
+   "197490",
+   "81460",
+   "194710"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09972",
+  "retrieved_stored": [
+   "85716",
+   "71092",
+   "113131",
+   "162582",
+   "220433"
+  ],
+  "retrieved_seq": [
+   "85716",
+   "71092",
+   "113131",
+   "162582",
+   "220433"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16666",
+  "retrieved_stored": [
+   "217309",
+   "211721",
+   "211823",
+   "149730",
+   "199390"
+  ],
+  "retrieved_seq": [
+   "217309",
+   "211721",
+   "211823",
+   "149730",
+   "199390"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07128",
+  "retrieved_stored": [
+   "201108",
+   "139176",
+   "81427",
+   "200622",
+   "177909"
+  ],
+  "retrieved_seq": [
+   "201108",
+   "139176",
+   "81427",
+   "200622",
+   "177909"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07183",
+  "retrieved_stored": [
+   "81503",
+   "167451",
+   "175344",
+   "81932",
+   "217389"
+  ],
+  "retrieved_seq": [
+   "81503",
+   "167451",
+   "175344",
+   "81932",
+   "217389"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09216",
+  "retrieved_stored": [
+   "85609",
+   "105765",
+   "81841",
+   "104249",
+   "197183"
+  ],
+  "retrieved_seq": [
+   "85609",
+   "105765",
+   "81841",
+   "104249",
+   "197183"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07569",
+  "retrieved_stored": [
+   "179594",
+   "200226",
+   "219781",
+   "191443",
+   "189176"
+  ],
+  "retrieved_seq": [
+   "179594",
+   "200226",
+   "219781",
+   "191443",
+   "189176"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07252",
+  "retrieved_stored": [
+   "146597",
+   "175344",
+   "83680",
+   "217389",
+   "115178"
+  ],
+  "retrieved_seq": [
+   "146597",
+   "175344",
+   "83680",
+   "217389",
+   "115178"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07538",
+  "retrieved_stored": [
+   "199720",
+   "146746",
+   "136158",
+   "228561",
+   "194562"
+  ],
+  "retrieved_seq": [
+   "199720",
+   "146746",
+   "136158",
+   "228561",
+   "194562"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_20089",
+  "retrieved_stored": [
+   "100059",
+   "83163",
+   "146592",
+   "194353",
+   "216169"
+  ],
+  "retrieved_seq": [
+   "100059",
+   "83163",
+   "146592",
+   "194353",
+   "216169"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14628",
+  "retrieved_stored": [
+   "131277",
+   "120178",
+   "159468",
+   "193731",
+   "178022"
+  ],
+  "retrieved_seq": [
+   "131277",
+   "120178",
+   "159468",
+   "193731",
+   "178022"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07444",
+  "retrieved_stored": [
+   "229389",
+   "83755",
+   "198990",
+   "176271",
+   "192221"
+  ],
+  "retrieved_seq": [
+   "229389",
+   "83755",
+   "198990",
+   "176271",
+   "192221"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_12214",
+  "retrieved_stored": [
+   "204296",
+   "168580",
+   "187546",
+   "184152",
+   "214507"
+  ],
+  "retrieved_seq": [
+   "204296",
+   "168580",
+   "187546",
+   "184152",
+   "214507"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07224",
+  "retrieved_stored": [
+   "228281",
+   "121004",
+   "71390",
+   "85516",
+   "183264"
+  ],
+  "retrieved_seq": [
+   "228281",
+   "121004",
+   "71390",
+   "85516",
+   "183264"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07145",
+  "retrieved_stored": [
+   "182986",
+   "182948",
+   "144233",
+   "172745",
+   "120974"
+  ],
+  "retrieved_seq": [
+   "182986",
+   "182948",
+   "144233",
+   "172745",
+   "120974"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07552",
+  "retrieved_stored": [
+   "109754",
+   "117703",
+   "191484",
+   "194588",
+   "85160"
+  ],
+  "retrieved_seq": [
+   "109754",
+   "117703",
+   "191484",
+   "194588",
+   "85160"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07228",
+  "retrieved_stored": [
+   "117661",
+   "124443",
+   "81340",
+   "201628",
+   "205041"
+  ],
+  "retrieved_seq": [
+   "117661",
+   "124443",
+   "81340",
+   "201628",
+   "205041"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_18411",
+  "retrieved_stored": [
+   "71055",
+   "211721",
+   "204697",
+   "194697",
+   "199500"
+  ],
+  "retrieved_seq": [
+   "71055",
+   "211721",
+   "204697",
+   "194697",
+   "199500"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16826",
+  "retrieved_stored": [
+   "81613",
+   "190281",
+   "101065",
+   "194579",
+   "70737"
+  ],
+  "retrieved_seq": [
+   "81613",
+   "190281",
+   "101065",
+   "194579",
+   "70737"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07340",
+  "retrieved_stored": [
+   "194747",
+   "198443",
+   "200730",
+   "194484",
+   "194330"
+  ],
+  "retrieved_seq": [
+   "194747",
+   "198443",
+   "200730",
+   "194484",
+   "194330"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07630",
+  "retrieved_stored": [
+   "196091",
+   "185820",
+   "215771",
+   "194057",
+   "173337"
+  ],
+  "retrieved_seq": [
+   "196091",
+   "185820",
+   "215771",
+   "194057",
+   "173337"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07131",
+  "retrieved_stored": [
+   "110931",
+   "193859",
+   "205580",
+   "215833",
+   "194487"
+  ],
+  "retrieved_seq": [
+   "110931",
+   "193859",
+   "205580",
+   "215833",
+   "194487"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07174",
+  "retrieved_stored": [
+   "110912",
+   "198216",
+   "106437",
+   "85131",
+   "70793"
+  ],
+  "retrieved_seq": [
+   "110912",
+   "198216",
+   "106437",
+   "85131",
+   "70793"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07564",
+  "retrieved_stored": [
+   "70826",
+   "183073",
+   "176271",
+   "228561",
+   "172532"
+  ],
+  "retrieved_seq": [
+   "70826",
+   "183073",
+   "176271",
+   "228561",
+   "172532"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07540",
+  "retrieved_stored": [
+   "126090",
+   "80052",
+   "179475",
+   "191198",
+   "199085"
+  ],
+  "retrieved_seq": [
+   "126090",
+   "80052",
+   "179475",
+   "191198",
+   "199085"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07065",
+  "retrieved_stored": [
+   "76075",
+   "199336",
+   "201542",
+   "199234",
+   "200308"
+  ],
+  "retrieved_seq": [
+   "76075",
+   "199336",
+   "201542",
+   "199234",
+   "200308"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07367",
+  "retrieved_stored": [
+   "103050",
+   "100828",
+   "199392",
+   "175412",
+   "204682"
+  ],
+  "retrieved_seq": [
+   "103050",
+   "100828",
+   "199392",
+   "175412",
+   "204682"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10007",
+  "retrieved_stored": [
+   "215751",
+   "80454",
+   "143380",
+   "196731",
+   "110908"
+  ],
+  "retrieved_seq": [
+   "215751",
+   "80454",
+   "143380",
+   "196731",
+   "110908"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07587",
+  "retrieved_stored": [
+   "196884",
+   "216797",
+   "83157",
+   "216125",
+   "84947"
+  ],
+  "retrieved_seq": [
+   "196884",
+   "216797",
+   "83157",
+   "216125",
+   "84947"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_14631",
+  "retrieved_stored": [
+   "215725",
+   "168580",
+   "149303",
+   "114569",
+   "76336"
+  ],
+  "retrieved_seq": [
+   "215725",
+   "168580",
+   "149303",
+   "114569",
+   "76336"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07368",
+  "retrieved_stored": [
+   "103050",
+   "203167",
+   "70857",
+   "199645",
+   "198202"
+  ],
+  "retrieved_seq": [
+   "103050",
+   "203167",
+   "70857",
+   "199645",
+   "198202"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_19515",
+  "retrieved_stored": [
+   "103350",
+   "197429",
+   "140177",
+   "196632",
+   "81416"
+  ],
+  "retrieved_seq": [
+   "103350",
+   "197429",
+   "140177",
+   "196632",
+   "81416"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07292",
+  "retrieved_stored": [
+   "126486",
+   "82334",
+   "104285",
+   "199672",
+   "216971"
+  ],
+  "retrieved_seq": [
+   "126486",
+   "82334",
+   "104285",
+   "199672",
+   "216971"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07288",
+  "retrieved_stored": [
+   "205202",
+   "200435",
+   "173761",
+   "195169",
+   "118430"
+  ],
+  "retrieved_seq": [
+   "205202",
+   "200435",
+   "173761",
+   "195169",
+   "118430"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07171",
+  "retrieved_stored": [
+   "114561",
+   "120974",
+   "109889",
+   "76165",
+   "85670"
+  ],
+  "retrieved_seq": [
+   "114561",
+   "120974",
+   "109889",
+   "76165",
+   "85670"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16800",
+  "retrieved_stored": [
+   "190281",
+   "101065",
+   "194579",
+   "194429",
+   "166753"
+  ],
+  "retrieved_seq": [
+   "190281",
+   "101065",
+   "194579",
+   "194429",
+   "166753"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_12779",
+  "retrieved_stored": [
+   "208745",
+   "233985",
+   "175395",
+   "147264",
+   "150010"
+  ],
+  "retrieved_seq": [
+   "208745",
+   "233985",
+   "175395",
+   "147264",
+   "150010"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07264",
+  "retrieved_stored": [
+   "145963",
+   "99703",
+   "107695",
+   "199418",
+   "166973"
+  ],
+  "retrieved_seq": [
+   "145963",
+   "99703",
+   "107695",
+   "199418",
+   "166973"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07683",
+  "retrieved_stored": [
+   "197490",
+   "120983",
+   "70478",
+   "81460",
+   "199340"
+  ],
+  "retrieved_seq": [
+   "197490",
+   "120983",
+   "70478",
+   "81460",
+   "199340"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07148",
+  "retrieved_stored": [
+   "124914",
+   "191754",
+   "193771",
+   "215777",
+   "81526"
+  ],
+  "retrieved_seq": [
+   "124914",
+   "191754",
+   "193771",
+   "215777",
+   "81526"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07486",
+  "retrieved_stored": [
+   "182875",
+   "217349",
+   "184397",
+   "139619",
+   "191805"
+  ],
+  "retrieved_seq": [
+   "182875",
+   "217349",
+   "184397",
+   "139619",
+   "191805"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_18384",
+  "retrieved_stored": [
+   "175605",
+   "165922",
+   "171811",
+   "81417",
+   "149730"
+  ],
+  "retrieved_seq": [
+   "175605",
+   "165922",
+   "171811",
+   "81417",
+   "149730"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07672",
+  "retrieved_stored": [
+   "197490",
+   "81460",
+   "201425",
+   "197593",
+   "202864"
+  ],
+  "retrieved_seq": [
+   "197490",
+   "81460",
+   "201425",
+   "197593",
+   "202864"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09846",
+  "retrieved_stored": [
+   "70683",
+   "173605",
+   "228331",
+   "139803",
+   "126454"
+  ],
+  "retrieved_seq": [
+   "70683",
+   "173605",
+   "228331",
+   "139803",
+   "126454"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07056",
+  "retrieved_stored": [
+   "199336",
+   "195248",
+   "81932",
+   "76926",
+   "83323"
+  ],
+  "retrieved_seq": [
+   "199336",
+   "195248",
+   "81932",
+   "76926",
+   "83323"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_09211",
+  "retrieved_stored": [
+   "108327",
+   "189176",
+   "97557",
+   "230033",
+   "195130"
+  ],
+  "retrieved_seq": [
+   "108327",
+   "189176",
+   "97557",
+   "230033",
+   "195130"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07164",
+  "retrieved_stored": [
+   "133475",
+   "191608",
+   "120974",
+   "214265",
+   "205102"
+  ],
+  "retrieved_seq": [
+   "133475",
+   "191608",
+   "120974",
+   "214265",
+   "205102"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07176",
+  "retrieved_stored": [
+   "106801",
+   "198322",
+   "76509",
+   "192252",
+   "111297"
+  ],
+  "retrieved_seq": [
+   "106801",
+   "198322",
+   "76509",
+   "192252",
+   "111297"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_16699",
+  "retrieved_stored": [
+   "160706",
+   "204676",
+   "199702",
+   "143918",
+   "184100"
+  ],
+  "retrieved_seq": [
+   "160706",
+   "204676",
+   "199702",
+   "143918",
+   "184100"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07029",
+  "retrieved_stored": [
+   "84759",
+   "69621",
+   "215905",
+   "194478",
+   "176512"
+  ],
+  "retrieved_seq": [
+   "84759",
+   "69621",
+   "215905",
+   "194478",
+   "176512"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07285",
+  "retrieved_stored": [
+   "205202",
+   "200435",
+   "200018",
+   "200655",
+   "200152"
+  ],
+  "retrieved_seq": [
+   "205202",
+   "200435",
+   "200018",
+   "200655",
+   "200152"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07645",
+  "retrieved_stored": [
+   "185820",
+   "179594",
+   "147596",
+   "211311",
+   "200226"
+  ],
+  "retrieved_seq": [
+   "185820",
+   "179594",
+   "147596",
+   "211311",
+   "200226"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07190",
+  "retrieved_stored": [
+   "146597",
+   "217389",
+   "167451",
+   "175344",
+   "83680"
+  ],
+  "retrieved_seq": [
+   "146597",
+   "217389",
+   "167451",
+   "175344",
+   "83680"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_07480",
+  "retrieved_stored": [
+   "160204",
+   "85287",
+   "215485",
+   "191560",
+   "203080"
+  ],
+  "retrieved_seq": [
+   "160204",
+   "85287",
+   "215485",
+   "191560",
+   "203080"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "lsg_QA_10761",
+  "retrieved_stored": [
+   "81075",
+   "84792",
+   "163902",
+   "80871",
+   "81461"
+  ],
+  "retrieved_seq": [
+   "81075",
+   "84792",
+   "163902",
+   "80871",
+   "81461"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ }
+]

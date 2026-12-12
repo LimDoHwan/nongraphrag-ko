@@ -10,6 +10,7 @@ data/finlaw_ko/raw/
 data/finlaw_ko/corpus_*151.json
 data/finlaw_ko/questions_single151.json
 data/finlaw_ko/questions_multi151_*_with_hops.json
+data/admin_ko/questions_admin2_*_with_hops.json
 data/law_ko/raw/
 data/law_ko/chunks_law.json
 data/law_ko/questions_law_single.json

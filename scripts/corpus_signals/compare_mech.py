@@ -10,7 +10,7 @@ import json, statistics as st, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from verify_results import EXP, load, NAME
-from compare_corpora import data, ent_index, norm, J, C, graph_nodes, norm_node
+from compare_corpora import data, ent_index, norm, J, C, CK, graph_nodes, norm_node
 
 for name in ("admin", "finlaw"):
     P, Q = data(name)
@@ -25,7 +25,7 @@ for name in ("admin", "finlaw"):
         p2e = ent_index(name, m)
         E = {d: {norm(e) for e in p2e.get(d, [])} for q in Q for d in q["docs"]}
         caps[m] = {q["id"] for q in Q if norm(q["bridge"]) in E[q["docs"][0]] and norm(q["bridge"]) in E[q["docs"][1]]}
-    for g, folder in (("g31", f"hipporag2_{name}_full"), ("g4", f"openie_4b_{name}_full")):
+    for g, folder in (("g31", f"hipporag2_{CK[name]}_full"), ("g4", f"openie_4b_{CK[name]}_full")):
         E = {}
         for q in Q:
             for d in q["docs"]:

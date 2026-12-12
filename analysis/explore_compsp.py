@@ -11,14 +11,16 @@ compsp +조정 : comp와 같은 검색 조정 6종(dense-seed 0.5/1.0 × PRF 없
 같은 조정의 comp 행과만 비교하고, compsp 기본과는 R@5(응답과 무관)로 비교한다.
 실험 코드: scripts/explore_compsp/ (README 참조).
 
-원고 대응(원고 34단계 번호, 2026-12-10): <표 21> H2 검정 결과: compsp(A) 대 comp·noun(B), GPT-Acc(짝 비교 acc 표의 compsp 대 comp·noun 행),
-통합 결과표(RESULTS.md)의 ☆ 행, 부록 A <표 41>, <표 43>.
+원고 대응(원고 39단계 번호, 2026-12-12): <표 21> H2 검정 결과: compsp(A) 대 comp·noun(B), GPT-Acc(짝 비교 acc 표의 compsp 대 comp·noun 행),
+통합 결과표(RESULTS.md)의 ☆ 행, 부록 A <표 38>(gazcompsp, wiki_ko·admin single). compsp 대 LLM 증류 사전(부록 A <표 37>)은
+hypothesis_revision_tests.py. compsp의 검색 조정 효과(34단계 부록 A <표 43>)는 39단계에서 원고에서 빠졌다.
+행정문서 다중 도약(admin full·hard)은 새 집합(2026-12-12)에서 실행한 compsp·compsp + dense0.5 + PRF(문장)만 값이 있다(나머지 칸은 —).
 
 실행: python analysis/explore_compsp.py
 """
 import csv
 
-from common import RESULTS, ROOT, load, mcnemar, fmt_p, rate, system
+from common import RESULTS, ROOT, has, load, mcnemar, fmt_p, rate, system
 
 DATASETS = ["wiki_ko", "admin_single", "admin_full", "admin_hard"]
 EXPLORE = list(csv.DictReader(open(ROOT / "analysis" / "systems_explore.csv", encoding="utf-8")))
@@ -36,17 +38,32 @@ def row(name):
     return EX[name] if name in EX else system(name)
 
 
+def avail(name, d, metric):
+    """admin full·hard(새 집합)는 실행한 조건만 있다. 검색만 있는 comp 검색 조정 구성은 R@5 만"""
+    return has(row(name), d, answers=(metric != "r5"))
+
+
+def cell(name, d, metric):
+    if not avail(name, d, metric):
+        return "—"
+    v = rate(load(row(name), d), metric)
+    return "—" if v is None else f"{v:.3f}"
+
+
 def table(metric, datasets):
     print(f"\n### {metric}\n")
     print("| 시스템 | " + " | ".join(datasets) + " |")
     print("|:--|" + "--:|" * len(datasets))
     for name in [r["name"] for r in EXPLORE] + BASE:
-        print(f"| {name} | " + " | ".join(f"{rate(load(row(name), d), metric):.3f}" for d in datasets) + " |")
+        print(f"| {name} | " + " | ".join(cell(name, d, metric) for d in datasets) + " |")
 
 
 def compare(a, b, metric, datasets):
     cells = []
     for d in datasets:
+        if not (avail(a, d, metric) and avail(b, d, metric)):
+            cells.append("—")
+            continue
         _, _, bb, cc, diff, _, p = mcnemar(load(row(a), d), load(row(b), d), metric)
         cells.append(f"{diff:+.1f}%p ({bb}/{cc}, p={fmt_p(p)})")
     print(f"| {a} 대 {b} | " + " | ".join(cells) + " |")

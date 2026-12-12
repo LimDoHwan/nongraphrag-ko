@@ -118,6 +118,10 @@ def sources4():
         # 주의: --groups N 을 다시 돌리면 이 묶음의 답 파일을 모두 새로 써서 gpt4o 판정 필드가 지워진다. 판정 뒤에는 다시 돌리지 않는다.
         d = json.load(open(f, encoding="utf-8"))
         yield "N_finlaw", d["system"], d["dataset"], [(x["id"], x["retrieved"]) for x in d["items"]]
+    for f in sorted((RES / "p1_retrieval").glob("admin2_*_admin2_*.json")):   # 행정문서 새 다중 도약(2026-12-11, 공유 문서 115절, scripts/admin2/a2_*.py)
+        # 주의: --groups O 를 다시 돌리면 이 묶음의 답 파일을 모두 새로 써서 gpt4o 판정 필드가 지워진다. 판정 뒤에는 다시 돌리지 않는다.
+        d = json.load(open(f, encoding="utf-8"))
+        yield "O_admin2", d["system"], d["dataset"], [(x["id"], x["retrieved"]) for x in d["items"]]
     for f in sorted((RES / "p1_retrieval").glob("sub2_*.json")):   # 229문항(111 + Sonnet 작성 118), 문서 3,226개
         d = json.load(open(f, encoding="utf-8"))
         yield "C_sub2", f"sub2-{d['system']}", "admin_sub2", [(x["id"], x["retrieved"]) for x in d["items"]]
@@ -144,6 +148,11 @@ def main():
             qs[ds] = {str(q["id"]): q for q in Q}
     if args.groups and any(g.startswith("N") for g in args.groups):   # 금융·법률(151) 세 집합(full·hard 코퍼스 같음, single 은 다른 코퍼스)
         for ds in ("finlaw_single", "finlaw_full", "finlaw_hard"):
+            P, Q = load_dataset(ds)
+            texts[ds] = {str(p["id"]): p["text"] for p in P}
+            qs[ds] = {str(q["id"]): q for q in Q}
+    if args.groups and any(g.startswith("O") for g in args.groups):   # 행정문서 새 다중 도약(full·hard 코퍼스 같음, 11,072문단)
+        for ds in ("admin2_full", "admin2_hard"):
             P, Q = load_dataset(ds)
             texts[ds] = {str(p["id"]): p["text"] for p in P}
             qs[ds] = {str(q["id"]): q for q in Q}

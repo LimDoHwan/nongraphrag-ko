@@ -1,6 +1,9 @@
 """H4: dense 가중치(pnw) 스윕 분석 (2026-10-18, admin R@5, 검색만).
 
-입력: results/track_02/pnw_sweep/{추출}[_prf]_{집합}.json  (scripts/pnw_sweep/pnw_sweep.py 출력, pnw 별 문항 상위 5개)
+입력(2026-12-12부터, 공유 문서 132절): 한 스레드 계수 시험(scripts/admin2/a11_seq_sweep.py 출력, pnw 별 문항 상위 5개)
+  - admin full·hard(새 다중 도약 집합 312·87문항): results/track_02/pnw_sweep_admin2_seq1/{추출}[_prf]_admin2_{full|hard}.json
+  - admin single: results/track_02/pnw_sweep_seq1/{추출}[_prf]_admin_single.json
+  (옛 4스레드 계수 시험 results/track_02/pnw_sweep/ 는 옛 집합과 함께 뺐다. git 이력 d33fc60 까지에 있음)
 - R@5 곡선(추출 방식 × pnw × single·full·hard)과 Vanilla 기준선
 - 추출 방식별 full R@5 최고 pnw (같은 값이면 가장 작은 pnw)
 - 정확 McNemar(양측) + 95% CI: ① 최고점 대비 그보다 큰 pnw (최고점을 결과로 골랐으므로 탐색적)
@@ -8,15 +11,17 @@
 - 질문 엔티티가 없어 밀집 검색으로 대체된 문항 수, pnw 0에서 시작 벡터가 비어 전역 PageRank가 된 문항 수
 다중 비교 보정 없음.
 
-원고 대응(원고 34단계 번호, 2026-12-10): <표 26>의 최고 계수·①·③ 열, <그림 4>. 계수별 R@5 곡선(single·full·hard)은 원고 28단계까지 부록 F에 실었고, 29단계부터는 원고에 싣지 않아 이 스크립트의 출력이 원자료이다. 2026-10-28 가설 재정의로 H5의 주 근거(대 Vanilla 검정·판정표는 h5_tests.py).
+원고 대응(원고 39단계 번호, 2026-12-12): <표 26>의 최고 계수·①·③ 열, <그림 4>. 계수별 R@5 곡선(single·full·hard)은 원고 28단계까지 부록 F에 실었고, 29단계부터는 원고에 싣지 않아 이 스크립트의 출력이 원자료이다. 2026-10-28 가설 재정의로 H5의 주 근거(대 Vanilla 검정·판정표는 h5_tests.py).
 
 실행: python analysis/pnw_sweep.py
 """
 import json
 
-from common import RESULTS, fmt_p, load, mcnemar
+from common import RESULTS, _admin2_supporting, fmt_p, load, mcnemar
 
-SWEEP = RESULTS / "pnw_sweep"
+SWEEP = {"admin_single": (RESULTS / "pnw_sweep_seq1", "admin_single"),
+         "admin_full": (RESULTS / "pnw_sweep_admin2_seq1", "admin2_full"),
+         "admin_hard": (RESULTS / "pnw_sweep_admin2_seq1", "admin2_hard")}
 SETS = ["admin_single", "admin_full", "admin_hard"]
 NAMES = {"comp": "comp", "noun": "noun", "gazcomp": "gazcomp(PMI)", "gazcomp_llm4b": "4B 증류",
          "gazcomp_llm": "31B 증류", "compsp": "compsp (탐색)"}
@@ -24,6 +29,10 @@ BASE_P = "0.05"
 
 
 def supporting(ds):
+    if ds != "admin_single":
+        sup = _admin2_supporting()
+        ids = {i for i in load("Vanilla RAG", ds)}
+        return {i: sup[i] for i in ids}
     rows = json.load(open(RESULTS / f"vanillarag_{ds}" / "predictions.json", encoding="utf-8"))
     return {r["id"]: set(map(str, r["supporting"])) for r in rows}
 
@@ -38,7 +47,8 @@ def r5map(top5, ds):
 def load_sweep(extract, prf):
     out, meta = {}, {}
     for d in SETS:
-        f = SWEEP / f"{extract}{'_prf' if prf else ''}_{d}.json"
+        folder, name = SWEEP[d]
+        f = folder / f"{extract}{'_prf' if prf else ''}_{name}.json"
         if not f.exists():
             return None, None
         j = json.load(open(f, encoding="utf-8"))
@@ -74,7 +84,9 @@ def report(prf):
         best_tbl.append((name, best, ties, S, pnws))
         print(f"\n## {name}\n")
         print(f"질문 엔티티 없음(밀집 검색 대체): " + ", ".join(f"{d} {meta[d]['no_seed_questions']}/{meta[d]['n']}" for d in SETS)
-              + " · pnw 0에서 전역 PageRank: " + ", ".join(f"{d} {meta[d]['empty_reset_global_pagerank']['0']}" for d in SETS))
+              + " · pnw 0에서 전역 PageRank: " + ", ".join(
+                  f"{d} {meta[d]['empty_reset_global_pagerank']['0'] if 'empty_reset_global_pagerank' in meta[d] else '기록 없음'}"
+                  for d in SETS))
         print(f"\nfull 최고 pnw = **{best}**" + (f" (같은 값: {', '.join(ties)})" if len(ties) > 1 else "") + "\n")
         print("| pnw | single | full | hard | single 대 0.05 | full 대 0.05 | hard 대 0.05 |")
         print("|--:|--:|--:|--:|:--|:--|:--|")
@@ -99,12 +111,14 @@ def report(prf):
               + " | ".join(f"{rate(S[d][best]):.3f}" for d in SETS) + " |")
 
 
-CONFIRM = {  # 확인용 GPT-Acc 점(◆ 조건: 31B, QA_SYS, 출력 한도 2,000, gpt-4o). 0.05 는 논문 ◆ 행
-    "comp": {"0.05": "linearrag-new-comp", "0.5": "linearrag-new-comp-sweep-pnw0.5",
-             "1.0": "linearrag-new-comp-sweep-pnw1.0"},
-    "4B 증류": {"0.05": "linearrag-new-gazcomp-llm4b", "0.2": "linearrag-new-gazcomp_llm4b-sweep-pnw0.2",
-               "1.0": "linearrag-new-gazcomp_llm4b-sweep-pnw1.0"},
+# 확인용 GPT-Acc 점(◆ 조건: 31B, QA_SYS, 출력 한도 2,000, gpt-4o). 한 스레드 계수 시험의 full 최고 계수(scripts/admin2/a12_seq_answers.py h4,
+# results/track_02/admin2_seq1/h4_peaks.json)와 기본값 0.05. 0.05 점도 계수 시험의 상위 5로 응답을 다시 생성했다(공유 문서 128.6-2)
+CONFIRM = {
+    "comp": {"0.05": "linearrag-new-comp-sweepseq1-pnw0.05", "1.0": "linearrag-new-comp-sweepseq1-pnw1.0"},
+    "4B 증류": {"0.05": "linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.05", "0.7": "linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.7"},
 }
+# admin single 의 저장된 기본 행(◆ 시스템의 결과, 4스레드 검색): 4B 증류의 single 칸이 기준에 따라 판정이 갈리므로 함께 보인다(공유 문서 130.3-3)
+STORED_BASE = {"comp": "comp", "4B 증류": "gazcomp(4B 증류 NER+RE)"}
 
 
 def confirm():
@@ -112,8 +126,10 @@ def confirm():
     print("\n# H4 확인용 GPT-Acc (◆ 조건, PRF 끔)\n")
     print("| 추출 | pnw | single | full | hard | single 대 0.05 | full 대 0.05 | hard 대 0.05 |")
     print("|:--|--:|--:|--:|--:|:--|:--|:--|")
+    res_all = {}
     for name, pts in CONFIRM.items():
-        res = {p: {d: load({"admin_folder": f, "wiki_folder": f}, d) for d in SETS} for p, f in pts.items()}
+        res = {p: {d: load({"name": f, "admin_folder": f, "wiki_folder": f}, d) for d in SETS} for p, f in pts.items()}
+        res_all[name] = res
         for p in pts:
             vals = " | ".join(f"{sum(v['acc'] for v in res[p][d].values()) / len(res[p][d]):.3f}" for d in SETS)
             vs = []
@@ -125,6 +141,17 @@ def confirm():
                 s = "**" if pv < 0.05 else ""
                 vs.append(f"{s}{diff:+.1f}{s} ({bb}/{cc}, p={fmt_p(pv)})")
             print(f"| {name} | {p} | {vals} | " + " | ".join(vs) + " |")
+    print("\n0.05 행은 계수 시험의 기본값 상위 5로 응답을 다시 생성한 값이다. admin single 에서 저장된 기본 행(◆ 시스템)과 견주면:\n")
+    print("| 추출 | 최고점 | single 최고점 | 저장된 기본 행 | 차이 (b/c, p) | 대 Vanilla RAG (차이 [95% CI], p) |")
+    print("|:--|--:|--:|--:|:--|:--|")
+    van = load("Vanilla RAG", "admin_single")
+    for name, res in res_all.items():
+        peak = [p for p in CONFIRM[name] if p != BASE_P][0]
+        top, stored = res[peak]["admin_single"], load(STORED_BASE[name], "admin_single")
+        ra, rb, bb, cc, diff, _, pv = mcnemar(top, stored, "acc")
+        va, vb, vbb, vcc, vd, (lo, hi), vp = mcnemar(top, van, "acc")
+        print(f"| {name} | {peak} | {ra:.3f} | {rb:.3f} | {diff:+.1f} ({bb}/{cc}, p={fmt_p(pv)}) | "
+              f"{va:.3f} 대 {vb:.3f}: {vd:+.1f} [{lo:+.1f}, {hi:+.1f}] (p={fmt_p(vp)}) |")
 
 
 if __name__ == "__main__":

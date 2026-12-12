@@ -3,8 +3,8 @@
 H4. 질의–문단 유사도의 가중 계수(pnw)를 원논문 기본값(0.05)보다 높이면 단일 도약 검색은 그래프 없는
     밀집 검색 수준까지 개선되지만, 다중 도약 검색은 일정 수준까지만 함께 개선되고 그 이상에서는 저하된다.
 
-입력: results/track_02/pnw_sweep/{추출}[_prf]_{집합}.json (pnw_sweep.py와 같음), Vanilla RAG 문항별 결과,
-      확인용 ◆ 응답(pnw_sweep.CONFIRM). 새 검색·응답 생성 없음.
+입력: 한 스레드 계수 시험 results/track_02/pnw_sweep_admin2_seq1/(admin full·hard, 새 집합 312·87문항)·pnw_sweep_seq1/(admin single)
+      (pnw_sweep.py와 같음, 2026-12-12), Vanilla RAG 문항별 결과, 확인용 ◆ 응답(pnw_sweep.CONFIRM). 새 검색·응답 생성 없음.
 
   R5  단일 도약: 8개 계열 × pnw 11개의 admin single R@5 대 Vanilla RAG. 판정용 칸은 계열별 full 최고점
       (full R@5 최고, 같은 값이면 가장 작은 pnw). 확인용 GPT-Acc는 ◆ 응답이 있는 6개 점만 Vanilla ◆와 비교
@@ -18,7 +18,7 @@ H4. 질의–문단 유사도의 가중 계수(pnw)를 원논문 기본값(0.05)
 정확 McNemar(양측), 95% CI는 짝지은 비율 차이의 정규 근사(common.mcnemar). 차이는 A − B (%p). 다중 비교 보정 없음.
 최고점은 full R@5를 보고 고른 점이므로 ①·② 검정은 탐색적이다.
 
-원고 대응(원고 34단계 번호, 2026-12-10): 제4장 제5절 1항 <표 26>(R6 판정표, ③의 2.0·5.0 비교 포함, R13 ④), R7 부트스트랩(제4장 제5절 1항의 문단, 원고에서 빠진 표).
+원고 대응(원고 39단계 번호, 2026-12-12): 제4장 제5절 1항 <표 26>(R6 판정표, ③의 2.0·5.0 비교 포함, R13 ④), R7 부트스트랩(제4장 제5절 1항의 문단, 원고에서 빠진 표).
 
 실행: python analysis/h5_tests.py
 """

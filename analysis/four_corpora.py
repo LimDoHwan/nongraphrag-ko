@@ -3,9 +3,10 @@
 원고 제4장 제6절 6항의 밀집 검색 대비 새로 맞힘/잃음(원고 33단계 <표 47>, 34단계에서 원고에서 빠진 표). 원고 쪽 tools/multi151/four_corpora.py 를 저장소 경로로 옮긴 것이다(README 9절).
 실행: cd analysis && python four_corpora.py"""
 import json
-from corpora_common import RES
+from corpora_common import ADMIN2, RES
 def load(s, ds):
-    p = RES / f"{s}_{ds}" / "predictions.json"
+    # 행정문서 다중 도약은 2026-12-12부터 새 집합(312문항, 한 스레드 값, admin2_seq1/)
+    p = RES / "admin2_seq1" / f"{s}_{ADMIN2[ds]}.json" if ds in ADMIN2 else RES / f"{s}_{ds}" / "predictions.json"
     return {r["id"]: r for r in json.loads(p.read_text(encoding="utf-8"))} if p.exists() else None
 both = lambda r: set(map(str, r["supporting"])) <= set(map(str, r["retrieved"]))
 SETS = [("위키", "wiki_ko", "wiki_ko_v2"), ("행정문서", "admin_full", None), ("금융·법률", "finlaw_full", None), ("판례", "law_multi", None)]

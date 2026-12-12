@@ -5,7 +5,8 @@ import json, statistics as st
 from pathlib import Path
 C = Path(__file__).resolve().parents[2] / "cache/track_02"   # 다시 만든 색인 캐시(linrag_{nnp,noun,comp}_*)
 J = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
-for nm, key in (("위키", "wiki_ko_v2"), ("행정문서", "admin_full"), ("금융·법률", "finlaw_full"), ("판례", "law_full")):
+# 2026-12-12(공유 문서 132절): 행정문서는 새 다중 도약 집합의 코퍼스(11,072문단, 색인 캐시 linrag_*_admin2_full)
+for nm, key in (("위키", "wiki_ko_v2"), ("행정문서", "admin2_full"), ("금융·법률", "finlaw_full"), ("판례", "law_full")):
     out = [f"{nm:6s}"]
     stats = {}
     for m in ("nnp", "noun", "comp"):

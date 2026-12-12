@@ -2,14 +2,22 @@
 
 학과 제출 자료의 "데이터 파일(CSV)"용으로, 원고 검정에 쓴 문항별 결과를 긴 형식(한 행 = 집합 × 시스템 × 문항)으로 낸다.
 열 설명(데이터 딕셔너리)은 analysis/item_level_data_dictionary.md이며, 출력 폴더에 데이터딕셔너리.md로 함께 복사한다.
-표 번호는 원고 34단계(36단계도 같음)의 번호이다.
+표 번호는 원고 39단계의 번호이다(이 파일이 가리키는 <표 19>·<표 26>~<표 28>·<표 33>은 34단계와 같다).
+
+2026-12-12(공유 문서 132절): admin full·hard 는 행정문서 다중 도약의 새 집합(312·87문항, 한 스레드 값, results/track_02/admin2_seq1/)으로 바꿨다.
+  - 새 집합에서 실행한 시스템만 행이 있다(10개 비교 시스템 + compsp + compsp + dense0.5 + PRF(문장)). 응답 없이 검색만 있는
+    comp 검색 조정 다섯 구성은 r5 만 있고 gpt_acc·contain 은 빈칸이다.
+  - 스윕은 한 스레드 계수 시험(pnw_sweep_admin2_seq1/, admin single 은 pnw_sweep_seq1/), 스윕 확인용은 그 계수 시험의
+    full 최고 계수와 기본값 0.05(comp 0.05·1.0, 4B 증류 사전 0.05·0.7).
+  - 옛 집합(279·103문항)과 옛 4스레드 스윕의 행은 뺐다(2026-11-02·12-10에 낸 파일의 그 부분은 git 이력에 있음).
 
 - 문항별결과_시스템.csv : 통합 결과표(RESULTS.md)의 51행(41개 시스템 + ☆ 탐색 조건 10개) × wiki_ko·admin 4개 집합(원고 <표 19>의 행은 모두 여기에 들어 있다),
                           이어서 금융·법률 문서 11개 시스템 × 3개 집합(<표 27>), 판례 13개 시스템 × 3개 집합(<표 28>)
 - 문항별결과_스윕.csv   : 문단 가중 계수 스윕, 8개 계열 × 계수 11단계 × 집합의 R@5. admin 3개 집합(<표 26>) 다음에 금융·법률 3개·판례 3개 집합(<표 33>)
-- 문항별결과_스윕확인용.csv : 스윕 중 GPT-Acc를 확인용으로 낸 4개 점(comp 0.5·1.0, 4B 증류 사전 0.2·1.0) × admin 3개 집합
+- 문항별결과_스윕확인용.csv : 스윕 중 GPT-Acc를 확인용으로 낸 4개 점(comp 0.05·1.0, 4B 증류 사전 0.05·0.7) × admin 3개 집합
 
-wiki_ko·admin 부분은 2026-11-02(그래프 두 행은 2026-12-07)에 낸 파일과 같다. 두 코퍼스의 행은 그 뒤에 붙는다.
+문항별결과_시스템.csv 의 wiki_ko·admin single 부분은 2026-11-02(그래프 두 행은 2026-12-07)에 낸 파일과 같다. 두 코퍼스의 행은 그 뒤에 붙는다.
+admin 스윕(single 포함)과 스윕 확인용은 2026-12-12부터 한 스레드 계수 시험의 값이다.
 판례 hard는 원고 정의(law_multi 가운데 Vanilla RAG 상위 5에 판례 B가 없는 260문항, data/law_ko/questions_law_hard_ids.json)로 law_multi 결과에서 자른다.
 판례 단일 도약은 정답이 문장형이라 원고가 Contain을 내지 않으므로 contain 칸을 비운다.
 
@@ -27,7 +35,7 @@ import shutil
 from collections import defaultdict
 from pathlib import Path
 
-from common import DATASETS, RESULTS, ROOT, load, systems
+from common import DATASETS, RESULTS, ROOT, _admin2_supporting, has, load, systems
 
 EXPLORE = list(csv.DictReader(open(ROOT / "analysis" / "systems_explore.csv", encoding="utf-8")))
 # 탐색 행 중 ◆와 같은 응답 조건(출력 한도 2,000)으로 생성한 행 (integrated_table.py와 같음)
@@ -45,8 +53,13 @@ SERIES = {
     "comp_prf": ("comp + PRF(문장)", 1, "comp"),
     "gazcomp_llm4b_prf": ("4B 증류 사전 + PRF(문장)", 1, "gazcomp(4B 증류 NER+RE)"),
 }
-CONFIRM = [("comp", "comp", "0.5"), ("comp", "comp", "1.0"),
-           ("gazcomp_llm4b", "4B 증류 사전", "0.2"), ("gazcomp_llm4b", "4B 증류 사전", "1.0")]
+# 한 스레드 계수 시험의 확인용 점(admin2_seq1/{폴더}_{집합}.json). 0.05 도 계수 시험의 상위 5로 응답을 다시 생성한 것이다
+CONFIRM = [("linearrag-new-comp-sweepseq1-pnw0.05", "comp", "0.05"), ("linearrag-new-comp-sweepseq1-pnw1.0", "comp", "1.0"),
+           ("linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.05", "4B 증류 사전", "0.05"),
+           ("linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.7", "4B 증류 사전", "0.7")]
+# 스윕 파일: admin single 은 pnw_sweep_seq1/{접두}_admin_single.json, full·hard 는 pnw_sweep_admin2_seq1/{접두}_admin2_{full|hard}.json
+ADMIN_SWEEP = {"admin_single": ("pnw_sweep_seq1", "admin_single"), "admin_full": ("pnw_sweep_admin2_seq1", "admin2_full"),
+               "admin_hard": ("pnw_sweep_admin2_seq1", "admin2_hard")}
 
 # 금융·법률 문서와 판례(원고 제4장 제6절). 결과 폴더는 analysis/systems_corpora.csv, 시스템 번호·이름은 wiki_ko·admin 행과 같게 맞춘다.
 CORPORA = list(csv.DictReader(open(ROOT / "analysis" / "systems_corpora.csv", encoding="utf-8")))
@@ -80,6 +93,9 @@ def system_rows():
 
 
 def supporting(ds):
+    if ds != "admin_single":
+        sup = _admin2_supporting()
+        return {i: sup[i] for i in load("Vanilla RAG", ds)}
     rows = json.load(open(RESULTS / f"vanillarag_{ds}" / "predictions.json", encoding="utf-8"))
     return {r["id"]: set(map(str, r["supporting"])) for r in rows}
 
@@ -151,8 +167,10 @@ def main():
     rows = []
     for no, name, group, tokens, row in system_rows():
         for d in DATASETS:
-            for qid, v in sorted(load(row, d).items()):
-                rows.append([d, no, name, group, tokens, qid, int(v["acc"]), int(v["contain"]), b(v["r5"])])
+            if not has(row, d, answers=False):   # admin full·hard: 새 집합에서 실행하지 않은 시스템
+                continue
+            for qid, v in sorted(load(row, d).items()):   # 검색만 있는 구성은 gpt_acc·contain 이 빈칸
+                rows.append([d, no, name, group, tokens, qid, b(v["acc"]), b(v["contain"]), b(v["r5"])])
     for corpus, no, name, group, fld in corpus_system_rows():   # 금융·법률 문서, 판례 (응답 조건은 ◆와 같음)
         for d in CORPUS_SETS[corpus]:
             for qid, v in sorted(corpus_load(fld, d).items()):
@@ -166,7 +184,8 @@ def main():
     rows = []
     for key, (series, prf, base) in SERIES.items():
         for d in SETS:
-            j = json.load(open(RESULTS / "pnw_sweep" / f"{key}_{d}.json", encoding="utf-8"))
+            folder, src = ADMIN_SWEEP[d]
+            j = json.load(open(RESULTS / folder / f"{key}_{src}.json", encoding="utf-8"))
             for pnw, top in j["top5"].items():
                 for qid, t in sorted(top.items()):
                     rows.append([d, series, base, prf, pnw, qid, int(sup[d][qid] <= set(map(str, t[:5])))])
@@ -186,8 +205,8 @@ def main():
 
     # 3. 스윕 확인용 GPT-Acc (◆와 같은 응답 조건)
     rows = []
-    for key, series, pnw in CONFIRM:
-        row = {"wiki_folder": "", "admin_folder": f"linearrag-new-{key}-sweep-pnw{pnw}"}
+    for fld, series, pnw in CONFIRM:
+        row = {"name": fld, "wiki_folder": "", "admin_folder": fld}
         for d in SETS:
             for qid, v in sorted(load(row, d).items()):
                 rows.append([d, series, pnw, qid, int(v["acc"]), int(v["contain"]), b(v["r5"])])
@@ -207,6 +226,10 @@ def verify(out, ref_name="appendix_b.csv", label="통합 결과표"):
     with open(out / "문항별결과_시스템.csv", encoding="utf-8-sig") as f:
         for r in csv.DictReader(f):
             a = agg[(r["system"], r["dataset"])]
+            if r["gpt_acc"] == "":   # 검색만 있는 구성(r5 만)
+                a[4] += int(r["r5"])
+                a[5] += 1
+                continue
             a[0] += 1
             a[1] += int(r["gpt_acc"])
             if r["contain"] != "":

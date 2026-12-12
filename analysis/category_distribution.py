@@ -1,14 +1,14 @@
-"""평가 집합의 카테고리 분포(정답 근거 문서 기준) (2026-12-10, 공유 문서 106절).
+"""평가 집합의 카테고리 분포(정답 근거 문서 기준) (2026-12-10, 공유 문서 106절; 2026-12-12 새 행정문서 다중 도약 집합으로 바꿈, 132절).
 
-원고 34단계 제3장 제2절 2항의 "카테고리 분포" 문단(원고 33단계의 <표 10>, 34단계에서 원고에서 빠진 표)의 값을 낸다.
-원고에는 admin full의 값만 남아 있고, 이 스크립트는 admin hard와 admin single도 함께 센다.
+원고 39단계 제3장 제2절 2항의 "카테고리 분포" 문단(원고 33단계의 <표 10>, 34단계에서 원고에서 빠진 표)의 값을 낸다.
+원고에는 admin full의 값(서로 다른 정답 문서 620개 가운데 많은 넷과 적은 둘)만 남아 있고, 이 스크립트는 admin hard와 admin single도 함께 센다.
 
 카테고리는 AI 허브 원천의 문서 분류(doc_class)이다. 공개 파일에는 문서 분류가 없으므로 다시 세려면 원천에서 복원한
 data/admin_ko/docs_train.json, docs_val.json 이 있어야 한다(재현 수준 ②: README 2절의 1~3단계 중 load_raw 까지).
 그 파일이 없으면 저장된 집계(results/track_02/category_distribution.csv)를 읽어 보여 준다.
 
-세는 단위: 질의마다의 정답 근거 문서. admin full 279문항 × 2 = 558, admin hard 103문항 × 2 = 206,
-admin single 300문항 × 1 = 300. 같은 문서가 여러 질의의 정답이면 그만큼 센다(코퍼스의 고유 정답 문서 수와 다를 수 있다).
+세는 단위: 서로 다른 정답 근거 문서(원고 39단계와 같음). admin full 312문항의 정답 문서 620개, admin hard 87문항의 정답 문서,
+admin single 300문항의 정답 문서 300개. 2026-12-10판(옛 집합 279문항)은 질의마다 센 값(558)이었다.
 
 실행: python analysis/category_distribution.py                 # 복원 파일이 있으면 세고, 없으면 저장된 집계를 보여 준다
       python analysis/category_distribution.py --save          # 센 값을 results/track_02/category_distribution.csv 에 쓴다
@@ -24,19 +24,19 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "admin_ko"
 SAVED = ROOT / "results" / "track_02" / "category_distribution.csv"
 SETS = ("admin_full", "admin_hard", "admin_single")
-# 원고에 남은 값(제3장 제2절 2항, admin full): 대조용
-MANUSCRIPT_FULL = {"국토관리": 112, "공공행정": 110, "과학기술": 109, "환경기상": 77, "산업고용": 9, "문화관광": 7}
+# 원고에 남은 값(39단계 제3장 제2절 2항, admin full의 서로 다른 정답 문서 620개): 대조용
+MANUSCRIPT_FULL = {"과학기술": 162, "국토관리": 118, "환경기상": 116, "공공행정": 112, "산업고용": 6, "문화관광": 4}
 
 
 def gold_docs():
-    """집합마다 질의별 정답 근거 문서 ID 목록(중복 포함)."""
-    full = json.load(open(DATA / "questions_anchored.json", encoding="utf-8"))
-    hard = json.load(open(DATA / "questions_admin_hard.json", encoding="utf-8"))
+    """집합마다 서로 다른 정답 근거 문서 ID 집합. admin full·hard 는 새 다중 도약 집합(questions_admin2_*.json)."""
+    full = json.load(open(DATA / "questions_admin2_full.json", encoding="utf-8"))
+    hard = json.load(open(DATA / "questions_admin2_hard.json", encoding="utf-8"))
     single = json.load(open(DATA / "questions_admin_single_ids.json", encoding="utf-8"))  # [문항 ID, 정답 문서 ID, ...]
     return {
-        "admin_full": [str(p) for q in full for p in q["supporting_facts"]],
-        "admin_hard": [str(p) for q in hard for p in q["supporting_facts"]],
-        "admin_single": [str(r[1]) for r in single],
+        "admin_full": sorted({str(p) for q in full for p in q["supporting_facts"]}),
+        "admin_hard": sorted({str(p) for q in hard for p in q["supporting_facts"]}),
+        "admin_single": sorted({str(r[1]) for r in single}),
     }
 
 
@@ -78,7 +78,7 @@ def main():
                 for r in csv.DictReader(open(SAVED, encoding="utf-8"))]
         src = f"복원 파일이 없어 저장된 집계({SAVED.relative_to(ROOT)})를 읽음"
 
-    print(f"# 평가 집합의 카테고리 분포 (정답 근거 문서 기준, {src})\n")
+    print(f"# 평가 집합의 카테고리 분포 (서로 다른 정답 근거 문서 기준, {src})\n")
     print("| 카테고리 | admin full | admin hard | admin single |")
     print("|:--|--:|--:|--:|")
     for r in rows:

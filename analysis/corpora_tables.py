@@ -1,7 +1,8 @@
 """원고 제4장 제6절 <표 27>·<표 28>(시스템별 성능), <표 29>~<표 32>(H1, H2 (가)·(나), H3 (가)와 증류 사전 대 그래프),
 제6절 4항의 (나) 비교의 값을 결과 파일에서 낸다(읽기만). 원고 쪽 tools/ms33/gen_tables.py 를 저장소 경로로 옮긴 것이다(README 9절).
 실행: cd analysis && python corpora_tables.py   (출력이 원고 쪽 out_tables.txt 와 같아야 한다)
-판례 hard는 행정문서·금융·법률과 같은 정의(밀집 검색 상위 5에 판례 B 없음, 260문항)로 다중 도약 결과에서 자른다."""
+판례 hard는 행정문서·금융·법률과 같은 정의(밀집 검색 상위 5에 판례 B 없음, 260문항)로 다중 도약 결과에서 자른다.
+2026-12-12: 끝에 행정문서(새 다중 도약 집합 312·87문항, 한 스레드 값) 블록을 더했다(<표 30>의 admin full 행과 세 코퍼스의 hard 비교). 앞의 출력은 그대로다."""
 import json
 from corpora_common import ROOT as EXP, RES, RT, mcnemar
 SYS = [("vanillarag", "Vanilla RAG"), ("graphrag-org-fix", "HippoRAG2 (31B)"), ("graphrag-4b-fix", "HippoRAG2 (4B)"),
@@ -114,5 +115,32 @@ block("금융·법률 H3 (가)", [(C, G31), (PMI, G31), (PMI, D4), (PMI, D31), (
 block("금융·법률 H3 (가) 검색", [(C, G31), (PMI, G31)], rr, FSETS)
 block("금융·법률 증류 대 그래프", [(D31, G31), (D4, G31), (D31, G4), (D4, G4)], acc, FSETS)
 for lab, k, ids in FSETS:
+    cand = max((NNP, NO, C, PMI), key=lambda s: (sum(acc[s][k][i] for i in ids), -[NNP, NO, C, PMI].index(s)))
+    print(f"  최고 호출 0회 후보 {lab}: {N[cand]}", " | ".join(f"{N[l]} {cmp(acc[l][k], acc[cand][k], ids)}" for l in (G31, G4, D31, D4)))
+
+# ---------- 행정문서 (2026-12-12 추가, 공유 문서 132절: <표 30>의 admin full 행과 hard 비교, <표 29>·<표 32> 꼴의 비교를 같은 형식으로)
+# admin full·hard 는 새 다중 도약 집합(312·87문항, 한 스레드 값, results/track_02/admin2_seq1/), hard 는 full 의 결과에서 자른다
+from corpora_common import pred as pred_admin   # noqa: E402
+AF = sorted(pred_admin("vanillarag", "admin_full")); AH = sorted(pred_admin("vanillarag", "admin_hard")); AS = sorted(pred("vanillarag", "admin_single"))
+print("\n행정문서: single", len(AS), "full", len(AF), "hard", len(AH))
+aa, ar = {}, {}
+print("[행정문서 개관] 시스템 | single GPT-Acc R@5 | full GPT-Acc R@5 | hard GPT-Acc R@5")
+for s, nm in SYS:
+    ps, pf = pred(s, "admin_single"), pred_admin(s, "admin_full")
+    assert all(pf[i] == x for i, x in pred_admin(s, "admin_hard").items())
+    aa[s] = {"s": {i: bool(ps[i]["gpt4o"]) for i in AS}, "m": {i: bool(pf[i]["gpt4o"]) for i in AF}}
+    ar[s] = {"s": {i: set(map(str, ps[i]["supporting"])) <= set(map(str, ps[i]["retrieved"][:5])) for i in AS},
+             "m": {i: set(map(str, pf[i]["supporting"])) <= set(map(str, pf[i]["retrieved"][:5])) for i in AF}}
+    m = lambda d, ids: sum(d[i] for i in ids) / len(ids)  # noqa: E731
+    print(f"| {nm} | {m(aa[s]['s'], AS):.3f} | {m(ar[s]['s'], AS):.3f} | {m(aa[s]['m'], AF):.3f} | {m(ar[s]['m'], AF):.3f} | {m(aa[s]['m'], AH):.3f} | {m(ar[s]['m'], AH):.3f} |")
+ASETS = (("single", "s", AS), ("full", "m", AF), ("hard", "m", AH))
+acc, rr = aa, ar
+block("행정문서 H1", [(C, V), (PMI, V), (CS, V), (G31, V), (G4, V), (D31, V)], acc, ASETS)
+block("행정문서 H1 검색", [(C, V), (PMI, V), (G31, V)], rr, ASETS)
+block("행정문서 H2", [(C, NO), (CS, C), (CS, NO)], acc, ASETS)
+block("행정문서 H3 (가)", [(C, G31), (PMI, G31), (PMI, D4), (PMI, D31), (C, G4), (PMI, G4), (CS, G31), (TU, G31)], acc, ASETS)
+block("행정문서 H3 (가) 검색", [(C, G31), (PMI, G31)], rr, ASETS)
+block("행정문서 증류 대 그래프", [(D31, G31), (D4, G31), (D31, G4), (D4, G4)], acc, ASETS)
+for lab, k, ids in ASETS:
     cand = max((NNP, NO, C, PMI), key=lambda s: (sum(acc[s][k][i] for i in ids), -[NNP, NO, C, PMI].index(s)))
     print(f"  최고 호출 0회 후보 {lab}: {N[cand]}", " | ".join(f"{N[l]} {cmp(acc[l][k], acc[cand][k], ids)}" for l in (G31, G4, D31, D4)))

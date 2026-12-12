@@ -1,4 +1,6 @@
-"""판례 코퍼스 사이 이득 비교 (공유 문서 81.3, 원고 제4장 제6절 4항 끝 문단: 관계 그래프 − comp −0.2%p p = .95, 관계 그래프 − gazcomp(PMI) +0.6%p p = .87).
+"""판례 코퍼스 사이 이득 비교 (공유 문서 81.3, 원고 39단계 제4장 제6절: 판례 다중 도약 대 admin full의 차이 관계 그래프 − comp −10.9%p p = .005,
+관계 그래프 − gazcomp(PMI) −7.3%p p = .049. admin full 은 2026-12-12부터 새 다중 도약 집합(312문항, 한 스레드 값, 공유 문서 120.3-7·132절).
+옛 집합(279문항)에서는 −0.2%p p = .95, +0.6%p p = .87 이었다).
 
 scripts/law/l5_results.py 의 "코퍼스 사이" 부분을 저장소의 결과 폴더를 읽도록 옮긴 것이다(README 9절). 계산은 같다.
   - 이득 = 같은 문항에서 (앞 시스템 정답 − 뒤 시스템 정답)의 평균 ± 표준오차(표본 표준편차 / √n), GPT-Acc, %p
@@ -13,7 +15,8 @@ from corpora_common import DATA, J, law_hard_ids, pred
 G31, COMP, PMI, D31, D4 = "graphrag-org-fix", "linearrag-new-comp", "linearrag-new-gazcomp", "linearrag-new-gazcomp-llm", "linearrag-new-gazcomp-llm4b"
 PAIRS = [("관계 그래프 − comp", G31, COMP, "주"), ("관계 그래프 − gazcomp(PMI)", G31, PMI, "주"),
          ("31B 증류 − gazcomp(PMI)", D31, PMI, "보조"), ("4B 증류 − gazcomp(PMI)", D4, PMI, "보조")]
-# admin full·wiki_ko: 원고 수록값과 같은 폴더(관계 그래프는 원본 방식 질의 단계, wiki LinearRAG 는 wiki_ko_v2, wiki 4B 증류는 4bv2)
+# admin full·wiki_ko: 원고 수록값과 같은 폴더(관계 그래프는 원본 방식 질의 단계, wiki LinearRAG 는 wiki_ko_v2, wiki 4B 증류는 4bv2).
+# admin_full 은 corpora_common.pred 가 새 집합 파일(admin2_seq1/)로 읽는다
 OTHER = {"admin_full": {G31: ("graphrag-org-fix", "admin_full"), COMP: ("linearrag-new-comp", "admin_full"), PMI: ("linearrag-new-gazcomp", "admin_full"),
                         D31: ("linearrag-new-gazcomp-llm", "admin_full"), D4: ("linearrag-new-gazcomp-llm4b", "admin_full")},
          "wiki_ko": {G31: ("graphrag-org-fix", "wiki_ko"), COMP: ("linearrag-new-comp", "wiki_ko_v2"), PMI: ("linearrag-new-gazcomp", "wiki_ko_v2"),

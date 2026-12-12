@@ -1,0 +1,7842 @@
+[
+ {
+  "id": "law2_0",
+  "question": "압수수색할 물건의 기재가 누락된 압수수색영장을 발부한 행위가 불법행위가 아니라고 본 판결이 따른 선례에서 법관이 잘못 작성한 문서는 무엇인가?",
+  "answer": "배당표 원안",
+  "retrieved_stored": [
+   "191675",
+   "199685",
+   "140824",
+   "144704",
+   "215871"
+  ],
+  "retrieved_seq": [
+   "191675",
+   "199685",
+   "140824",
+   "144704",
+   "215871"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "압수수색영장",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "압수수색영장"
+ },
+ {
+  "id": "law2_1",
+  "question": "인·허가보증보험증권에 별도로 정액보상 특약조항이 기재되어 있어야 한다고 본 판결이 따른 선례에서 문제 된 허가의 종류는 무엇인가?",
+  "answer": "토석채취허가",
+  "retrieved_stored": [
+   "197012",
+   "226131",
+   "85355",
+   "195054",
+   "191722"
+  ],
+  "retrieved_seq": [
+   "197012",
+   "226131",
+   "85355",
+   "195054",
+   "191722"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "산림훼손허가",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "산림훼손허가"
+ },
+ {
+  "id": "law2_4",
+  "question": "민사소송에서 필요한 ‘사실의 증명’의 정도에 관한 판결이 따른 선례에서 문제 된 약물은 무엇인가?",
+  "answer": "할로탄",
+  "retrieved_stored": [
+   "83810",
+   "116715",
+   "175395",
+   "146755",
+   "81564"
+  ],
+  "retrieved_seq": [
+   "83810",
+   "116715",
+   "175395",
+   "146755",
+   "81564"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 민사소송에서 필요한 ‘사실의 증명’의 정도에 관한 판결(대법원 2008다6755)이 따른 선례에서 문제 된 약물에 관한 정보가 나타나 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 민사소송에서 필요한 ‘사실의 증명’의 정도에 관한 판결(대법원 2008다6755)이 따른 선례에서 문제 된 약물에 관한 정보가 나타나 있지 않습니다."
+ },
+ {
+  "id": "law2_5",
+  "question": "이자 또는 지연손해금의 지급에 갈음하여 채권자로 하여금 부동산을 사용수익하게 한 경우에 관한 판결이 따른 선례에서 당사자들이 새로 마련한 서류는 무엇인가?",
+  "answer": "부동산매매예약서",
+  "retrieved_stored": [
+   "162498",
+   "182976",
+   "136192",
+   "196422",
+   "185889"
+  ],
+  "retrieved_seq": [
+   "162498",
+   "182976",
+   "136192",
+   "196422",
+   "185889"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "해당 내용에 관한 정보가 지문에 제공되지 않았습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "해당 내용에 관한 정보가 지문에 제공되지 않았습니다."
+ },
+ {
+  "id": "law2_8",
+  "question": "준보전국유림을 대부받은 자가 그 권리를 양도한 경우에 관한 판결이 따른 선례에서 문제 된 권리는 무엇인가?",
+  "answer": "지상물매수청구권",
+  "retrieved_stored": [
+   "231687",
+   "229441",
+   "193174",
+   "196275",
+   "150882"
+  ],
+  "retrieved_seq": [
+   "231687",
+   "229441",
+   "193174",
+   "196275",
+   "150882"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "임차권",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "임차권"
+ },
+ {
+  "id": "law2_9",
+  "question": "양도담보 목적물인 돼지가 출산한 새끼 돼지에 관한 판결이 따른 선례에서 청구할 수 없다고 본 것은 무엇인가?",
+  "answer": "임료상당의 손해배상이나 부당이득반환청구",
+  "retrieved_stored": [
+   "83555",
+   "197377",
+   "69736",
+   "194873",
+   "192182"
+  ],
+  "retrieved_seq": [
+   "83555",
+   "197377",
+   "69736",
+   "194873",
+   "192182"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "양도담보의 효력",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "양도담보의 효력"
+ },
+ {
+  "id": "law2_20",
+  "question": "재직 중 타인의 불법행위로 사망한 공무원의 손해액을 다룬 판결이 따른 선례에서 유족연금액을 공제한 대상은 무엇인가?",
+  "answer": "일실퇴직연금액",
+  "retrieved_stored": [
+   "190902",
+   "200231",
+   "85444",
+   "201433",
+   "229491"
+  ],
+  "retrieved_seq": [
+   "190902",
+   "200231",
+   "85444",
+   "201433",
+   "229491"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "망인의 일실퇴직급여손해액(또는 일실퇴직연금액)",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "망인의 일실퇴직급여손해액(또는 일실퇴직연금액)"
+ },
+ {
+  "id": "law2_22",
+  "question": "오피스텔 분양업무를 다룬 판결이 따른 선례에서 본인이 돈을 빌려 오도록 맡기면서 미리 정하지 않은 대상은 누구인가?",
+  "answer": "채권자",
+  "retrieved_stored": [
+   "118012",
+   "198320",
+   "114927",
+   "197249",
+   "110945"
+  ],
+  "retrieved_seq": [
+   "118012",
+   "198320",
+   "114927",
+   "197249",
+   "110945"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "해당 내용에 대한 언급이 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "해당 내용에 대한 언급이 없습니다."
+ },
+ {
+  "id": "law2_23",
+  "question": "목적부동산을 압류 또는 가압류한 자에 대한 사해행위취소판결의 효력을 다룬 판결이 따른 선례에서 사해행위취소소송을 제기한 채권자의 종류는 무엇인가?",
+  "answer": "임금채권자",
+  "retrieved_stored": [
+   "70603",
+   "193900",
+   "85614",
+   "149863",
+   "191614"
+  ],
+  "retrieved_seq": [
+   "70603",
+   "193900",
+   "85614",
+   "149863",
+   "191614"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "사해행위 취소채권자",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "사해행위 취소채권자"
+ },
+ {
+  "id": "law2_25",
+  "question": "상법 제724조 제2항에 의한 직접청구권의 법적 성질을 다룬 판결이 따른 선례에서 피해자의 직접청구권이 인정된 근거는 무엇인가?",
+  "answer": "자동차임의보험의 약관",
+  "retrieved_stored": [
+   "144704",
+   "234649",
+   "207095",
+   "200171",
+   "199537"
+  ],
+  "retrieved_seq": [
+   "144704",
+   "234649",
+   "207095",
+   "200171",
+   "199537"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "보험자가 피보험자의 피해자에 대한 손해배상채무를 병존적으로 인수한 것으로서 피해자가 보험자에 대하여 가지는 손해배상청구권이라는 점입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "보험자가 피보험자의 피해자에 대한 손해배상채무를 병존적으로 인수한 것으로서 피해자가 보험자에 대하여 가지는 손해배상청구권이라는 점입니다."
+ },
+ {
+  "id": "law2_28",
+  "question": "지세명기장이나 도로수축개량공사 괘지조서의 권리추정력을 다룬 판결이 따른 선례에서 조세부과의 행정목적으로 작성된 문서에 불과하다고 본 것은 무엇인가?",
+  "answer": "임야세명기장",
+  "retrieved_stored": [
+   "110939",
+   "161013",
+   "125472",
+   "197449",
+   "115263"
+  ],
+  "retrieved_seq": [
+   "110939",
+   "161013",
+   "125472",
+   "197449",
+   "115263"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "지세명기장이나 도로수축개량공사 괘지조서",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "지세명기장이나 도로수축개량공사 괘지조서"
+ },
+ {
+  "id": "law2_35",
+  "question": "개인사업주인 피해자의 일실수익 산정을 다룬 판결이 따른 선례에서 피해자가 종사한 일의 종류는 무엇인가?",
+  "answer": "농업",
+  "retrieved_stored": [
+   "200011",
+   "200397",
+   "201864",
+   "107914",
+   "195092"
+  ],
+  "retrieved_seq": [
+   "200011",
+   "200397",
+   "201864",
+   "107914",
+   "195092"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "잠수장비 판매업 및 잠수지도, 전기용품 제조업, 식품소매업, 세무사",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "잠수장비 판매업 및 잠수지도, 전기용품 제조업, 식품소매업, 세무사"
+ },
+ {
+  "id": "law2_36",
+  "question": "지입회사와 지입차량의 양수인 사이의 사용자 관계를 다룬 판결이 따른 선례에서 지입차량에 관하여 사용자의 지위에 있다고 본 자는 누구인가?",
+  "answer": "소유명의자",
+  "retrieved_stored": [
+   "120717",
+   "200369",
+   "84505",
+   "126342",
+   "215755"
+  ],
+  "retrieved_seq": [
+   "120717",
+   "200369",
+   "84505",
+   "126342",
+   "215755"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "지입회사",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "지입회사"
+ },
+ {
+  "id": "law2_37",
+  "question": "토지의 처분 등에 관한 약정을 이유로 경매를 명한 원심판결을 파기한 판결이 따른 선례에서 지분 비율에 따른 분할이 뜻하는 비율은 무엇인가?",
+  "answer": "가액비율",
+  "retrieved_stored": [
+   "146177",
+   "107916",
+   "64769",
+   "225773",
+   "176459"
+  ],
+  "retrieved_seq": [
+   "146177",
+   "107916",
+   "64769",
+   "225773",
+   "176459"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "점유현황에 대한 측량을 통하여 산출된 점유면적의 비율",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "점유현황에 대한 측량을 통하여 산출된 점유면적의 비율"
+ },
+ {
+  "id": "law2_41",
+  "question": "결제시간 연장요청을 다룬 판결이 따른 선례에서 부도 사실이 추심을 의뢰한 점포에 통지되지 않은 것은 어느 점포에서 생긴 문제 때문인가?",
+  "answer": "중개점포",
+  "retrieved_stored": [
+   "228269",
+   "199245",
+   "197335",
+   "216227",
+   "177996"
+  ],
+  "retrieved_seq": [
+   "228269",
+   "199245",
+   "197335",
+   "216227",
+   "177996"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "중개점포 담당직원의 실수",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "중개점포 담당직원의 실수"
+ },
+ {
+  "id": "law2_42",
+  "question": "정비기반시설의 소유권 귀속에 관한 소송을 다룬 판결이 따른 선례에서 문제 된 국가 사업은 무엇인가?",
+  "answer": "한국형 헬기 개발사업",
+  "retrieved_stored": [
+   "229111",
+   "201290",
+   "193187",
+   "172746",
+   "136201"
+  ],
+  "retrieved_seq": [
+   "229111",
+   "201290",
+   "193187",
+   "172746",
+   "136201"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "정비사업(재개발 또는 재건축사업)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "정비사업(재개발 또는 재건축사업)"
+ },
+ {
+  "id": "law2_48",
+  "question": "후행 차량이 자신보다 앞서 유턴을 하다가 진로를 가로막은 경우를 다룬 판결이 따른 선례에서 유턴하려는 차량의 통행방법을 정한 법률 조항은 무엇인가?",
+  "answer": "도로교통법 제16조 제1항",
+  "retrieved_stored": [
+   "83900",
+   "215603",
+   "140847",
+   "114278",
+   "113193"
+  ],
+  "retrieved_seq": [
+   "83900",
+   "215603",
+   "140847",
+   "114278",
+   "113193"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "도로교통법 제16조 제1항",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "도로교통법 제16조 제1항"
+ },
+ {
+  "id": "law2_50",
+  "question": "임대인의 권리금 회수 방해로 인한 손해배상의무를 다룬 판결이 따른 선례에서 동시이행관계에 있다고 본 두 의무의 목적물은 무엇인가?",
+  "answer": "학교용지",
+  "retrieved_stored": [
+   "107917",
+   "233883",
+   "208732",
+   "84279",
+   "500010"
+  ],
+  "retrieved_seq": [
+   "107917",
+   "233883",
+   "208732",
+   "84279",
+   "500010"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "없음 (동시이행관계에 있지 않다고 판시함)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "없음 (동시이행관계에 있지 않다고 판시함)"
+ },
+ {
+  "id": "law2_55",
+  "question": "근저당권설정계약상 채무자의 동일성에 관한 착오를 다룬 판결이 따른 선례에서 착오에 빠져 법률행위를 한 주체는 누구인가?",
+  "answer": "기술신용보증기금",
+  "retrieved_stored": [
+   "201277",
+   "234791",
+   "194082",
+   "81201",
+   "211747"
+  ],
+  "retrieved_seq": [
+   "201277",
+   "234791",
+   "194082",
+   "81201",
+   "211747"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "갑, 을, 병, 정(합의서 작성 당사자 전원)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "갑, 을, 병, 정(합의서 작성 당사자 전원)"
+ },
+ {
+  "id": "law2_58",
+  "question": "제3자 소유의 기계·기구가 일괄경매된 경우를 다룬 판결이 따른 선례에서 배당받은 채권자에게 부당이득반환을 청구할 수 있는 자는 누구인가?",
+  "answer": "양도담보권자",
+  "retrieved_stored": [
+   "81225",
+   "116782",
+   "194342",
+   "83105",
+   "196390"
+  ],
+  "retrieved_seq": [
+   "81225",
+   "116782",
+   "194342",
+   "83105",
+   "196390"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "동산(기계·기구)의 소유자",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "동산(기계·기구)의 소유자"
+ },
+ {
+  "id": "law2_59",
+  "question": "상해의 후유증으로 예상외로 손해가 확대된 경우를 다룬 판결이 따른 선례에서 피해자에게 생긴 장애는 무엇인가?",
+  "answer": "뇌성마비",
+  "retrieved_stored": [
+   "80850",
+   "199546",
+   "144704",
+   "83586",
+   "199709"
+  ],
+  "retrieved_seq": [
+   "80850",
+   "199546",
+   "144704",
+   "83586",
+   "199709"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 판결이 따른 선례들의 구체적인 피해 장애 내용이 명시되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 판결이 따른 선례들의 구체적인 피해 장애 내용이 명시되어 있지 않습니다."
+ },
+ {
+  "id": "law2_62",
+  "question": "신탁해지 전 제3자의 신탁재산 점유로 인한 부당이득반환청구권을 다룬 판결이 따른 선례에서 문제 된 신탁종료사유는 무엇인가?",
+  "answer": "신탁기간의 만료",
+  "retrieved_stored": [
+   "205124",
+   "198733",
+   "110829",
+   "157672",
+   "125306"
+  ],
+  "retrieved_seq": [
+   "205124",
+   "198733",
+   "110829",
+   "157672",
+   "125306"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "신탁기간의 만료 등 신탁종료사유",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "신탁기간의 만료 등 신탁종료사유"
+ },
+ {
+  "id": "law2_64",
+  "question": "신용보증기금의 구상금채권에 대하여 보증한 보증인의 책임을 다룬 판결이 따른 선례에서 보증인이 보증책임을 지지 않는다고 한 채무는 무엇인가?",
+  "answer": "보증계약 종료 후의 채무",
+  "retrieved_stored": [
+   "203108",
+   "173326",
+   "196212",
+   "82908",
+   "114741"
+  ],
+  "retrieved_seq": [
+   "203108",
+   "173326",
+   "196212",
+   "82908",
+   "114741"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "신용보증기금이 보증한 원리금채무부분",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "신용보증기금이 보증한 원리금채무부분"
+ },
+ {
+  "id": "law2_65",
+  "question": "소각장 설치를 반대하기 위한 주민들의 집단행동을 다룬 판결이 따른 선례에서 주민들이 반대한 것은 무엇인가?",
+  "answer": "아파트 위탁관리업체 선정결의",
+  "retrieved_stored": [
+   "80539",
+   "134213",
+   "161639",
+   "190038",
+   "162632"
+  ],
+  "retrieved_seq": [
+   "80539",
+   "134213",
+   "161639",
+   "190038",
+   "162632"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "특정인에 대한 아파트위탁관리업체 선정",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "특정인에 대한 아파트위탁관리업체 선정"
+ },
+ {
+  "id": "law2_66",
+  "question": "명백히 취하한 청구에 대한 석명 의무를 다룬 판결이 따른 선례에서 당사자의 주장에 포함되어 있다고 볼 수 없다고 한 권리는 무엇인가?",
+  "answer": "채권자대위권",
+  "retrieved_stored": [
+   "144704",
+   "111102",
+   "122175",
+   "140829",
+   "220851"
+  ],
+  "retrieved_seq": [
+   "144704",
+   "111102",
+   "122175",
+   "140829",
+   "220851"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "별도의 약정에 기한 지분반환청구권",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "별도의 약정에 기한 지분반환청구권"
+ },
+ {
+  "id": "law2_67",
+  "question": "농지 점유를 타주점유로 볼 수 없다고 한 판결이 따른 선례에서 농지소표가 있으면 거친 것으로 추정되는 절차는 무엇인가?",
+  "answer": "분배농지확정 절차",
+  "retrieved_stored": [
+   "192103",
+   "118080",
+   "200651",
+   "157079",
+   "196059"
+  ],
+  "retrieved_seq": [
+   "192103",
+   "118080",
+   "200651",
+   "157079",
+   "196059"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "점용권 매수",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "점용권 매수"
+ },
+ {
+  "id": "law2_68",
+  "question": "명의변경이 가능할 때까지 잔금지급의 이행을 거절할 수 있다고 본 판결이 따른 선례에서 매매된 수분양권의 목적물은 무엇인가?",
+  "answer": "이주택지",
+  "retrieved_stored": [
+   "194086",
+   "197473",
+   "95948",
+   "198275",
+   "69733"
+  ],
+  "retrieved_seq": [
+   "194086",
+   "197473",
+   "95948",
+   "198275",
+   "69733"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "이주택지",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "이주택지"
+ },
+ {
+  "id": "law2_71",
+  "question": "오피스텔 수분양자의 동기의 착오를 다룬 판결이 따른 선례에서 착오를 일으킨 말을 한 사람은 누구인가?",
+  "answer": "중개인",
+  "retrieved_stored": [
+   "115005",
+   "201762",
+   "69733",
+   "194082",
+   "134188"
+  ],
+  "retrieved_seq": [
+   "115005",
+   "201762",
+   "69733",
+   "194082",
+   "134188"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 선례(대법원 2000. 5. 12. 선고 2000다12259 판결)의 구체적인 내용이 제시되지 않아 알 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 선례(대법원 2000. 5. 12. 선고 2000다12259 판결)의 구체적인 내용이 제시되지 않아 알 수 없습니다."
+ },
+ {
+  "id": "law2_73",
+  "question": "분양 아파트의 잔금을 은행 대출금으로 대체하기로 한 경우를 다룬 판결이 따른 선례에서 지연이자 발생의 기준이 된 시점은 언제인가?",
+  "answer": "목적물이 매수인에게 인도될 때",
+  "retrieved_stored": [
+   "192353",
+   "106727",
+   "195172",
+   "199214",
+   "190995"
+  ],
+  "retrieved_seq": [
+   "192353",
+   "106727",
+   "195172",
+   "199214",
+   "190995"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 해당 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 해당 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_78",
+  "question": "상사채권인 보증채권의 소멸시효기간을 5년으로 본 판결이 따른 선례에서 소멸시효기간을 10년으로 본 권리는 무엇인가?",
+  "answer": "사채의 상환청구권",
+  "retrieved_stored": [
+   "174796",
+   "196007",
+   "194012",
+   "164539",
+   "161016"
+  ],
+  "retrieved_seq": [
+   "174796",
+   "196007",
+   "194012",
+   "164539",
+   "161016"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "민사채권인 보증채권",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "민사채권인 보증채권"
+ },
+ {
+  "id": "law2_81",
+  "question": "검사의 불법구속으로 인한 손해배상청구권의 소멸시효 기산점을 다룬 판결이 따른 선례에서 손해를 안 날로 본 때는 언제인가?",
+  "answer": "진폐요양급여대상자로 결정된 사실을 통지받은 때",
+  "retrieved_stored": [
+   "81658",
+   "208795",
+   "144704",
+   "191153",
+   "211137"
+  ],
+  "retrieved_seq": [
+   "81658",
+   "208795",
+   "144704",
+   "191153",
+   "211137"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "불법구속시",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "불법구속시"
+ },
+ {
+  "id": "law2_84",
+  "question": "대표이사가 이사회의 결의 없이 한 대외적 거래행위의 효력을 다룬 판결이 따른 선례에서 대표이사가 상대방에게 받은 금원은 무엇인가?",
+  "answer": "입회금",
+  "retrieved_stored": [
+   "201828",
+   "211293",
+   "196391",
+   "110825",
+   "198322"
+  ],
+  "retrieved_seq": [
+   "201828",
+   "211293",
+   "196391",
+   "110825",
+   "198322"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "특별성과급",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "특별성과급"
+ },
+ {
+  "id": "law2_85",
+  "question": "재판상 자백의 성립 후 청구를 교환적으로 변경한 경우를 다룬 판결이 따른 선례에서 자백이 있을 수 없다고 본 사실은 무엇인가?",
+  "answer": "갑 등의 공유인 사실",
+  "retrieved_stored": [
+   "144704",
+   "194663",
+   "115056",
+   "115965",
+   "197026"
+  ],
+  "retrieved_seq": [
+   "144704",
+   "194663",
+   "115056",
+   "115965",
+   "197026"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "대상 토지의 소유권 일부 이전등기가 아무런 원인 없이 이루어졌다는 사실",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "대상 토지의 소유권 일부 이전등기가 아무런 원인 없이 이루어졌다는 사실"
+ },
+ {
+  "id": "law2_89",
+  "question": "다가구주택 임대차계약을 중개한 공인중개사의 의무 위반을 다룬 판결이 따른 선례에서 그릇된 정보가 전달된 사항은 무엇인가?",
+  "answer": "실제의 피담보채무액",
+  "retrieved_stored": [
+   "160247",
+   "223315",
+   "69894",
+   "185359",
+   "225735"
+  ],
+  "retrieved_seq": [
+   "160247",
+   "223315",
+   "69894",
+   "185359",
+   "225735"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "임대인이 알려 준 선순위 보증금 합계액을 그대로 전달하였으나, 이것이 기존 임차인들의 실제 보증금 합계액에 크게 못 미치는 금액이었던 사항입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "임대인이 알려 준 선순위 보증금 합계액을 그대로 전달하였으나, 이것이 기존 임차인들의 실제 보증금 합계액에 크게 못 미치는 금액이었던 사항입니다."
+ },
+ {
+  "id": "law2_91",
+  "question": "복개도로의 관리청이 한 점용료 부과처분을 다룬 판결이 따른 선례에서 행정청이 한 부과처분의 종류는 무엇인가?",
+  "answer": "개발부담금 부과처분",
+  "retrieved_stored": [
+   "83491",
+   "227217",
+   "227883",
+   "229311",
+   "229689"
+  ],
+  "retrieved_seq": [
+   "83491",
+   "227217",
+   "227883",
+   "229311",
+   "229689"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "공유수면 또는 하천의 점용에 따른 점용료 부과처분",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "공유수면 또는 하천의 점용에 따른 점용료 부과처분"
+ },
+ {
+  "id": "law2_93",
+  "question": "관리처분계획에 의하지 아니하고 건축시설을 처분한 재개발조합을 다룬 판결이 따른 선례에서 처분된 건축시설의 종류는 무엇인가?",
+  "answer": "보류건축시설",
+  "retrieved_stored": [
+   "71642",
+   "191383",
+   "140170",
+   "197194",
+   "190330"
+  ],
+  "retrieved_seq": [
+   "71642",
+   "191383",
+   "140170",
+   "197194",
+   "190330"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "보류지분",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "보류지분"
+ },
+ {
+  "id": "law2_98",
+  "question": "신고하지 아니한 정리채권에 대한 정리채권확정의 소를 다룬 판결이 따른 선례에서 상고심에 이르러 치유되었다고 본 하자는 무엇에 관한 것인가?",
+  "answer": "소송수계",
+  "retrieved_stored": [
+   "196144",
+   "143921",
+   "191506",
+   "83442",
+   "193652"
+  ],
+  "retrieved_seq": [
+   "196144",
+   "143921",
+   "191506",
+   "83442",
+   "193652"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "정리채권의 신고 여부",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "정리채권의 신고 여부"
+ },
+ {
+  "id": "law2_99",
+  "question": "신도와 승려가 다른 종파로 개종하기로 결의한 사찰을 다룬 판결이 따른 선례에서 사찰 명의가 기재되어 있던 문서는 무엇인가?",
+  "answer": "임야대장",
+  "retrieved_stored": [
+   "199162",
+   "125077",
+   "197005",
+   "203065",
+   "226645"
+  ],
+  "retrieved_seq": [
+   "199162",
+   "125077",
+   "197005",
+   "203065",
+   "226645"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "임야대장",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "임야대장"
+ },
+ {
+  "id": "law2_101",
+  "question": "공매재산의 시가와 감정평가액과의 차액을 부당이득으로 볼 수 없다고 한 판결이 따른 선례에서 감정평가에서 빠졌어도 매수인에게 귀속된다고 본 부합된 물건은 무엇인가?",
+  "answer": "증축부분",
+  "retrieved_stored": [
+   "114994",
+   "173272",
+   "69596",
+   "117047",
+   "83098"
+  ],
+  "retrieved_seq": [
+   "114994",
+   "173272",
+   "69596",
+   "117047",
+   "83098"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "부합된 물건",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "부합된 물건"
+ },
+ {
+  "id": "law2_105",
+  "question": "기재 일부가 변조되었다는 취지로 제출된 서증을 다룬 판결이 따른 선례에서 원심이 증거 없이 인정했다고 본 것은 무엇인가?",
+  "answer": "상대방 당사자의 주장사실",
+  "retrieved_stored": [
+   "203114",
+   "106873",
+   "110221",
+   "200621",
+   "108509"
+  ],
+  "retrieved_seq": [
+   "203114",
+   "106873",
+   "110221",
+   "200621",
+   "108509"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "상대방의 주장사실",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "상대방의 주장사실"
+ },
+ {
+  "id": "law2_107",
+  "question": "공유물분할청구의 소에서 상소기간 만료로 판결이 확정되는 시기를 다룬 판결이 따른 선례에서 상소심의 판결 효력이 미친다고 본 사람은 누구인가?",
+  "answer": "상소를 하지 아니한 공동소송인",
+  "retrieved_stored": [
+   "185754",
+   "211821",
+   "153103",
+   "82974",
+   "199759"
+  ],
+  "retrieved_seq": [
+   "185754",
+   "211821",
+   "153103",
+   "82974",
+   "199759"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "상소를 하지 아니한 공동소송인",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "상소를 하지 아니한 공동소송인"
+ },
+ {
+  "id": "law2_109",
+  "question": "한쪽 눈의 실명 상태를 고지하지 않은 운전자를 다룬 판결이 따른 선례에서 인과관계가 없다는 점의 입증책임을 지는 주체는 누구인가?",
+  "answer": "보험계약자측",
+  "retrieved_stored": [
+   "216553",
+   "106956",
+   "191720",
+   "115919",
+   "126128"
+  ],
+  "retrieved_seq": [
+   "216553",
+   "106956",
+   "191720",
+   "115919",
+   "126128"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "공제자(보험자)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "공제자(보험자)"
+ },
+ {
+  "id": "law2_110",
+  "question": "채무불이행을 이유로 위임계약을 해제하기 위한 요건을 다룬 판결이 따른 선례에서 문제 된 위임계약의 종류는 무엇인가?",
+  "answer": "분양위임계약",
+  "retrieved_stored": [
+   "191724",
+   "222687",
+   "117143",
+   "179739",
+   "191157"
+  ],
+  "retrieved_seq": [
+   "191724",
+   "222687",
+   "117143",
+   "179739",
+   "191157"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 해당 판결의 선례에서 문제 된 위임계약의 구체적인 종류가 명시되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 해당 판결의 선례에서 문제 된 위임계약의 구체적인 종류가 명시되어 있지 않습니다."
+ },
+ {
+  "id": "law2_113",
+  "question": "착오로 청구하지 않았던 전기요금의 지급을 구한 사안에 관한 판결이 따른 선례에서 문제 된 계약의 종류는 무엇인가?",
+  "answer": "주식양수도계약",
+  "retrieved_stored": [
+   "216693",
+   "216943",
+   "81604",
+   "195148",
+   "133925"
+  ],
+  "retrieved_seq": [
+   "216693",
+   "216943",
+   "81604",
+   "195148",
+   "133925"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "분할합병계약",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "분할합병계약"
+ },
+ {
+  "id": "law2_115",
+  "question": "강제경매의 기초가 된 채무자 명의의 소유권이전등기가 원인무효인 경우에 관한 판결이 따른 선례에서 경락인이 소유권을 취득할 수 없다고 본 것은 무엇인가?",
+  "answer": "신건물",
+  "retrieved_stored": [
+   "201826",
+   "120178",
+   "81787",
+   "109617",
+   "199729"
+  ],
+  "retrieved_seq": [
+   "201826",
+   "120178",
+   "81787",
+   "109617",
+   "199729"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문들 중에는 강제경매의 기초가 된 소유권이전등기가 원인무효라는 이유로 경락인이 소유권을 취득할 수 없다고 본 판결은 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문들 중에는 강제경매의 기초가 된 소유권이전등기가 원인무효라는 이유로 경락인이 소유권을 취득할 수 없다고 본 판결은 없습니다."
+ },
+ {
+  "id": "law2_118",
+  "question": "증인의 허위진술이 판결의 증거로 된 때를 재심사유로 하는 경우의 판결이 따른 선례에서 유죄판결 확정 결과를 통보받은 곳은 어디인가?",
+  "answer": "대검찰청",
+  "retrieved_stored": [
+   "111198",
+   "121067",
+   "109427",
+   "116233",
+   "117853"
+  ],
+  "retrieved_seq": [
+   "111198",
+   "121067",
+   "109427",
+   "116233",
+   "117853"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "대검찰청",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "대검찰청"
+ },
+ {
+  "id": "law2_122",
+  "question": "제3자의 무단운행과 자동차소유자의 운행지배에 관한 판결이 따른 선례에서 사고를 낸 운전자는 열쇠 관리를 맡은 사람과 어떤 관계였는가?",
+  "answer": "고향후배",
+  "retrieved_stored": [
+   "117144",
+   "116225",
+   "140056",
+   "201775",
+   "229707"
+  ],
+  "retrieved_seq": [
+   "117144",
+   "116225",
+   "140056",
+   "201775",
+   "229707"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "고향 후배 관계였습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "고향 후배 관계였습니다."
+ },
+ {
+  "id": "law2_125",
+  "question": "건물소유자가 임대중인 건물이 훼손된 경우의 위자료청구에 관한 판결이 따른 선례에서 재산상 손해 외에 파괴되었다고 본 것은 무엇인가?",
+  "answer": "일상생활의 안온상태",
+  "retrieved_stored": [
+   "200581",
+   "118431",
+   "200754",
+   "500010",
+   "195210"
+  ],
+  "retrieved_seq": [
+   "200581",
+   "118431",
+   "200754",
+   "500010",
+   "195210"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "일상생활의 안온상태",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "일상생활의 안온상태"
+ },
+ {
+  "id": "law2_126",
+  "question": "행정대집행절차가 인정되는 공법상 의무의 이행을 민사소송으로 구할 수 있는지에 관한 판결이 따른 선례에서 철거를 구한 주체는 누구인가?",
+  "answer": "재개발조합",
+  "retrieved_stored": [
+   "184738",
+   "229501",
+   "139636",
+   "126486",
+   "184672"
+  ],
+  "retrieved_seq": [
+   "184738",
+   "229501",
+   "139636",
+   "126486",
+   "184672"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "관리청",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "관리청"
+ },
+ {
+  "id": "law2_127",
+  "question": "명의수탁자의 부동산 매도가 반사회적 법률행위로서 무효인 경우에 관한 판결이 따른 선례에서 매수인이 함께한 명의수탁자의 행위는 무엇인가?",
+  "answer": "명의신탁자에 대한 배신행위",
+  "retrieved_stored": [
+   "199760",
+   "181696",
+   "121168",
+   "115188",
+   "81471"
+  ],
+  "retrieved_seq": [
+   "199760",
+   "181696",
+   "121168",
+   "115188",
+   "81471"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "배임행위",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "배임행위"
+ },
+ {
+  "id": "law2_128",
+  "question": "지상물 매수청구권을 행사한 경우의 부지 사용에 관한 판결이 따른 선례에서 인도는 거부할 수 있어도 땅을 대가 없이 쓸 수는 없다고 본 주체는 누구인가?",
+  "answer": "건물건축공사도급계약의 수급인",
+  "retrieved_stored": [
+   "220329",
+   "103644",
+   "195273",
+   "223301",
+   "191438"
+  ],
+  "retrieved_seq": [
+   "220329",
+   "103644",
+   "195273",
+   "223301",
+   "191438"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "임차인",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "임차인"
+ },
+ {
+  "id": "law2_129",
+  "question": "채무자가 권리를 재판상 행사하여 패소판결을 받은 경우에 관한 판결이 따른 선례에서 채권자대위권 행사에 의한 소송에도 미친다고 본 것은 무엇인가?",
+  "answer": "확정판결의 효력",
+  "retrieved_stored": [
+   "183411",
+   "144704",
+   "229381",
+   "200070",
+   "203675"
+  ],
+  "retrieved_seq": [
+   "183411",
+   "144704",
+   "229381",
+   "200070",
+   "203675"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "채무자가 채권자대위소송이 제기된 사실을 알았을 경우, 그 확정판결의 효력이 채무자에게 미치므로 이후 다른 채권자가 동일한 소송물에 대해 제기한 대위소송에서도 전소의 기판력이 작용하게 됩니다.",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "채무자가 채권자대위소송이 제기된 사실을 알았을 경우, 그 확정판결의 효력이 채무자에게 미치므로 이후 다른 채권자가 동일한 소송물에 대해 제기한 대위소송에서도 전소의 기판력이 작용하게 됩니다."
+ },
+ {
+  "id": "law2_130",
+  "question": "대습원인의 발생 이전에 받은 증여에 관한 판결이 따른 선례에서 구체적인 상속분 산정 때 피상속인의 재산으로 보는 범위는 무엇인가?",
+  "answer": "적극재산의 전액",
+  "retrieved_stored": [
+   "227205",
+   "173763",
+   "199455",
+   "199845",
+   "112075"
+  ],
+  "retrieved_seq": [
+   "227205",
+   "173763",
+   "199455",
+   "199845",
+   "112075"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "상속재산 가운데 적극재산의 전액입니다.",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "상속재산 가운데 적극재산의 전액입니다."
+ },
+ {
+  "id": "law2_134",
+  "question": "피해자의 일방적 과실에 의한 것으로 착각하고 합의한 경우에 관한 판결이 따른 선례에서 착오가 있었음을 드러낸 것은 무엇인가?",
+  "answer": "부검결과",
+  "retrieved_stored": [
+   "203076",
+   "194789",
+   "115003",
+   "115965",
+   "107582"
+  ],
+  "retrieved_seq": [
+   "203076",
+   "194789",
+   "115003",
+   "115965",
+   "107582"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "부검결과 사인이 치료행위와는 무관한 것으로 판명된 사실입니다.",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "부검결과 사인이 치료행위와는 무관한 것으로 판명된 사실입니다."
+ },
+ {
+  "id": "law2_140",
+  "question": "수사기관이 발표한 수사기록 등을 토대로 작성한 기사에 관한 판결이 따른 선례에서 자료의 내용을 진실하다고 믿은 주체는 누구인가?",
+  "answer": "국세청장",
+  "retrieved_stored": [
+   "70638",
+   "120142",
+   "223251",
+   "114039",
+   "116662"
+  ],
+  "retrieved_seq": [
+   "70638",
+   "120142",
+   "223251",
+   "114039",
+   "116662"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "기사를 작성한 기자들",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "기사를 작성한 기자들"
+ },
+ {
+  "id": "law2_141",
+  "question": "위헌심판제청으로 인하여 재판이 정지되는 소송사건의 범위를 다룬 판결이 따른 선례에서 당사자가 하였으나 법원이 받아들이지 않은 것은 무엇인가?",
+  "answer": "변론 연기 요구",
+  "retrieved_stored": [
+   "196179",
+   "191376",
+   "196363",
+   "194995",
+   "229637"
+  ],
+  "retrieved_seq": [
+   "196179",
+   "191376",
+   "196363",
+   "194995",
+   "229637"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "위헌제청신청(또는 위헌여부심판제청신청)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "위헌제청신청(또는 위헌여부심판제청신청)"
+ },
+ {
+  "id": "law2_143",
+  "question": "중기에 대하여 가압류등록 후 제3자가 소유권을 취득한 경우의 판결이 따른 선례에서 가압류 뒤에 마쳐져 상대적으로 무효로 본 것은 무엇인가?",
+  "answer": "근저당권설정등기",
+  "retrieved_stored": [
+   "195276",
+   "196136",
+   "83654",
+   "230061",
+   "159468"
+  ],
+  "retrieved_seq": [
+   "195276",
+   "196136",
+   "83654",
+   "230061",
+   "159468"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제3자의 소유권 취득(소유권이전등록)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제3자의 소유권 취득(소유권이전등록)"
+ },
+ {
+  "id": "law2_145",
+  "question": "행정권한의 위임이 있는 경우 사법상 권리·의무의 귀속에 관한 판결이 따른 선례에서 위임 사무의 처리로 거둔 돈을 돌려받으려면 청구해야 하는 주체는 무엇인가?",
+  "answer": "국고",
+  "retrieved_stored": [
+   "194124",
+   "133480",
+   "192400",
+   "115182",
+   "197216"
+  ],
+  "retrieved_seq": [
+   "194124",
+   "133480",
+   "192400",
+   "115182",
+   "197216"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "국가",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "국가"
+ },
+ {
+  "id": "law2_147",
+  "question": "공사를 완공하여 공사대금채권을 취득함으로써 유치권이 성립한 경우의 판결이 따른 선례에서 유치권 취득보다 앞서도 대항에 지장이 없다고 본 것은 무엇인가?",
+  "answer": "근저당권설정",
+  "retrieved_stored": [
+   "85287",
+   "160204",
+   "173130",
+   "196053",
+   "138566"
+  ],
+  "retrieved_seq": [
+   "85287",
+   "160204",
+   "173130",
+   "196053",
+   "138566"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "체납처분압류",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "체납처분압류"
+ },
+ {
+  "id": "law2_150",
+  "question": "전부채권자의 전부금청구가 신의성실의 원칙에 위배되지 않는다고 본 판결이 따른 선례에서 신의를 준 것으로 볼 수 없다고 한 주체는 누구인가?",
+  "answer": "공업단지관리공단",
+  "retrieved_stored": [
+   "191535",
+   "83459",
+   "197562",
+   "214317",
+   "191529"
+  ],
+  "retrieved_seq": [
+   "191535",
+   "83459",
+   "197562",
+   "214317",
+   "191529"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "전부채권자",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "전부채권자"
+ },
+ {
+  "id": "law2_151",
+  "question": "공유물인 토지의 과반수 지분권자가 특정 부분을 배타적으로 사용한 경우에 관한 판결이 따른 선례에서 문제 된 공유물의 종류는 무엇인가?",
+  "answer": "공유건물",
+  "retrieved_stored": [
+   "172745",
+   "191754",
+   "219811",
+   "81526",
+   "135834"
+  ],
+  "retrieved_seq": [
+   "172745",
+   "191754",
+   "219811",
+   "81526",
+   "135834"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "건물",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "건물"
+ },
+ {
+  "id": "law2_156",
+  "question": "부랑인선도시설 및 정신질환자요양시설 감독 공무원의 권한 불행사에 관한 판결이 따른 선례에서 직무상 의무가 문제 된 처분의 종류는 무엇인가?",
+  "answer": "토지형질변경허가",
+  "retrieved_stored": [
+   "84607",
+   "82366",
+   "70248",
+   "223267",
+   "85627"
+  ],
+  "retrieved_seq": [
+   "84607",
+   "82366",
+   "70248",
+   "223267",
+   "85627"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "군교도소나 미결수용실에 대한 경계 감호",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "군교도소나 미결수용실에 대한 경계 감호"
+ },
+ {
+  "id": "law2_158",
+  "question": "금전채무의 이행지체로 인한 지연손해금의 법적 성질에 관한 판결이 따른 선례에서 문제 된 계약의 종류는 무엇인가?",
+  "answer": "보증보험계약",
+  "retrieved_stored": [
+   "200194",
+   "117143",
+   "227189",
+   "147379",
+   "220349"
+  ],
+  "retrieved_seq": [
+   "200194",
+   "117143",
+   "227189",
+   "147379",
+   "220349"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "정관 규정에 따른 실적급(보수) 지급 계약",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "정관 규정에 따른 실적급(보수) 지급 계약"
+ },
+ {
+  "id": "law2_161",
+  "question": "허위의 보증서에 기한 소유권보존등기 등의 말소를 구한 소에 관한 판결이 따른 선례에서 피고들 명의 등기를 위해 꾸며낸 문서는 무엇인가?",
+  "answer": "등기서류",
+  "retrieved_stored": [
+   "215871",
+   "216149",
+   "83813",
+   "82969",
+   "197283"
+  ],
+  "retrieved_seq": [
+   "215871",
+   "216149",
+   "83813",
+   "82969",
+   "197283"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "보증서",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "보증서"
+ },
+ {
+  "id": "law2_163",
+  "question": "근저당채무를 인수하고 그 채무액을 매매대금에서 공제하기로 한 약정을 다룬 판결이 따른 선례에서 매수인이 채권자에게 직접 주기로 한 돈은 무엇인가?",
+  "answer": "중도금 및 잔금",
+  "retrieved_stored": [
+   "199926",
+   "81502",
+   "219769",
+   "201043",
+   "83350"
+  ],
+  "retrieved_seq": [
+   "199926",
+   "81502",
+   "219769",
+   "201043",
+   "83350"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "근저당권의 피담보채무(또는 대출금상환채무)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "근저당권의 피담보채무(또는 대출금상환채무)"
+ },
+ {
+  "id": "law2_164",
+  "question": "‘분양전환 당시까지 거주한 무주택자인 임차인’의 의미를 다룬 판결이 따른 선례에서 소송을 낸 주체는 누구인가?",
+  "answer": "국가",
+  "retrieved_stored": [
+   "124977",
+   "219721",
+   "198830",
+   "232537",
+   "217445"
+  ],
+  "retrieved_seq": [
+   "124977",
+   "219721",
+   "198830",
+   "232537",
+   "217445"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "임차인",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "임차인"
+ },
+ {
+  "id": "law2_165",
+  "question": "무면허운전 중 사고를 이유로 면책약관을 내세운 경우를 다룬 판결이 따른 선례에서 피해자가 상대방과 주고받기로 약정한 것은 무엇인가?",
+  "answer": "손해배상금의 일부",
+  "retrieved_stored": [
+   "115696",
+   "126128",
+   "83784",
+   "110185",
+   "79056"
+  ],
+  "retrieved_seq": [
+   "115696",
+   "126128",
+   "83784",
+   "110185",
+   "79056"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "가해자측으로부터 손해배상금을 받았거나 향후 받을 경우에는 받은 금액을 한도로 수령한 손해보상금 전액을 즉시 보장사업자에게 반환하기로 약정하였습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "가해자측으로부터 손해배상금을 받았거나 향후 받을 경우에는 받은 금액을 한도로 수령한 손해보상금 전액을 즉시 보장사업자에게 반환하기로 약정하였습니다."
+ },
+ {
+  "id": "law2_166",
+  "question": "재개발조합의 조합원이 계약의 무효확인을 구할 수 있는지를 다룬 판결이 따른 선례에서 확인의 이익이 없다고 본 소의 종류는 무엇인가?",
+  "answer": "부존재 확인의 소",
+  "retrieved_stored": [
+   "182323",
+   "147381",
+   "139636",
+   "139621",
+   "216673"
+  ],
+  "retrieved_seq": [
+   "182323",
+   "147381",
+   "139636",
+   "139621",
+   "216673"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "조합설립결의의 무효 등 확인을 구하는 소(민사소송)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "조합설립결의의 무효 등 확인을 구하는 소(민사소송)"
+ },
+ {
+  "id": "law2_167",
+  "question": "주민등록일제정리계획에 의거하여 주민등록이 직권 말소된 사안의 판결이 따른 선례에서 주민등록을 다시 옮긴 임차인의 새로운 대항력이 생기는 시점은 언제인가?",
+  "answer": "재전입한 때",
+  "retrieved_stored": [
+   "81991",
+   "120730",
+   "195162",
+   "230033",
+   "203674"
+  ],
+  "retrieved_seq": [
+   "81991",
+   "120730",
+   "195162",
+   "230033",
+   "203674"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주민등록을 마친 다음날(익일)부터 발생합니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주민등록을 마친 다음날(익일)부터 발생합니다."
+ },
+ {
+  "id": "law2_168",
+  "question": "선행경매절차에서 한 주소변경신고의 효력을 다룬 판결이 따른 선례에서 통지의무가 없는 사항으로 본 것은 무엇인가?",
+  "answer": "최저입찰가격",
+  "retrieved_stored": [
+   "191526",
+   "83134",
+   "194995",
+   "199034",
+   "196266"
+  ],
+  "retrieved_seq": [
+   "191526",
+   "83134",
+   "194995",
+   "199034",
+   "196266"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "채무자에 대한 입찰기일 및 낙찰기일의 통지누락",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "채무자에 대한 입찰기일 및 낙찰기일의 통지누락"
+ },
+ {
+  "id": "law2_176",
+  "question": "텔레비전이 내구연한을 1년 정도 초과한 상태에서 폭발한 사안의 판결이 따른 선례에서 폭발한 제품은 무엇인가?",
+  "answer": "변압변류기",
+  "retrieved_stored": [
+   "71163",
+   "229901",
+   "145368",
+   "200586",
+   "127012"
+  ],
+  "retrieved_seq": [
+   "71163",
+   "229901",
+   "145368",
+   "200586",
+   "127012"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "변압변류기",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "변압변류기"
+ },
+ {
+  "id": "law2_177",
+  "question": "양도인이 해고일로부터 약정일까지의 임금채무에 한해 변제책임을 진다고 본 판결이 따른 선례에서 양도인과 근로자 사이에 맺어져 양수인에게 넘어간다고 본 계약은 무엇인가?",
+  "answer": "고용계약",
+  "retrieved_stored": [
+   "197113",
+   "169182",
+   "114646",
+   "171816",
+   "84422"
+  ],
+  "retrieved_seq": [
+   "197113",
+   "169182",
+   "114646",
+   "171816",
+   "84422"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 판결이 따른 선례나 양도인과 근로자 사이에 맺어져 양수인에게 넘어갔다고 본 계약에 관한 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 판결이 따른 선례나 양도인과 근로자 사이에 맺어져 양수인에게 넘어갔다고 본 계약에 관한 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_183",
+  "question": "보충권을 가지고 있는 자가 수취인을 착오 기재했다가 정정한 사안의 판결이 따른 선례에서 수취인 기재를 정정한 사람은 누구인가?",
+  "answer": "약속어음의 발행인",
+  "retrieved_stored": [
+   "143921",
+   "215415",
+   "110812",
+   "64542",
+   "199328"
+  ],
+  "retrieved_seq": [
+   "143921",
+   "215415",
+   "110812",
+   "64542",
+   "199328"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "정",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "정"
+ },
+ {
+  "id": "law2_186",
+  "question": "현금보관증을 증거로 제출한 사안의 판결이 따른 선례에서 추정이 번복된 경우 백지 부분이 제대로 채워졌다는 점은 누가 증명해야 하는가?",
+  "answer": "문서의 진정성립을 주장하는 자 또는 문서제출자",
+  "retrieved_stored": [
+   "194580",
+   "159457",
+   "229375",
+   "199205",
+   "192185"
+  ],
+  "retrieved_seq": [
+   "194580",
+   "159457",
+   "229375",
+   "199205",
+   "192185"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "그 문서의 진정성립을 주장하는 자 또는 문서제출자",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "그 문서의 진정성립을 주장하는 자 또는 문서제출자"
+ },
+ {
+  "id": "law2_193",
+  "question": "법인을 상대로 한 선임결의 효력정지가처분을 다룬 판결이 따른 선례에서 직무집행정지 가처분의 상대가 되어야 한다고 본 사람은 누구인가?",
+  "answer": "총재 개인",
+  "retrieved_stored": [
+   "143918",
+   "145698",
+   "108307",
+   "197956",
+   "84553"
+  ],
+  "retrieved_seq": [
+   "143918",
+   "145698",
+   "108307",
+   "197956",
+   "84553"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "당해 이사 개인",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "당해 이사 개인"
+ },
+ {
+  "id": "law2_195",
+  "question": "부동산 매수인이 자신의 출재로 저당권을 소멸시킨 경우를 다룬 판결이 따른 선례에서 피담보채권을 변제한 매수인이 내려놓은 것으로 본 권리는 무엇인가?",
+  "answer": "법정대위권",
+  "retrieved_stored": [
+   "84274",
+   "191718",
+   "215823",
+   "195290",
+   "81747"
+  ],
+  "retrieved_seq": [
+   "84274",
+   "191718",
+   "215823",
+   "195290",
+   "81747"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "종래 채권자가 가지고 있던 채권 및 담보에 관한 권리(대위권)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "종래 채권자가 가지고 있던 채권 및 담보에 관한 권리(대위권)"
+ },
+ {
+  "id": "law2_196",
+  "question": "기지 경계선과의 부합 여부가 확인된 새 도근점으로 측량할 수 있다고 한 판결이 따른 선례에서 경계복원측량 때 먼저 따라야 할 방법은 무엇인가?",
+  "answer": "분할등록 당시의 측량방법",
+  "retrieved_stored": [
+   "194436",
+   "196389",
+   "200212",
+   "114746",
+   "200700"
+  ],
+  "retrieved_seq": [
+   "194436",
+   "196389",
+   "200212",
+   "114746",
+   "200700"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "등록 당시의 측량 방법과 측량 당시의 기준점(기초점)을 기준으로 하는 방법입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "등록 당시의 측량 방법과 측량 당시의 기준점(기초점)을 기준으로 하는 방법입니다."
+ },
+ {
+  "id": "law2_203",
+  "question": "용도에 필요한 통로가 없는 토지의 주위토지통행권 범위를 다룬 판결이 따른 선례에서 통로로 갖추면 되는 너비는 어느 정도인가?",
+  "answer": "사람이 출입하고 다소의 물건을 공로로 운반할 정도의 폭",
+  "retrieved_stored": [
+   "84759",
+   "201189",
+   "197078",
+   "81575",
+   "136190"
+  ],
+  "retrieved_seq": [
+   "84759",
+   "201189",
+   "197078",
+   "81575",
+   "136190"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "사람이 출입하고 다소의 물건을 공로로 운반할 정도의 폭",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "사람이 출입하고 다소의 물건을 공로로 운반할 정도의 폭"
+ },
+ {
+  "id": "law2_206",
+  "question": "신용보증약관 제8조 제2항의 해석을 다룬 판결이 따른 선례에서 문제 된 약관의 이름은 무엇인가?",
+  "answer": "안전설계보험 약관",
+  "retrieved_stored": [
+   "146179",
+   "117128",
+   "193772",
+   "84110",
+   "191229"
+  ],
+  "retrieved_seq": [
+   "146179",
+   "117128",
+   "193772",
+   "84110",
+   "191229"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "보통거래약관",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "보통거래약관"
+ },
+ {
+  "id": "law2_209",
+  "question": "동양화가의 일실수입을 전경력 화가 수입으로 산정한 원심을 파기한 판결이 따른 선례에서 피해자의 직업은 무엇인가?",
+  "answer": "공중보건의",
+  "retrieved_stored": [
+   "114873",
+   "197308",
+   "191587",
+   "198199",
+   "101448"
+  ],
+  "retrieved_seq": [
+   "114873",
+   "197308",
+   "191587",
+   "198199",
+   "101448"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "동양화가",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "동양화가"
+ },
+ {
+  "id": "law2_211",
+  "question": "벌점 누적으로 운전면허가 취소된 자의 졸음운전 사고를 다룬 판결이 따른 선례에서 사고가 났을 때 피해자가 하던 일은 무엇인가?",
+  "answer": "제설작업",
+  "retrieved_stored": [
+   "75791",
+   "117108",
+   "143972",
+   "70348",
+   "229459"
+  ],
+  "retrieved_seq": [
+   "75791",
+   "117108",
+   "143972",
+   "70348",
+   "229459"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "가해자의 차량에 동승하고 있었습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "가해자의 차량에 동승하고 있었습니다."
+ },
+ {
+  "id": "law2_216",
+  "question": "환매권상실로 인한 손해배상액의 산정방법을 다룬 판결이 따른 선례에서 문제 된 사업시행자의 근거 법률은 무엇인가?",
+  "answer": "구 산업기지개발촉진법",
+  "retrieved_stored": [
+   "143377",
+   "81612",
+   "82970",
+   "191016",
+   "196266"
+  ],
+  "retrieved_seq": [
+   "143377",
+   "81612",
+   "82970",
+   "191016",
+   "196266"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "공공용지의취득및손실보상에관한특례법",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "공공용지의취득및손실보상에관한특례법"
+ },
+ {
+  "id": "law2_218",
+  "question": "건물소유자가 부지 부분에 관한 소유권을 상실한 경우를 다룬 판결이 따른 선례에서 건물소유자의 토지 임대차계약이 종료된 원인은 무엇인가?",
+  "answer": "토지임대인측의 해지통고",
+  "retrieved_stored": [
+   "199672",
+   "199557",
+   "186646",
+   "186263",
+   "157672"
+  ],
+  "retrieved_seq": [
+   "199672",
+   "199557",
+   "186646",
+   "186263",
+   "157672"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "토지임대인측의 해지통고",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "토지임대인측의 해지통고"
+ },
+ {
+  "id": "law2_219",
+  "question": "항소심에서 병합의 형태를 변경하여 주위적 청구로 구한 경우를 다룬 판결이 따른 선례에서 문제 된 계약의 종류는 무엇인가?",
+  "answer": "임대차",
+  "retrieved_stored": [
+   "146592",
+   "80051",
+   "173750",
+   "116902",
+   "167385"
+  ],
+  "retrieved_seq": [
+   "146592",
+   "80051",
+   "173750",
+   "116902",
+   "167385"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "비전형의 혼합계약",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "비전형의 혼합계약"
+ },
+ {
+  "id": "law2_220",
+  "question": "임대사업자 등록을 마친 때 소유권을 취득한다고 본 판결이 따른 선례에서 임대의무기간 경과 전의 매각을 규율한 법률은 무엇인가?",
+  "answer": "구 임대주택건설촉진법",
+  "retrieved_stored": [
+   "217445",
+   "195162",
+   "193799",
+   "232537",
+   "124977"
+  ],
+  "retrieved_seq": [
+   "217445",
+   "195162",
+   "193799",
+   "232537",
+   "124977"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "구 임대주택건설촉진법",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "구 임대주택건설촉진법"
+ },
+ {
+  "id": "law2_221",
+  "question": "임기 만료된 종중의 대표자가 총회 결의의 무효확인을 구한 판결이 따른 선례에서 문제 된 단체의 종류는 무엇인가?",
+  "answer": "재단법인",
+  "retrieved_stored": [
+   "111110",
+   "191555",
+   "228995",
+   "166873",
+   "64699"
+  ],
+  "retrieved_seq": [
+   "111110",
+   "191555",
+   "228995",
+   "166873",
+   "64699"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "비법인 사단",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "비법인 사단"
+ },
+ {
+  "id": "law2_222",
+  "question": "상고이유보충서에 기재된 새로운 주장을 다룬 판결이 따른 선례에서 상고이유가 기재된 서류는 무엇인가?",
+  "answer": "상고장",
+  "retrieved_stored": [
+   "123038",
+   "196406",
+   "96132",
+   "230881",
+   "215871"
+  ],
+  "retrieved_seq": [
+   "123038",
+   "196406",
+   "96132",
+   "230881",
+   "215871"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "상고이유서",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "상고이유서"
+ },
+ {
+  "id": "law2_223",
+  "question": "제소전화해조서에 기하여 본등기가 이루어진 경우를 다룬 판결이 따른 선례에서 그 기판력과의 저촉이 문제 된 것은 무엇인가?",
+  "answer": "확정판결",
+  "retrieved_stored": [
+   "199510",
+   "199686",
+   "110903",
+   "194726",
+   "173154"
+  ],
+  "retrieved_seq": [
+   "199510",
+   "199686",
+   "110903",
+   "194726",
+   "173154"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "제소전화해가 이루어진 이후에 새로 발생한 사실을 주장하여 제소전화해에 반하는 청구를 하는 것이 기판력에 저촉되는지 여부입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "제소전화해가 이루어진 이후에 새로 발생한 사실을 주장하여 제소전화해에 반하는 청구를 하는 것이 기판력에 저촉되는지 여부입니다."
+ },
+ {
+  "id": "law2_224",
+  "question": "신민법 시행일로부터 6년 이내에 등기하지 아니한 경우를 다룬 판결이 따른 선례에서 민법 부칙 제10조 제1항의 대상이 아니라고 본 것은 무엇인가?",
+  "answer": "상속으로 인한 물권의 취득",
+  "retrieved_stored": [
+   "93696",
+   "161022",
+   "205110",
+   "198401",
+   "71049"
+  ],
+  "retrieved_seq": [
+   "93696",
+   "161022",
+   "205110",
+   "198401",
+   "71049"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "법률행위가 아닌 상속으로 인한 물권의 취득",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "법률행위가 아닌 상속으로 인한 물권의 취득"
+ },
+ {
+  "id": "law2_227",
+  "question": "제3취득자의 잔여매각대금채권을 압류·전부받은 채권자를 다룬 판결이 따른 선례에서 가압류채권자가 청구금액을 넘어 배당받을 수 없다고 본 채권은 무엇인가?",
+  "answer": "이자와 소송비용채권",
+  "retrieved_stored": [
+   "193834",
+   "169628",
+   "82966",
+   "194957",
+   "83187"
+  ],
+  "retrieved_seq": [
+   "193834",
+   "169628",
+   "82966",
+   "194957",
+   "83187"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "이자와 소송비용채권",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "이자와 소송비용채권"
+ },
+ {
+  "id": "law2_229",
+  "question": "채무자가 채권자 중의 1인과 통모하여 부동산을 매도하고 상계한 경우를 다룬 판결이 따른 선례에서 사해행위로 본 채무자의 행위는 무엇인가?",
+  "answer": "채권담보로 제공하는 행위",
+  "retrieved_stored": [
+   "158549",
+   "194602",
+   "146336",
+   "70603",
+   "169039"
+  ],
+  "retrieved_seq": [
+   "158549",
+   "194602",
+   "146336",
+   "70603",
+   "169039"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 채무자가 채권자 중 1인과 통모하여 부동산을 매도하고 상계한 경우를 다룬 판결 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 채무자가 채권자 중 1인과 통모하여 부동산을 매도하고 상계한 경우를 다룬 판결 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_230",
+  "question": "처가 제3자를 남편으로 가장시켜 금원을 대출받은 경우를 다룬 판결이 따른 선례에서 대리인이 본인으로 가장하여 처분한 부동산은 무엇인가?",
+  "answer": "아파트",
+  "retrieved_stored": [
+   "76148",
+   "205633",
+   "81664",
+   "198395",
+   "114997"
+  ],
+  "retrieved_seq": [
+   "76148",
+   "205633",
+   "81664",
+   "198395",
+   "114997"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 해당 판결이 따른 선례에서 처분한 부동산이 무엇인지에 대한 정보가 나와 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 해당 판결이 따른 선례에서 처분한 부동산이 무엇인지에 대한 정보가 나와 있지 않습니다."
+ },
+ {
+  "id": "law2_233",
+  "question": "분묘이전명령을 공법상의 명령으로 본 판결이 따른 선례에서 분묘의 연고자들이 다툰 것은 무엇인가?",
+  "answer": "분묘개장공고",
+  "retrieved_stored": [
+   "196447",
+   "182942",
+   "159444",
+   "220905",
+   "196908"
+  ],
+  "retrieved_seq": [
+   "196447",
+   "182942",
+   "159444",
+   "220905",
+   "196908"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "지방자치단체를 상대로 한 분묘파손금지가처분신청의 보전의 필요성 유무입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "지방자치단체를 상대로 한 분묘파손금지가처분신청의 보전의 필요성 유무입니다."
+ },
+ {
+  "id": "law2_234",
+  "question": "보증보험계약서의 진정성립 여부를 다시 심리할 수 없다고 본 판결이 따른 선례에서 전소는 어떤 소송이었는가?",
+  "answer": "약속어음금 청구소송",
+  "retrieved_stored": [
+   "191372",
+   "146743",
+   "144704",
+   "186229",
+   "195383"
+  ],
+  "retrieved_seq": [
+   "191372",
+   "146743",
+   "144704",
+   "186229",
+   "195383"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "구상금 청구소송",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "구상금 청구소송"
+ },
+ {
+  "id": "law2_236",
+  "question": "준재심을 할 결정의 표시를 잘못 기재한 경우를 다룬 판결이 따른 선례에서 사건을 이송할 법원은 어디인가?",
+  "answer": "항소심법원",
+  "retrieved_stored": [
+   "194719",
+   "110898",
+   "117387",
+   "83929",
+   "230201"
+  ],
+  "retrieved_seq": [
+   "194719",
+   "110898",
+   "117387",
+   "83929",
+   "230201"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "항소심법원",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "항소심법원"
+ },
+ {
+  "id": "law2_237",
+  "question": "공탁금출급청구권의 소멸시효를 원용할 수 있는 자를 국가로 본 판결이 따른 선례에서 다툴 이익이 없다고 본 판결은 어떤 판결인가?",
+  "answer": "전부 승소한 원심판결",
+  "retrieved_stored": [
+   "154217",
+   "144704",
+   "85000",
+   "234591",
+   "157670"
+  ],
+  "retrieved_seq": [
+   "154217",
+   "144704",
+   "85000",
+   "234591",
+   "157670"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "대법원 1988. 4. 8.자 88마201 결정",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "대법원 1988. 4. 8.자 88마201 결정"
+ },
+ {
+  "id": "law2_239",
+  "question": "부동문자로 인쇄된 은행의 근저당설정계약서상 문언의 구속력을 다룬 판결이 따른 선례에서 담보 범위를 좁히는 것으로서 존재가 인정되지 않은 것은 무엇인가?",
+  "answer": "개별약정",
+  "retrieved_stored": [
+   "199932",
+   "82434",
+   "194581",
+   "191633",
+   "199711"
+  ],
+  "retrieved_seq": [
+   "199932",
+   "82434",
+   "194581",
+   "191633",
+   "199711"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "추가채무의 발생으로 인한 채무총액이 채권최고액을 초과하게 된 것",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "추가채무의 발생으로 인한 채무총액이 채권최고액을 초과하게 된 것"
+ },
+ {
+  "id": "law2_240",
+  "question": "신용장의 문면과 조건 심사에 대한 엄격 일치의 원칙을 다룬 판결이 따른 선례에서 문제 된 서류는 무엇인가?",
+  "answer": "상업송장",
+  "retrieved_stored": [
+   "216239",
+   "194610",
+   "82906",
+   "196432",
+   "200747"
+  ],
+  "retrieved_seq": [
+   "216239",
+   "194610",
+   "82906",
+   "196432",
+   "200747"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "상업송장과 포장명세서",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": true,
+  "prediction_seq": "상업송장과 포장명세서"
+ },
+ {
+  "id": "law2_243",
+  "question": "대학병원 소속의 의사가 이사회 결의의 무효확인을 구할 이익이 없다고 본 판결이 따른 선례에서 이사를 대신하는 자가 할 수 있다고 본 것은 무엇인가?",
+  "answer": "통상업무에 속하는 사무",
+  "retrieved_stored": [
+   "120949",
+   "169201",
+   "144704",
+   "164800",
+   "230123"
+  ],
+  "retrieved_seq": [
+   "120949",
+   "169201",
+   "144704",
+   "164800",
+   "230123"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "이사회의 이사로서의 자격",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "이사회의 이사로서의 자격"
+ },
+ {
+  "id": "law2_245",
+  "question": "종중 위토의 명의수탁자 중의 한 사람이 위토를 점유한 경우를 다룬 판결이 따른 선례에서 명의신탁을 한 단체는 무엇인가?",
+  "answer": "종친회",
+  "retrieved_stored": [
+   "201148",
+   "105766",
+   "111110",
+   "120726",
+   "203066"
+  ],
+  "retrieved_seq": [
+   "201148",
+   "105766",
+   "111110",
+   "120726",
+   "203066"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "종중(또는 종친회)",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "종중(또는 종친회)"
+ },
+ {
+  "id": "law2_246",
+  "question": "조건부 채권이나 장래 채권이 가압류의 피보전권리가 될 수 있다고 본 판결이 따른 선례에서 가압류의 대상이 된 채권은 무엇인가?",
+  "answer": "중도금반환채권",
+  "retrieved_stored": [
+   "81382",
+   "190941",
+   "194765",
+   "81798",
+   "197063"
+  ],
+  "retrieved_seq": [
+   "81382",
+   "190941",
+   "194765",
+   "81798",
+   "197063"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "매수인의 매도인에 대한 기지급 매매대금의 반환채권",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "매수인의 매도인에 대한 기지급 매매대금의 반환채권"
+ },
+ {
+  "id": "law2_247",
+  "question": "남자사원의 동료여직원에 대한 폭행이 면직사유에 해당하는지를 다룬 판결이 따른 선례에서 문제 된 징계의 종류는 무엇인가?",
+  "answer": "조건부징계해임처분",
+  "retrieved_stored": [
+   "76481",
+   "75521",
+   "71401",
+   "69677",
+   "223267"
+  ],
+  "retrieved_seq": [
+   "76481",
+   "75521",
+   "71401",
+   "69677",
+   "223267"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "면직",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "면직"
+ },
+ {
+  "id": "law2_250",
+  "question": "공동불법행위자 중 1인에 대한 채무면제의 효력을 다룬 판결이 따른 선례에서 피해자는 어떤 사람이었는가?",
+  "answer": "승객",
+  "retrieved_stored": [
+   "85279",
+   "196634",
+   "115845",
+   "84280",
+   "85793"
+  ],
+  "retrieved_seq": [
+   "85279",
+   "196634",
+   "115845",
+   "84280",
+   "85793"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "손해배상청구권을 가지고 있으며, 공동불법행위자 중 1인에 대하여 그 권리를 포기하거나 채무를 면제하는 의사표시를 한 사람입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "손해배상청구권을 가지고 있으며, 공동불법행위자 중 1인에 대하여 그 권리를 포기하거나 채무를 면제하는 의사표시를 한 사람입니다."
+ },
+ {
+  "id": "law2_253",
+  "question": "무권대리인이 이행단계에서야 비로소 본인의 인감증명과 위임장을 교부한 사안의 판결이 따른 선례에서 무권대리인이 서류를 내보인 시점은 언제인가?",
+  "answer": "잔대금 수령시",
+  "retrieved_stored": [
+   "106658",
+   "196533",
+   "96223",
+   "230971",
+   "207083"
+  ],
+  "retrieved_seq": [
+   "106658",
+   "196533",
+   "96223",
+   "230971",
+   "207083"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "잔대금 수령시(또는 매매계약 후 이행단계)",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "잔대금 수령시(또는 매매계약 후 이행단계)"
+ },
+ {
+  "id": "law2_262",
+  "question": "채권자가 승낙을 거절하면 다시 승낙해도 채무인수의 효력이 생기지 않는다고 본 판결이 따른 선례에서 인수된 채무가 생긴 계약의 종류는 무엇인가?",
+  "answer": "금전소비대차계약",
+  "retrieved_stored": [
+   "195271",
+   "163904",
+   "171222",
+   "215549",
+   "196762"
+  ],
+  "retrieved_seq": [
+   "195271",
+   "163904",
+   "171222",
+   "215549",
+   "196762"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "면책적 채무인수",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "면책적 채무인수"
+ },
+ {
+  "id": "law2_264",
+  "question": "레이더 장비의 노후화에 따른 점검을 위한 이로를 다룬 판결이 따른 선례에서 선박이 통상 예견할 수 있어 견뎌야 한다고 본 것은 무엇인가?",
+  "answer": "파랑이나 해상부유물의 충격",
+  "retrieved_stored": [
+   "196084",
+   "116490",
+   "100470",
+   "81379",
+   "120969"
+  ],
+  "retrieved_seq": [
+   "196084",
+   "116490",
+   "100470",
+   "81379",
+   "120969"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "통상 예견되는 황천 기타 기상이변(돌풍이나 삼각파도, 파랑이나 해상부유물의 충격 등)입니다.",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "통상 예견되는 황천 기타 기상이변(돌풍이나 삼각파도, 파랑이나 해상부유물의 충격 등)입니다."
+ },
+ {
+  "id": "law2_269",
+  "question": "공유물분할경매절차에서 대지만을 매수한 경우를 다룬 판결이 따른 선례에서 대지사용권의 분리처분을 허용하려면 무엇으로 다르게 정해야 하는가?",
+  "answer": "규약이나 공정증서",
+  "retrieved_stored": [
+   "144233",
+   "126090",
+   "85467",
+   "226377",
+   "80052"
+  ],
+  "retrieved_seq": [
+   "144233",
+   "126090",
+   "85467",
+   "226377",
+   "80052"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "규약",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "규약"
+ },
+ {
+  "id": "law2_270",
+  "question": "마스크와 백을 이용한 인공호흡을 하지 않은 조산사의 과실을 다룬 판결이 따른 선례에서 태아 상태가 나아지지 않으면 의사가 해야 할 수술은 무엇인가?",
+  "answer": "응급제왕절개술",
+  "retrieved_stored": [
+   "144235",
+   "138265",
+   "136168",
+   "82932",
+   "214369"
+  ],
+  "retrieved_seq": [
+   "144235",
+   "138265",
+   "136168",
+   "82932",
+   "214369"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "응급제왕절개술",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "응급제왕절개술"
+ },
+ {
+  "id": "law2_273",
+  "question": "시설대여(리스)계약의 법적 성격을 다룬 판결이 따른 선례에서 그 유무가 확인의 소의 대상이 될 수 없다고 본 단체는 무엇인가?",
+  "answer": "문회",
+  "retrieved_stored": [
+   "111008",
+   "197403",
+   "192509",
+   "211149",
+   "182323"
+  ],
+  "retrieved_seq": [
+   "111008",
+   "197403",
+   "192509",
+   "211149",
+   "182323"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주민총회",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주민총회"
+ },
+ {
+  "id": "law2_274",
+  "question": "아파트입주자대표회의가 취득한 법정지상권의 분리 양도를 다룬 판결이 따른 선례에서 건물을 넘겨받은 사람이 전 소유자를 대신하여 청구할 수 있다고 본 권리는 무엇인가?",
+  "answer": "지상권갱신청구권",
+  "retrieved_stored": [
+   "190996",
+   "70793",
+   "194950",
+   "191803",
+   "229285"
+  ],
+  "retrieved_seq": [
+   "190996",
+   "70793",
+   "194950",
+   "191803",
+   "229285"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 아파트입주자대표회의가 취득한 법정지상권의 분리 양도를 다룬 판결이나 그에 따른 선례에 관한 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 아파트입주자대표회의가 취득한 법정지상권의 분리 양도를 다룬 판결이나 그에 따른 선례에 관한 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_278",
+  "question": "후순위 근저당권자가 경매를 신청한 경우를 다룬 판결이 따른 선례에서 근저당권자 자신이 경매신청을 한 경우 피담보채무액이 확정되는 시기는 언제인가?",
+  "answer": "경매신청시",
+  "retrieved_stored": [
+   "84274",
+   "185820",
+   "147518",
+   "114806",
+   "227993"
+  ],
+  "retrieved_seq": [
+   "84274",
+   "185820",
+   "147518",
+   "114806",
+   "227993"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "경매를 신청한 때",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "경매를 신청한 때"
+ },
+ {
+  "id": "law2_279",
+  "question": "차가운 계곡물에 머리를 감다가 뇌출혈로 사망한 사안의 판결이 따른 선례에서 피보험자가 쓰러질 당시 하던 일은 무엇인가?",
+  "answer": "페인트칠",
+  "retrieved_stored": [
+   "190283",
+   "75863",
+   "111494",
+   "164198",
+   "85813"
+  ],
+  "retrieved_seq": [
+   "190283",
+   "75863",
+   "111494",
+   "164198",
+   "85813"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 판결이 따른 선례의 구체적인 사실관계가 나와 있지 않아 알 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 판결이 따른 선례의 구체적인 사실관계가 나와 있지 않아 알 수 없습니다."
+ },
+ {
+  "id": "law2_280",
+  "question": "담보권리자가 공탁금회수청구권을 압류하고 담보취소결정을 받은 경우를 다룬 판결이 따른 선례에서 채권자가 질권자와 동일한 권리를 가진다고 본 채권은 무엇인가?",
+  "answer": "손해배상청구권",
+  "retrieved_stored": [
+   "83580",
+   "114733",
+   "173749",
+   "184736",
+   "193724"
+  ],
+  "retrieved_seq": [
+   "83580",
+   "114733",
+   "173749",
+   "184736",
+   "193724"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "담보공탁금의 피담보채권",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "담보공탁금의 피담보채권"
+ },
+ {
+  "id": "law2_281",
+  "question": "피해자가 일시 종전과 다름없거나 증가한 수입을 얻은 경우를 다룬 판결이 따른 선례에서 피해자의 직업은 무엇인가?",
+  "answer": "전산프로그래머",
+  "retrieved_stored": [
+   "209693",
+   "117555",
+   "103345",
+   "216941",
+   "113578"
+  ],
+  "retrieved_seq": [
+   "209693",
+   "117555",
+   "103345",
+   "216941",
+   "113578"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "교사",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "교사"
+ },
+ {
+  "id": "law2_282",
+  "question": "농지개량사업에 의한 환지의 소유권 귀속 주체를 다룬 판결이 따른 선례에서 환지처분을 한 사업의 종류는 무엇인가?",
+  "answer": "토지구획정리사업",
+  "retrieved_stored": [
+   "204520",
+   "114743",
+   "191383",
+   "195093",
+   "175042"
+  ],
+  "retrieved_seq": [
+   "204520",
+   "114743",
+   "191383",
+   "195093",
+   "175042"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "농지개량사업",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "농지개량사업"
+ },
+ {
+  "id": "law2_285",
+  "question": "시조가 계자인 종중의 대동보 등록을 다룬 판결이 따른 선례에서 대동보와 함께 다툼의 대상이 된 족보의 종류는 무엇인가?",
+  "answer": "세보",
+  "retrieved_stored": [
+   "196553",
+   "196485",
+   "157531",
+   "202678",
+   "198242"
+  ],
+  "retrieved_seq": [
+   "196553",
+   "196485",
+   "157531",
+   "202678",
+   "198242"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "세보",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "세보"
+ },
+ {
+  "id": "law2_287",
+  "question": "연대보증인 1인에 대한 채권포기의 효력을 다룬 판결이 따른 선례에서 그 효력이 다른 연대보증인에게 미치려면 연대보증인들 사이에 무엇이 있어야 하는가?",
+  "answer": "연대관계의 특약",
+  "retrieved_stored": [
+   "111019",
+   "136482",
+   "191582",
+   "202752",
+   "171620"
+  ],
+  "retrieved_seq": [
+   "111019",
+   "136482",
+   "191582",
+   "202752",
+   "171620"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "연대관계의 특약",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "연대관계의 특약"
+ },
+ {
+  "id": "law2_293",
+  "question": "채무불이행으로 인한 손해배상의 방법을 정한 민법 제394조의 '금전'을 다룬 판결이 따른 선례에서 손해배상을 구한 주체는 누구인가?",
+  "answer": "신용장개설은행",
+  "retrieved_stored": [
+   "82871",
+   "115137",
+   "85468",
+   "185361",
+   "219769"
+  ],
+  "retrieved_seq": [
+   "82871",
+   "115137",
+   "85468",
+   "185361",
+   "219769"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "채권자",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "채권자"
+ },
+ {
+  "id": "law2_295",
+  "question": "증권회사의 고객이 직원의 임의매매를 묵시적으로 추인하였는지를 다룬 판결이 따른 선례에서 묵시적 추인을 인정한 판단을 깨뜨린 이유는 무엇인가?",
+  "answer": "채증법칙 위반",
+  "retrieved_stored": [
+   "81986",
+   "83001",
+   "106658",
+   "81380",
+   "71526"
+  ],
+  "retrieved_seq": [
+   "81986",
+   "83001",
+   "106658",
+   "81380",
+   "71526"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "임의매매를 추인한 것으로 보면 그 법률효과가 모두 고객에게 귀속되어 임의매매행위가 불법행위를 구성하지 않게 되므로, 고객이 임의매매로 인한 손해배상청구를 할 수 없게 되기 때문입니다. 따라서 고객이 법적 지위를 충분히 이해하고 진의에 따라 손실 귀속을 승인했는지 여부를 여러 사정을 통해 신중하게 판단해야 합니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "임의매매를 추인한 것으로 보면 그 법률효과가 모두 고객에게 귀속되어 임의매매행위가 불법행위를 구성하지 않게 되므로, 고객이 임의매매로 인한 손해배상청구를 할 수 없게 되기 때문입니다. 따라서 고객이 법적 지위를 충분히 이해하고 진의에 따라 손실 귀속을 승인했는지 여부를 여러 사정을 통해 신중하게 판단해야 합니다."
+ },
+ {
+  "id": "law2_298",
+  "question": "제수 명의로 가등기하여 둔 점포를 매도한 사안의 판결이 따른 선례에서 문제 된 계약의 종류는 무엇인가?",
+  "answer": "교환계약",
+  "retrieved_stored": [
+   "83463",
+   "163910",
+   "169597",
+   "191348",
+   "194679"
+  ],
+  "retrieved_seq": [
+   "83463",
+   "163910",
+   "169597",
+   "191348",
+   "194679"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "구분점포 매매 또는 교환계약",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "구분점포 매매 또는 교환계약"
+ },
+ {
+  "id": "law2_301",
+  "question": "갑 유치원이 손해배상을 구한 사안을 다룬 판결이 따른 선례에서 원고가 낸 소의 종류는 무엇인가?",
+  "answer": "사해행위 취소의 소",
+  "retrieved_stored": [
+   "158092",
+   "225715",
+   "161016",
+   "198733",
+   "216665"
+  ],
+  "retrieved_seq": [
+   "158092",
+   "225715",
+   "161016",
+   "198733",
+   "216665"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "손해배상청구의 소",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "손해배상청구의 소"
+ },
+ {
+  "id": "law2_302",
+  "question": "제3자 배정 방식의 유상증자에서 투자원금 반환을 약정한 사안의 판결이 따른 선례에서 주주가 돈을 받는 것과 맞바꾼 권리는 무엇인가?",
+  "answer": "임원추천권",
+  "retrieved_stored": [
+   "211823",
+   "178182",
+   "203032",
+   "176273",
+   "217363"
+  ],
+  "retrieved_seq": [
+   "211823",
+   "178182",
+   "203032",
+   "176273",
+   "217363"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "임원추천권",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "임원추천권"
+ },
+ {
+  "id": "law2_307",
+  "question": "묵시적 합의해제가 인정되는 경우를 다룬 판결이 따른 선례에서 합의해제된 계약의 종류는 무엇인가?",
+  "answer": "임대차계약",
+  "retrieved_stored": [
+   "81380",
+   "200039",
+   "196141",
+   "199977",
+   "81235"
+  ],
+  "retrieved_seq": [
+   "81380",
+   "200039",
+   "196141",
+   "199977",
+   "81235"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "매매계약(분양계약)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "매매계약(분양계약)"
+ },
+ {
+  "id": "law2_308",
+  "question": "토지의 지적공부가 현재 관할청에 비치되어 있지 않은 경우를 다룬 판결이 따른 선례에서 그 효력이 문제 된 등기의 종류는 무엇인가?",
+  "answer": "회복등기",
+  "retrieved_stored": [
+   "147467",
+   "149175",
+   "197444",
+   "197991",
+   "191877"
+  ],
+  "retrieved_seq": [
+   "147467",
+   "149175",
+   "197444",
+   "197991",
+   "191877"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "소유권보존등기, 소유권이전등기",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "소유권보존등기, 소유권이전등기"
+ },
+ {
+  "id": "law2_310",
+  "question": "흙더미의 방치나 논두렁의 훼손으로 경작할 수 없었던 농지의 손해를 다룬 판결이 따른 선례에서 원상회복이 늦어져 생긴 손해의 기준이 된 금액은 무엇인가?",
+  "answer": "임대료 상당액",
+  "retrieved_stored": [
+   "192650",
+   "190904",
+   "191069",
+   "198353",
+   "191016"
+  ],
+  "retrieved_seq": [
+   "192650",
+   "190904",
+   "191069",
+   "198353",
+   "191016"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 판결의 선례에서 기준이 된 구체적인 금액에 대한 내용이 나와 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 판결의 선례에서 기준이 된 구체적인 금액에 대한 내용이 나와 있지 않습니다."
+ },
+ {
+  "id": "law2_311",
+  "question": "채권양도 통지만으로 제척기간 준수에 필요한 권리 행사가 되는지를 다룬 판결이 따른 선례에서 분양자가 구분소유자에게 지는 손해배상 의무의 법적 성질은 무엇인가?",
+  "answer": "법정책임",
+  "retrieved_stored": [
+   "220267",
+   "149366",
+   "84559",
+   "196558",
+   "161666"
+  ],
+  "retrieved_seq": [
+   "220267",
+   "149366",
+   "84559",
+   "196558",
+   "161666"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "하자담보추급에 의한 손해배상책임",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "하자담보추급에 의한 손해배상책임"
+ },
+ {
+  "id": "law2_313",
+  "question": "특정지역 거주자나 특정범위 내의 자들로 된 조직체를 다룬 판결이 따른 선례에서 고유의미의 종중에 당연히 속하는 사람은 누구인가?",
+  "answer": "성년 이상의 남자",
+  "retrieved_stored": [
+   "202780",
+   "200579",
+   "200597",
+   "201893",
+   "81410"
+  ],
+  "retrieved_seq": [
+   "202780",
+   "200579",
+   "200597",
+   "201893",
+   "81410"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "공동선조의 후손 중 성년 이상의 남자",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "공동선조의 후손 중 성년 이상의 남자"
+ },
+ {
+  "id": "law2_315",
+  "question": "근저당권자가 물상보증인을 상대로 확인의 소를 제기할 이익을 다룬 판결이 따른 선례에서 채권확정의 소 제기가 문제 된 기한은 무엇인가?",
+  "answer": "배당기일로부터 5일 이내",
+  "retrieved_stored": [
+   "171637",
+   "85019",
+   "83157",
+   "186093",
+   "143921"
+  ],
+  "retrieved_seq": [
+   "171637",
+   "85019",
+   "83157",
+   "186093",
+   "143921"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "채권조사기일",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "채권조사기일"
+ },
+ {
+  "id": "law2_319",
+  "question": "음식물쓰레기 처리시설 공사를 발주한 지방자치단체 사안의 판결이 따른 선례에서 부진정연대채무 관계의 부담 부분을 정하는 기준은 무엇인가?",
+  "answer": "고의 및 과실의 정도",
+  "retrieved_stored": [
+   "177616",
+   "84647",
+   "175346",
+   "70827",
+   "144223"
+  ],
+  "retrieved_seq": [
+   "177616",
+   "84647",
+   "175346",
+   "70827",
+   "144223"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "형평의 원칙상 각자의 고의 및 과실의 정도에 따라 정해집니다.",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "형평의 원칙상 각자의 고의 및 과실의 정도에 따라 정해집니다."
+ },
+ {
+  "id": "law2_320",
+  "question": "대용차임료를 따로 청구할 수 없다고 본 판결이 따른 선례에서 영업을 하지 못한 경우 통상의 손해로 본 것은 무엇인가?",
+  "answer": "수익상실",
+  "retrieved_stored": [
+   "204794",
+   "169626",
+   "107153",
+   "84279",
+   "195210"
+  ],
+  "retrieved_seq": [
+   "204794",
+   "169626",
+   "107153",
+   "84279",
+   "195210"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "영업을 계속했더라면 얻을 수 있었던 수익상실",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "영업을 계속했더라면 얻을 수 있었던 수익상실"
+ },
+ {
+  "id": "law2_323",
+  "question": "종중이 그 소유 임야를 종중원에게 명의신탁한 것이라는 주장을 다룬 판결이 따른 선례에서 종중원이 되는 사람은 누구인가?",
+  "answer": "성년 이상의 남자",
+  "retrieved_stored": [
+   "191202",
+   "81751",
+   "110933",
+   "114790",
+   "200579"
+  ],
+  "retrieved_seq": [
+   "191202",
+   "81751",
+   "110933",
+   "114790",
+   "200579"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "공동선조의 후손 중 성년 이상의 남자",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "공동선조의 후손 중 성년 이상의 남자"
+ },
+ {
+  "id": "law2_324",
+  "question": "노인의료복지시설이 설치된 부동산에 대한 저당권 설정 금지를 다룬 판결이 따른 선례에서 무효가 아니라고 본 계약은 무엇인가?",
+  "answer": "지입계약",
+  "retrieved_stored": [
+   "203767",
+   "193190",
+   "178181",
+   "140495",
+   "116301"
+  ],
+  "retrieved_seq": [
+   "203767",
+   "193190",
+   "178181",
+   "140495",
+   "116301"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "근저당권설정계약",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "근저당권설정계약"
+ },
+ {
+  "id": "law2_330",
+  "question": "임대차계약이 종료되었으나 목적물이 명도되지 않은 경우를 다룬 판결이 따른 선례에서 임차인이 보증금이 있음을 이유로 면할 수 없다고 본 것은 무엇인가?",
+  "answer": "채무불이행 책임",
+  "retrieved_stored": [
+   "85609",
+   "139635",
+   "85255",
+   "199734",
+   "81841"
+  ],
+  "retrieved_seq": [
+   "85609",
+   "139635",
+   "85255",
+   "199734",
+   "81841"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "연체차임의 지급",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "연체차임의 지급"
+ },
+ {
+  "id": "law2_331",
+  "question": "건물에 근저당권이 설정되어 있는 경우의 매수청구권을 다룬 판결이 따른 선례에서 매수청구의 대상이 되는 건물에 함께 들어간다고 본 것은 무엇인가?",
+  "answer": "부속물이나 부속시설",
+  "retrieved_stored": [
+   "195411",
+   "201472",
+   "201003",
+   "194370",
+   "147596"
+  ],
+  "retrieved_seq": [
+   "195411",
+   "201472",
+   "201003",
+   "194370",
+   "147596"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "임차인이 임차토지상에 그 건물을 소유하면서 그 필요에 따라 설치한 것으로서 건물로부터 용이하게 분리될 수 없고 그 건물을 사용하는 데 객관적인 편익을 주는 부속물이나 부속시설 등",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "임차인이 임차토지상에 그 건물을 소유하면서 그 필요에 따라 설치한 것으로서 건물로부터 용이하게 분리될 수 없고 그 건물을 사용하는 데 객관적인 편익을 주는 부속물이나 부속시설 등"
+ },
+ {
+  "id": "law2_333",
+  "question": "동일한 변호사를 선임한 별개의 소송이 병합된 경우를 다룬 판결이 따른 선례에서 총액 기준의 예외는 공동소송이 사실상 어떤 소송과 같은 경우인가?",
+  "answer": "독립소송",
+  "retrieved_stored": [
+   "85735",
+   "191610",
+   "174776",
+   "114995",
+   "114499"
+  ],
+  "retrieved_seq": [
+   "85735",
+   "191610",
+   "174776",
+   "114995",
+   "114499"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "독립소송",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "독립소송"
+ },
+ {
+  "id": "law2_336",
+  "question": "국가가 대상토지를 타에 매도하고 소유권이전등기까지 마친 경우를 다룬 판결이 따른 선례에서 부칙 제2조의 환매권을 행사할 수 있는 마지막 시점은 언제인가?",
+  "answer": "1996.3.31.",
+  "retrieved_stored": [
+   "165017",
+   "144003",
+   "119270",
+   "140077",
+   "194939"
+  ],
+  "retrieved_seq": [
+   "165017",
+   "144003",
+   "119270",
+   "140077",
+   "194939"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 국가가 대상토지를 타에 매도하고 소유권이전등기를 마친 경우의 환매권 행사 시점에 관한 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 국가가 대상토지를 타에 매도하고 소유권이전등기를 마친 경우의 환매권 행사 시점에 관한 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_338",
+  "question": "수리를 한 후에도 일부 수리가 불가능한 부분이 남아있는 경우를 다룬 판결이 따른 선례에서 수리비와 성질이 다를 수 있다고 본 비용은 무엇인가?",
+  "answer": "응급조치공사비",
+  "retrieved_stored": [
+   "109783",
+   "195210",
+   "191727",
+   "196260",
+   "198353"
+  ],
+  "retrieved_seq": [
+   "109783",
+   "195210",
+   "191727",
+   "196260",
+   "198353"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "응급조치공사비",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "응급조치공사비"
+ },
+ {
+  "id": "law2_339",
+  "question": "고속도로의 갓길 및 방음벽 부지를 다룬 판결이 따른 선례에서 사인 소유 토지를 도로로 쓴 쪽이 그 토지에 관하여 갖지 못한 권리는 무엇인가?",
+  "answer": "사법상의 권리",
+  "retrieved_stored": [
+   "71177",
+   "190395",
+   "81800",
+   "84017",
+   "190380"
+  ],
+  "retrieved_seq": [
+   "71177",
+   "190395",
+   "81800",
+   "84017",
+   "190380"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "방음벽의 철거 및 토지인도 청구권 (토지 소유자가 국가에 대하여 행사할 수 없는 권리)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "방음벽의 철거 및 토지인도 청구권 (토지 소유자가 국가에 대하여 행사할 수 없는 권리)"
+ },
+ {
+  "id": "law2_340",
+  "question": "입원서약서의 입원료 차액을 다룬 판결이 따른 선례에서 처분문서에 기재된 행위의 해석은 무엇으로 판단할 수 있다고 보았는가?",
+  "answer": "자유로운 심증",
+  "retrieved_stored": [
+   "227521",
+   "201623",
+   "82466",
+   "194946",
+   "185889"
+  ],
+  "retrieved_seq": [
+   "227521",
+   "201623",
+   "82466",
+   "194946",
+   "185889"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "처분문서의 문언 내용, 약정이 이루어진 동기와 경위, 약정으로 달성하려는 목적, 당사자의 진정한 의사 등을 종합적으로 고찰하여 논리와 경험칙에 따라 합리적으로 해석하여야 합니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "처분문서의 문언 내용, 약정이 이루어진 동기와 경위, 약정으로 달성하려는 목적, 당사자의 진정한 의사 등을 종합적으로 고찰하여 논리와 경험칙에 따라 합리적으로 해석하여야 합니다."
+ },
+ {
+  "id": "law2_342",
+  "question": "부가가치세 환급세액 지급청구가 당사자소송의 대상인지를 다룬 판결이 따른 선례에서 환급대상이 아니라고 본 세금은 무엇인가?",
+  "answer": "교육세",
+  "retrieved_stored": [
+   "123991",
+   "164716",
+   "172332",
+   "139171",
+   "83098"
+  ],
+  "retrieved_seq": [
+   "123991",
+   "164716",
+   "172332",
+   "139171",
+   "83098"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "교육세",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "교육세"
+ },
+ {
+  "id": "law2_344",
+  "question": "어촌계의 계원에 대한 제명을 다룬 판결이 따른 선례에서 제명이 문제 된 단체는 무엇인가?",
+  "answer": "부산시개인택시여객운송연합회",
+  "retrieved_stored": [
+   "204086",
+   "166376",
+   "83554",
+   "194512",
+   "196744"
+  ],
+  "retrieved_seq": [
+   "204086",
+   "166376",
+   "83554",
+   "194512",
+   "196744"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "어촌계",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "어촌계"
+ },
+ {
+  "id": "law2_347",
+  "question": "피고인에게 유리한 증거를 법원에 제출할 의무를 다룬 판결이 따른 선례에서 수사기관의 판단이 합리성을 잃은 경우에만 있다고 본 것은 무엇인가?",
+  "answer": "귀책사유",
+  "retrieved_stored": [
+   "81298",
+   "71369",
+   "144704",
+   "114039",
+   "219659"
+  ],
+  "retrieved_seq": [
+   "81298",
+   "71369",
+   "144704",
+   "114039",
+   "219659"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "검사의 구속 및 공소제기 처분",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "검사의 구속 및 공소제기 처분"
+ },
+ {
+  "id": "law2_354",
+  "question": "당사자능력이 없는 읍을 상대로 한 채권자대위소송을 다룬 판결이 따른 선례에서 군의 재산을 이어받는다고 본 지방자치단체는 어디인가?",
+  "answer": "서귀포시",
+  "retrieved_stored": [
+   "81383",
+   "124443",
+   "121179",
+   "198971",
+   "163904"
+  ],
+  "retrieved_seq": [
+   "81383",
+   "124443",
+   "121179",
+   "198971",
+   "163904"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "군",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "군"
+ },
+ {
+  "id": "law2_355",
+  "question": "형집행순서변경지휘가 과실에 기인한 것이라고 본 판결이 따른 선례에서 국가배상법상의 손해배상을 하게 된 주체는 누구인가?",
+  "answer": "서울특별시",
+  "retrieved_stored": [
+   "164593",
+   "82153",
+   "164657",
+   "144704",
+   "80044"
+  ],
+  "retrieved_seq": [
+   "164593",
+   "82153",
+   "164657",
+   "144704",
+   "80044"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "국가",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "국가"
+ },
+ {
+  "id": "law2_356",
+  "question": "아파트 단지와 폭 15m의 도로를 사이에 둔 주상복합건물 사안의 판결이 따른 선례에서 주민들이 금지를 구한 시설은 무엇인가?",
+  "answer": "골프연습장",
+  "retrieved_stored": [
+   "120814",
+   "196740",
+   "229515",
+   "193818",
+   "69735"
+  ],
+  "retrieved_seq": [
+   "120814",
+   "196740",
+   "229515",
+   "193818",
+   "69735"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "종합병원(응급실 및 영안실 포함)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "종합병원(응급실 및 영안실 포함)"
+ },
+ {
+  "id": "law2_361",
+  "question": "진정명의회복 청구에 기판력이 미친다고 본 판결이 따른 선례에서 말소청구에 패소한 당사자가 다시 이전등기를 청구할 근거로 삼은 소송은 무엇인가?",
+  "answer": "소유권확인소송",
+  "retrieved_stored": [
+   "69606",
+   "194598",
+   "191635",
+   "194726",
+   "76142"
+  ],
+  "retrieved_seq": [
+   "69606",
+   "194598",
+   "191635",
+   "194726",
+   "76142"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "진정명의회복을 원인으로 한 소유권이전등기청구소송",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "진정명의회복을 원인으로 한 소유권이전등기청구소송"
+ },
+ {
+  "id": "law2_363",
+  "question": "상소기간 경과로 판결이 확정된 경우를 다룬 판결이 따른 선례에서 이름을 바꿔 달라고 소송으로 구한 장부는 무엇인가?",
+  "answer": "토지피공급자명부",
+  "retrieved_stored": [
+   "159829",
+   "194663",
+   "83929",
+   "230881",
+   "200227"
+  ],
+  "retrieved_seq": [
+   "159829",
+   "194663",
+   "83929",
+   "230881",
+   "200227"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 상소기간 경과로 판결이 확정된 경우를 다룬 판결의 선례에서 이름을 바꿔 달라고 소송으로 구한 장부에 관한 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 상소기간 경과로 판결이 확정된 경우를 다룬 판결의 선례에서 이름을 바꿔 달라고 소송으로 구한 장부에 관한 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_364",
+  "question": "청구금액보다 적은 금액의 채권계산서를 낸 사안의 판결이 따른 선례에서 신청채권자가 경매신청서에 청구금액으로 적은 것은 무엇인가?",
+  "answer": "피담보채권의 원금 중 일부",
+  "retrieved_stored": [
+   "228563",
+   "199499",
+   "191293",
+   "227993",
+   "114806"
+  ],
+  "retrieved_seq": [
+   "228563",
+   "199499",
+   "191293",
+   "227993",
+   "114806"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "피담보채권의 일부(또는 피담보채권의 원금 중 일부)",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "피담보채권의 일부(또는 피담보채권의 원금 중 일부)"
+ },
+ {
+  "id": "law2_366",
+  "question": "가등기담보권설정 약정을 이행하지 않은 사안을 다룬 판결이 따른 선례에서 채권자가 넘겨주어 담보를 상실되게 한 것은 무엇인가?",
+  "answer": "근저당권 전부",
+  "retrieved_stored": [
+   "183589",
+   "191724",
+   "81460",
+   "193821",
+   "197593"
+  ],
+  "retrieved_seq": [
+   "183589",
+   "191724",
+   "81460",
+   "193821",
+   "197593"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "근저당권",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "근저당권"
+ },
+ {
+  "id": "law2_367",
+  "question": "영업부장의 과실로 하자 있는 근저당권을 취득한 회사의 손해를 다룬 판결이 따른 선례에서 누군가가 훔쳐 바꿔치기한 문서는 무엇인가?",
+  "answer": "제적부",
+  "retrieved_stored": [
+   "115012",
+   "197333",
+   "114511",
+   "116982",
+   "75598"
+  ],
+  "retrieved_seq": [
+   "115012",
+   "197333",
+   "114511",
+   "116982",
+   "75598"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주민등록표등본과 인감증명서",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주민등록표등본과 인감증명서"
+ },
+ {
+  "id": "law2_372",
+  "question": "민법 제651조 제1항을 강행규정으로 본 판결이 따른 선례에서 강행법규 위반이 문제 된 법은 무엇인가?",
+  "answer": "의료법",
+  "retrieved_stored": [
+   "81838",
+   "216485",
+   "194465",
+   "115088",
+   "204249"
+  ],
+  "retrieved_seq": [
+   "81838",
+   "216485",
+   "194465",
+   "115088",
+   "204249"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "부동산중개업법",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "부동산중개업법"
+ },
+ {
+  "id": "law2_373",
+  "question": "건물의 소유권이 양도된 경우 부지의 점유자를 다룬 판결이 따른 선례에서 부지 소유자가 할 수 있다고 본 청구는 무엇인가?",
+  "answer": "임료상당의 손해배상청구",
+  "retrieved_stored": [
+   "231449",
+   "201252",
+   "201415",
+   "204682",
+   "199392"
+  ],
+  "retrieved_seq": [
+   "231449",
+   "201252",
+   "201415",
+   "204682",
+   "199392"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "부당이득반환청구",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "부당이득반환청구"
+ },
+ {
+  "id": "law2_374",
+  "question": "상속재산에 관한 가압류결정을 다룬 판결이 따른 선례에서 상속포기 수리 심판 고지 전에 하여 단순승인으로 보게 된 행위는 무엇인가?",
+  "answer": "상속재산에 대한 처분행위",
+  "retrieved_stored": [
+   "187951",
+   "127085",
+   "217795",
+   "214229",
+   "84269"
+  ],
+  "retrieved_seq": [
+   "187951",
+   "127085",
+   "217795",
+   "214229",
+   "84269"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "상속재산을 처분한 행위",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "상속재산을 처분한 행위"
+ },
+ {
+  "id": "law2_381",
+  "question": "형사 제1심판결의 내용이 변론의 전취지에 포함된 사안의 판결이 따른 선례에서 재심사유가 되지 못한 검찰의 결정은 무엇인가?",
+  "answer": "무혐의처분",
+  "retrieved_stored": [
+   "144704",
+   "146748",
+   "111034",
+   "217307",
+   "197009"
+  ],
+  "retrieved_seq": [
+   "144704",
+   "146748",
+   "111034",
+   "217307",
+   "197009"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "law2_383",
+  "question": "경업금지가처분신청 사건에서 고시문을 부착한 집행을 다룬 판결이 따른 선례에서 집행관이 살펴야 한다고 한 서류는 무엇인가?",
+  "answer": "건축허가서",
+  "retrieved_stored": [
+   "222653",
+   "216823",
+   "219679",
+   "171797",
+   "233997"
+  ],
+  "retrieved_seq": [
+   "222653",
+   "216823",
+   "219679",
+   "171797",
+   "233997"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "집행권원",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "집행권원"
+ },
+ {
+  "id": "law2_390",
+  "question": "소송대리위임장이 기록에 편철되지 아니한 경우를 다룬 판결이 따른 선례에서 종중이 소송 당사자가 될 수 있는지 판단하는 기준 시점은 언제인가?",
+  "answer": "사실심의 변론종결시",
+  "retrieved_stored": [
+   "193921",
+   "194861",
+   "144704",
+   "81520",
+   "71351"
+  ],
+  "retrieved_seq": [
+   "193921",
+   "194861",
+   "144704",
+   "81520",
+   "71351"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_391",
+  "question": "주민등록표상 주소가 다세대주택의 동표시와 다르게 기재된 경우를 다룬 판결이 따른 선례에서 임차인이 주민등록을 한 주소는 무엇인가?",
+  "answer": "아파트 5호",
+  "retrieved_stored": [
+   "199731",
+   "195138",
+   "198773",
+   "114812",
+   "192967"
+  ],
+  "retrieved_seq": [
+   "199731",
+   "195138",
+   "198773",
+   "114812",
+   "192967"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "임차 당시 칭하여진 동호수(구체적 사례의 경우 '라동 103호')",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "임차 당시 칭하여진 동호수(구체적 사례의 경우 '라동 103호')"
+ },
+ {
+  "id": "law2_393",
+  "question": "한국인의 생명표에 의한 기대여명을 다룬 판결이 따른 선례에서 법원에 현저한 사실로 본 문서는 무엇인가?",
+  "answer": "직종별임금실태조사보고서",
+  "retrieved_stored": [
+   "79106",
+   "175461",
+   "106960",
+   "228023",
+   "120979"
+  ],
+  "retrieved_seq": [
+   "79106",
+   "175461",
+   "106960",
+   "228023",
+   "120979"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "통계청이 정기적으로 조사·작성하는 한국인의 생명표",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "통계청이 정기적으로 조사·작성하는 한국인의 생명표"
+ },
+ {
+  "id": "law2_394",
+  "question": "하수종말처리장설치를 위하여 토지를 취득한 사안의 판결이 따른 선례에서 토지수용법 제71조 제7항이 다루는 내용은 무엇인가?",
+  "answer": "공익사업의 변경",
+  "retrieved_stored": [
+   "199775",
+   "196708",
+   "183796",
+   "208798",
+   "196404"
+  ],
+  "retrieved_seq": [
+   "199775",
+   "196708",
+   "183796",
+   "208798",
+   "196404"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "환매권 행사의 제한(또는 환매요건)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "환매권 행사의 제한(또는 환매요건)"
+ },
+ {
+  "id": "law2_396",
+  "question": "중계유선방송사업자의 재계약 체결이 무산된 사안의 판결이 따른 선례에서 침해된 권리는 무엇인가?",
+  "answer": "독점판매권",
+  "retrieved_stored": [
+   "191483",
+   "173773",
+   "163735",
+   "216443",
+   "85493"
+  ],
+  "retrieved_seq": [
+   "191483",
+   "173773",
+   "163735",
+   "216443",
+   "85493"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "방송법에 의하여 보호되는 법률상 이익",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "방송법에 의하여 보호되는 법률상 이익"
+ },
+ {
+  "id": "law2_399",
+  "question": "판매회사가 투자신탁의 설정을 사실상 주도한 경우를 다룬 판결이 따른 선례에서 투자신탁재산을 몰아서 투자한 대상은 무엇인가?",
+  "answer": "러시아 단기국채",
+  "retrieved_stored": [
+   "194503",
+   "226115",
+   "216213",
+   "85278",
+   "187694"
+  ],
+  "retrieved_seq": [
+   "194503",
+   "226115",
+   "216213",
+   "85278",
+   "187694"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "러시아 단기국채",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "러시아 단기국채"
+ },
+ {
+  "id": "law2_400",
+  "question": "상가 분양자가 수분양자들의 대출금 채무를 연대보증한 사안의 판결이 따른 선례에서 채권자가 보증인의 재산에 대하여 밟은 절차는 무엇인가?",
+  "answer": "강제경매",
+  "retrieved_stored": [
+   "216087",
+   "196007",
+   "194737",
+   "81870",
+   "143922"
+  ],
+  "retrieved_seq": [
+   "216087",
+   "196007",
+   "194737",
+   "81870",
+   "143922"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 해당 판결이 따른 선례에서 채권자가 보증인의 재산에 대하여 밟은 구체적인 절차에 관한 내용이 명시되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 해당 판결이 따른 선례에서 채권자가 보증인의 재산에 대하여 밟은 구체적인 절차에 관한 내용이 명시되어 있지 않습니다."
+ },
+ {
+  "id": "law2_402",
+  "question": "한국전력공사가 권원 없이 송전선을 설치한 사안의 판결이 따른 선례에서 맺어졌는지가 다투어진 계약의 종류는 무엇인가?",
+  "answer": "준소비대차계약",
+  "retrieved_stored": [
+   "226537",
+   "107703",
+   "116727",
+   "197555",
+   "197336"
+  ],
+  "retrieved_seq": [
+   "226537",
+   "107703",
+   "116727",
+   "197555",
+   "197336"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "이행협약 및 공사비부담계약",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "이행협약 및 공사비부담계약"
+ },
+ {
+  "id": "law2_404",
+  "question": "부락민들이 임야를 방풍림으로 이용한 사안의 판결이 따른 선례에서 타인 소유의 임야 가운데 점유가 문제 된 땅은 무엇인가?",
+  "answer": "분묘의 기지",
+  "retrieved_stored": [
+   "166376",
+   "199150",
+   "83051",
+   "114635",
+   "197373"
+  ],
+  "retrieved_seq": [
+   "166376",
+   "199150",
+   "83051",
+   "114635",
+   "197373"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "군 소유의 임야",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "군 소유의 임야"
+ },
+ {
+  "id": "law2_406",
+  "question": "국유 잡종지의 점유자가 변상금납부 기한유예를 받으려 한 사안의 판결이 따른 선례에서 변상금이라는 이름으로 낸 것은 무엇인가?",
+  "answer": "점용료",
+  "retrieved_stored": [
+   "111768",
+   "201609",
+   "163537",
+   "199730",
+   "196370"
+  ],
+  "retrieved_seq": [
+   "111768",
+   "201609",
+   "163537",
+   "199730",
+   "196370"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "계약 전에 밀린 점용료",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "계약 전에 밀린 점용료"
+ },
+ {
+  "id": "law2_409",
+  "question": "포괄근보증이라고 본 원심판결을 파기한 판결이 따른 선례에서 주채무자의 모든 채무를 보증하는 것으로 되어 있던 서류는 무엇인가?",
+  "answer": "거래약정서",
+  "retrieved_stored": [
+   "191372",
+   "201500",
+   "82434",
+   "198398",
+   "191633"
+  ],
+  "retrieved_seq": [
+   "191372",
+   "201500",
+   "82434",
+   "198398",
+   "191633"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "보증서",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "보증서"
+ },
+ {
+  "id": "law2_412",
+  "question": "오토바이를 고물상에게 매도하고 양도서류를 작성하지 않은 사안의 판결이 따른 선례에서 사고 당시까지 마치지 않은 등록은 무엇인가?",
+  "answer": "소유권이전등록",
+  "retrieved_stored": [
+   "77069",
+   "229707",
+   "200407",
+   "215485",
+   "197447"
+  ],
+  "retrieved_seq": [
+   "77069",
+   "229707",
+   "200407",
+   "215485",
+   "197447"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "명의변경(또는 등록)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "명의변경(또는 등록)"
+ },
+ {
+  "id": "law2_418",
+  "question": "잔대금을 소유권이전등기청구권으로 대물변제하기로 약정한 판결이 따른 선례에서 변제기의 약정이 없어도 계약 성립에 지장이 없다고 본 금원의 종류는 무엇인가?",
+  "answer": "대여금",
+  "retrieved_stored": [
+   "110916",
+   "198062",
+   "115072",
+   "196422",
+   "114872"
+  ],
+  "retrieved_seq": [
+   "110916",
+   "198062",
+   "115072",
+   "196422",
+   "114872"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "준소비대차에 해당하는 금원",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "준소비대차에 해당하는 금원"
+ },
+ {
+  "id": "law2_419",
+  "question": "매도청구권 행사 요건으로서 3월 이상의 기간 동안 거쳐야 하는 협의를 다룬 판결이 따른 선례에서 매도청구의 대상은 무엇인가?",
+  "answer": "재단법인의 기본재산",
+  "retrieved_stored": [
+   "209180",
+   "192568",
+   "81604",
+   "216835",
+   "168600"
+  ],
+  "retrieved_seq": [
+   "209180",
+   "192568",
+   "81604",
+   "216835",
+   "168600"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "해당 주택건설대지 중 사용할 수 있는 권원을 확보하지 못한 대지(건축물을 포함한다)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "해당 주택건설대지 중 사용할 수 있는 권원을 확보하지 못한 대지(건축물을 포함한다)"
+ },
+ {
+  "id": "law2_426",
+  "question": "상고허가신청이유에 해당하지 않는 사유로 기각된 경우의 재심에 관한 판결이 따른 선례에서 상고허가신청사유가 될 수 없다고 본 사유는 무엇인가?",
+  "answer": "허위진술",
+  "retrieved_stored": [
+   "105374",
+   "201427",
+   "106740",
+   "192504",
+   "115127"
+  ],
+  "retrieved_seq": [
+   "105374",
+   "201427",
+   "106740",
+   "192504",
+   "115127"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "증인의 증언이 허위진술이라는 사유",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "증인의 증언이 허위진술이라는 사유"
+ },
+ {
+  "id": "law2_427",
+  "question": "선하증권을 회수하지 않은 채 화물인도지시서를 발행한 사안의 판결이 따른 선례에서 손해액 산정 시 상한이 된 금액은 무엇인가?",
+  "answer": "채권최고액",
+  "retrieved_stored": [
+   "191018",
+   "226513",
+   "146326",
+   "227989",
+   "203745"
+  ],
+  "retrieved_seq": [
+   "191018",
+   "226513",
+   "146326",
+   "227989",
+   "203745"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "양도담보물의 가액",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "양도담보물의 가액"
+ },
+ {
+  "id": "law2_429",
+  "question": "공중접객업소의 주차요원에게 자동차와 시동열쇠를 맡긴 경우를 다룬 판결이 따른 선례에서 운행지배가 인정된 주체는 누구인가?",
+  "answer": "자동차대여 회사",
+  "retrieved_stored": [
+   "140056",
+   "76837",
+   "116225",
+   "223217",
+   "117108"
+  ],
+  "retrieved_seq": [
+   "140056",
+   "76837",
+   "116225",
+   "223217",
+   "117108"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "공중접객업자",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "공중접객업자"
+ },
+ {
+  "id": "law2_430",
+  "question": "타인의 채무 담보 목적으로 약속어음에 배서한 경우를 다룬 판결이 따른 선례에서 담보 목적으로 발행된 증권의 종류는 무엇인가?",
+  "answer": "수표",
+  "retrieved_stored": [
+   "117143",
+   "211235",
+   "196647",
+   "140472",
+   "201178"
+  ],
+  "retrieved_seq": [
+   "117143",
+   "211235",
+   "196647",
+   "140472",
+   "201178"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "약속어음",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "약속어음"
+ },
+ {
+  "id": "law2_431",
+  "question": "채무자의 명백한 의사표시가 위법한 것으로 평가되어야 이행거절이 인정된다고 본 판결이 따른 선례에서 문제 된 증서의 종류는 무엇인가?",
+  "answer": "상품권",
+  "retrieved_stored": [
+   "84401",
+   "216943",
+   "154412",
+   "83786",
+   "216291"
+  ],
+  "retrieved_seq": [
+   "84401",
+   "216943",
+   "154412",
+   "83786",
+   "216291"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "상품권",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "상품권"
+ },
+ {
+  "id": "law2_434",
+  "question": "수용통지서를 임야대장상의 주소지로 송달하였다가 반송되자 보상금을 공탁한 사안의 판결이 따른 선례에서 소유자가 빼앗긴 것은 무엇인가?",
+  "answer": "불복의 기회",
+  "retrieved_stored": [
+   "195035",
+   "124920",
+   "114648",
+   "225839",
+   "198271"
+  ],
+  "retrieved_seq": [
+   "195035",
+   "124920",
+   "114648",
+   "225839",
+   "198271"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "소유권",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "소유권"
+ },
+ {
+  "id": "law2_440",
+  "question": "도급인이 공사의 완공지연으로 입은 손해의 배상 권리 포기를 다룬 판결이 따른 선례에서 돌려주기로 약정한 것만으로 채권 포기가 아니라고 본 금전은 무엇인가?",
+  "answer": "계약금",
+  "retrieved_stored": [
+   "199536",
+   "116727",
+   "200194",
+   "146324",
+   "102910"
+  ],
+  "retrieved_seq": [
+   "199536",
+   "116727",
+   "200194",
+   "146324",
+   "102910"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "계약금",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "계약금"
+ },
+ {
+  "id": "law2_443",
+  "question": "항고인이 항소심 판결의 사본을 제출한 경우 항고법원의 조치를 다룬 판결이 따른 선례에서 서류를 낼 수 있는 시점은 언제까지인가?",
+  "answer": "전부명령 확정 전",
+  "retrieved_stored": [
+   "194719",
+   "144704",
+   "192214",
+   "110898",
+   "220339"
+  ],
+  "retrieved_seq": [
+   "194719",
+   "144704",
+   "192214",
+   "110898",
+   "220339"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "전부명령 확정 전까지",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "전부명령 확정 전까지"
+ },
+ {
+  "id": "law2_449",
+  "question": "위헌결정으로 환송판결의 기속적 판단의 기초가 된 법률 조항이 효력을 잃은 경우의 판결이 따른 선례에서 원심이 적용한 이율은 얼마인가?",
+  "answer": "연 2할 5푼",
+  "retrieved_stored": [
+   "191376",
+   "214297",
+   "194344",
+   "195237",
+   "194863"
+  ],
+  "retrieved_seq": [
+   "191376",
+   "214297",
+   "194344",
+   "195237",
+   "194863"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 판결(대법원 2020. 11. 26. 선고 2019다2049 판결)에서 원심이 적용한 구체적인 이율이 명시되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 판결(대법원 2020. 11. 26. 선고 2019다2049 판결)에서 원심이 적용한 구체적인 이율이 명시되어 있지 않습니다."
+ },
+ {
+  "id": "law2_450",
+  "question": "살해 사건에 관한 경찰조사 결과를 기다려 보험금 지급을 유예한 판결이 따른 선례에서 보험회사가 계약에 따라 이미 지급한 것은 무엇인가?",
+  "answer": "입원급여금",
+  "retrieved_stored": [
+   "215471",
+   "191840",
+   "204049",
+   "71447",
+   "82145"
+  ],
+  "retrieved_seq": [
+   "215471",
+   "191840",
+   "204049",
+   "71447",
+   "82145"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "해당 판결문에는 보험회사가 이미 지급한 것이 무엇인지에 대한 내용이 기재되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "해당 판결문에는 보험회사가 이미 지급한 것이 무엇인지에 대한 내용이 기재되어 있지 않습니다."
+ },
+ {
+  "id": "law2_451",
+  "question": "석탄가격안정지원금 지급청구의 소를 공법상의 당사자소송으로 본 판결이 따른 선례에서 소송 상대방이 된 단체는 무엇인가?",
+  "answer": "재개발조합",
+  "retrieved_stored": [
+   "115255",
+   "197327",
+   "196535",
+   "152377",
+   "131277"
+  ],
+  "retrieved_seq": [
+   "115255",
+   "197327",
+   "196535",
+   "152377",
+   "131277"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "석탄산업합리화사업단",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "석탄산업합리화사업단"
+ },
+ {
+  "id": "law2_453",
+  "question": "상가개발비를 어떠한 경우에도 반환하지 않는다고 정한 조항을 무효로 본 판결이 따른 선례에서 약관 조항이 문제 된 기관은 무엇인가?",
+  "answer": "신용보증기금",
+  "retrieved_stored": [
+   "172304",
+   "176454",
+   "195237",
+   "200230",
+   "215783"
+  ],
+  "retrieved_seq": [
+   "172304",
+   "176454",
+   "195237",
+   "200230",
+   "215783"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "한국토지개발공사",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "한국토지개발공사"
+ },
+ {
+  "id": "law2_458",
+  "question": "저당권설정등기청구권을 보전하기 위한 처분금지가처분을 다룬 판결이 따른 선례에서 처분이 가처분에 저촉되는지를 가르는 기준은 무엇인가?",
+  "answer": "가처분등기의 선후",
+  "retrieved_stored": [
+   "178640",
+   "223343",
+   "82944",
+   "83080",
+   "203767"
+  ],
+  "retrieved_seq": [
+   "178640",
+   "223343",
+   "82944",
+   "83080",
+   "203767"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "그 처분행위에 따른 등기와 가처분등기의 선후관계입니다.",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "그 처분행위에 따른 등기와 가처분등기의 선후관계입니다."
+ },
+ {
+  "id": "law2_460",
+  "question": "타인의 조부모 묘가 있는 임야를 중장비로 훼손한 사안의 판결이 따른 선례에서 재산상 손해를 일으킨 작업은 무엇인가?",
+  "answer": "지하굴착공사",
+  "retrieved_stored": [
+   "219975",
+   "199311",
+   "171432",
+   "198353",
+   "195188"
+  ],
+  "retrieved_seq": [
+   "219975",
+   "199311",
+   "171432",
+   "198353",
+   "195188"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "토석 굴취",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "토석 굴취"
+ },
+ {
+  "id": "law2_463",
+  "question": "보세장치장 설영자가 화물인도지시서 없이 화물을 인도한 경우를 다룬 판결이 따른 선례에서 운송물을 선하증권 소지인 아닌 자에게 인도한 주체는 누구인가?",
+  "answer": "선박대리점",
+  "retrieved_stored": [
+   "191018",
+   "223245",
+   "84876",
+   "140055",
+   "83662"
+  ],
+  "retrieved_seq": [
+   "191018",
+   "223245",
+   "84876",
+   "140055",
+   "83662"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "보세장치장 설영자",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "보세장치장 설영자"
+ },
+ {
+  "id": "law2_466",
+  "question": "중개대상물 확인·설명서에 관한 판결이 따른 선례에서 불가분의 관계에 있는 계약들의 효력 범위를 정할 때 따른 법리는 무엇인가?",
+  "answer": "법률행위 일부취소의 법리",
+  "retrieved_stored": [
+   "82777",
+   "85105",
+   "69796",
+   "83548",
+   "191334"
+  ],
+  "retrieved_seq": [
+   "82777",
+   "85105",
+   "69796",
+   "83548",
+   "191334"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 중개대상물 확인·설명서에 관한 판결이 따른 선례에서 불가분의 관계에 있는 계약들의 효력 범위를 정할 때 적용한 법리에 관한 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 중개대상물 확인·설명서에 관한 판결이 따른 선례에서 불가분의 관계에 있는 계약들의 효력 범위를 정할 때 적용한 법리에 관한 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_467",
+  "question": "보험증권상 수익자가 ‘1급 장해시 상속인’으로 기재된 사안을 다룬 판결이 따른 선례에서 문제 된 보험계약의 종류는 무엇인가?",
+  "answer": "공장화재보험계약",
+  "retrieved_stored": [
+   "147181",
+   "84785",
+   "83347",
+   "235091",
+   "70247"
+  ],
+  "retrieved_seq": [
+   "147181",
+   "84785",
+   "83347",
+   "235091",
+   "70247"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "상해보험",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "상해보험"
+ },
+ {
+  "id": "law2_468",
+  "question": "가지급물 반환청구의 가부를 다룬 판결이 따른 선례에서 현실적으로 점유하지 않는 자를 상대로 인도 청구와 함께 할 수 없다고 본 청구는 무엇인가?",
+  "answer": "명도청구",
+  "retrieved_stored": [
+   "82192",
+   "234327",
+   "104243",
+   "226523",
+   "196324"
+  ],
+  "retrieved_seq": [
+   "82192",
+   "234327",
+   "104243",
+   "226523",
+   "196324"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 해당 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 해당 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_469",
+  "question": "양육지 창고업자의 고의 또는 무모한 행위를 다룬 판결이 따른 선례에서 상법 외에 문제 된 법은 무엇인가?",
+  "answer": "섭외사법",
+  "retrieved_stored": [
+   "191797",
+   "191380",
+   "191188",
+   "114516",
+   "162527"
+  ],
+  "retrieved_seq": [
+   "191797",
+   "191380",
+   "191188",
+   "114516",
+   "162527"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "환경정책기본법",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "환경정책기본법"
+ },
+ {
+  "id": "law2_471",
+  "question": "관할 관청에 부동산 취득 허가신청을 하려고 약정 유효 확인을 구한 판결이 따른 선례에서 허가를 받아야 한다고 본 등기의 원인은 무엇인가?",
+  "answer": "명의신탁해지",
+  "retrieved_stored": [
+   "199160",
+   "85131",
+   "81198",
+   "196266",
+   "195141"
+  ],
+  "retrieved_seq": [
+   "199160",
+   "85131",
+   "81198",
+   "196266",
+   "195141"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "부동산 취득에 관한 약정",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "부동산 취득에 관한 약정"
+ },
+ {
+  "id": "law2_472",
+  "question": "국가지정문화재로 지정된 구역의 건물 소유자에 관한 판결이 따른 선례에서 토지에 대한 권리 행사가 제한되지 않는다고 본 주체는 누구인가?",
+  "answer": "특정승계인",
+  "retrieved_stored": [
+   "225641",
+   "214207",
+   "69847",
+   "211325",
+   "195038"
+  ],
+  "retrieved_seq": [
+   "225641",
+   "214207",
+   "69847",
+   "211325",
+   "195038"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "토지 소유자",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "토지 소유자"
+ },
+ {
+  "id": "law2_473",
+  "question": "정학 2일의 징계를 받은 뒤 학교를 졸업한 사안을 다룬 판결이 따른 선례에서 문제 된 징계의 종류는 무엇인가?",
+  "answer": "무급정직",
+  "retrieved_stored": [
+   "233985",
+   "71401",
+   "223267",
+   "177574",
+   "115684"
+  ],
+  "retrieved_seq": [
+   "233985",
+   "71401",
+   "223267",
+   "177574",
+   "115684"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "견책",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "견책"
+ },
+ {
+  "id": "law2_482",
+  "question": "국민건강보험공단이 재요양 기간의 진료비 상환을 청구한 사안을 다룬 판결이 따른 선례에서 수급권자가 거치지 않은 절차는 무엇인가?",
+  "answer": "전심절차",
+  "retrieved_stored": [
+   "204296",
+   "196073",
+   "71643",
+   "171151",
+   "187546"
+  ],
+  "retrieved_seq": [
+   "204296",
+   "196073",
+   "71643",
+   "171151",
+   "187546"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "근로복지공단의 재요양 불승인 결정에 대한 불복 절차",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "근로복지공단의 재요양 불승인 결정에 대한 불복 절차"
+ },
+ {
+  "id": "law2_483",
+  "question": "‘한정승인자가 알고 있는 채권자’의 판단 기준 시점을 다룬 판결이 따른 선례에서 당사자가 성립을 다툰 서류의 종류는 무엇인가?",
+  "answer": "처분문서",
+  "retrieved_stored": [
+   "194103",
+   "154412",
+   "204306",
+   "201277",
+   "185267"
+  ],
+  "retrieved_seq": [
+   "194103",
+   "154412",
+   "204306",
+   "201277",
+   "185267"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "합의서",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "합의서"
+ },
+ {
+  "id": "law2_484",
+  "question": "위임사무 처리의 일환으로 권리를 취득한 피해자의 손해에 관한 판결이 따른 선례에서 거짓으로 만들어진 문서의 종류는 무엇인가?",
+  "answer": "등기관계서류",
+  "retrieved_stored": [
+   "196982",
+   "201545",
+   "225427",
+   "70199",
+   "110365"
+  ],
+  "retrieved_seq": [
+   "196982",
+   "201545",
+   "225427",
+   "70199",
+   "110365"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "하자조사보고서",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "하자조사보고서"
+ },
+ {
+  "id": "law2_485",
+  "question": "주택조합이 요건을 갖추지 못한 조합원을 제명한 조치를 다룬 판결이 따른 선례에서 문제 된 조합의 종류는 무엇인가?",
+  "answer": "직장조합",
+  "retrieved_stored": [
+   "223811",
+   "218189",
+   "164522",
+   "200843",
+   "196975"
+  ],
+  "retrieved_seq": [
+   "223811",
+   "218189",
+   "164522",
+   "200843",
+   "196975"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주택조합",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주택조합"
+ },
+ {
+  "id": "law2_488",
+  "question": "집합채권의 양도예약이 대물변제의 예약인지를 다룬 판결이 따른 선례에서 양도 채권이 변제되었다는 점을 증명할 책임을 지는 주체는 누구인가?",
+  "answer": "기존채무의 채무자",
+  "retrieved_stored": [
+   "183032",
+   "81700",
+   "82805",
+   "84311",
+   "234605"
+  ],
+  "retrieved_seq": [
+   "183032",
+   "81700",
+   "82805",
+   "84311",
+   "234605"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "채권자",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "채권자"
+ },
+ {
+  "id": "law2_492",
+  "question": "피해자의 체질적 소인 등을 고려해 의사의 손해배상책임을 제한하는 경우를 다룬 판결이 따른 선례에서 문제 된 수술의 종류는 무엇인가?",
+  "answer": "척추전방유합수술",
+  "retrieved_stored": [
+   "136263",
+   "204297",
+   "230175",
+   "64821",
+   "144857"
+  ],
+  "retrieved_seq": [
+   "136263",
+   "204297",
+   "230175",
+   "64821",
+   "144857"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제왕절개 수술",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제왕절개 수술"
+ },
+ {
+  "id": "law2_496",
+  "question": "변전소 설치공사의 수급인이 수입한 기자재의 운송을 다룬 판결이 따른 선례에서 양도된 채권의 종류는 무엇인가?",
+  "answer": "원상회복 채권",
+  "retrieved_stored": [
+   "116727",
+   "71157",
+   "192183",
+   "227989",
+   "196128"
+  ],
+  "retrieved_seq": [
+   "116727",
+   "71157",
+   "192183",
+   "227989",
+   "196128"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "공사잔대금 채권",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "공사잔대금 채권"
+ },
+ {
+  "id": "law2_498",
+  "question": "구분건물에 대한 강제경매개시결정등기 촉탁을 각하한 판결이 따른 선례에서 등기공무원에게 인정되지 않는다고 본 판결의 효력은 무엇인가?",
+  "answer": "기속력",
+  "retrieved_stored": [
+   "85610",
+   "194958",
+   "145753",
+   "194773",
+   "107474"
+  ],
+  "retrieved_seq": [
+   "85610",
+   "194958",
+   "145753",
+   "194773",
+   "107474"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "실질적 심사권한",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "실질적 심사권한"
+ },
+ {
+  "id": "law2_500",
+  "question": "민법 시행일 전에 임야를 양여받아 소유권이전등기를 마친 사안을 다룬 판결이 따른 선례에서 등기부가 멸실된 부동산의 종류는 무엇인가?",
+  "answer": "하천",
+  "retrieved_stored": [
+   "93696",
+   "191383",
+   "199191",
+   "198271",
+   "201820"
+  ],
+  "retrieved_seq": [
+   "93696",
+   "191383",
+   "199191",
+   "198271",
+   "201820"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "임야",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "임야"
+ },
+ {
+  "id": "law2_501",
+  "question": "학교법인의 기본재산에 편입된 명의신탁 부동산을 다룬 판결이 따른 선례에서 기본재산에 편입된 명의신탁 부동산의 반환에 허가를 해야 하는 주체는 누구인가?",
+  "answer": "주무장관",
+  "retrieved_stored": [
+   "205283",
+   "170965",
+   "111877",
+   "199648",
+   "175344"
+  ],
+  "retrieved_seq": [
+   "205283",
+   "170965",
+   "111877",
+   "199648",
+   "175344"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "관할청",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "관할청"
+ },
+ {
+  "id": "law2_504",
+  "question": "구를 상대로 참여조합원임의 확인을 구한 소를 다룬 판결이 따른 선례에서 확인을 구하는 소송에 필요하다고 본 이익은 무엇인가?",
+  "answer": "즉시확정의 이익",
+  "retrieved_stored": [
+   "182323",
+   "200106",
+   "144704",
+   "233985",
+   "192738"
+  ],
+  "retrieved_seq": [
+   "182323",
+   "200106",
+   "144704",
+   "233985",
+   "192738"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "원고의 권리 또는 법률상의 지위에 현존하는 불안이나 위험을 제거하기 위하여 확인판결을 받는 것이 가장 유효하고 적절한 수단이 되는 이익입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "원고의 권리 또는 법률상의 지위에 현존하는 불안이나 위험을 제거하기 위하여 확인판결을 받는 것이 가장 유효하고 적절한 수단이 되는 이익입니다."
+ },
+ {
+  "id": "law2_512",
+  "question": "불법행위가 계속적으로 행하여지는 경우의 소멸시효 기산점을 다룬 판결이 따른 선례에서 손해배상청구권의 소멸시효가 진행된다고 본 시점은 언제인가?",
+  "answer": "가해자의 위증에 대한 유죄판결이 확정된 때",
+  "retrieved_stored": [
+   "162635",
+   "83652",
+   "208795",
+   "199546",
+   "80850"
+  ],
+  "retrieved_seq": [
+   "162635",
+   "83652",
+   "208795",
+   "199546",
+   "80850"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 불법행위가 계속적으로 행하여지는 경우의 소멸시효 기산점을 다룬 판결이나 그 선례에 관한 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 불법행위가 계속적으로 행하여지는 경우의 소멸시효 기산점을 다룬 판결이나 그 선례에 관한 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_515",
+  "question": "점유취득시효를 원인으로 하여 등기 말소를 구할 수 없다고 본 판결이 따른 선례에서 시효로 취득한 사람 명의로 등기하기 전에는 소멸하지 않는다고 본 것은 무엇인가?",
+  "answer": "매매예약상의 매수인의 지위",
+  "retrieved_stored": [
+   "191132",
+   "193783",
+   "95261",
+   "138128",
+   "199336"
+  ],
+  "retrieved_seq": [
+   "191132",
+   "193783",
+   "95261",
+   "138128",
+   "199336"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "소유권",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "소유권"
+ },
+ {
+  "id": "law2_516",
+  "question": "지방자치단체의 흡수합병 내지 합체의 경우 채무 승계를 다룬 판결이 따른 선례에서 채무를 당연히 승계하지 않는다고 본 지방자치단체는 어디인가?",
+  "answer": "경기도 하남시",
+  "retrieved_stored": [
+   "112924",
+   "124443",
+   "182983",
+   "196266",
+   "85518"
+  ],
+  "retrieved_seq": [
+   "112924",
+   "124443",
+   "182983",
+   "196266",
+   "85518"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "동작구",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "동작구"
+ },
+ {
+  "id": "law2_517",
+  "question": "배서가 위조된 어음을 할인으로 취득한 사람의 손해액을 다룬 판결이 따른 선례에서 액면금 상당액을 받지 못한 것이 해당하지 않는다고 본 손해의 종류는 무엇인가?",
+  "answer": "소극적 손해",
+  "retrieved_stored": [
+   "201636",
+   "111117",
+   "201545",
+   "114456",
+   "144704"
+  ],
+  "retrieved_seq": [
+   "201636",
+   "111117",
+   "201545",
+   "114456",
+   "144704"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "소구권행사의 요건(소구요건)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "소구권행사의 요건(소구요건)"
+ },
+ {
+  "id": "law2_521",
+  "question": "민사소송법 제79조에 따른 독립당사자참가소송에서 일방이 항소한 경우를 다룬 판결이 따른 선례에서 문제 된 권리의 종류는 무엇인가?",
+  "answer": "어업권",
+  "retrieved_stored": [
+   "85450",
+   "227705",
+   "144704",
+   "193640",
+   "231677"
+  ],
+  "retrieved_seq": [
+   "85450",
+   "227705",
+   "144704",
+   "193640",
+   "231677"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "어업권",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "어업권"
+ },
+ {
+  "id": "law2_523",
+  "question": "동기의 착오가 법률행위의 중요부분의 착오로 인정되기 위한 요건을 다룬 판결이 따른 선례에서 동기를 상대방에게 표시해야 한다고 본 시점은 언제인가?",
+  "answer": "계약 당시",
+  "retrieved_stored": [
+   "144704",
+   "198148",
+   "133925",
+   "229503",
+   "196836"
+  ],
+  "retrieved_seq": [
+   "144704",
+   "198148",
+   "133925",
+   "229503",
+   "196836"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "대법원 1996. 3. 26. 선고 93다55487 판결 등 (또는 대법원 1989. 1. 17. 선고 87다카1271 판결, 대법원 1995. 11. 21. 선고 95다5516 판결 포함)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "대법원 1996. 3. 26. 선고 93다55487 판결 등 (또는 대법원 1989. 1. 17. 선고 87다카1271 판결, 대법원 1995. 11. 21. 선고 95다5516 판결 포함)"
+ },
+ {
+  "id": "law2_527",
+  "question": "예비적 청구를 일부 인용한 항소심판결에 피고만 상고한 사안의 판결이 따른 선례에서 심판범위 외에 다룬 법리는 무엇인가?",
+  "answer": "실효의 원칙",
+  "retrieved_stored": [
+   "191827",
+   "144704",
+   "201230",
+   "168097",
+   "203189"
+  ],
+  "retrieved_seq": [
+   "191827",
+   "144704",
+   "201230",
+   "168097",
+   "203189"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문 내에서는 해당 판결(2001다62213)이 따른 선례가 심판범위 외에 다룬 별도의 법리에 관한 내용이 나타나 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문 내에서는 해당 판결(2001다62213)이 따른 선례가 심판범위 외에 다룬 별도의 법리에 관한 내용이 나타나 있지 않습니다."
+ },
+ {
+  "id": "law2_529",
+  "question": "조합설립인가처분 후 조합설립결의의 하자를 다툰 소를 다룬 판결이 따른 선례에서 문제 된 결의의 대상은 무엇인가?",
+  "answer": "관리처분계획안",
+  "retrieved_stored": [
+   "139636",
+   "162638",
+   "81455",
+   "139621",
+   "161639"
+  ],
+  "retrieved_seq": [
+   "139636",
+   "162638",
+   "81455",
+   "139621",
+   "161639"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "조합설립결의",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "조합설립결의"
+ },
+ {
+  "id": "law2_531",
+  "question": "소장에 착오로 대지권 표시를 하지 아니한 사안의 판결이 따른 선례에서 판결에 표시하지 않아도 경정사유가 아니라고 본 것은 무엇인가?",
+  "answer": "주민등록표상의 주소지",
+  "retrieved_stored": [
+   "123513",
+   "197269",
+   "204286",
+   "202807",
+   "230217"
+  ],
+  "retrieved_seq": [
+   "123513",
+   "197269",
+   "204286",
+   "202807",
+   "230217"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 소장의 대지권 표시 누락과 관련된 판례가 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 소장의 대지권 표시 누락과 관련된 판례가 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_533",
+  "question": "관련 민·형사사건 확정판결의 민사사건 재판에서의 증명력을 다룬 판결이 따른 선례에서 문제 된 장부의 종류는 무엇인가?",
+  "answer": "임야대장",
+  "retrieved_stored": [
+   "202827",
+   "198203",
+   "191984",
+   "229937",
+   "127022"
+  ],
+  "retrieved_seq": [
+   "202827",
+   "198203",
+   "191984",
+   "229937",
+   "127022"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 관련 민·형사사건 확정판결의 증명력을 다룬 판결들이 따른 선례에서 문제 된 장부의 종류에 관한 내용이 나와 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 관련 민·형사사건 확정판결의 증명력을 다룬 판결들이 따른 선례에서 문제 된 장부의 종류에 관한 내용이 나와 있지 않습니다."
+ },
+ {
+  "id": "law2_536",
+  "question": "근저당권 이전이 무효라는 사유로 양수인을 상대로 말소를 구할 수 없다고 본 판결이 따른 선례에서 근저당권 이전의 원인으로 든 것은 무엇인가?",
+  "answer": "전부명령",
+  "retrieved_stored": [
+   "211613",
+   "187505",
+   "64815",
+   "99703",
+   "195290"
+  ],
+  "retrieved_seq": [
+   "211613",
+   "187505",
+   "64815",
+   "99703",
+   "195290"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_539",
+  "question": "명의수탁 재산을 명의수탁자의 고유재산으로 오인해 부과한 처분을 다룬 판결이 따른 선례에서 문제 된 세금의 종류는 무엇인가?",
+  "answer": "양도소득세",
+  "retrieved_stored": [
+   "194647",
+   "212841",
+   "114574",
+   "135834",
+   "192748"
+  ],
+  "retrieved_seq": [
+   "194647",
+   "212841",
+   "114574",
+   "135834",
+   "192748"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "상속세",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "상속세"
+ },
+ {
+  "id": "law2_540",
+  "question": "주식매매계약에서 위약벌의 제재와 계약해제 사이의 선택을 다룬 판결이 따른 선례에서 문제 된 장비는 무엇인가?",
+  "answer": "지게차",
+  "retrieved_stored": [
+   "227213",
+   "183027",
+   "226019",
+   "194941",
+   "191078"
+  ],
+  "retrieved_seq": [
+   "227213",
+   "183027",
+   "226019",
+   "194941",
+   "191078"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "봉강절단기",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "봉강절단기"
+ },
+ {
+  "id": "law2_541",
+  "question": "낙찰허가결정을 대상으로 한 준재심 기각결정에 대한 재항고를 다룬 판결이 따른 선례에서 문제 된 금전의 종류는 무엇인가?",
+  "answer": "이행강제금",
+  "retrieved_stored": [
+   "135834",
+   "192504",
+   "194083",
+   "194719",
+   "83293"
+  ],
+  "retrieved_seq": [
+   "135834",
+   "192504",
+   "194083",
+   "194719",
+   "83293"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "성질상 계속적으로 반복하여 거래되는 물품으로서 곧바로 판매되어 환가될 수 있는 금전과 유사한 대체물",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "성질상 계속적으로 반복하여 거래되는 물품으로서 곧바로 판매되어 환가될 수 있는 금전과 유사한 대체물"
+ },
+ {
+  "id": "law2_543",
+  "question": "고층 아파트의 건축으로 인접 주택의 일조가 침해된 사안의 판결이 따른 선례에서 일조 피해로 떨어진 집값을 평가하는 방법은 무엇인가?",
+  "answer": "부동산감정",
+  "retrieved_stored": [
+   "195209",
+   "69684",
+   "140316",
+   "229461",
+   "126092"
+  ],
+  "retrieved_seq": [
+   "195209",
+   "69684",
+   "140316",
+   "229461",
+   "126092"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "광열비·건조비 등의 지출 증대와는 별도로 일조장해 등과 상당인과관계가 있는 정상가격의 감소액을 부동산감정 등의 방법으로 평가하여야 합니다.",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "광열비·건조비 등의 지출 증대와는 별도로 일조장해 등과 상당인과관계가 있는 정상가격의 감소액을 부동산감정 등의 방법으로 평가하여야 합니다."
+ },
+ {
+  "id": "law2_544",
+  "question": "부동산소유권이전등기명의자가 등기원인행위를 다르게 주장한 사안의 판결이 따른 선례에서 추정력이 유지되려면 등기가 무엇에 반하지 않아야 하는가?",
+  "answer": "전소유자의 의사",
+  "retrieved_stored": [
+   "199986",
+   "201961",
+   "191583",
+   "198225",
+   "118468"
+  ],
+  "retrieved_seq": [
+   "199986",
+   "201961",
+   "191583",
+   "198225",
+   "118468"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "전소유자의 의사",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "전소유자의 의사"
+ },
+ {
+  "id": "law2_546",
+  "question": "동일 부동산에 대한 명의수탁자가 수인인 경우를 다룬 판결이 따른 선례에서 다른 사람에게 넘겨준 지분의 종류는 무엇인가?",
+  "answer": "상속지분",
+  "retrieved_stored": [
+   "122941",
+   "203066",
+   "229541",
+   "148166",
+   "80358"
+  ],
+  "retrieved_seq": [
+   "122941",
+   "203066",
+   "229541",
+   "148166",
+   "80358"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "공유지분",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "공유지분"
+ },
+ {
+  "id": "law2_547",
+  "question": "자동차 종합보험계약 약관의 무면허운전면책조항을 다룬 판결이 따른 선례에서 문제 된 약관의 이름은 무엇인가?",
+  "answer": "통합공제약관",
+  "retrieved_stored": [
+   "127247",
+   "115696",
+   "116485",
+   "82995",
+   "109600"
+  ],
+  "retrieved_seq": [
+   "127247",
+   "115696",
+   "116485",
+   "82995",
+   "109600"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "통합공제약관",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "통합공제약관"
+ },
+ {
+  "id": "law2_548",
+  "question": "수형자나 피보호감호자의 자유 제한과 소멸시효 주장을 다룬 판결이 따른 선례에서 문제 된 금전의 종류는 무엇인가?",
+  "answer": "증권투자예수금",
+  "retrieved_stored": [
+   "82745",
+   "196007",
+   "229697",
+   "164539",
+   "195289"
+  ],
+  "retrieved_seq": [
+   "82745",
+   "196007",
+   "229697",
+   "164539",
+   "195289"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "구상금",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "구상금"
+ },
+ {
+  "id": "law2_550",
+  "question": "추심채무자가 제3채무자에게 동시이행 항변권을 행사할 수 있는지를 다룬 판결이 따른 선례에서 추심권능에 대하여 효력이 없다고 본 것은 무엇인가?",
+  "answer": "가압류결정",
+  "retrieved_stored": [
+   "208790",
+   "114885",
+   "144704",
+   "183411",
+   "191269"
+  ],
+  "retrieved_seq": [
+   "208790",
+   "114885",
+   "144704",
+   "183411",
+   "191269"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "추심권능에 대한 가압류결정(및 그 판결에 기하여 지급받을 채권에 대한 가압류결정)",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "추심권능에 대한 가압류결정(및 그 판결에 기하여 지급받을 채권에 대한 가압류결정)"
+ },
+ {
+  "id": "law2_551",
+  "question": "부동산의 일부 공유지분에 관하여 저당권이 설정된 후 분할된 사안의 판결이 따른 선례에서 택한 분할 방법은 무엇인가?",
+  "answer": "대금분할",
+  "retrieved_stored": [
+   "193655",
+   "120236",
+   "201108",
+   "200622",
+   "161661"
+  ],
+  "retrieved_seq": [
+   "193655",
+   "120236",
+   "201108",
+   "200622",
+   "161661"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "대금분할",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "대금분할"
+ },
+ {
+  "id": "law2_554",
+  "question": "채무부존재확인의 소 제기만으로 잠정처분 요건이 갖추어지지 않는다고 본 판결이 따른 선례에서 제기된 소의 종류는 무엇인가?",
+  "answer": "점포임대차계약존속확인의 소",
+  "retrieved_stored": [
+   "222815",
+   "177607",
+   "82845",
+   "191809",
+   "169832"
+  ],
+  "retrieved_seq": [
+   "222815",
+   "177607",
+   "82845",
+   "191809",
+   "169832"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "점포임대차계약존속확인의 소",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "점포임대차계약존속확인의 소"
+ },
+ {
+  "id": "law2_556",
+  "question": "종회의 대표자 개인을 종회 자체로 변경하는 당사자표시 정정을 다룬 판결이 따른 선례에서 처음 상대방으로 표시된 기관은 어디인가?",
+  "answer": "삼척시교육장",
+  "retrieved_stored": [
+   "81520",
+   "198161",
+   "157077",
+   "200227",
+   "200979"
+  ],
+  "retrieved_seq": [
+   "81520",
+   "198161",
+   "157077",
+   "200227",
+   "200979"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "종회의 대표자 개인",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "종회의 대표자 개인"
+ },
+ {
+  "id": "law2_559",
+  "question": "명의신탁 해지를 원인으로 한 소유권이전등기청구권의 양도를 다룬 판결이 따른 선례에서 문제 된 장부는 무엇인가?",
+  "answer": "하천대장",
+  "retrieved_stored": [
+   "191131",
+   "190824",
+   "81508",
+   "228299",
+   "196328"
+  ],
+  "retrieved_seq": [
+   "191131",
+   "190824",
+   "81508",
+   "228299",
+   "196328"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 명의신탁 해지를 원인으로 한 소유권이전등기청구권의 양도를 다룬 판결의 선례에서 문제 된 장부에 관한 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 명의신탁 해지를 원인으로 한 소유권이전등기청구권의 양도를 다룬 판결의 선례에서 문제 된 장부에 관한 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "law2_563",
+  "question": "상가 분양 당시의 광고 내용이 문제 된 판결이 따른 선례에서 상대방의 이행을 믿고 쓴 돈에 대해 청구할 수 있는 범위는 무엇인가?",
+  "answer": "이행이익의 한도",
+  "retrieved_stored": [
+   "70656",
+   "81604",
+   "192353",
+   "70700",
+   "149211"
+  ],
+  "retrieved_seq": [
+   "70656",
+   "81604",
+   "192353",
+   "70700",
+   "149211"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "계약의 체결과 이행을 위하여 통상적으로 지출되는 비용은 통상의 손해로서 상대방의 인지 여부와 관계없이 배상을 구할 수 있고, 이를 초과하여 지출되는 비용은 상대방이 알았거나 알 수 있었던 경우에 한하여 특별손해로서 배상을 구할 수 있으나, 그 범위는 과잉배상금지의 원칙에 따라 이행이익을 초과할 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "계약의 체결과 이행을 위하여 통상적으로 지출되는 비용은 통상의 손해로서 상대방의 인지 여부와 관계없이 배상을 구할 수 있고, 이를 초과하여 지출되는 비용은 상대방이 알았거나 알 수 있었던 경우에 한하여 특별손해로서 배상을 구할 수 있으나, 그 범위는 과잉배상금지의 원칙에 따라 이행이익을 초과할 수 없습니다."
+ },
+ {
+  "id": "law2_572",
+  "question": "재적 6명의 이사 중 3인이 참석하여 한 이사회결의를 다룬 판결이 따른 선례에서 거래 상대방이 결의 없음을 알았다는 점을 밝혀야 하는 주체는 누구인가?",
+  "answer": "법인 측",
+  "retrieved_stored": [
+   "211721",
+   "199390",
+   "201828",
+   "196391",
+   "193833"
+  ],
+  "retrieved_seq": [
+   "211721",
+   "199390",
+   "201828",
+   "196391",
+   "193833"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "회사측",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "회사측"
+ },
+ {
+  "id": "law2_584",
+  "question": "손실보상금 청구를 추가로 할 수 있는지를 다룬 판결이 따른 선례에서 보상합의의 근거가 된 법률은 무엇인가?",
+  "answer": "공공용지의취득및손실보상에관한특례법",
+  "retrieved_stored": [
+   "192747",
+   "196276",
+   "191617",
+   "136484",
+   "219975"
+  ],
+  "retrieved_seq": [
+   "192747",
+   "196276",
+   "191617",
+   "136484",
+   "219975"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "공공용지의취득및손실보상에관한특례법",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "공공용지의취득및손실보상에관한특례법"
+ },
+ {
+  "id": "law2_587",
+  "question": "법원이 신탁재산관리방법을 변경하는 재판을 다룬 판결이 따른 선례에서 수탁자에게 적용된다고 본 법률은 무엇인가?",
+  "answer": "주택임대차보호법",
+  "retrieved_stored": [
+   "82450",
+   "138675",
+   "84900",
+   "215685",
+   "194503"
+  ],
+  "retrieved_seq": [
+   "82450",
+   "138675",
+   "84900",
+   "215685",
+   "194503"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "신탁법",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "신탁법"
+ },
+ {
+  "id": "law2_588",
+  "question": "준거법을 특별히 명시하지 아니한 것을 다룬 판결이 따른 선례에서 문제 된 소송의 종류는 무엇인가?",
+  "answer": "상속회복청구의 소",
+  "retrieved_stored": [
+   "147381",
+   "117387",
+   "219735",
+   "198297",
+   "216141"
+  ],
+  "retrieved_seq": [
+   "147381",
+   "117387",
+   "219735",
+   "198297",
+   "216141"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "신용장대금·규제조치해제 소송",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "신용장대금·규제조치해제 소송"
+ },
+ {
+  "id": "law2_591",
+  "question": "사고 당시 현실적으로 운전에 관여하지 않은 운전자를 다룬 판결이 따른 선례에서 문제 된 자동차의 종류는 무엇인가?",
+  "answer": "택시",
+  "retrieved_stored": [
+   "208795",
+   "126128",
+   "230171",
+   "223241",
+   "173764"
+  ],
+  "retrieved_seq": [
+   "208795",
+   "126128",
+   "230171",
+   "223241",
+   "173764"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "버스",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "버스"
+ },
+ {
+  "id": "law2_594",
+  "question": "증권회사 직원의 과당매매행위를 다룬 판결이 따른 선례에서 영업책임보험 성격 부분의 보험금을 청구할 수 있게 되는 시점은 무엇인가?",
+  "answer": "피보험자의 손해확정시",
+  "retrieved_stored": [
+   "203111",
+   "194420",
+   "85355",
+   "196760",
+   "81380"
+  ],
+  "retrieved_seq": [
+   "203111",
+   "194420",
+   "85355",
+   "196760",
+   "81380"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "증권회사가 직원의 과당매매행위로 인하여 제3자(고객)에게 법률상의 손해배상책임을 부담함으로써 손해를 입게 된 시점입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "증권회사가 직원의 과당매매행위로 인하여 제3자(고객)에게 법률상의 손해배상책임을 부담함으로써 손해를 입게 된 시점입니다."
+ },
+ {
+  "id": "law2_597",
+  "question": "목적물의 지번에 관하여 착오를 일으킨 매매계약을 다룬 판결이 따른 선례에서 소유권이전등기의 원인이 된 절차는 무엇인가?",
+  "answer": "상속재산협의분할",
+  "retrieved_stored": [
+   "198754",
+   "115005",
+   "190824",
+   "201416",
+   "211179"
+  ],
+  "retrieved_seq": [
+   "198754",
+   "115005",
+   "190824",
+   "201416",
+   "211179"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "중간생략등기의 합의",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "중간생략등기의 합의"
+ },
+ {
+  "id": "law2_605",
+  "question": "사고 당시 3세 8월 남짓 된 피해자의 손해배상 합의를 다룬 판결이 따른 선례에서 피해자가 숨진 사건의 종류는 무엇인가?",
+  "answer": "고문치사",
+  "retrieved_stored": [
+   "103100",
+   "208795",
+   "85631",
+   "185425",
+   "226781"
+  ],
+  "retrieved_seq": [
+   "103100",
+   "208795",
+   "85631",
+   "185425",
+   "226781"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "교통사고",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "교통사고"
+ },
+ {
+  "id": "law2_607",
+  "question": "일부보증을 한 공동보증인 상호간의 구상권을 다룬 판결이 따른 선례에서 문제 된 보증 계약의 종류는 무엇인가?",
+  "answer": "계속적 보증계약",
+  "retrieved_stored": [
+   "195148",
+   "83735",
+   "161016",
+   "195054",
+   "81342"
+  ],
+  "retrieved_seq": [
+   "195148",
+   "83735",
+   "161016",
+   "195054",
+   "81342"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "보증보험계약",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "보증보험계약"
+ },
+ {
+  "id": "law2_611",
+  "question": "사립학교법 제28조 제2항의 위헌여부심판 제청신청을 다룬 판결이 따른 선례에서 위헌 여부가 다투어진 법률은 무엇인가?",
+  "answer": "주택임대차보호법",
+  "retrieved_stored": [
+   "119549",
+   "216119",
+   "190786",
+   "229277",
+   "229637"
+  ],
+  "retrieved_seq": [
+   "119549",
+   "216119",
+   "190786",
+   "229277",
+   "229637"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "구 주택임대차보호법 제3조 제1항 및 제3조의2 제1항 전단",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": true,
+  "prediction_seq": "구 주택임대차보호법 제3조 제1항 및 제3조의2 제1항 전단"
+ },
+ {
+  "id": "law2_612",
+  "question": "토지거래신고지역 내 토지의 중간생략등기 합의를 다룬 판결이 따른 선례에서 그 합의로 거치지 않아도 된다고 한 등기는 무엇인가?",
+  "answer": "중간등기",
+  "retrieved_stored": [
+   "120235",
+   "203998",
+   "172228",
+   "197526",
+   "83806"
+  ],
+  "retrieved_seq": [
+   "120235",
+   "203998",
+   "172228",
+   "197526",
+   "83806"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "중간 매수인 명의의 소유권이전등기",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "중간 매수인 명의의 소유권이전등기"
+ },
+ {
+  "id": "law2_613",
+  "question": "토지 소유자가 정당한 보상을 받지 못한 경우를 다룬 판결이 따른 선례에서 소유자의 승낙을 받아 설치된 시설물은 무엇인가?",
+  "answer": "암거",
+  "retrieved_stored": [
+   "216663",
+   "197023",
+   "196891",
+   "219975",
+   "191268"
+  ],
+  "retrieved_seq": [
+   "216663",
+   "197023",
+   "196891",
+   "219975",
+   "191268"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "가시설물",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "가시설물"
+ },
+ {
+  "id": "law2_614",
+  "question": "택시승객이 안전띠를 착용하지 아니하였다가 사망한 사안의 판결이 따른 선례에서 수입증가를 예측할 수 없을 때 일실수익 산정의 기준은 무엇인가?",
+  "answer": "노동능력상실 당시의 임금수익",
+  "retrieved_stored": [
+   "107622",
+   "138390",
+   "196072",
+   "114818",
+   "195092"
+  ],
+  "retrieved_seq": [
+   "107622",
+   "138390",
+   "196072",
+   "114818",
+   "195092"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "피해자가 종사하였던 직종과 유사한 직종에 종사하는 자들에 대한 통계소득",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "피해자가 종사하였던 직종과 유사한 직종에 종사하는 자들에 대한 통계소득"
+ },
+ {
+  "id": "law2_615",
+  "question": "공공주택사업자의 임대차계약 갱신 거절을 다룬 판결이 따른 선례에서 과거의 법률관계 확인을 구하는 것이라고 본 청구는 무엇인가?",
+  "answer": "채무부존재 확인 청구",
+  "retrieved_stored": [
+   "219683",
+   "75352",
+   "173639",
+   "227261",
+   "144523"
+  ],
+  "retrieved_seq": [
+   "219683",
+   "75352",
+   "173639",
+   "227261",
+   "144523"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "이전의 면직처분의 무효확인을 구하는 청구",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "이전의 면직처분의 무효확인을 구하는 청구"
+ },
+ {
+  "id": "law2_616",
+  "question": "인증신제품 구매의무 위반을 다룬 판결이 따른 선례에서 공무원이 사실과 다르게 만든 서류는 무엇인가?",
+  "answer": "우편송달보고서",
+  "retrieved_stored": [
+   "196982",
+   "201640",
+   "215871",
+   "216611",
+   "115242"
+  ],
+  "retrieved_seq": [
+   "196982",
+   "201640",
+   "215871",
+   "216611",
+   "115242"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 인증신제품 구매의무 위반을 다룬 판결이나 그와 관련된 공무원의 서류 위조 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 인증신제품 구매의무 위반을 다룬 판결이나 그와 관련된 공무원의 서류 위조 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "law2_618",
+  "question": "정원제한조항과 화물제한조항의 적용 범위를 다룬 판결이 따른 선례에서 승객이 지닌 물건은 무엇인가?",
+  "answer": "소형가방",
+  "retrieved_stored": [
+   "193933",
+   "84455",
+   "194046",
+   "113920",
+   "193848"
+  ],
+  "retrieved_seq": [
+   "193933",
+   "84455",
+   "194046",
+   "113920",
+   "193848"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "소형가방",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "소형가방"
+ },
+ {
+  "id": "law2_619",
+  "question": "지연손해금도 추가 공탁하여야 하는지를 다룬 판결이 따른 선례에서 압류가 경합된 채권의 종류는 무엇인가?",
+  "answer": "계속적 수입채권",
+  "retrieved_stored": [
+   "64820",
+   "193832",
+   "212167",
+   "203683",
+   "85388"
+  ],
+  "retrieved_seq": [
+   "64820",
+   "193832",
+   "212167",
+   "203683",
+   "85388"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "금전채권",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "금전채권"
+ },
+ {
+  "id": "law2_620",
+  "question": "다른 이전등기청구권자가 종전 소유자를 대위하여 말소를 구한 사안의 판결이 따른 선례에서 이전등기 확정판결의 기판력이 미치지 않는 대상은 무엇인가?",
+  "answer": "소유권의 귀속",
+  "retrieved_stored": [
+   "199427",
+   "110916",
+   "114695",
+   "193927",
+   "194557"
+  ],
+  "retrieved_seq": [
+   "199427",
+   "110916",
+   "114695",
+   "193927",
+   "194557"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "소송물로 주장된 법률관계의 존부에 관한 판단의 결론 외에 그 전제가 되는 법률관계의 존부(예: 등기청구권의 원인이 되는 채권계약의 존부나 판결 이유 중에 설시된 가등기의 효력 유무 등)에는 기판력이 미치지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "소송물로 주장된 법률관계의 존부에 관한 판단의 결론 외에 그 전제가 되는 법률관계의 존부(예: 등기청구권의 원인이 되는 채권계약의 존부나 판결 이유 중에 설시된 가등기의 효력 유무 등)에는 기판력이 미치지 않습니다."
+ },
+ {
+  "id": "law2_621",
+  "question": "대리인이 제3자의 이익을 위해 진의 아닌 의사표시를 한 경우를 다룬 판결이 따른 선례에서 상대방이 할 수 없다고 본 청구는 무엇인가?",
+  "answer": "예금반환 청구",
+  "retrieved_stored": [
+   "144704",
+   "211185",
+   "159902",
+   "196099",
+   "175137"
+  ],
+  "retrieved_seq": [
+   "144704",
+   "211185",
+   "159902",
+   "196099",
+   "175137"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "본인에 대한 책임 청구",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "본인에 대한 책임 청구"
+ },
+ {
+  "id": "law2_623",
+  "question": "아파트 상가 점포 분양계약상의 업종제한약정을 다룬 판결이 따른 선례에서 상가를 분양한 주체는 무엇인가?",
+  "answer": "주택조합",
+  "retrieved_stored": [
+   "83463",
+   "197401",
+   "144234",
+   "193850",
+   "194679"
+  ],
+  "retrieved_seq": [
+   "83463",
+   "197401",
+   "144234",
+   "193850",
+   "194679"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "건축회사(또는 분양회사)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "건축회사(또는 분양회사)"
+ },
+ {
+  "id": "law2_626",
+  "question": "어음할인거래약정의 담보 상실 여부를 다룬 판결이 따른 선례에서 은행이 사들인 어음의 종류는 무엇인가?",
+  "answer": "화환어음",
+  "retrieved_stored": [
+   "191083",
+   "117143",
+   "115250",
+   "114456",
+   "191864"
+  ],
+  "retrieved_seq": [
+   "191083",
+   "117143",
+   "115250",
+   "114456",
+   "191864"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "타인 발행의 약속어음",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "타인 발행의 약속어음"
+ },
+ {
+  "id": "law2_629",
+  "question": "농지매매증명 발급신청절차이행청구의 적부를 다룬 판결이 따른 선례에서 소재지 관서의 증명을 얻어야 하는 시점은 언제인가?",
+  "answer": "사실심변론종결시",
+  "retrieved_stored": [
+   "200094",
+   "202644",
+   "201622",
+   "200879",
+   "201476"
+  ],
+  "retrieved_seq": [
+   "200094",
+   "202644",
+   "201622",
+   "200879",
+   "201476"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "사실심의 변론이 종결될 때까지",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "사실심의 변론이 종결될 때까지"
+ },
+ {
+  "id": "law2_630",
+  "question": "한정근보증서의 피보증채무 범위란을 다룬 판결이 따른 선례에서 채무자가 보증인 대신 보증계약을 맺을 때 지니고 있던 서류는 무엇인가?",
+  "answer": "보증용 과세증명서",
+  "retrieved_stored": [
+   "194103",
+   "82434",
+   "201500",
+   "227707",
+   "171637"
+  ],
+  "retrieved_seq": [
+   "194103",
+   "82434",
+   "201500",
+   "227707",
+   "171637"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "지급보증거래약정서",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "지급보증거래약정서"
+ },
+ {
+  "id": "law2_632",
+  "question": "공장의 기계작동금지를 청구할 수 있는지를 다룬 판결이 따른 선례에서 사전 구제수단으로 인정된 청구는 무엇인가?",
+  "answer": "광고중지 청구",
+  "retrieved_stored": [
+   "144362",
+   "69823",
+   "83036",
+   "187942",
+   "234775"
+  ],
+  "retrieved_seq": [
+   "144362",
+   "69823",
+   "83036",
+   "187942",
+   "234775"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "공장의 기계작동금지 청구",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "공장의 기계작동금지 청구"
+ },
+ {
+  "id": "law2_633",
+  "question": "전세권저당권자가 물상대위권을 행사한 경우를 다룬 판결이 따른 선례에서 전세권을 목적물로 하는 저당권 설정에 필요하다고 본 것은 무엇인가?",
+  "answer": "전세권자의 동의",
+  "retrieved_stored": [
+   "179594",
+   "176271",
+   "198990",
+   "192221",
+   "83755"
+  ],
+  "retrieved_seq": [
+   "179594",
+   "176271",
+   "198990",
+   "192221",
+   "83755"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "전세권자의 동의",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "전세권자의 동의"
+ },
+ {
+  "id": "law2_634",
+  "question": "합의해제 약정상의 반환채무에 대한 보증책임을 다룬 판결이 따른 선례에서 주택분양보증이 그 취지상 지키려는 사람은 누구인가?",
+  "answer": "선의의 수분양자들",
+  "retrieved_stored": [
+   "191431",
+   "190341",
+   "146495",
+   "153101",
+   "170634"
+  ],
+  "retrieved_seq": [
+   "191431",
+   "190341",
+   "146495",
+   "153101",
+   "170634"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "선의의 수분양자",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "선의의 수분양자"
+ },
+ {
+  "id": "law2_641",
+  "question": "선박소유자 등의 책임제한절차개시 신청사건을 다룬 판결이 따른 선례에서 소가를 산출할 수 없는 재산권상의 소로 본 것은 무엇인가?",
+  "answer": "낙찰자지위확인을 구하는 소",
+  "retrieved_stored": [
+   "116602",
+   "111184",
+   "194745",
+   "140076",
+   "194512"
+  ],
+  "retrieved_seq": [
+   "116602",
+   "111184",
+   "194745",
+   "140076",
+   "194512"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "낙찰자지위확인을 구하는 소",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "낙찰자지위확인을 구하는 소"
+ },
+ {
+  "id": "law2_643",
+  "question": "혼합공탁의 경우에도 그대로 적용되는지를 다룬 판결이 따른 선례에서 제3채무자의 변제를 받은 사람은 누구인가?",
+  "answer": "추심권자",
+  "retrieved_stored": [
+   "160698",
+   "160052",
+   "212167",
+   "114733",
+   "158092"
+  ],
+  "retrieved_seq": [
+   "160698",
+   "160052",
+   "212167",
+   "114733",
+   "158092"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "집행공탁에 해당하는 부분으로부터 배당받은 사람 및 변제공탁에 해당하는 부분으로부터 배당받은 사람",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "집행공탁에 해당하는 부분으로부터 배당받은 사람 및 변제공탁에 해당하는 부분으로부터 배당받은 사람"
+ },
+ {
+  "id": "law2_645",
+  "question": "상속개시 후에 상속권을 주장하는 것이 신의칙에 반하는지를 다룬 판결이 따른 선례에서 상속인이 자기 몫을 빼 달라고 주장할 수 없다고 본 소송은 무엇인가?",
+  "answer": "유류분반환청구소송",
+  "retrieved_stored": [
+   "144540",
+   "116910",
+   "196371",
+   "149160",
+   "176272"
+  ],
+  "retrieved_seq": [
+   "144540",
+   "116910",
+   "196371",
+   "149160",
+   "176272"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 상속개시 후 상속권을 주장하는 것이 신의칙에 반하지 않는다는 판결(대법원 1998. 7. 24. 선고 98다9021 판결)과 그 선례 목록만 제시되어 있을 뿐, 선례에서 상속인이 자기 몫을 주장할 수 없다고 본 구체적인 소송 명칭이나 내용은 명시되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 상속개시 후 상속권을 주장하는 것이 신의칙에 반하지 않는다는 판결(대법원 1998. 7. 24. 선고 98다9021 판결)과 그 선례 목록만 제시되어 있을 뿐, 선례에서 상속인이 자기 몫을 주장할 수 없다고 본 구체적인 소송 명칭이나 내용은 명시되어 있지 않습니다."
+ },
+ {
+  "id": "law2_647",
+  "question": "피항소인이 소송대리인을 선임하기 전에 불복신청의 범위를 감축한 경우를 다룬 판결이 따른 선례에서 종국판결이 소송비용의 부담자와 함께 정하는 것은 무엇인가?",
+  "answer": "부담비율",
+  "retrieved_stored": [
+   "85735",
+   "184489",
+   "192212",
+   "201238",
+   "201527"
+  ],
+  "retrieved_seq": [
+   "85735",
+   "184489",
+   "192212",
+   "201238",
+   "201527"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "소송비용의 부담비율",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "소송비용의 부담비율"
+ },
+ {
+  "id": "law2_649",
+  "question": "증인으로 출석하여 증언하는 것과 연계하여 한 약정을 다룬 판결이 따른 선례에서 소멸시효 중단의 효력이 있다고 본 소는 무엇인가?",
+  "answer": "근저당권설정등기청구의 소",
+  "retrieved_stored": [
+   "145478",
+   "149727",
+   "117561",
+   "183584",
+   "109943"
+  ],
+  "retrieved_seq": [
+   "145478",
+   "149727",
+   "117561",
+   "183584",
+   "109943"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "새로운 약정에 의한 권리를 행사한 재판상 청구",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "새로운 약정에 의한 권리를 행사한 재판상 청구"
+ },
+ {
+  "id": "law2_660",
+  "question": "기술신용보증기금과 금융기관 사이의 보증계약 특약을 다룬 판결이 따른 선례에서 특약에 정해 두지 않은 해지의 종류는 무엇인가?",
+  "answer": "부분해지",
+  "retrieved_stored": [
+   "83583",
+   "185291",
+   "194534",
+   "110378",
+   "192558"
+  ],
+  "retrieved_seq": [
+   "83583",
+   "185291",
+   "194534",
+   "110378",
+   "192558"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "우선해지",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "우선해지"
+ },
+ {
+  "id": "law2_663",
+  "question": "취업규칙에서 새로운 징계사유를 정할 수 있다고 본 판결이 따른 선례에서 단체협약과 취업규칙의 규정이 충돌할 때 사용자가 징계할 수 있는 사유는 무엇인가?",
+  "answer": "단체협약 소정의 징계사유",
+  "retrieved_stored": [
+   "69678",
+   "197332",
+   "104654",
+   "187677",
+   "175038"
+  ],
+  "retrieved_seq": [
+   "69678",
+   "197332",
+   "104654",
+   "187677",
+   "175038"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "단체협약에 반하지 않는 범위 내에서 취업규칙으로 정한 새로운 징계사유입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "단체협약에 반하지 않는 범위 내에서 취업규칙으로 정한 새로운 징계사유입니다."
+ },
+ {
+  "id": "law2_669",
+  "question": "도로 지하의 상수도관에서 새어 나온 물로 노면이 결빙된 사안의 판결이 따른 선례에서 공작물 자체의 하자로 발생한 사고는 무엇인가?",
+  "answer": "화재",
+  "retrieved_stored": [
+   "194990",
+   "111124",
+   "162639",
+   "202793",
+   "116432"
+  ],
+  "retrieved_seq": [
+   "194990",
+   "111124",
+   "162639",
+   "202793",
+   "116432"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "경사로에 주차 중인 석유 배달 차량에서 원인 미상의 화재가 발생하여 보조잠금장치가 풀리면서 차량이 움직여 인근 건물을 들이받고 불이 옮겨 붙은 사고",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": true,
+  "prediction_seq": "경사로에 주차 중인 석유 배달 차량에서 원인 미상의 화재가 발생하여 보조잠금장치가 풀리면서 차량이 움직여 인근 건물을 들이받고 불이 옮겨 붙은 사고"
+ },
+ {
+  "id": "law2_673",
+  "question": "단속경찰관의 주취운전자에 대한 권한 불행사를 다룬 판결이 따른 선례에서 불행사가 문제 된 경찰관의 권한은 무엇인가?",
+  "answer": "긴급구호권",
+  "retrieved_stored": [
+   "116666",
+   "85650",
+   "70248",
+   "83455",
+   "144704"
+  ],
+  "retrieved_seq": [
+   "116666",
+   "85650",
+   "70248",
+   "83455",
+   "144704"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "차량열쇠의 일시 보관 또는 압수 권한",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "차량열쇠의 일시 보관 또는 압수 권한"
+ },
+ {
+  "id": "law2_674",
+  "question": "임차건물이 훼손됨으로써 입은 통상의 손해액 산정을 다룬 판결이 따른 선례에서 특별한 사정이 없는 한 할 수 없다고 본 청구는 무엇인가?",
+  "answer": "원상회복청구",
+  "retrieved_stored": [
+   "143377",
+   "225847",
+   "76034",
+   "190370",
+   "195210"
+  ],
+  "retrieved_seq": [
+   "143377",
+   "225847",
+   "76034",
+   "190370",
+   "195210"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "장래 임대차 목적물을 사용·수익할 수 있었을 이익에 대한 청구",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "장래 임대차 목적물을 사용·수익할 수 있었을 이익에 대한 청구"
+ },
+ {
+  "id": "law2_677",
+  "question": "대지 임차권자가 그 건물을 제3자에게 양도담보로 제공한 사안의 판결이 따른 선례에서 해지의 원인이 되려면 인정되어야 하는 행위는 무엇인가?",
+  "answer": "배신적 행위",
+  "retrieved_stored": [
+   "203052",
+   "214325",
+   "191129",
+   "198219",
+   "199557"
+  ],
+  "retrieved_seq": [
+   "203052",
+   "214325",
+   "191129",
+   "198219",
+   "199557"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "피담보채무의 이행지체(또는 차임연체 등 채무불이행)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "피담보채무의 이행지체(또는 차임연체 등 채무불이행)"
+ },
+ {
+  "id": "law2_680",
+  "question": "임기 만료된 이사 및 감사에 대한 선거무효확인의 소의 이익을 다룬 판결이 따른 선례에서 문제 된 단체의 종류는 무엇인가?",
+  "answer": "사회복지법인",
+  "retrieved_stored": [
+   "70251",
+   "196756",
+   "203757",
+   "147039",
+   "191555"
+  ],
+  "retrieved_seq": [
+   "70251",
+   "196756",
+   "203757",
+   "147039",
+   "191555"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "비법인사단",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "비법인사단"
+ },
+ {
+  "id": "law2_683",
+  "question": "가처분된 부동산을 매수한 제3자의 대항력을 다룬 판결이 따른 선례에서 가처분 채권자가 더는 구할 수 없게 된 것은 무엇인가?",
+  "answer": "집행의 정지",
+  "retrieved_stored": [
+   "219625",
+   "76312",
+   "190963",
+   "228241",
+   "85169"
+  ],
+  "retrieved_seq": [
+   "219625",
+   "76312",
+   "190963",
+   "228241",
+   "85169"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "처분금지가처분을 신청할 이익",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "처분금지가처분을 신청할 이익"
+ },
+ {
+  "id": "law2_685",
+  "question": "결의취소의 소의 제척기간을 도과하였는지를 직권조사사항으로 본 판결이 따른 선례에서 종전 임원선임결의 무효확인 청구가 갖추지 못한 요건은 무엇인가?",
+  "answer": "권리보호의 요건",
+  "retrieved_stored": [
+   "213083",
+   "146590",
+   "191555",
+   "166873",
+   "194443"
+  ],
+  "retrieved_seq": [
+   "213083",
+   "146590",
+   "191555",
+   "166873",
+   "194443"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "권리보호의 이익",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "권리보호의 이익"
+ },
+ {
+  "id": "law2_688",
+  "question": "면책조항의 배우자에 사실혼관계의 배우자도 포함된다고 본 판결이 따른 선례에서 피보험자의 배우자 등이 입은 손해를 따로 다루는 보험은 무엇인가?",
+  "answer": "자손사고보험",
+  "retrieved_stored": [
+   "110908",
+   "64822",
+   "235091",
+   "147374",
+   "117506"
+  ],
+  "retrieved_seq": [
+   "110908",
+   "64822",
+   "235091",
+   "147374",
+   "117506"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "자동차종합보험",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "자동차종합보험"
+ },
+ {
+  "id": "law2_691",
+  "question": "전소유자의 체납전기료를 납부하는 조건으로 공장을 매수한 사안의 판결이 따른 선례에서 공장 인수자가 한국전력공사에 맡긴 금액은 얼마인가?",
+  "answer": "21,000,000원",
+  "retrieved_stored": [
+   "105768",
+   "106742",
+   "106433",
+   "226537",
+   "107986"
+  ],
+  "retrieved_seq": [
+   "105768",
+   "106742",
+   "106433",
+   "226537",
+   "107986"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "21,000,000원",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "21,000,000원"
+ },
+ {
+  "id": "law2_692",
+  "question": "질권의 목적인 채권에 압류·전부명령이 내려진 경우를 다룬 판결이 따른 선례에서 제3채무자가 질권자의 동의 없이 질권설정자와 맺어 채무를 없앤 약정은 무엇인가?",
+  "answer": "상계합의",
+  "retrieved_stored": [
+   "178142",
+   "173325",
+   "204227",
+   "163904",
+   "227235"
+  ],
+  "retrieved_seq": [
+   "178142",
+   "173325",
+   "204227",
+   "163904",
+   "227235"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "상계합의",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "상계합의"
+ },
+ {
+  "id": "law2_693",
+  "question": "법원의 신체감정촉탁을 받은 의사를 상대로 한 손해배상청구를 배척한 판결이 따른 선례에서 노동능력상실률을 정할 때 감정인이 감정하는 것은 무엇인가?",
+  "answer": "의학적 신체기능장해율",
+  "retrieved_stored": [
+   "201853",
+   "211751",
+   "103656",
+   "116060",
+   "199773"
+  ],
+  "retrieved_seq": [
+   "201853",
+   "211751",
+   "103656",
+   "116060",
+   "199773"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "의학적 신체기능장해율",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "의학적 신체기능장해율"
+ },
+ {
+  "id": "law2_695",
+  "question": "미완성의 건물을 양도받은 후 나머지 공사를 진행한 회사의 원시취득을 인정한 판결이 따른 선례에서 중단된 공사를 이어 받아 완성해 원시취득한 주체는 누구인가?",
+  "answer": "주택분양보증인",
+  "retrieved_stored": [
+   "202393",
+   "193982",
+   "115138",
+   "157252",
+   "215687"
+  ],
+  "retrieved_seq": [
+   "202393",
+   "193982",
+   "115138",
+   "157252",
+   "215687"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "주택분양보증인",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "주택분양보증인"
+ },
+ {
+  "id": "law2_697",
+  "question": "사해행위취소의 소를 제기함과 아울러 배당이의의 소를 제기한 경우를 다룬 판결이 따른 선례에서 채무자가 제기한 배당이의의 소에서 다투어지는 범위는 무엇인가?",
+  "answer": "피고로 된 채권자에 대한 배당액 자체",
+  "retrieved_stored": [
+   "213131",
+   "173127",
+   "149863",
+   "158549",
+   "233993"
+  ],
+  "retrieved_seq": [
+   "213131",
+   "173127",
+   "149863",
+   "158549",
+   "233993"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "피고인 채권자가 경매절차에서 배당받을 권리의 존부·범위·순위에 한정됩니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "피고인 채권자가 경매절차에서 배당받을 권리의 존부·범위·순위에 한정됩니다."
+ },
+ {
+  "id": "law2_701",
+  "question": "착수금의 액수 등을 고려해 약정된 보수액을 줄일 수 있다고 본 판결이 따른 선례에서 상당하다고 인정된 보수액은 얼마인가?",
+  "answer": "금 20,000,000원",
+  "retrieved_stored": [
+   "191430",
+   "201065",
+   "199362",
+   "81414",
+   "196884"
+  ],
+  "retrieved_seq": [
+   "191430",
+   "201065",
+   "199362",
+   "81414",
+   "196884"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "금 20,000,000원",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "금 20,000,000원"
+ },
+ {
+  "id": "law2_702",
+  "question": "등기의무자의 사망 후 그로부터 경료된 등기의 추정력을 다룬 판결이 따른 선례에서 상속등기를 거치지 않고 할 수 있다고 본 등기는 무엇인가?",
+  "answer": "가처분기입등기",
+  "retrieved_stored": [
+   "199486",
+   "196552",
+   "85632",
+   "204837",
+   "83438"
+  ],
+  "retrieved_seq": [
+   "199486",
+   "196552",
+   "85632",
+   "204837",
+   "83438"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "소유권이전등기 및 처분금지가처분기입등기",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": true,
+  "prediction_seq": "소유권이전등기 및 처분금지가처분기입등기"
+ },
+ {
+  "id": "law2_704",
+  "question": "토지와 해면의 경계선을 약최고만조위로 정한 판결이 따른 선례에서 포락된 토지는 무엇으로 인해 다시 성토되었는가?",
+  "answer": "방조제공사",
+  "retrieved_stored": [
+   "202761",
+   "199800",
+   "94468",
+   "199058",
+   "215761"
+  ],
+  "retrieved_seq": [
+   "202761",
+   "199800",
+   "94468",
+   "199058",
+   "215761"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "거액의 도비로 축조된 방조제(또는 하구둑 건설을 위한 방파제 축조)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "거액의 도비로 축조된 방조제(또는 하구둑 건설을 위한 방파제 축조)"
+ },
+ {
+  "id": "law2_706",
+  "question": "무허가건물대장상 기재건물의 소유권에 관한 확인청구를 다룬 판결이 따른 선례에서 무허가건물대장에 관해 소의 이익이 인정된 청구는 무엇인가?",
+  "answer": "소유자명의변경청구",
+  "retrieved_stored": [
+   "201854",
+   "116818",
+   "182323",
+   "204137",
+   "196662"
+  ],
+  "retrieved_seq": [
+   "201854",
+   "116818",
+   "182323",
+   "204137",
+   "196662"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "소유자 명의변경청구",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "소유자 명의변경청구"
+ },
+ {
+  "id": "law2_709",
+  "question": "종중의 참칭대표자에게 송달된 판결의 확정 여부를 다룬 판결이 따른 선례에서 실질적인 소송행위의 예시로 든 것은 무엇인가?",
+  "answer": "공격 또는 방어방법",
+  "retrieved_stored": [
+   "229927",
+   "109686",
+   "195183",
+   "81520",
+   "200979"
+  ],
+  "retrieved_seq": [
+   "229927",
+   "109686",
+   "195183",
+   "81520",
+   "200979"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "무권대리인이 대리인으로서 본인을 위하여 한 소송행위",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "무권대리인이 대리인으로서 본인을 위하여 한 소송행위"
+ },
+ {
+  "id": "law2_710",
+  "question": "융통어음의 발행자가 스스로 융통어음의 어음금을 지급한 경우를 다룬 판결이 따른 선례에서 융통자가 어음금을 지급한 곳은 어디인가?",
+  "answer": "상호신용금고",
+  "retrieved_stored": [
+   "191591",
+   "192277",
+   "199578",
+   "76425",
+   "200234"
+  ],
+  "retrieved_seq": [
+   "191591",
+   "192277",
+   "199578",
+   "76425",
+   "200234"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제3자",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제3자"
+ },
+ {
+  "id": "law2_711",
+  "question": "전문건설공제조합의 선급금보증에서 보증사고의 판단 기준을 다룬 판결이 따른 선례에서 문제 된 보증의 종류는 무엇인가?",
+  "answer": "리스보증보험",
+  "retrieved_stored": [
+   "194660",
+   "214341",
+   "191074",
+   "115904",
+   "69911"
+  ],
+  "retrieved_seq": [
+   "194660",
+   "214341",
+   "191074",
+   "115904",
+   "69911"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "선급금보증",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "선급금보증"
+ }
+]

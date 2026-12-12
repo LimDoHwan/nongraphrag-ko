@@ -1,6 +1,7 @@
 # [공개본] 원고 쪽 tools/multi151/compare_corpora.py 를 저장소 경로로 옮긴 것이다(README 9절, 재현 수준 ②: 복원한 코퍼스와 다시 만든 색인 캐시가 필요). 계산은 같다.
 # 2026-12-11(공유 문서 112절): index 의 "다리가 두 문단에서 노드"를 두 정의로 함께 낸다. 원고 값은 그래프 노드 기준(graph_nodes)이다.
-"""행정문서(admin_full)와 금융·법률 문서(finlaw_full)의 차이를 견준다(읽기만, 탐색).
+# 2026-12-12(공유 문서 132절): 행정문서는 새 다중 도약 집합(312문항, 코퍼스 chunks_full2.json 11,072문단, 색인 캐시 *_admin2_full)으로 바꿨다.
+"""행정문서(admin full, 새 집합)와 금융·법률 문서(finlaw_full)의 차이를 견준다(읽기만, 탐색).
 실행: python scripts/corpus_signals/compare_corpora.py [stats|systems|index|qent|sweep]"""
 import json, re, statistics as st, sys
 from pathlib import Path
@@ -9,6 +10,7 @@ from verify_results import EXP, HERE, load, mcnemar, fmt, NAME
 
 C = EXP / "cache/track_02"
 norm = lambda s: str(s).replace(" ", "").lower()
+CK = {"admin": "admin2", "finlaw": "finlaw"}   # 색인 캐시 이름(linrag_{방식}_{CK}_full, hipporag2_{CK}_full, openie_4b_{CK}_full)
 J = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
 # 관계 그래프 구축(src/track_02/graphrag/hipporag2.py → track_01 hipporag2_korean.norm_ent)의 노드 이름 정규화: 소문자, 공백을 한 칸으로
 norm_node = lambda s: re.sub(r"\s+", " ", str(s).strip().lower())
@@ -29,12 +31,12 @@ def graph_nodes(o):
 
 def data(name):
     if name == "admin":
-        ch = J(EXP / "data/admin_ko/chunks_full.json")
+        ch = J(EXP / "data/admin_ko/chunks_full2.json")   # 복원한 코퍼스(scripts/build_corpus_from_ids.py)
         P = [{"id": str(c["passage_id"]), "text": c["text"]} for c in ch]
+        QA = J(EXP / "data/admin_ko/questions_admin2_full.json")
         Q = [{"id": q["id"], "question": q["question"], "answer": q["answer"], "bridge": q["bridge"], "docs": [str(d) for d in q["docs"]]}
-             for q in J(EXP / "data/admin_ko/questions_anchored.json")]
-        V = load("vanillarag", "admin_full")   # hard 집합은 id 가 달라서, 같은 정의(밀집 검색 상위 5에 문단 B 없음)로 다시 센다
-        hard = {q["id"] for q in Q if q["docs"][1] not in set(map(str, V[q["id"]]["retrieved"]))}
+             for q in QA]
+        hard = {q["id"] for q in QA if q["hard"]}   # 질의 파일의 hard 표시(밀집 검색 상위 5에 문단 B 없음)
     else:
         P = [{"id": str(c["chunk_id"]), "text": c["text"]} for c in J(HERE / "corpus_multi151.json")]
         Q = [{"id": q["id"], "question": q["question"], "answer": q["answer"], "bridge": q["bridge"], "docs": [str(d) for d in q["docs"]]}
@@ -117,7 +119,7 @@ def systems():
 
 
 def ent_index(name, m):
-    return J(C / f"linrag_{m}_{name}_full" / "ner.json")["p2e"]
+    return J(C / f"linrag_{m}_{CK[name]}_full" / "ner.json")["p2e"]
 
 
 def index():
@@ -134,7 +136,7 @@ def index():
             cap = sum(1 for q in Q if norm(q["bridge"]) in {norm(e) for e in p2e.get(q["docs"][0], [])} and norm(q["bridge"]) in {norm(e) for e in p2e.get(q["docs"][1], [])})
             bdf = [df.get(q["bridge"], df.get(norm(q["bridge"]), 0)) for q in Q]
             print(f"{m:8s} 문단당 엔티티 {st.mean(per):.1f}, 서로 다른 엔티티 {len(df):,}, 한 문단에만 나오는 비율 {sum(v == 1 for v in df.values())/len(df):.2f}, 엔티티당 문단 수 평균 {st.mean(df.values()):.2f} | 다리가 두 문단에서 엔티티 {cap/len(Q):.2f} | 다리 엔티티의 문단 수(사분위) {q3(bdf)}")
-        for lab, folder in (("31B 사실", f"hipporag2_{name}_full"), ("4B 사실", f"openie_4b_{name}_full")):
+        for lab, folder in (("31B 사실", f"hipporag2_{CK[name]}_full"), ("4B 사실", f"openie_4b_{CK[name]}_full")):
             d = C / folder / "openie"
             ntr, empty, nodes = [], 0, {}
             ents_of, gnodes_of = {}, {}
@@ -191,12 +193,12 @@ def qent():
 
 
 def sweep():
-    for name, folder in (("admin", "pnw_sweep"), ("finlaw", "pnw_sweep_finlaw")):
+    for name, folder in (("admin", "pnw_sweep_admin2_seq1"), ("finlaw", "pnw_sweep_finlaw")):
         P, Q = data(name)
         QQ = {q["id"]: q for q in Q}
         print(f"\n===== {name}: 계수별 (둘 다 찾음 / B 찾음 / hard 아닌 문항의 B 찾음 / hard의 B 찾음)")
         for ser in ("noun", "comp", "compsp", "gazcomp"):
-            T = J(EXP / "results/track_02" / folder / f"{ser}_{name}_full.json")["top5"]   # 계수 시험 파일은 저장소의 results/
+            T = J(EXP / "results/track_02" / folder / f"{ser}_{CK[name]}_full.json")["top5"]   # 계수 시험 파일은 저장소의 results/
             row = []
             for k in T:
                 both = sum(set(QQ[i]["docs"]) <= set(map(str, T[k][i])) for i in QQ) / len(QQ)

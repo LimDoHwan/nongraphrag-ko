@@ -1,0 +1,2920 @@
+[
+ {
+  "id": "mh151_004",
+  "question": "임종룡 위원장이 제9차 회의에서 하반기에 체감도 높은 성과를 내기 위해 가장 먼저 시작하겠다고 밝힌 과제의 내용은 어디에 반영되었는가?",
+  "answer": "금융규제 운영규정",
+  "retrieved_stored": [
+   "2491182",
+   "2763053",
+   "2438664",
+   "2698468",
+   "2492095"
+  ],
+  "retrieved_seq": [
+   "2491182",
+   "2763053",
+   "2438664",
+   "2698468",
+   "2492095"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "그림자규제 개혁",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "그림자규제 개혁"
+ },
+ {
+  "id": "mh151_005",
+  "question": "중국의 경제성장률 목표를 7% 내외로 제시한 인물이 2015년 3월 전국인민대표회의에서 강력하게 천명한 것은 무엇인가?",
+  "answer": "대중창업, 만중혁신",
+  "retrieved_stored": [
+   "2494270",
+   "2496480",
+   "2757215",
+   "2394185",
+   "2496481"
+  ],
+  "retrieved_seq": [
+   "2494270",
+   "2496481",
+   "2496480",
+   "2476225",
+   "2496498"
+  ],
+  "changed": true,
+  "gpt4o_stored": true,
+  "prediction_stored": "대중창업, 만중혁신(大衆創業, 萬衆革新)",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "ans_key": "38ecd8bb6ddd29ac0f17b750c85789a1f3498904",
+  "prediction_seq": "대중창업, 만중혁신(大衆創業, 萬衆革新)",
+  "finish_seq": "stop",
+  "gpt4o_seq": true,
+  "contain_seq": true
+ },
+ {
+  "id": "mh151_007",
+  "question": "김찬호·김태훈(2012)이 베이비붐 세대의 주택규모가 지속적으로 증가할 것으로 예상하며 근거로 삼은 자료를 작성하는 업무에서 처리가 불가피한 것은 무엇인가?",
+  "answer": "민감정보, 고유식별번호",
+  "retrieved_stored": [
+   "2667760",
+   "2491383",
+   "2728444",
+   "2438187",
+   "2519871"
+  ],
+  "retrieved_seq": [
+   "2667760",
+   "2491383",
+   "2728444",
+   "2438187",
+   "2519871"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "「주거실태조사」",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "「주거실태조사」"
+ },
+ {
+  "id": "mh151_008",
+  "question": "2021년 1월 1일 효력이 생기는 법률의 제정 취지를 살려 기본법 제정 후 20년간의 제반 변화를 충분히 담아야 한다고 지적된 대통령령이 제정되면서 더 이상 허용되지 않게 된 것은 무엇인가?",
+  "answer": "정액기술료 방식",
+  "retrieved_stored": [
+   "2521929",
+   "2584087",
+   "2583703",
+   "2530490",
+   "2530282"
+  ],
+  "retrieved_seq": [
+   "2521929",
+   "2584087",
+   "2583703",
+   "2530490",
+   "2530282"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 해당 내용이 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 해당 내용이 포함되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_009",
+  "question": "현행 금융 지원체계의 선별 지원 한계를 넘기 위해 금융과 산업 부문이 협업해 마련하고 분야별 주관부처에서 업체를 추천·선정하는 프로그램은 만족도 조사를 어떤 주기로 실시하는가?",
+  "answer": "반기별",
+  "retrieved_stored": [
+   "2763329",
+   "2521796",
+   "2521916",
+   "2518785",
+   "2699655"
+  ],
+  "retrieved_seq": [
+   "2763329",
+   "2521796",
+   "2521916",
+   "2518785",
+   "2699655"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 해당 프로그램의 만족도 조사 주기에 대한 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 해당 프로그램의 만족도 조사 주기에 대한 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_011",
+  "question": "2008년에 출범해 2010년 지방소득세와 지방소비세를 도입한 정권이 출자총액제한제도 폐지와 함께 추진한 규제개혁은 무엇인가?",
+  "answer": "산업인허가 절차 간소화",
+  "retrieved_stored": [
+   "2393264",
+   "2387083",
+   "2406765",
+   "2532137",
+   "2406759"
+  ],
+  "retrieved_seq": [
+   "2393264",
+   "2387083",
+   "2406765",
+   "2532137",
+   "2406759"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_012",
+  "question": "일본의 BOJ가 마이너스 금리를 도입할 무렵 추가적인 양적완화 가능성을 발표한 곳을 포함한 19개 통화·감독 당국이 모형을 설계할 때 활용한 것은 무엇인가?",
+  "answer": "정적 대차대조표 가정",
+  "retrieved_stored": [
+   "2435480",
+   "2492921",
+   "2496714",
+   "2496229",
+   "2622079"
+  ],
+  "retrieved_seq": [
+   "2435480",
+   "2492921",
+   "2496714",
+   "2496229",
+   "2622079"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문 내에서는 해당 질문에 대한 답을 찾을 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문 내에서는 해당 질문에 대한 답을 찾을 수 없습니다."
+ },
+ {
+  "id": "mh151_015",
+  "question": "현행법상 채권자가 압류를 먼저 시도하든 하지 않든 처음부터 신청할 수 있도록 압류와 결부시키지 않고 독자적으로 운영되는 절차에서 상대방의 자발적 협조가 없는 상황을 보완해 주는 제도는 무엇인가?",
+  "answer": "재산조회와 채무불이행자명부 등재",
+  "retrieved_stored": [
+   "2390953",
+   "2765405",
+   "2738833",
+   "2495593",
+   "2390947"
+  ],
+  "retrieved_seq": [
+   "2390953",
+   "2765405",
+   "2738833",
+   "2495593",
+   "2390947"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "등록부 조회(사회보장등록부 및 과세등록부 조회)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "등록부 조회(사회보장등록부 및 과세등록부 조회)"
+ },
+ {
+  "id": "mh151_020",
+  "question": "제6-3조에서 신계약비의 자산이연 한도를 제한해 과도한 수수료 선지급을 간접적으로 규제하는 규범이 개정되면서 새로 영업기준이 마련된 대상은 어디인가?",
+  "answer": "설계사 500인 이상의 대형 법인보험대리점",
+  "retrieved_stored": [
+   "2763540",
+   "2360675",
+   "2495680",
+   "2438619",
+   "2519312"
+  ],
+  "retrieved_seq": [
+   "2763540",
+   "2360675",
+   "2495680",
+   "2438619",
+   "2519312"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 해당 규범이 개정되어 새로 영업기준이 마련된 대상에 대한 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 해당 규범이 개정되어 새로 영업기준이 마련된 대상에 대한 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_023",
+  "question": "대통령, 관계부처장, 대통령비서실 수석비서관 등 공무원들로만 구성되는 종합조정기구가 경쟁력 강화와 양질의 일자리 창출을 위해 내놓은 성장동력은 무엇인가?",
+  "answer": "국가전략 프로젝트",
+  "retrieved_stored": [
+   "2530035",
+   "2722673",
+   "2649321",
+   "2359316",
+   "2699777"
+  ],
+  "retrieved_seq": [
+   "2530035",
+   "2722673",
+   "2649321",
+   "2359316",
+   "2699777"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "포항블루밸리",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "포항블루밸리"
+ },
+ {
+  "id": "mh151_024",
+  "question": "현실화되면서 곡물가격을 중심으로 세계식량가격의 상승압력을 더욱 키울 것으로 예상된 사건에 대해 서로 다른 입장을 보이는 것은 누구인가?",
+  "answer": "미국과 유럽",
+  "retrieved_stored": [
+   "2413405",
+   "2413254",
+   "2623665",
+   "2622330",
+   "2412813"
+  ],
+  "retrieved_seq": [
+   "2413405",
+   "2413254",
+   "2623665",
+   "2622330",
+   "2412813"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문 내에서는 해당 사건에 대해 서로 다른 입장을 보이는 주체가 나타나지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문 내에서는 해당 사건에 대해 서로 다른 입장을 보이는 주체가 나타나지 않습니다."
+ },
+ {
+  "id": "mh151_025",
+  "question": "영구·국민·행복 등 여러 유형별로 입주 요건과 비용 부과 방식이 달라 복잡하다는 문제를 풀려고 공급 근거를 마련한 새 유형에서 공급물량의 6할을 우선공급받는 대상은 누구인가?",
+  "answer": "기준 중위소득 100% 이하 가구",
+  "retrieved_stored": [
+   "2586114",
+   "2530903",
+   "2406307",
+   "2586420",
+   "2587665"
+  ],
+  "retrieved_seq": [
+   "2586114",
+   "2530903",
+   "2406307",
+   "2586420",
+   "2587665"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "기준 중위소득 100% 이하 가구",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "기준 중위소득 100% 이하 가구"
+ },
+ {
+  "id": "mh151_026",
+  "question": "4·27 남북 합의 뒤 더 세부적인 합의가 이뤄지고 한반도 종전선언과 비핵화 논의에 집중해야 한다고 전망된 후속 만남 이후 보류된 것은 무엇인가?",
+  "answer": "을지프리덤 가디언(UFG)훈련",
+  "retrieved_stored": [
+   "2392357",
+   "2360990",
+   "2360993",
+   "2736937",
+   "2360992"
+  ],
+  "retrieved_seq": [
+   "2392357",
+   "2360990",
+   "2360993",
+   "2736937",
+   "2360992"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_028",
+  "question": "자본이 취약한 지주 계열사가 지주의 신용을 토대로 CDS를 발행해 지주사 부채에 잡히지 않는 사례로 든 회사에 FOMC가 끝난 뒤 열린 이사회가 지원하도록 승인한 대상은 누구인가?",
+  "answer": "뉴욕연준",
+  "retrieved_stored": [
+   "2589366",
+   "2385695",
+   "2494370",
+   "2496365",
+   "2569693"
+  ],
+  "retrieved_seq": [
+   "2589366",
+   "2385695",
+   "2494370",
+   "2496365",
+   "2569693"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "AIG(American International Group)",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "AIG(American International Group)"
+ },
+ {
+  "id": "mh151_030",
+  "question": "박근혜 정부가 신뢰프로세스를 본격 가동하려면 정책결정이 불가피하다고 지적된 대북 제재에 위배되지 않고 남북교역을 할 수 있는 유일한 것은 무엇인가?",
+  "answer": "개성공단 사업",
+  "retrieved_stored": [
+   "2644556",
+   "2394047",
+   "2644548",
+   "2646504",
+   "2644528"
+  ],
+  "retrieved_seq": [
+   "2644556",
+   "2394047",
+   "2644548",
+   "2646504",
+   "2644528"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "개성공단",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "개성공단"
+ },
+ {
+  "id": "mh151_031",
+  "question": "RE100 이행 등을 위해 재생에너지를 직접 공급하는 자를 그 종류에 새로 포함시킨 업종의 등록과 약관 신고 업무를 위탁받은 조직은 어디인가?",
+  "answer": "지능형전력망 협회",
+  "retrieved_stored": [
+   "2531571",
+   "2584302",
+   "2587048",
+   "2533124",
+   "2586159"
+  ],
+  "retrieved_seq": [
+   "2531571",
+   "2584302",
+   "2587048",
+   "2533124",
+   "2586159"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "지능형전력망 협회",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "지능형전력망 협회"
+ },
+ {
+  "id": "mh151_034",
+  "question": "팔당댐 상류에서 남조류 아나베나가 증식해 수도권 수돗물 냄새 민원의 원인이 된 강의 최상류 지역 댐이 무너질 경우에 대비해 저수를 하지 않고 비워 둔 댐은 어디인가?",
+  "answer": "평화댐",
+  "retrieved_stored": [
+   "2364906",
+   "2387168",
+   "2750221",
+   "2650884",
+   "2385896"
+  ],
+  "retrieved_seq": [
+   "2364906",
+   "2387168",
+   "2750221",
+   "2650884",
+   "2385896"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "평화댐",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "평화댐"
+ },
+ {
+  "id": "mh151_035",
+  "question": "재산명시·재산조회 제도와 직접 지급 명령 등 2009년 신설·보완된 조치들의 한계를 극복하려고 설립된 기관을 사람들이 잘 이용하지 않는 이유는 누구와 얽히기 싫어서인가?",
+  "answer": "비양육부모",
+  "retrieved_stored": [
+   "2438297",
+   "2390961",
+   "2667656",
+   "2390947",
+   "2389057"
+  ],
+  "retrieved_seq": [
+   "2438297",
+   "2390961",
+   "2667656",
+   "2390947",
+   "2389057"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 질문에 답할 수 있는 정보가 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 질문에 답할 수 있는 정보가 포함되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_037",
+  "question": "2010년 KF-X 기본 전략과 보라매 탐색개발 기본 계획을 승인한 기구에서 법률 개정안에 따라 공무원 의제 대상에 새로 추가되는 사람은 누구인가?",
+  "answer": "전문위원",
+  "retrieved_stored": [
+   "2646625",
+   "2532039",
+   "2646636",
+   "2646637",
+   "2534121"
+  ],
+  "retrieved_seq": [
+   "2646625",
+   "2532039",
+   "2646636",
+   "2646637",
+   "2534121"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "416세월호 참사 희생자로서 국가 및 지방자치단체에 근무하던 정규 공무원 이외의 직원(인사혁신처장이 인정하는 사람)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "416세월호 참사 희생자로서 국가 및 지방자치단체에 근무하던 정규 공무원 이외의 직원(인사혁신처장이 인정하는 사람)"
+ },
+ {
+  "id": "mh151_038",
+  "question": "'종합 안전점검'의 명칭을 '종합 안전 위생점검'으로 바꾸도록 개정된 법률의 시행규칙 개정안이 이용자 편의를 위해 복합 설치 가능 대상에 포함한 것은 무엇인가?",
+  "answer": "휴게음식점 등 근린생활시설",
+  "retrieved_stored": [
+   "2531989",
+   "2530854",
+   "2587452",
+   "2585233",
+   "2533157"
+  ],
+  "retrieved_seq": [
+   "2531989",
+   "2530854",
+   "2587452",
+   "2585233",
+   "2533157"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "해당 내용이 지문에 포함되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "해당 내용이 지문에 포함되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_040",
+  "question": "제61조에서 정부가 기후변화대응을 적극 추진하고 국제협력을 강화하며 관련 정보를 충분히 제공하도록 규정한 법률이 구체적 개념은 정의하지 않은 채 일부 실현 수단만 기술한 대상은 무엇인가?",
+  "answer": "에너지 안보",
+  "retrieved_stored": [
+   "2584371",
+   "2584879",
+   "2701526",
+   "2710196",
+   "2584133"
+  ],
+  "retrieved_seq": [
+   "2584371",
+   "2584879",
+   "2701526",
+   "2710196",
+   "2584133"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문 내에서는 해당 내용을 찾을 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문 내에서는 해당 내용을 찾을 수 없습니다."
+ },
+ {
+  "id": "mh151_041",
+  "question": "정액등처리업 및 종축업 우수업체 인증기관으로서 인증 취소 시 우수업체인증서를 회수하는 기관에 사육 동물의 악성 전염병에 대응하고자 설치한 조직은 무엇인가?",
+  "answer": "가축질병방역과",
+  "retrieved_stored": [
+   "2587244",
+   "2583554",
+   "2585938",
+   "2530791",
+   "2587430"
+  ],
+  "retrieved_seq": [
+   "2587244",
+   "2583554",
+   "2585938",
+   "2530791",
+   "2587430"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "가축질병방역과",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "가축질병방역과"
+ },
+ {
+  "id": "mh151_043",
+  "question": "전당대회 모바일 선거에 약 80만 명이 등록한 정당에서 후보로 확정되기 위해 거쳐야 하는 마지막 관문은 무엇인가?",
+  "answer": "당무위원회",
+  "retrieved_stored": [
+   "2365020",
+   "2757964",
+   "2368936",
+   "2646765",
+   "2405024"
+  ],
+  "retrieved_seq": [
+   "2365020",
+   "2757964",
+   "2368936",
+   "2646765",
+   "2405024"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_045",
+  "question": "금융거래 분쟁에서 소비자 피해 구제를 위해, 현재 증권 분야의 불공정행위만을 대상으로 하는 구제 방식의 확대와 함께 제안된 것은 무엇인가?",
+  "answer": "징벌적 손해배상제도",
+  "retrieved_stored": [
+   "2415099",
+   "2569486",
+   "2699678",
+   "2387854",
+   "2415106"
+  ],
+  "retrieved_seq": [
+   "2415099",
+   "2569486",
+   "2699678",
+   "2387854",
+   "2415106"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "다수 당사자 또는 집단분쟁조정제도의 도입",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "다수 당사자 또는 집단분쟁조정제도의 도입"
+ },
+ {
+  "id": "mh151_047",
+  "question": "대림산업 컨소시엄이 단독 입찰해 2005년 착공하고 2013년 4월 개통했으나 막대한 재정적자로 주민소송이 청구된 철도 사업의 총투자비는 얼마인가?",
+  "answer": "1조 127억 원",
+  "retrieved_stored": [
+   "2387588",
+   "2642499",
+   "2642505",
+   "2357355",
+   "2387587"
+  ],
+  "retrieved_seq": [
+   "2387588",
+   "2642499",
+   "2642505",
+   "2357355",
+   "2387587"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "1조 127억 원",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "1조 127억 원"
+ },
+ {
+  "id": "mh151_049",
+  "question": "인공섬을 지어 배타적 경제수역으로 삼으려는 현상변경 시도와 항해의 자유를 내세운 미국의 현상유지 전략이 맞서는 바다의 문제를 국제규범에 따라 풀어야 한다고 강조한 사람은 누구인가?",
+  "answer": "트럼프",
+  "retrieved_stored": [
+   "2647784",
+   "2411763",
+   "2570038",
+   "2531918",
+   "2358889"
+  ],
+  "retrieved_seq": [
+   "2647784",
+   "2411763",
+   "2570038",
+   "2531918",
+   "2358889"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "오바마 대통령",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "오바마 대통령"
+ },
+ {
+  "id": "mh151_052",
+  "question": "책임운영기관법 시행령 개정으로 청주에 새로 문을 여는 수장보존센터 운영 인력 12명을 증원받는 기관의 전시가 다양해지기 시작한 것은 언제부터인가?",
+  "answer": "서울관 개관 이후",
+  "retrieved_stored": [
+   "2587127",
+   "2533959",
+   "2534721",
+   "2531668",
+   "2530034"
+  ],
+  "retrieved_seq": [
+   "2587127",
+   "2533959",
+   "2534721",
+   "2531668",
+   "2530034"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 기관의 전시가 다양해지기 시작한 시점에 대한 정보가 나와 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 기관의 전시가 다양해지기 시작한 시점에 대한 정보가 나와 있지 않습니다."
+ },
+ {
+  "id": "mh151_053",
+  "question": "임진왜란이 조선의 승리로 끝났으나 가장 큰 피해를 본 것은 조선이라고 서술한 중학교 교과서를 저술한 기관이 헌법에 명시된 국가 정통성을 확인하려고 구성한 것은 무엇인가?",
+  "answer": "대한민국임시정부자료집편찬위원회",
+  "retrieved_stored": [
+   "2387737",
+   "2387742",
+   "2523045",
+   "2387770",
+   "2387738"
+  ],
+  "retrieved_seq": [
+   "2387737",
+   "2387742",
+   "2523045",
+   "2387770",
+   "2387738"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_054",
+  "question": "‘한반도 신뢰프로세스’와 ‘동북아 평화협력구상’의 선순환을 외교안보정책의 핵심으로 삼은 정권이 대북 협상의 가능성을 열어 놓은 결과 얻어낸 성과는 무엇인가?",
+  "answer": "개성공단 재가동",
+  "retrieved_stored": [
+   "2646504",
+   "2647750",
+   "2647793",
+   "2714133",
+   "2388549"
+  ],
+  "retrieved_seq": [
+   "2646504",
+   "2647750",
+   "2647793",
+   "2714133",
+   "2388549"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "분산되어 있던 대북정책(한반도 신뢰프로세스, 동북아평화협력구상, 유라시아 이니셔티브)을 한반도 통일정책으로 전환할 계기를 마련한 것입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "분산되어 있던 대북정책(한반도 신뢰프로세스, 동북아평화협력구상, 유라시아 이니셔티브)을 한반도 통일정책으로 전환할 계기를 마련한 것입니다."
+ },
+ {
+  "id": "mh151_060",
+  "question": "2012년 우리나라가 송도에 사무국을 유치한 국제기구의 안정적이고 효율적인 운영을 위해 자체 수입원 마련에 관한 정부의 외교적 노력을 촉구할 필요가 있는 곳은 어디인가?",
+  "answer": "국회",
+  "retrieved_stored": [
+   "2437554",
+   "2713794",
+   "2403480",
+   "2738906",
+   "2670364"
+  ],
+  "retrieved_seq": [
+   "2437554",
+   "2713794",
+   "2403480",
+   "2738906",
+   "2670364"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에서 관련 내용을 찾을 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에서 관련 내용을 찾을 수 없습니다."
+ },
+ {
+  "id": "mh151_061",
+  "question": "뜻이 명백하지 않은 조항은 고객에게 유리하게 해석하도록 정한 법률 제18조 제1항에 따라, 작성한 조항에 대해 공정거래위원회로부터 시정 요청을 받을 수 있는 기관은 어디인가?",
+  "answer": "금융감독원",
+  "retrieved_stored": [
+   "2583662",
+   "2403921",
+   "2438204",
+   "2389118",
+   "2405777"
+  ],
+  "retrieved_seq": [
+   "2583662",
+   "2403921",
+   "2438204",
+   "2389118",
+   "2405777"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "가상자산거래소",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "가상자산거래소"
+ },
+ {
+  "id": "mh151_063",
+  "question": "금융업 과징금 부과 결정에 중요한 역할을 하지만 법률에 근거를 두지 않은 기구에 공정한 업무 수행을 위해 영입하려는 사람은 누구인가?",
+  "answer": "변호사",
+  "retrieved_stored": [
+   "2436150",
+   "2638650",
+   "2491160",
+   "2491636",
+   "2669667"
+  ],
+  "retrieved_seq": [
+   "2436150",
+   "2638650",
+   "2491160",
+   "2491636",
+   "2669667"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 기구(제재심의위원회)가 공정한 업무 수행을 위해 구체적으로 누구를 영입하려 하는지에 대한 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 기구(제재심의위원회)가 공정한 업무 수행을 위해 구체적으로 누구를 영입하려 하는지에 대한 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_069",
+  "question": "소득과 자산을 기준으로 하위 70% 노인에게 지급되며 2019년 9월 현재 월 25만원인 급여가 도입되면 상당한 재정적 부담을 안게 될 것으로 예상되는 곳은 어디인가?",
+  "answer": "지방정부",
+  "retrieved_stored": [
+   "2549007",
+   "2494857",
+   "2394646",
+   "2394647",
+   "2645008"
+  ],
+  "retrieved_seq": [
+   "2549007",
+   "2494857",
+   "2394646",
+   "2394647",
+   "2645008"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "지방정부",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "지방정부"
+ },
+ {
+  "id": "mh151_071",
+  "question": "2013년 개정을 통해 바이오디젤 등 연료의 의무 혼합제도 운영 근거를 고시에서 법률로 상향 입법한 법률에 대해 제19대 국회에서 발의된 개정안에 반대 의견을 낸 행정기관은 어디인가?",
+  "answer": "국토교통부",
+  "retrieved_stored": [
+   "2583734",
+   "2680426",
+   "2737964",
+   "2587739",
+   "2530948"
+  ],
+  "retrieved_seq": [
+   "2583734",
+   "2680426",
+   "2737964",
+   "2587739",
+   "2530948"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않아 답을 알 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않아 답을 알 수 없습니다."
+ },
+ {
+  "id": "mh151_072",
+  "question": "모바일 공직자 신분증 도입에 대비해 발급권자, 기재사항, 발급 절차 등을 정하려는 일부개정령안이 입법예고된 규정에서 개정으로 폐지하기로 한 제도는 무엇인가?",
+  "answer": "정부항공운송의뢰",
+  "retrieved_stored": [
+   "2531474",
+   "2532279",
+   "2531504",
+   "2583650",
+   "2531308"
+  ],
+  "retrieved_seq": [
+   "2531474",
+   "2532279",
+   "2531504",
+   "2583650",
+   "2531308"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "해당 개정령안(국가공무원 복무규칙 일부개정령안)에는 폐지하기로 한 제도가 명시되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "해당 개정령안(국가공무원 복무규칙 일부개정령안)에는 폐지하기로 한 제도가 명시되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_076",
+  "question": "신용상담보고서를 제출한 채무자에게 무료로 신속한 소송대리절차를 진행하는 기관에, 수사 단계에서도 국가 비용으로 조력을 보장하는 제도의 업무를 독립적으로 맡기려고 설치하는 기관은 무엇인가?",
+  "answer": "피의자국선변호관리위원회",
+  "retrieved_stored": [
+   "2491800",
+   "2493784",
+   "2571078",
+   "2571077",
+   "2569562"
+  ],
+  "retrieved_seq": [
+   "2491800",
+   "2493784",
+   "2571078",
+   "2571077",
+   "2569562"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_082",
+  "question": "차상위계층과 가처분소득이 역전되는 현상이 지적된 복지급여 대상자는 2010년 12월 말 기준으로 몇 명이었는가?",
+  "answer": "1,549,820명",
+  "retrieved_stored": [
+   "2644188",
+   "2644220",
+   "2643182",
+   "2708281",
+   "2645231"
+  ],
+  "retrieved_seq": [
+   "2644188",
+   "2644220",
+   "2643182",
+   "2708281",
+   "2645231"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "155만 명",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "155만 명"
+ },
+ {
+  "id": "mh151_084",
+  "question": "2018년 농식품부 직제 개정으로 이력관리 인력 7급 4명이 증원된 소속기관은 과수화상병 방제에서 어떤 일을 맡고 있는가?",
+  "answer": "발병원인을 밝히는 역학조사",
+  "retrieved_stored": [
+   "2530055",
+   "2534415",
+   "2529442",
+   "2530791",
+   "2531668"
+  ],
+  "retrieved_seq": [
+   "2530055",
+   "2534415",
+   "2529442",
+   "2530791",
+   "2531668"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 소속기관(농림축산검역본부)이 과수화상병 방제에서 어떤 일을 맡고 있는지에 대한 정보가 나와 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 소속기관(농림축산검역본부)이 과수화상병 방제에서 어떤 일을 맡고 있는지에 대한 정보가 나와 있지 않습니다."
+ },
+ {
+  "id": "mh151_092",
+  "question": "상수원수질개선 및 주민지원 등에 관한 법률에 따라 물이용부담금이 납입되는 재원에서 시행령 개정으로 지원 범위가 확대되는 대상은 무엇인가?",
+  "answer": "일반수도사업자의 정수비용",
+  "retrieved_stored": [
+   "2548497",
+   "2530856",
+   "2588511",
+   "2533026",
+   "2532641"
+  ],
+  "retrieved_seq": [
+   "2548497",
+   "2530856",
+   "2588511",
+   "2533026",
+   "2532641"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "총유기탄소량이 월평균 리터당 4밀리그램을 초과하는 경우의 일반수도사업자 정수비용",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "총유기탄소량이 월평균 리터당 4밀리그램을 초과하는 경우의 일반수도사업자 정수비용"
+ },
+ {
+  "id": "mh151_095",
+  "question": "북한의 정권교체·정권붕괴·흡수통일·38선 이북 침공은 없다는 대북 '4 No' 정책을 제기한 미 국무장관의 주장에 부정적인 의견을 제시한 사람은 누구인가?",
+  "answer": "트럼프",
+  "retrieved_stored": [
+   "2360004",
+   "2388478",
+   "2388558",
+   "2388549",
+   "2647784"
+  ],
+  "retrieved_seq": [
+   "2360004",
+   "2388478",
+   "2388558",
+   "2388549",
+   "2647784"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 정책에 대해 부정적인 의견을 제시한 사람이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 정책에 대해 부정적인 의견을 제시한 사람이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_098",
+  "question": "3차(2016~2020) 기간 중 '이민정책 틀 마련'을 목표의 하나로 명기한 정부 기본계획을 한국이 수립·시행해 온 기간은 얼마나 되는가?",
+  "answer": "12년",
+  "retrieved_stored": [
+   "2390764",
+   "2648919",
+   "2389782",
+   "2648923",
+   "2368875"
+  ],
+  "retrieved_seq": [
+   "2390764",
+   "2648919",
+   "2389782",
+   "2648923",
+   "2368875"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "12년",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "12년"
+ },
+ {
+  "id": "mh151_101",
+  "question": "ODA 인력 양성·활용을 다룬 국내 최초 연구(최민경, 2008)가 나온 기관에 관한 법률 개정안에서 「공공기관의 운영에 관한 법률」을 따르므로 기본적인 내용만 규정하기로 한 것은 무엇인가?",
+  "answer": "임직원 및 이사회 관련 사항",
+  "retrieved_stored": [
+   "2587220",
+   "2393154",
+   "2679636",
+   "2642086",
+   "2534121"
+  ],
+  "retrieved_seq": [
+   "2587220",
+   "2393154",
+   "2679636",
+   "2642086",
+   "2534121"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "임직원 및 이사회 관련 사항",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "임직원 및 이사회 관련 사항"
+ },
+ {
+  "id": "mh151_102",
+  "question": "유로파이터 72대 구매계약을 체결한 나라에서 상업 등기와 관련된 입증 업무를 수행하는 곳은 어디인가?",
+  "answer": "상공부",
+  "retrieved_stored": [
+   "2646647",
+   "2391485",
+   "2622674",
+   "2690422",
+   "2436150"
+  ],
+  "retrieved_seq": [
+   "2646647",
+   "2391485",
+   "2622674",
+   "2690422",
+   "2436150"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_106",
+  "question": "2007년 1~9월 수출업체와 수입업체의 환헤지 비율을 공동으로 조사한 두 기관이 공동검사에서 중복 검사를 막기 위해 서로 공유하는 것은 무엇인가?",
+  "answer": "사전요구자료와 현장 요구자료 목록",
+  "retrieved_stored": [
+   "2464861",
+   "2413854",
+   "2743188",
+   "2476070",
+   "2570618"
+  ],
+  "retrieved_seq": [
+   "2464861",
+   "2413854",
+   "2743188",
+   "2476070",
+   "2570618"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "사전요구자료와 현장 요구자료 목록",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "사전요구자료와 현장 요구자료 목록"
+ },
+ {
+  "id": "mh151_107",
+  "question": "약물역학조사관 등이 조사할 때 관계인에게 서류를 내보이도록 한 법률 개정에 따라 위임 사항을 정한 대통령령의 개정안에서 조직·운영과 업무 범위를 규정하려는 기관은 무엇인가?",
+  "answer": "백신안전기술지원센터",
+  "retrieved_stored": [
+   "2534514",
+   "2584280",
+   "2588199",
+   "2532864",
+   "2585832"
+  ],
+  "retrieved_seq": [
+   "2534514",
+   "2584280",
+   "2588199",
+   "2532864",
+   "2585832"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "식품의약품안전처",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "식품의약품안전처"
+ },
+ {
+  "id": "mh151_110",
+  "question": "정부가 2004년 9월 후순위채권 가운데 마지막으로 회수한 곳의 매각 공고문이 예금보험공사 홈페이지에 게재된 날은 언제인가?",
+  "answer": "2013년 7월 15일",
+  "retrieved_stored": [
+   "2493118",
+   "2637169",
+   "2493087",
+   "2493115",
+   "2698568"
+  ],
+  "retrieved_seq": [
+   "2493118",
+   "2637169",
+   "2493087",
+   "2493115",
+   "2698568"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "2013년 7월 15일",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "2013년 7월 15일"
+ },
+ {
+  "id": "mh151_118",
+  "question": "뇌과학·뇌공학 등을 포괄하나 기초과학에 초점을 맞춰 산업 진흥·규제와 직접 연계되지 않는 인공지능 유관 법률의 개정안이 융합기술 발전에 따른 사회적·법률적 문제를 심의하려고 설치하는 기구는 무엇인가?",
+  "answer": "뇌신경윤리위원회",
+  "retrieved_stored": [
+   "2587895",
+   "2357944",
+   "2400922",
+   "2669667",
+   "2738520"
+  ],
+  "retrieved_seq": [
+   "2587895",
+   "2357944",
+   "2400922",
+   "2669667",
+   "2738520"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "뇌신경윤리위원회",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "뇌신경윤리위원회"
+ },
+ {
+  "id": "mh151_120",
+  "question": "법률 제16172호 개정에 따라 2019년 4월 1일부터 명칭이 바뀐 기관이 긴급한 수출화물 수요를 모아 통보하면 선적 공간을 우선 배정하는 곳은 어디인가?",
+  "answer": "에이치엠엠",
+  "retrieved_stored": [
+   "2533819",
+   "2586496",
+   "2534626",
+   "2742031",
+   "2531221"
+  ],
+  "retrieved_seq": [
+   "2533819",
+   "2586496",
+   "2534626",
+   "2742031",
+   "2531221"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "에이치엠엠(HMM)",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "에이치엠엠(HMM)"
+ },
+ {
+  "id": "mh151_121",
+  "question": "주택공급에 관한 규칙 개정안에서 부산 기장군·부산진구와 함께 청약 조정대상지역에 추가된 경기도 도시와 관할구역 일부를 조정해 기업 불편을 해소하려는 곳은 어디인가?",
+  "answer": "안양시",
+  "retrieved_stored": [
+   "2587665",
+   "2587762",
+   "2587569",
+   "2587036",
+   "2584135"
+  ],
+  "retrieved_seq": [
+   "2587665",
+   "2587762",
+   "2587569",
+   "2587036",
+   "2586420"
+  ],
+  "changed": true,
+  "gpt4o_stored": false,
+  "prediction_stored": "광명시",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "ans_key": "10fb10b65567b22173537cd1b9e45d3597a4f663",
+  "prediction_seq": "경기도 광명시 (단, 관할구역 조정 및 기업 불편 해소 관련 내용은 지문에 언급되어 있지 않음)",
+  "finish_seq": "stop",
+  "gpt4o_seq": false,
+  "contain_seq": false
+ },
+ {
+  "id": "mh151_123",
+  "question": "미국 대선 이후 금융시장 변동성이 확대되면서 엔화, 유로화 등 주요 통화 대비 강세를 보인 통화의 가치가 2014년 하반기 이후 상승함에 따라 상대적으로 하락한 것은 무엇인가?",
+  "answer": "원유가격",
+  "retrieved_stored": [
+   "2412826",
+   "2412745",
+   "2742188",
+   "2413385",
+   "2742223"
+  ],
+  "retrieved_seq": [
+   "2412826",
+   "2412745",
+   "2742188",
+   "2413385",
+   "2742223"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "유로화 등 기타 통화 표시 자산의 비중 (또는 유로화, 엔화 등 주요 통화의 가치)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "유로화 등 기타 통화 표시 자산의 비중 (또는 유로화, 엔화 등 주요 통화의 가치)"
+ },
+ {
+  "id": "mh151_129",
+  "question": "「여객자동차 운수사업법」 개정에 따른 여객자동차운송플랫폼사업 신설 사무를 하부조직 분장 사무로 규정하게 된 실에서 업무·정원 조정과 함께 명칭이 바뀌는 과는 어디인가?",
+  "answer": "교통안전복지과 및 생활교통과",
+  "retrieved_stored": [
+   "2529715",
+   "2533819",
+   "2530071",
+   "2531342",
+   "2531221"
+  ],
+  "retrieved_seq": [
+   "2529715",
+   "2533819",
+   "2530071",
+   "2531342",
+   "2531221"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "교통안전복지과(교통안전정책과로 변경), 생활교통과(생활교통복지과로 변경)",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "교통안전복지과(교통안전정책과로 변경), 생활교통과(생활교통복지과로 변경)"
+ },
+ {
+  "id": "mh151_130",
+  "question": "정부가 일반회계 출연금, 국채발행 등을 통해 원금 기준 45.7조원을 출연한 대상이 법 개정으로 추가 설치된 시기는 언제인가?",
+  "answer": "2002년 12월",
+  "retrieved_stored": [
+   "2637174",
+   "2585496",
+   "2641157",
+   "2584628",
+   "2534449"
+  ],
+  "retrieved_seq": [
+   "2637174",
+   "2585496",
+   "2641157",
+   "2584628",
+   "2534449"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 내용이 나와 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 내용이 나와 있지 않습니다."
+ },
+ {
+  "id": "mh151_137",
+  "question": "3년의 수업 기간 등을 고려할 때 이론과 실무 수업은 가능하나 법률사무소 등에서의 실무수습까지 소화한다고 보기 어려운 변호사 양성 기관이 5년마다 평가위원회로부터 평가받아야 하는 것은 무엇인가?",
+  "answer": "교육과정을 비롯한 제반 사항",
+  "retrieved_stored": [
+   "2649108",
+   "2649117",
+   "2649113",
+   "2726252",
+   "2410829"
+  ],
+  "retrieved_seq": [
+   "2649108",
+   "2649117",
+   "2649113",
+   "2726252",
+   "2410829"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "교사양성기관",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "교사양성기관"
+ },
+ {
+  "id": "mh151_139",
+  "question": "국제적 요보호 상황에서 보완적·보충적 보호와 달리 각국이 이행할 처우 의무를 규정한 국제 조약이 보호 대상으로 정의하는 이들은 누구에 한정되는가?",
+  "answer": "정치적 난민",
+  "retrieved_stored": [
+   "2397451",
+   "2397422",
+   "2683719",
+   "2397453",
+   "2684303"
+  ],
+  "retrieved_seq": [
+   "2397451",
+   "2397422",
+   "2683719",
+   "2397453",
+   "2684303"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "난민",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "난민"
+ },
+ {
+  "id": "mh151_143",
+  "question": "소비효율등급 표시제의 근거법으로 최소효율 기준 미달 제품의 생산·판매 중단을 명령하게 한 법률의 시행규칙 개정안에서 다른 이름으로 바꾸려는 용어의 변경 전 명칭은 무엇인가?",
+  "answer": "안전검사유효기간",
+  "retrieved_stored": [
+   "2587430",
+   "2387459",
+   "2587846",
+   "2585938",
+   "2532531"
+  ],
+  "retrieved_seq": [
+   "2587430",
+   "2387459",
+   "2587846",
+   "2585938",
+   "2532531"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "자원순환정보시스템",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "자원순환정보시스템"
+ },
+ {
+  "id": "mh151_144",
+  "question": "2015년 중국이 설립했으며 일대일로 정책의 구체적 실행방안인 국제금융기구의 창립회원국으로서 우리나라에 배정된 납입자본금을 정부 요청에 따라 납입하기 시작한 곳은 어디인가?",
+  "answer": "한국은행",
+  "retrieved_stored": [
+   "2742191",
+   "2496480",
+   "2490998",
+   "2588748",
+   "2457150"
+  ],
+  "retrieved_seq": [
+   "2742191",
+   "2496480",
+   "2490998",
+   "2588748",
+   "2457150"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "아시아인프라투자은행(AIIB)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "아시아인프라투자은행(AIIB)"
+ },
+ {
+  "id": "mh151_145",
+  "question": "금융위가 일정 요건을 충족하는 전문투자형사모집합투자기구에 대한 출자·운용업무에 관해 해제한 규제를 단계적으로 정비할 때, 전담중개부서가 수탁할 수 있도록 허용된 주문은 무엇인가?",
+  "answer": "차입공매도",
+  "retrieved_stored": [
+   "2495628",
+   "2588423",
+   "2763540",
+   "2549382",
+   "2491483"
+  ],
+  "retrieved_seq": [
+   "2495628",
+   "2588423",
+   "2763540",
+   "2549382",
+   "2491483"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "차입공매도 주문",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "차입공매도 주문"
+ },
+ {
+  "id": "mh151_147",
+  "question": "2020년 12월 「보안업무규정」 개정으로 국가 기밀을 취급하는 공무원 임용 예정자로 대상이 한정된 절차는 결과가 나오기까지 얼마나 걸리는가?",
+  "answer": "30일 이내",
+  "retrieved_stored": [
+   "2438968",
+   "2531516",
+   "2583786",
+   "2531005",
+   "2357047"
+  ],
+  "retrieved_seq": [
+   "2438968",
+   "2531516",
+   "2583786",
+   "2531005",
+   "2357047"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "지문에 관련 내용이 언급되지 않아 알 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "지문에 관련 내용이 언급되지 않아 알 수 없습니다."
+ },
+ {
+  "id": "mh151_148",
+  "question": "전자금융업자로서 신용카드업 허가 없이 교통수단 구매에 한해 월 15만원 한도 내 후불결제서비스를 영위하는 특례를 받은 곳은 서비스 시작 후 얼마 만에 가입자 80만 명을 넘었는가?",
+  "answer": "20여일",
+  "retrieved_stored": [
+   "2490960",
+   "2435926",
+   "2668504",
+   "2415536",
+   "2764121"
+  ],
+  "retrieved_seq": [
+   "2490960",
+   "2435926",
+   "2668504",
+   "2415536",
+   "2764121"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "20여일",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "20여일"
+ },
+ {
+  "id": "mh151_149",
+  "question": "행정규제와 시장여건 등을 포괄하는 광의의 IT 관련 종합평가 지수인 네트워크준비지수를 측정하는 기관이 실시한 국가경쟁력 평가의 조사대상국은 몇 개국인가?",
+  "answer": "137개",
+  "retrieved_stored": [
+   "2642550",
+   "2360270",
+   "2464369",
+   "2412894",
+   "2690331"
+  ],
+  "retrieved_seq": [
+   "2642550",
+   "2360270",
+   "2464369",
+   "2412894",
+   "2690331"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "137개국",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "137개국"
+ },
+ {
+  "id": "mh151_155",
+  "question": "보편적 문화복지이념을 바탕으로 문화복지정책이 태동했던 정권에서 입안되어 국민의 정부가 지속적으로 추진한 것은 무엇인가?",
+  "answer": "초고속 정보통신기반구축계획",
+  "retrieved_stored": [
+   "2643461",
+   "2643489",
+   "2643492",
+   "2369094",
+   "2643474"
+  ],
+  "retrieved_seq": [
+   "2643461",
+   "2643489",
+   "2643492",
+   "2369094",
+   "2643474"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "보편적 문화복지이념 (또는 이를 바탕으로 한 문화복지정책)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "보편적 문화복지이념 (또는 이를 바탕으로 한 문화복지정책)"
+ },
+ {
+  "id": "mh151_156",
+  "question": "2020년 법 개정으로 수출국 정부나 해외제조업소에 대한 현지실사를 맡게 된 기관이 매 회계연도 시작 전까지 식약처장의 승인을 받아야 하는 것은 무엇인가?",
+  "answer": "사업계획서 및 예산서",
+  "retrieved_stored": [
+   "2582810",
+   "2583877",
+   "2588380",
+   "2531759",
+   "2585024"
+  ],
+  "retrieved_seq": [
+   "2582810",
+   "2583877",
+   "2588380",
+   "2531759",
+   "2585024"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "사업계획서 및 예산서",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "사업계획서 및 예산서"
+ },
+ {
+  "id": "mh151_171",
+  "question": "층간소음 등으로 이웃을 시끄럽게 한 사람에게 10만 원 이하의 벌금·구류·과료를 부과하는 법률과 청소년보호법이 모두 관련 규정을 둔 대상물은 무엇인가?",
+  "answer": "옥외광고물",
+  "retrieved_stored": [
+   "2644243",
+   "2365619",
+   "2403036",
+   "2645123",
+   "2585993"
+  ],
+  "retrieved_seq": [
+   "2644243",
+   "2365619",
+   "2403036",
+   "2645123",
+   "2585993"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "옥외광고물",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "옥외광고물"
+ },
+ {
+  "id": "mh151_172",
+  "question": "나스닥이 전 세계에 나스닥 스타일의 시장을 세우는 데 실패한 뒤 인수를 추진했던 곳에서 전통적인 주식 및 파생상품 중개 수입은 전체 매출의 몇 퍼센트를 차지하는가?",
+  "answer": "23.9%",
+  "retrieved_stored": [
+   "2519960",
+   "2638997",
+   "2639005",
+   "2639020",
+   "2764646"
+  ],
+  "retrieved_seq": [
+   "2519960",
+   "2638997",
+   "2639005",
+   "2639020",
+   "2764646"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에서 해당 정보를 찾을 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에서 해당 정보를 찾을 수 없습니다."
+ },
+ {
+  "id": "mh151_178",
+  "question": "CP를 대체하기 위한 것으로서 신용평가 방법을 기업어음과 동일하게 규정하고 만기 3개월 이내이면 증권신고서 제출을 면제하기로 한 금융상품은 언제 도입되었는가?",
+  "answer": "2013년 1월 15일",
+  "retrieved_stored": [
+   "2763540",
+   "2491373",
+   "2522143",
+   "2763123",
+   "2641416"
+  ],
+  "retrieved_seq": [
+   "2763540",
+   "2491373",
+   "2522143",
+   "2763123",
+   "2641416"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 금융상품(전자단기사채)의 도입 시점에 대한 정보가 나와 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 금융상품(전자단기사채)의 도입 시점에 대한 정보가 나와 있지 않습니다."
+ },
+ {
+  "id": "mh151_179",
+  "question": "스가 총리가 2021년 1월 시정방침연설에서 김정은 위원장과 조건 없는 대화를 추진하겠다며 풀고자 한 북·일 간 현안에 대해 일본 정부와 달리 북한이 내세우는 입장은 무엇인가?",
+  "answer": "해결완료",
+  "retrieved_stored": [
+   "2402053",
+   "2405291",
+   "2401525",
+   "2399187",
+   "2360990"
+  ],
+  "retrieved_seq": [
+   "2402053",
+   "2405291",
+   "2401525",
+   "2399187",
+   "2360990"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "납치피해자문제는 해결완료 되었다는 입장입니다.",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "납치피해자문제는 해결완료 되었다는 입장입니다."
+ },
+ {
+  "id": "mh151_180",
+  "question": "2008년 9월 이후 주가 급락과 부동산 시장 침체를 불러 저축은행 PF 대출 연체액을 급증시킨 사건 이후 각국 정부가 경기 악화를 극복하는 데 기여한 것은 무엇인가?",
+  "answer": "적극적 재정운용",
+  "retrieved_stored": [
+   "2567331",
+   "2670465",
+   "2522484",
+   "2650810",
+   "2641416"
+  ],
+  "retrieved_seq": [
+   "2567331",
+   "2670465",
+   "2522484",
+   "2650810",
+   "2641416"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "정부는 중소기업의 자금경색을 차단하기 위해 보증규모 확대 및 대출 만기연장을 실시하였고, 일자리나누기·희망근로프로젝트·청년인턴제 등을 통해 취약계층의 고용안정과 생계를 지원하였으며, 한·미 통화스왑 및 RP 매입 등을 통한 외화유동성 공급 조치로 금융시장 안정화를 도모하였습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "정부는 중소기업의 자금경색을 차단하기 위해 보증규모 확대 및 대출 만기연장을 실시하였고, 일자리나누기·희망근로프로젝트·청년인턴제 등을 통해 취약계층의 고용안정과 생계를 지원하였으며, 한·미 통화스왑 및 RP 매입 등을 통한 외화유동성 공급 조치로 금융시장 안정화를 도모하였습니다."
+ },
+ {
+  "id": "mh151_181",
+  "question": "부정경쟁방지법 개정안에서 부정경쟁행위에 대한 조사·시정권고 업무범위가 확대되는 기관의 법적 근거는 어떤 법률에 규정되어 있는가?",
+  "answer": "발명진흥법",
+  "retrieved_stored": [
+   "2588460",
+   "2588576",
+   "2584650",
+   "2585974",
+   "2530490"
+  ],
+  "retrieved_seq": [
+   "2588460",
+   "2588576",
+   "2584650",
+   "2585974",
+   "2530490"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "부정경쟁방지 및 영업비밀 보호에 관한 법률",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "부정경쟁방지 및 영업비밀 보호에 관한 법률"
+ },
+ {
+  "id": "mh151_186",
+  "question": "2003년 광주광역시 북구가 자율적으로 채택한 뒤 2011년 지방재정법 강제규정으로 바뀐 장치와 관련한 정보를 공개하려고 지방자치단체의 장이 무엇을 할 수 있게 되는가?",
+  "answer": "인터넷 홈페이지를 운영",
+  "retrieved_stored": [
+   "2530803",
+   "2588511",
+   "2534449",
+   "2585000",
+   "2530282"
+  ],
+  "retrieved_seq": [
+   "2530803",
+   "2588511",
+   "2534449",
+   "2585000",
+   "2530282"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않아 답을 알 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않아 답을 알 수 없습니다."
+ },
+ {
+  "id": "mh151_188",
+  "question": "2015년 자본시장법 개정 뒤 기존 일반사모펀드가 편입되고 레버리지 활용범위가 크게 넓어진 사모펀드 유형 중 일정 요건을 충족하는 것에 대한 출자나 운용업무와 관련해 금융위가 해제한 것은 무엇인가?",
+  "answer": "정보교류차단장치",
+  "retrieved_stored": [
+   "2763540",
+   "2763543",
+   "2413357",
+   "2519598",
+   "2495628"
+  ],
+  "retrieved_seq": [
+   "2763540",
+   "2763543",
+   "2413357",
+   "2519598",
+   "2495628"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "한 펀드 내 다양한 투자 편입 허용 (또는 전문사모집합투자업자의 진입 요건을 '인가'에서 '등록'으로 완화)",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "한 펀드 내 다양한 투자 편입 허용 (또는 전문사모집합투자업자의 진입 요건을 '인가'에서 '등록'으로 완화)"
+ },
+ {
+  "id": "mh151_190",
+  "question": "농어촌정비법 시행규칙 개정안이 농어촌민박 객실에 비치할 물에 대해 따르도록 한 법률의 시행규칙 개정안에서 정기교육을 받도록 한 대상은 누구인가?",
+  "answer": "검사기관 기술인력",
+  "retrieved_stored": [
+   "2534224",
+   "2584087",
+   "2587255",
+   "2587244",
+   "2586710"
+  ],
+  "retrieved_seq": [
+   "2534224",
+   "2584087",
+   "2587255",
+   "2587244",
+   "2586710"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "검사기관의 기술인력",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "검사기관의 기술인력"
+ },
+ {
+  "id": "mh151_192",
+  "question": "선거 운동원 50명이 구속되고 주민 1,400명이 불구속되는 선거부정이 있었던 군의 2019년도 지방세 수입은 전체 세입의 몇 퍼센트였는가?",
+  "answer": "5.4",
+  "retrieved_stored": [
+   "2388435",
+   "2397172",
+   "2389390",
+   "2389380",
+   "2412236"
+  ],
+  "retrieved_seq": [
+   "2388435",
+   "2397172",
+   "2389390",
+   "2389380",
+   "2412236"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "5.4%",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "5.4%"
+ },
+ {
+  "id": "mh151_201",
+  "question": "장성택이 8월 방중 때 다오위타이에 머물며 후진타오 국가주석과 함께 만난 중국 인사가 동북아 지역을 위해서도 중요하다고 강조한 것은 무엇인가?",
+  "answer": "한반도의 비핵화",
+  "retrieved_stored": [
+   "2647750",
+   "2357446",
+   "2643851",
+   "2699022",
+   "2437918"
+  ],
+  "retrieved_seq": [
+   "2647750",
+   "2357446",
+   "2643851",
+   "2699022",
+   "2437918"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 장성택이 만난 중국 인사가 동북아 지역을 위해 무엇을 강조했는지에 대한 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 장성택이 만난 중국 인사가 동북아 지역을 위해 무엇을 강조했는지에 대한 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_204",
+  "question": "한국 최고의 선사로 세계 7~8위권이었으나 시장에서 퇴출된 회사가 2004년 미국에서 전용터미널을 이용해 화물을 운송해야 했던 것은 무엇 때문인가?",
+  "answer": "항만파업",
+  "retrieved_stored": [
+   "2548582",
+   "2669778",
+   "2638529",
+   "2668156",
+   "2548585"
+  ],
+  "retrieved_seq": [
+   "2548582",
+   "2669778",
+   "2638529",
+   "2668156",
+   "2548585"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "2004년 미국 항만파업 때문입니다.",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "2004년 미국 항만파업 때문입니다."
+ },
+ {
+  "id": "mh151_207",
+  "question": "업무를 확대해 금융권 빅데이터 활성화를 지원하는 곳으로 육성할 계획인 곳의 출범을 위해 IT와 경영 전문가로 구성한 조직은 무엇인가?",
+  "answer": "통합추진위원회",
+  "retrieved_stored": [
+   "2491070",
+   "2521909",
+   "2698408",
+   "2435995",
+   "2492122"
+  ],
+  "retrieved_seq": [
+   "2491070",
+   "2521909",
+   "2698408",
+   "2435995",
+   "2492122"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "통합추진위원회",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "통합추진위원회"
+ },
+ {
+  "id": "mh151_209",
+  "question": "이점인, 윤정환과 함께 민법 개정을 통한 징벌배상제도의 일반적 도입을 주장하는 견해를 2016년에 제안한 곳이 1997년 초부터 2006년 중반까지 중심이 되어 개진한 것은 무엇인가?",
+  "answer": "소액주주운동",
+  "retrieved_stored": [
+   "2415247",
+   "2387895",
+   "2415099",
+   "2389553",
+   "2360834"
+  ],
+  "retrieved_seq": [
+   "2415247",
+   "2387895",
+   "2415099",
+   "2389553",
+   "2360834"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_210",
+  "question": "국토교통부가 물발자국을 '한 국가 거주자가 소비하는 상품과 서비스 생산에 필요한 물의 양'으로 정의한 2011~2020년 문서가 일반에 공개되려면 근거 법률에 무엇을 규정해야 하는가?",
+  "answer": "고시(告示)의무",
+  "retrieved_stored": [
+   "2648840",
+   "2586599",
+   "2650564",
+   "2529407",
+   "2586780"
+  ],
+  "retrieved_seq": [
+   "2648840",
+   "2586599",
+   "2650564",
+   "2529407",
+   "2586780"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "해당 문서가 공개대상 정보(또는 대통령령으로 위임된 공개 대상)로 규정되어야 하며, 비공개 대상 정보의 범위에 관한 세부기준에 해당하지 않아야 합니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "해당 문서가 공개대상 정보(또는 대통령령으로 위임된 공개 대상)로 규정되어야 하며, 비공개 대상 정보의 범위에 관한 세부기준에 해당하지 않아야 합니다."
+ },
+ {
+  "id": "mh151_212",
+  "question": "선거방송 심의제도 개선안 가운데 자체 선거기사심의 기구 중심의 통합안이 거론된 기관에 추후보도를 청구하는 것은 어떤 경우에만 가능한가?",
+  "answer": "형사절차에 관한 사안",
+  "retrieved_stored": [
+   "2643004",
+   "2625457",
+   "2396054",
+   "2396053",
+   "2531957"
+  ],
+  "retrieved_seq": [
+   "2643004",
+   "2625457",
+   "2396054",
+   "2396053",
+   "2531957"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "범죄혐의가 있다고 보도되어 형사절차가 진행된 경우에만 가능합니다.",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "범죄혐의가 있다고 보도되어 형사절차가 진행된 경우에만 가능합니다."
+ },
+ {
+  "id": "mh151_213",
+  "question": "법 개정으로 전국 어디서나 신청할 수 있게 되고 소득 하위 70% 이하 중증 대상자에게 기초급여와 부가급여를 지급하는 제도의 대상에서 제외되어 사각지대에 놓인 사람은 몇 명인가?",
+  "answer": "46만 4,223명",
+  "retrieved_stored": [
+   "2530425",
+   "2681887",
+   "2681888",
+   "2529858",
+   "2529918"
+  ],
+  "retrieved_seq": [
+   "2530425",
+   "2681887",
+   "2681888",
+   "2529858",
+   "2529918"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "464,223명",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "464,223명"
+ },
+ {
+  "id": "mh151_215",
+  "question": "성희롱 행위자 규정이 양성평등기본법과 문언만 다를 뿐 사실상 같은 대상을 가리키는 법의 일부개정법률안 수정안은 어디의 권고를 반영해 보완되었는가?",
+  "answer": "ICC 승인소위원회",
+  "retrieved_stored": [
+   "2531957",
+   "2360446",
+   "2679636",
+   "2533014",
+   "2534616"
+  ],
+  "retrieved_seq": [
+   "2531957",
+   "2360446",
+   "2679636",
+   "2533014",
+   "2534616"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제시된 지문에는 해당 수정안이 어디의 권고를 반영하여 보완되었는지에 대한 정보가 나와 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제시된 지문에는 해당 수정안이 어디의 권고를 반영하여 보완되었는지에 대한 정보가 나와 있지 않습니다."
+ },
+ {
+  "id": "mh151_219",
+  "question": "영국이 2000년에 제정한 법률에서 광고와 설계 개념을 단일화해 규제 대상으로 삼은 것을 영국 업체가 할 때 생략해서는 안 되는 것은 무엇인가?",
+  "answer": "중요한 용어(terms) 또는 경고들",
+  "retrieved_stored": [
+   "2667782",
+   "2403886",
+   "2368936",
+   "2415152",
+   "2569569"
+  ],
+  "retrieved_seq": [
+   "2667782",
+   "2403886",
+   "2368936",
+   "2415152",
+   "2569569"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "중요한 용어(terms) 또는 경고들",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "중요한 용어(terms) 또는 경고들"
+ },
+ {
+  "id": "mh151_222",
+  "question": "지자체장 권한에 속하는 사무 처리가 법령에 위반되거나 공익을 현저히 해칠 때 연서를 받아 신청하는 제도의 개선 사항 중 정보시스템을 이용해 새로 도입한 것은 무엇인가?",
+  "answer": "전자서명 방식",
+  "retrieved_stored": [
+   "2698356",
+   "2521754",
+   "2587561",
+   "2698337",
+   "2587928"
+  ],
+  "retrieved_seq": [
+   "2698356",
+   "2521754",
+   "2587561",
+   "2698337",
+   "2587928"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "해당 내용에 대한 정보가 지문에 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "해당 내용에 대한 정보가 지문에 없습니다."
+ },
+ {
+  "id": "mh151_226",
+  "question": "국내 벤처캐피탈을 법률상 둘로 나눌 때 창투사와 함께 꼽히는 유형이 2007년에 기록한 당기순이익은 얼마인가?",
+  "answer": "약 1,753억원",
+  "retrieved_stored": [
+   "2548987",
+   "2625426",
+   "2520347",
+   "2764663",
+   "2519795"
+  ],
+  "retrieved_seq": [
+   "2548987",
+   "2625426",
+   "2520347",
+   "2764663",
+   "2519795"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "약 1,753억원",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "약 1,753억원"
+ },
+ {
+  "id": "mh151_229",
+  "question": "권고를 받은 관계기관의 장이 90일 이내에 이행계획을, 이행하지 않으면 그 이유를 위원회에 통지하도록 정한 법률에 위원 선임대상으로 규정하자는 이들은 누구인가?",
+  "answer": "다양한 사회계층의 대표자",
+  "retrieved_stored": [
+   "2645063",
+   "2531164",
+   "2359731",
+   "2369879",
+   "2585240"
+  ],
+  "retrieved_seq": [
+   "2645063",
+   "2531164",
+   "2359731",
+   "2369879",
+   "2585240"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_230",
+  "question": "자조금단체가 대의원을 선출할 때 통계자료 외에 활용할 수 있도록 시행령 개정안에 규정된 자료를 직권으로 정정하거나 말소할 수 있는 사람은 누구인가?",
+  "answer": "농림축산식품부장관 또는 해양수산부장관",
+  "retrieved_stored": [
+   "2531240",
+   "2531342",
+   "2532864",
+   "2531522",
+   "2531221"
+  ],
+  "retrieved_seq": [
+   "2531240",
+   "2531342",
+   "2532864",
+   "2531522",
+   "2531221"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에서 해당 내용을 찾을 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에서 해당 내용을 찾을 수 없습니다."
+ },
+ {
+  "id": "mh151_234",
+  "question": "소상공인 보호 및 지원에 관한 법률 시행령 개정안에서 부실채권을 매각할 수 있는 기관으로 새로 추가된 곳은 자산보유자의 파산 등 중요사항이 생기면 누구에게 신고해야 하는가?",
+  "answer": "금융감독원장",
+  "retrieved_stored": [
+   "2585496",
+   "2491839",
+   "2583423",
+   "2584533",
+   "2534449"
+  ],
+  "retrieved_seq": [
+   "2585496",
+   "2491839",
+   "2583423",
+   "2584533",
+   "2534449"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "금융감독원장",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "금융감독원장"
+ },
+ {
+  "id": "mh151_241",
+  "question": "법률사무종사기관을 제21조의2제1항에 규정한 법률에서 국민의 인권보호 차원에서 범위를 더 명확히 정비할 필요가 있다고 지적된 것은 무엇인가?",
+  "answer": "비밀유지의무",
+  "retrieved_stored": [
+   "2649117",
+   "2529681",
+   "2648332",
+   "2679731",
+   "2396485"
+  ],
+  "retrieved_seq": [
+   "2649117",
+   "2529681",
+   "2648332",
+   "2679731",
+   "2396485"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "「변호사법」상 비밀유지의무의 범위",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "「변호사법」상 비밀유지의무의 범위"
+ },
+ {
+  "id": "mh151_250",
+  "question": "북한이 헌법 개정으로 제3조에 주체 이념과 함께 자기 활동의 지도적 지침으로 규정해 핵심 이데올로기임을 분명히 한 이념을 사회 전체에 퍼뜨리려는 정책이 시행된 해는 언제인가?",
+  "answer": "2003년",
+  "retrieved_stored": [
+   "2394068",
+   "2646468",
+   "2681318",
+   "2646502",
+   "2646478"
+  ],
+  "retrieved_seq": [
+   "2394068",
+   "2646468",
+   "2681318",
+   "2646502",
+   "2646478"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "2009년",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "2009년"
+ },
+ {
+  "id": "mh151_252",
+  "question": "미국에서 거의 모든 주의 법원이 재판 과정 방송을 허용하는 것과 달리 이를 허용하지 않는 곳의 물관리 시스템을 이루는 하천은 무엇인가?",
+  "answer": "포토맥(Potomac) 강",
+  "retrieved_stored": [
+   "2645060",
+   "2645083",
+   "2390240",
+   "2645063",
+   "2650458"
+  ],
+  "retrieved_seq": [
+   "2645060",
+   "2645083",
+   "2390240",
+   "2645063",
+   "2650458"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "주어진 지문에는 워싱턴 D.C.의 물관리 시스템을 이루는 하천에 대한 정보가 나와 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 워싱턴 D.C.의 물관리 시스템을 이루는 하천에 대한 정보가 나와 있지 않습니다."
+ },
+ {
+  "id": "mh151_255",
+  "question": "보건복지부가 모든 영유아에게 일률적으로 12시간 종일반을 제공해 온 데서 드러난 문제를 해결하려고 내놓은 정책을 결혼 친화적 사회 분위기 조성과 함께 추진해 벗어나려는 것은 무엇인가?",
+  "answer": "초저출산",
+  "retrieved_stored": [
+   "2358375",
+   "2648244",
+   "2648227",
+   "2407497",
+   "2700352"
+  ],
+  "retrieved_seq": [
+   "2358375",
+   "2648244",
+   "2648227",
+   "2407497",
+   "2700352"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "초저출산",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "초저출산"
+ },
+ {
+  "id": "mh151_257",
+  "question": "중국 전국인민대표대회 12기 5차회의에서 홍콩독립 반대 문구가 처음 들어간 정부업무보고를 진행한 총리가 2015년 3월 전국인민대표회의에서 천명한 것은 무엇인가?",
+  "answer": "대중창업, 만중혁신",
+  "retrieved_stored": [
+   "2496480",
+   "2359407",
+   "2496481",
+   "2494270",
+   "2476225"
+  ],
+  "retrieved_seq": [
+   "2496480",
+   "2359407",
+   "2496481",
+   "2494270",
+   "2476225"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "대중창업, 만중혁신(大衆創業, 萬衆革新)",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "대중창업, 만중혁신(大衆創業, 萬衆革新)"
+ },
+ {
+  "id": "mh151_258",
+  "question": "사회주의제국정당(SRP)에 위헌결정을 내리면서도 해산 정당 소속 지방자치단체 구성원의 직위는 박탈하지 않은 기관의 소장과 부소장을 교대로 선출하는 두 곳은 어디인가?",
+  "answer": "연방의회와 연방참사원",
+  "retrieved_stored": [
+   "2388736",
+   "2358774",
+   "2523005",
+   "2388724",
+   "2748415"
+  ],
+  "retrieved_seq": [
+   "2388736",
+   "2358774",
+   "2523005",
+   "2388724",
+   "2748415"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "연방의회, 연방참사원",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "연방의회, 연방참사원"
+ },
+ {
+  "id": "mh151_260",
+  "question": "일본에서 은행 전체 의결권의 20% 이상을 소유하려는 주요 주주가 사전 인가를 받아야 하는 당국자로부터 권한 일부를 위임받아 지방 소재 민간 기관을 검사·감독하는 곳은 어디인가?",
+  "answer": "재무국,재무지국",
+  "retrieved_stored": [
+   "2493715",
+   "2568557",
+   "2548063",
+   "2648146",
+   "2415309"
+  ],
+  "retrieved_seq": [
+   "2493715",
+   "2568557",
+   "2548063",
+   "2648146",
+   "2415309"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "재무국(재무지국)",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "재무국(재무지국)"
+ },
+ {
+  "id": "mh151_266",
+  "question": "EU 개인정보 보호지침을 국내법화하지 않은 프랑스, 독일 등을 상대로 2000년 초 EU 사법재판소에 소송을 제기하기로 결정한 기관에서 각 정책영역별로 책임을 맡은 부서는 몇 개인가?",
+  "answer": "53개",
+  "retrieved_stored": [
+   "2568723",
+   "2405950",
+   "2530542",
+   "2493247",
+   "2733289"
+  ],
+  "retrieved_seq": [
+   "2568723",
+   "2405950",
+   "2530542",
+   "2493247",
+   "2733289"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에서 확인할 수 없음",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에서 확인할 수 없음"
+ },
+ {
+  "id": "mh151_267",
+  "question": "코로나 확산과 함께, 러시아의 침공으로 빚어져 국제 금융시장의 불확실성을 급격히 키운 사건 등에 따른 글로벌 공급망 교란으로 가격이 급등한 부문은 무엇인가?",
+  "answer": "건설자재",
+  "retrieved_stored": [
+   "2413274",
+   "2494281",
+   "2413405",
+   "2413254",
+   "2435284"
+  ],
+  "retrieved_seq": [
+   "2413274",
+   "2494281",
+   "2413405",
+   "2413254",
+   "2435284"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "석유(유가), 천연가스, 알루미늄, 곡물",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "석유(유가), 천연가스, 알루미늄, 곡물"
+ },
+ {
+  "id": "mh151_270",
+  "question": "공공기관의 사회적 책임 활동 정책 수립에 영향을 주는 동반성장평가를 맡고 있는 부처의 신설안이 들어 있는 정부조직법 개정안은 언제 발의되었는가?",
+  "answer": "2017년 6월 9일",
+  "retrieved_stored": [
+   "2534188",
+   "2531665",
+   "2395571",
+   "2532362",
+   "2360449"
+  ],
+  "retrieved_seq": [
+   "2534188",
+   "2531665",
+   "2395571",
+   "2532362",
+   "2360449"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 정보가 나타나 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 정보가 나타나 있지 않습니다."
+ },
+ {
+  "id": "mh151_272",
+  "question": "법률 제15628호에 의해 지정·신고 의무의 예외 대상과 겸직 제한 대상, 자격요건을 대통령령으로 정하게 된 직위의 지위는 이후 시행령 개정으로 어떻게 바뀌는가?",
+  "answer": "기업규모에 따른 임직원",
+  "retrieved_stored": [
+   "2587905",
+   "2584166",
+   "2585488",
+   "2530130",
+   "2585831"
+  ],
+  "retrieved_seq": [
+   "2587905",
+   "2584166",
+   "2585488",
+   "2530130",
+   "2585831"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "기존의 획일적인 임원급 지위에서 기업규모에 따라 임직원으로 세분화되었으며, 특히 겸직제한 대상 기업을 제외한 중기업 이상은 부서장급도 지정 가능하도록 변경되었습니다.",
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": "기존의 획일적인 임원급 지위에서 기업규모에 따라 임직원으로 세분화되었으며, 특히 겸직제한 대상 기업을 제외한 중기업 이상은 부서장급도 지정 가능하도록 변경되었습니다."
+ },
+ {
+  "id": "mh151_273",
+  "question": "연방행정기관을 평가하고 그 결과를 의회에 보고하는 미국 기관이 정한 방침에 따르면 국민의 생명을 지키기 위해 국가가 꼭 해야 하는 일은 무엇인가?",
+  "answer": "항공관제 및 교통안전을 위한 활동",
+  "retrieved_stored": [
+   "2679696",
+   "2679682",
+   "2402281",
+   "2357848",
+   "2452552"
+  ],
+  "retrieved_seq": [
+   "2679696",
+   "2679682",
+   "2402281",
+   "2357848",
+   "2452552"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": null,
+  "contain_stored": false,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": false,
+  "prediction_seq": null,
+  "prediction_withheld_stored": true,
+  "prediction_withheld_seq": true
+ },
+ {
+  "id": "mh151_277",
+  "question": "연구직·지도직 공무원 공채 시험에서 한국 역사 과목을 대체하는 능력검정시험을 주관하는 기관이 헌법에 명시된 한국의 정통성을 확인하려고 구성한 조직은 무엇인가?",
+  "answer": "대한민국임시정부자료집편찬위원회",
+  "retrieved_stored": [
+   "2396444",
+   "2584592",
+   "2587058",
+   "2582706",
+   "2534721"
+  ],
+  "retrieved_seq": [
+   "2396444",
+   "2584592",
+   "2587058",
+   "2582706",
+   "2534721"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "대한민국임시정부자료집편찬위원회",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "대한민국임시정부자료집편찬위원회"
+ },
+ {
+  "id": "mh151_285",
+  "question": "2014년 10월 이후 비조치의견서 활용 방안을 검토해 2016년 2월 핀테크 혁신 지원을 발표한 기관이 이용자 권익을 위해 보유한 권한은 무엇인가?",
+  "answer": "독자적인 보고서 징구권 및 조사권",
+  "retrieved_stored": [
+   "2763475",
+   "2496380",
+   "2492346",
+   "2698486",
+   "2667864"
+  ],
+  "retrieved_seq": [
+   "2763475",
+   "2496380",
+   "2492346",
+   "2698486",
+   "2667864"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "소비자보호 강화를 위해 서비스 개시 전 기능적합성 및 보안취약점 점검을 의무화하고, 민감성 정보에 대한 별도 동의절차 신설, 과도한 경품지급 제한 등 건전한 이용환경을 조성하는 권한입니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "소비자보호 강화를 위해 서비스 개시 전 기능적합성 및 보안취약점 점검을 의무화하고, 민감성 정보에 대한 별도 동의절차 신설, 과도한 경품지급 제한 등 건전한 이용환경을 조성하는 권한입니다."
+ },
+ {
+  "id": "mh151_286",
+  "question": "한·미 FTA 합의사항을 반영해 입법예고기간을 20일 이상에서 40일 이상으로 늘린 법률의 시행규칙 개정에서 의견서 서식을 새로 요구하게 된 신설 사항은 무엇인가?",
+  "answer": "복수 청문주재자 제도",
+  "retrieved_stored": [
+   "2763540",
+   "2364765",
+   "2584013",
+   "2364766",
+   "2521894"
+  ],
+  "retrieved_seq": [
+   "2763540",
+   "2364765",
+   "2584013",
+   "2364766",
+   "2521894"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "주어진 지문에는 해당 내용이 언급되어 있지 않습니다."
+ },
+ {
+  "id": "mh151_289",
+  "question": "'평화번영' 국가전략을 추진한 노무현 정부가 김대중 정부에게서 계승한 노선이 펼쳐지는 동안에도 북한이 놓지 않은 것은 무엇인가?",
+  "answer": "핵·미사일 개발",
+  "retrieved_stored": [
+   "2644548",
+   "2393264",
+   "2647773",
+   "2708710",
+   "2359769"
+  ],
+  "retrieved_seq": [
+   "2644548",
+   "2393264",
+   "2647773",
+   "2708710",
+   "2359769"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "핵·미사일 개발",
+  "contain_stored": true,
+  "r5_stored": 1,
+  "r5_seq": 1,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "핵·미사일 개발"
+ },
+ {
+  "id": "mh151_291",
+  "question": "지방분권·남북교류 등 국정과제의 신속한 입법화와 법적 검토·지원을 위해 심의관을 신설한 국에서 평가대상 조직으로 설치한 그 심의관의 평가기간은 얼마나 연장되는가?",
+  "answer": "2년",
+  "retrieved_stored": [
+   "2534669",
+   "2531665",
+   "2531221",
+   "2529366",
+   "2584558"
+  ],
+  "retrieved_seq": [
+   "2534669",
+   "2531665",
+   "2531221",
+   "2529366",
+   "2584558"
+  ],
+  "changed": false,
+  "gpt4o_stored": false,
+  "prediction_stored": "제공된 지문에는 해당 내용이 언급되어 있지 않아 알 수 없습니다.",
+  "contain_stored": false,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": false,
+  "contain_seq": false,
+  "prediction_seq": "제공된 지문에는 해당 내용이 언급되어 있지 않아 알 수 없습니다."
+ },
+ {
+  "id": "mh151_299",
+  "question": "군수품무역대리업 등록신청서와 등록증 등의 서식을 신설한 부령에 따르면 군용총포 제조업체를 양수한 자는 그 사실을 누구에게 통보해야 하는가?",
+  "answer": "방사청장",
+  "retrieved_stored": [
+   "2583423",
+   "2534222",
+   "2522462",
+   "2585433",
+   "2678998"
+  ],
+  "retrieved_seq": [
+   "2583423",
+   "2534222",
+   "2522462",
+   "2585433",
+   "2678998"
+  ],
+  "changed": false,
+  "gpt4o_stored": true,
+  "prediction_stored": "방사청장",
+  "contain_stored": true,
+  "r5_stored": 0,
+  "r5_seq": 0,
+  "gpt4o_seq": true,
+  "contain_seq": true,
+  "prediction_seq": "방사청장"
+ }
+]

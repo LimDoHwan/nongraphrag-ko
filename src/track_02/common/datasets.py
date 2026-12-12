@@ -79,6 +79,18 @@ def _load_admin_neutral(fname="questions_neutral.json", cfile="chunks_full.json"
     return passages, questions
 
 
+def _load_admin2(qfile):
+    """행정문서 새 다중 도약 집합(2026-12-11, 공유 문서 115절). 원고 쪽 tools/admin_mh/ 의 파일을 data/admin_ko/ 로 복사.
+    코퍼스 chunks_full2.json = 기존 chunks_full.json 10,554문단(순서·글 그대로) + 새 정답 문단 518개 = 11,072문단(full·hard 공용).
+    질문은 사람이 쓴 단일 도약 질문 두 개를 다리로 이어 합친 것(금융·법률 문서와 같은 방법)."""
+    chunks = json.load(open(DATA / "admin_ko" / "chunks_full2.json", encoding="utf-8"))
+    passages = [{"id": str(c["passage_id"]), "text": c["text"]} for c in chunks]
+    qs = json.load(open(DATA / "admin_ko" / qfile, encoding="utf-8"))
+    questions = [{"id": q["id"], "question": q["question"], "answer": q["answer"],
+                  "supporting": [str(p) for p in q["supporting_facts"]]} for q in qs]
+    return passages, questions
+
+
 def _load_admin_hard2k():
     chunks = json.load(open(DATA / "admin_ko" / "chunks_hard2k.json", encoding="utf-8"))
     passages = [{"id": str(c["passage_id"]), "text": c["text"]} for c in chunks]
@@ -158,6 +170,10 @@ def load_dataset(name: str):
         return _load_admin_neutral("questions_neutral_v2.json", "chunks_sub111.json")
     if name == "admin_hard2k":
         return _load_admin_hard2k()
+    if name == "admin2_full":   # 행정문서 새 다중 도약 312문항(공유 문서 115절)
+        return _load_admin2("questions_admin2_full.json")
+    if name == "admin2_hard":   # 그 가운데 bge-m3 상위 5에 문단 B 가 없는 87문항, 코퍼스는 admin2_full 과 같다
+        return _load_admin2("questions_admin2_hard.json")
     if name == "law_full":  # 법률 코퍼스의 이름(색인·그래프 캐시 linrag_*_law_full, hipporag2_*_law_full 의 키). 질문은 law_multi 와 같다
         return _load_law()
     if name == "law_single":  # 사람이 쓴 상황형 질문(Other.zip QA데이터), 정답 문서 1건(공유 문서 70·73절)

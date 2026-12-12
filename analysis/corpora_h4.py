@@ -1,19 +1,24 @@
-"""원고 제4장 제6절 <표 33>, 부록 E 제2절의 계열별 판정(원고 33단계 부록 F <표 95>·<표 96>, 34단계에서 원고에서 빠진 표): 세 코퍼스(행정문서, 금융·법률, 판례)의 계수 판정(H4)을 같은 규칙으로 다시 센다(읽기만).
-원고 쪽 tools/ms33/h4_three.py 를 저장소 경로로 옮긴 것이다(README 9절). 행정문서는 results/track_02/pnw_sweep/, 금융·법률·판례는 pnw_sweep_finlaw/·pnw_sweep_law/.
+"""원고 제4장 제6절 <표 33>, 부록 D 제2절의 계열별 판정(원고 33단계 부록 F <표 95>·<표 96>, 34단계에서 원고에서 빠진 표): 세 코퍼스(행정문서, 금융·법률, 판례)의 계수 판정(H4)을 같은 규칙으로 다시 센다(읽기만).
+원고 쪽 tools/ms33/h4_three.py 를 저장소 경로로 옮긴 것이다(README 9절). 행정문서는 2026-12-12부터 새 다중 도약 집합(312·87문항)의 한 스레드 계수 시험
+(results/track_02/pnw_sweep_admin2_seq1/, admin single 은 pnw_sweep_seq1/), 금융·법률·판례는 pnw_sweep_finlaw/·pnw_sweep_law/.
 규칙(원고 제3장 제5절): 최고점 = 다중 도약 혼합 집합 R@5 최고(동률이면 작은 값). ① 최고점 단일 대 0.05, ② 최고점 단일 대 Vanilla,
 ③ 2.0·5.0에서 혼합 또는 hard가 각 곡선의 정점 대비 유의하게 낮은가(정점이 기본값 이하인 곡선은 쓰지 않음), ④ 최고점 대 0.05의 혼합·hard.
 판례 hard는 같은 정의(260)로 다중 도약에서 자른다. 실행: cd analysis && python corpora_h4.py   (출력이 원고 쪽 out_h4.txt 와 같아야 한다)"""
 import json
 from pathlib import Path
-from corpora_common import ROOT as EXP, RES, mcnemar
+from corpora_common import ROOT as EXP, RES, mcnemar, pred
 C = RES   # 계수 시험 파일: 실험 때는 cache/track_02/pnw_sweep*, 저장소는 results/track_02/pnw_sweep*
 SER = [("comp", "comp"), ("noun", "noun"), ("gazcomp", "gazcomp(PMI)"), ("gazcomp_llm4b", "4B 증류"), ("gazcomp_llm", "31B 증류"),
        ("compsp", "compsp"), ("comp_prf", "comp+PRF(문장)"), ("gazcomp_llm4b_prf", "4B 증류+PRF(문장)")]
 J = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))  # noqa: E731
 
 
-def pred(s, ds):
-    return {str(r["id"]): r for r in J(RES / f"{s}_{ds}" / "predictions.json")}
+def sweep(c, key, ds):
+    """계수 시험 파일의 문항별 상위 5. 행정문서는 한 스레드 계수 시험(2026-12-12)"""
+    if c["folder"] == "pnw_sweep":
+        folder, name = ("pnw_sweep_seq1", ds) if ds == "admin_single" else ("pnw_sweep_admin2_seq1", ds.replace("admin_", "admin2_"))
+        return J(C / folder / f"{key}_{name}.json")["top5"]
+    return J(C / c["folder"] / f"{key}_{ds}.json")["top5"]
 
 
 def sup(r):
@@ -50,10 +55,10 @@ for name, c in CORP.items():
     for key, nm in SER:
         T = {}
         for part in ("single", "full"):
-            ds = c[part]; top = J(C / c["folder"] / f"{key}_{ds}.json")["top5"]; g = c["gold"][ds]; ids = sorted(g)
+            ds = c[part]; top = sweep(c, key, ds); g = c["gold"][ds]; ids = sorted(g)
             T[part] = (ids, {p: {i: g[i] <= set(map(str, top[p][i])) for i in ids} for p in top})
         if c["hard"]:
-            ds = c["hard"]; top = J(C / c["folder"] / f"{key}_{ds}.json")["top5"]; g = c["gold"][ds]; ids = sorted(g)
+            ds = c["hard"]; top = sweep(c, key, ds); g = c["gold"][ds]; ids = sorted(g)
             T["hard"] = (ids, {p: {i: g[i] <= set(map(str, top[p][i])) for i in ids} for p in top})
         else:
             T["hard"] = (c["hard_ids"], T["full"][1])

@@ -19,7 +19,12 @@ NAME = {"vanillarag": "Vanilla", "graphrag-org-fix": "31B그래프", "graphrag-4
 
 
 def load(system, ds):
-    rows = json.loads((RES / f"{system}_{ds}" / "predictions.json").read_text(encoding="utf-8"))
+    # 행정문서 다중 도약(admin_full·admin_hard)은 2026-12-12부터 새 집합(312·87문항, 한 스레드 값, results/track_02/admin2_seq1/)
+    if ds in ("admin_full", "admin_hard"):
+        p = RES / "admin2_seq1" / f"{system}_{ds.replace('admin_', 'admin2_')}.json"
+    else:
+        p = RES / f"{system}_{ds}" / "predictions.json"
+    rows = json.loads(p.read_text(encoding="utf-8"))
     return {r["id"]: r for r in rows}
 
 
