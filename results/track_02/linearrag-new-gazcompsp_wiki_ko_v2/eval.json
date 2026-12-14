@@ -2,11 +2,12 @@
  "dataset": "wiki_ko_v2",
  "system": "linearrag-new-gazcompsp",
  "n": 1000,
- "gpt4o_acc": 0.784,
- "contain_acc": 0.669,
+ "gpt4o_acc": 0.806,
+ "contain_acc": 0.674,
  "gen_model": "gemma-4-31B-it",
  "qa_prompt": "linearrag.QA_SYS",
  "qa_max_tokens": 2000,
- "qa_new": 551,
- "note": "탐색적 추가 실험(2026-10-17): gazcompsp"
+ "note": "탐색적 추가 실험(2026-10-17): gazcompsp",
+ "gpt4o_n": 1000,
+ "link_rule": "2026-12-14 LinearRAG 연결 규칙 보정(추출 기록 기준 문서–엔티티 연결, scripts/linkfix/link_exact.py) 뒤 다시 검색·응답·판정한 값"
 }

@@ -2,9 +2,6 @@
  "dataset": "admin_single",
  "system": "linearrag-new-comp-pnw1",
  "n": 300,
- "gen_model": "gemma-4-31B-it",
- "contain_acc": 0.84,
- "valid_qa": 300,
- "gpt4o_acc": 0.9167,
- "gpt4o_n": 300
+ "r5": 0.9633,
+ "link_rule": "2026-12-14 LinearRAG 연결 규칙 보정(추출 기록 기준 문서–엔티티 연결, scripts/linkfix/link_exact.py) 뒤 다시 검색·응답·판정한 값. 응답 칸(출력 한도 256의 보정 전 답·판정)은 지웠다(공유 문서 138.3·139절)"
 }

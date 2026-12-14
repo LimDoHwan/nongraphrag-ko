@@ -3,12 +3,13 @@
  "system": "linearrag-new-gazcomp-llm4b",
  "n": 300,
  "topk": 5,
- "contain_acc": 0.7467,
- "both_at5": 0.85,
+ "contain_acc": 0.76,
+ "both_at5": 0.8667,
  "qa_prompt": "linearrag.QA_SYS",
  "qa_max_tokens": 2000,
- "gpt4o_acc": 0.85,
+ "gpt4o_acc": 0.86,
  "gpt4o_n": 300,
  "judge_model": "gpt-4o-2024-08-06",
- "corpus": "AI 허브 151 금융·법률 문서 단일 도약 10,300문단"
+ "corpus": "AI 허브 151 금융·법률 문서 단일 도약 10,300문단",
+ "link_rule": "2026-12-14 LinearRAG 연결 규칙 보정(추출 기록 기준 문서–엔티티 연결, scripts/linkfix/link_exact.py) 뒤 다시 검색·응답·판정한 값"
 }

@@ -11,7 +11,12 @@ R@5 는 정답 근거 문서가 모두 검색 상위 5개 안에 있으면 1 이
   - 문항별 결과: results/track_02/admin2_seq1/{admin 폴더}_admin2_{full|hard}.json (답·판정이 있는 12개 시스템과 그래프 설정 민감도)
   - 답 없이 검색만 있는 검색 조정 구성(comp 6개 구성 가운데 다섯): p1_retrieval_seq1/ 또는 pnw_sweep_admin2_seq1/ 의 상위 5 → R@5 만
     (load() 가 acc·contain 을 None 으로 돌려준다)
-  - 새 집합에서 실행하지 않은 시스템(dict, kw 등): has(row, "admin_full") 이 False. 옛 집합(279·103문항)의 결과는 git 이력(d33fc60 까지)에 있다.
+  - 새 집합에서 실행하지 않은 시스템(dict, gazet): has(row, "admin_full") 이 False. 옛 집합(279·103문항)의 결과는 git 이력(d33fc60 까지)에 있다.
+
+2026-12-14(원고 41단계, 공유 문서 137~147절): LinearRAG 결과는 문서–엔티티 연결 규칙을 보정한 뒤의 값이다(README 11절).
+  - 보정 뒤 다시 내지 않은 24개 시스템과 탐색 5행은 뺐다(systems.csv 의 번호는 그대로라 빈 번호가 있다).
+  - comp 검색 조정 다섯 구성은 응답 칸을 지웠다: wiki_ko 결과가 없고(wiki_folder 빈칸), admin single 은 gpt4o·contain 이 null 이다.
+    has(row, d) 는 이런 칸에서 False 이고(answers=False 면 admin single 의 R@5 는 True), load() 는 acc·contain 을 None 으로 돌려준다.
 """
 import csv
 import json
@@ -68,6 +73,12 @@ def has(name_or_row, dataset, answers=True):
     """이 시스템의 결과가 있는가. admin_full·hard 는 새 집합에서 실행한 시스템만 True (answers=False 면 검색만 있는 구성도 True)"""
     row = system(name_or_row) if isinstance(name_or_row, str) else name_or_row
     if dataset not in ADMIN2:
+        if dataset == "wiki_ko" and not row.get("wiki_folder"):
+            return False                                   # 응답 칸을 지운 comp 검색 조정 구성(2026-12-14)
+        if answers:
+            p = RESULTS / f"{folder(row, dataset)}_{(row.get('wiki_dataset') or 'wiki_ko') if dataset == 'wiki_ko' else dataset}" / "predictions.json"
+            if p.exists() and json.load(open(p, encoding="utf-8"))[0].get("gpt4o") is None:
+                return False
         return True
     if (RESULTS / "admin2_seq1" / f"{row['admin_folder']}_{ADMIN2[dataset]}.json").exists():
         return True
@@ -96,7 +107,8 @@ def load(name_or_row, dataset):
         r5 = None
         if dataset != "wiki_ko":
             r5 = set(map(str, r["supporting"])) <= set(map(str, r["retrieved"][:5]))
-        out[r["id"]] = {"acc": bool(r["gpt4o"]), "contain": bool(r["contain"]), "r5": r5}
+        out[r["id"]] = {"acc": None if r.get("gpt4o") is None else bool(r["gpt4o"]),
+                        "contain": None if r.get("contain") is None else bool(r["contain"]), "r5": r5}
     return out
 
 

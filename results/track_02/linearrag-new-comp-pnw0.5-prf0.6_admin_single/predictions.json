@@ -2,35 +2,35 @@
  {
   "id": "sgl_0",
   "retrieved": [
-   "980929",
    "891649",
+   "980929",
+   "842542",
    "954941",
-   "892550",
-   "842542"
+   "954903"
   ],
   "supporting": [
    "980929"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_1",
   "retrieved": [
    "842038",
-   "1042160",
-   "845527",
    "879108",
-   "882735"
+   "845527",
+   "1042160",
+   "879113"
   ],
   "supporting": [
    "842038"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -39,32 +39,32 @@
    "959955",
    "941494",
    "941533",
-   "957080",
-   "944054"
+   "941640",
+   "946729"
   ],
   "supporting": [
    "941494"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_3",
   "retrieved": [
-   "961630",
    "898402",
+   "961630",
    "1016238",
-   "951978",
-   "961643"
+   "961643",
+   "951978"
   ],
   "supporting": [
    "898402"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -80,42 +80,42 @@
    "968452"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_5",
   "retrieved": [
-   "960465",
    "844634",
-   "948137",
-   "959886",
-   "957780"
+   "960465",
+   "891774",
+   "844292",
+   "951104"
   ],
   "supporting": [
    "960465"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_6",
   "retrieved": [
    "884170",
-   "1030225",
    "884161",
    "845556",
-   "861631"
+   "1030225",
+   "857172"
   ],
   "supporting": [
    "884170"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -123,16 +123,16 @@
   "retrieved": [
    "879980",
    "860972",
-   "845877",
-   "887050",
-   "889861"
+   "861673",
+   "860941",
+   "860926"
   ],
   "supporting": [
    "846724"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -140,16 +140,16 @@
   "retrieved": [
    "880066",
    "877405",
-   "883907",
    "880061",
+   "883907",
    "883824"
   ],
   "supporting": [
    "880066"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -157,16 +157,16 @@
   "retrieved": [
    "424642",
    "407359",
+   "398281",
    "416294",
-   "423024",
-   "406970"
+   "405120"
   ],
   "supporting": [
    "407359"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -176,82 +176,82 @@
    "880631",
    "886552",
    "878154",
-   "888103"
+   "837921"
   ],
   "supporting": [
    "880756"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_11",
   "retrieved": [
    "939889",
-   "894763",
    "956224",
-   "979417",
-   "963841"
+   "1039956",
+   "1031308",
+   "894763"
   ],
   "supporting": [
    "939889"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_12",
   "retrieved": [
-   "886041",
    "416611",
+   "886041",
+   "437420",
    "856798",
-   "861931",
-   "968262"
+   "861931"
   ],
   "supporting": [
    "886041"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_13",
   "retrieved": [
-   "960691",
    "955799",
+   "960691",
    "430399",
    "947913",
-   "842542"
+   "939969"
   ],
   "supporting": [
    "955799"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_14",
   "retrieved": [
-   "877485",
    "896412",
+   "877485",
    "857813",
    "840878",
-   "861153"
+   "844837"
   ],
   "supporting": [
    "857813"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -259,16 +259,16 @@
   "retrieved": [
    "1016775",
    "1016796",
-   "863063",
-   "947580",
-   "895512"
+   "942780",
+   "1046425",
+   "980848"
   ],
   "supporting": [
    "1016796"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -277,32 +277,32 @@
    "855551",
    "838136",
    "840371",
-   "838281",
-   "891798"
+   "854822",
+   "843861"
   ],
   "supporting": [
    "855551"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_17",
   "retrieved": [
-   "896588",
-   "879700",
    "885758",
-   "1017536",
-   "885693"
+   "879700",
+   "896588",
+   "885693",
+   "1017536"
   ],
   "supporting": [
    "885758"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -310,16 +310,16 @@
   "retrieved": [
    "430442",
    "430426",
-   "434684",
-   "433214",
-   "858902"
+   "430402",
+   "431335",
+   "434684"
   ],
   "supporting": [
    "430442"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -328,32 +328,32 @@
    "858033",
    "1043205",
    "939105",
-   "941711",
-   "943900"
+   "943900",
+   "957549"
   ],
   "supporting": [
    "858033"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_20",
   "retrieved": [
    "843409",
-   "882698",
-   "886578",
-   "842805",
-   "842832"
+   "861757",
+   "877724",
+   "842832",
+   "882698"
   ],
   "supporting": [
    "861757"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -362,56 +362,56 @@
    "877744",
    "858956",
    "861479",
-   "895735",
-   "877724"
+   "877724",
+   "895735"
   ],
   "supporting": [
    "877744"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_22",
   "retrieved": [
    "885380",
+   "839631",
    "854553",
-   "843211",
-   "886208",
-   "857396"
+   "967948",
+   "886208"
   ],
   "supporting": [
    "885380"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_23",
   "retrieved": [
    "894367",
-   "882945",
    "891908",
    "846369",
-   "939551"
+   "882945",
+   "858663"
   ],
   "supporting": [
    "858663"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_24",
   "retrieved": [
-   "882646",
    "856889",
+   "882646",
    "892356",
    "847960",
    "881906"
@@ -420,8 +420,8 @@
    "856889"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -430,22 +430,22 @@
    "839992",
    "839944",
    "889610",
-   "843526",
-   "846472"
+   "858923",
+   "886208"
   ],
   "supporting": [
    "839944"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_26",
   "retrieved": [
-   "432565",
    "432551",
+   "432565",
    "430914",
    "854365",
    "854363"
@@ -454,8 +454,8 @@
    "854365"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -463,24 +463,24 @@
   "retrieved": [
    "862262",
    "860925",
-   "881475",
    "877937",
-   "887212"
+   "858954",
+   "880072"
   ],
   "supporting": [
    "860925"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_28",
   "retrieved": [
    "944204",
-   "948968",
    "896235",
+   "948968",
    "1040043",
    "862349"
   ],
@@ -488,25 +488,25 @@
    "944204"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_29",
   "retrieved": [
    "436715",
-   "842047",
+   "1028909",
    "1016255",
-   "894232",
-   "890354"
+   "842047",
+   "419919"
   ],
   "supporting": [
    "883649"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -514,101 +514,101 @@
   "retrieved": [
    "894196",
    "859627",
-   "848092",
    "859610",
+   "848092",
    "862554"
   ],
   "supporting": [
    "894196"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_31",
   "retrieved": [
    "1029479",
-   "1016147",
-   "950863",
-   "1030633",
-   "952393"
+   "1030105",
+   "430969",
+   "886380",
+   "886378"
   ],
   "supporting": [
    "1029479"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_32",
   "retrieved": [
    "999644",
-   "1016067",
    "956781",
-   "889776",
-   "895668"
+   "1016067",
+   "1030842",
+   "889776"
   ],
   "supporting": [
    "999644"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_33",
   "retrieved": [
    "959664",
+   "981470",
    "1017682",
    "1029753",
-   "981470",
    "957523"
   ],
   "supporting": [
    "1017682"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_34",
   "retrieved": [
-   "855842",
-   "879316",
    "882897",
+   "855842",
    "838221",
-   "856817"
+   "879316",
+   "838212"
   ],
   "supporting": [
    "855842"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_35",
   "retrieved": [
    "1017466",
-   "940563",
-   "425804",
+   "421854",
    "1029994",
-   "421854"
+   "425804",
+   "940563"
   ],
   "supporting": [
    "421854"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -618,55 +618,55 @@
    "886147",
    "434713",
    "939133",
-   "861894"
+   "1043085"
   ],
   "supporting": [
    "434799"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_37",
   "retrieved": [
+   "897739",
    "956240",
-   "896642",
    "960465",
    "960630",
-   "1030586"
+   "963019"
   ],
   "supporting": [
    "897739"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_38",
   "retrieved": [
    "407773",
-   "417389",
-   "897963",
+   "999107",
+   "418506",
    "944065",
-   "945646"
+   "420818"
   ],
   "supporting": [
    "407773"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_39",
   "retrieved": [
-   "861325",
    "860970",
+   "861325",
    "860977",
    "968106",
    "889929"
@@ -675,16 +675,16 @@
    "860970"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_40",
   "retrieved": [
-   "429169",
    "892673",
    "862836",
+   "429169",
    "893022",
    "893048"
   ],
@@ -692,93 +692,93 @@
    "862836"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_41",
   "retrieved": [
    "894622",
-   "959853",
    "894638",
-   "434848",
-   "423363"
+   "883697",
+   "940782",
+   "941803"
   ],
   "supporting": [
    "894638"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_42",
   "retrieved": [
-   "881368",
    "881344",
-   "402946",
+   "881368",
+   "857115",
    "856083",
-   "857115"
+   "402946"
   ],
   "supporting": [
    "881344"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_43",
   "retrieved": [
    "896692",
+   "435962",
    "415986",
-   "420385",
-   "420773",
-   "435962"
+   "424349",
+   "973143"
   ],
   "supporting": [
    "896692"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_44",
   "retrieved": [
    "859134",
+   "837802",
    "1028943",
    "859060",
-   "859119",
-   "837802"
+   "859119"
   ],
   "supporting": [
    "859060"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_45",
   "retrieved": [
    "896592",
+   "984398",
    "896584",
    "1017342",
-   "984398",
    "885649"
   ],
   "supporting": [
    "896592"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -786,33 +786,33 @@
   "retrieved": [
    "840780",
    "879217",
+   "844114",
    "847525",
-   "847507",
-   "844114"
+   "841235"
   ],
   "supporting": [
    "840780"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_47",
   "retrieved": [
    "885895",
-   "878388",
-   "878737",
-   "837888",
-   "878839"
+   "846007",
+   "1042282",
+   "1042283",
+   "878388"
   ],
   "supporting": [
    "885895"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -820,67 +820,67 @@
   "retrieved": [
    "880068",
    "888125",
+   "979972",
    "885684",
-   "879980",
    "838049"
   ],
   "supporting": [
    "880068"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_49",
   "retrieved": [
-   "879585",
    "858598",
+   "879585",
    "879592",
    "855625",
-   "857040"
+   "888856"
   ],
   "supporting": [
    "879585"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_50",
   "retrieved": [
+   "431569",
    "1031083",
    "967192",
-   "877435",
    "945422",
-   "942908"
+   "948961"
   ],
   "supporting": [
    "431569"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_51",
   "retrieved": [
    "945600",
-   "961564",
+   "959635",
+   "938948",
    "896985",
-   "999543",
-   "959635"
+   "961564"
   ],
   "supporting": [
    "945600"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -890,14 +890,14 @@
    "1017533",
    "888843",
    "953348",
-   "881610"
+   "959716"
   ],
   "supporting": [
    "967098"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -906,15 +906,15 @@
    "1017003",
    "1017013",
    "940743",
-   "846444",
-   "947456"
+   "947456",
+   "846444"
   ],
   "supporting": [
    "1017003"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -923,49 +923,49 @@
    "886331",
    "962924",
    "855303",
-   "1030474",
-   "854343"
+   "854343",
+   "881150"
   ],
   "supporting": [
    "886331"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_55",
   "retrieved": [
-   "857953",
    "841016",
-   "885475",
+   "857953",
    "844292",
-   "883936"
+   "885475",
+   "838097"
   ],
   "supporting": [
    "841016"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_56",
   "retrieved": [
    "437372",
+   "428642",
+   "427343",
    "428482",
-   "416487",
-   "436991",
    "428352"
   ],
   "supporting": [
    "427343"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -975,14 +975,14 @@
    "1030448",
    "939551",
    "1030434",
-   "425185"
+   "897313"
   ],
   "supporting": [
    "888448"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -991,66 +991,66 @@
    "406887",
    "415926",
    "407572",
-   "405540",
-   "415898"
+   "415898",
+   "420541"
   ],
   "supporting": [
    "406887"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_59",
   "retrieved": [
    "1030021",
+   "893848",
    "882414",
    "846988",
-   "847015",
-   "893848"
+   "847015"
   ],
   "supporting": [
    "847015"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_60",
   "retrieved": [
    "1041327",
+   "949324",
    "980731",
    "943315",
-   "949324",
-   "421571"
+   "847167"
   ],
   "supporting": [
    "1041327"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_61",
   "retrieved": [
-   "1015765",
    "889799",
+   "1015765",
    "956125",
-   "963211",
-   "960320"
+   "842802",
+   "946271"
   ],
   "supporting": [
    "956125"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1066,8 +1066,8 @@
    "840851"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1075,50 +1075,50 @@
   "retrieved": [
    "985363",
    "877495",
-   "854499",
-   "838751",
-   "941808"
+   "896912",
+   "846704",
+   "836946"
   ],
   "supporting": [
    "985363"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_64",
   "retrieved": [
    "433214",
-   "408145",
    "845281",
-   "431720",
-   "858902"
+   "408145",
+   "430402",
+   "431720"
   ],
   "supporting": [
    "408145"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_65",
   "retrieved": [
-   "893199",
    "858954",
+   "893199",
    "862262",
-   "885956",
-   "886379"
+   "886379",
+   "885956"
   ],
   "supporting": [
    "858954"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1128,14 +1128,14 @@
    "841447",
    "844052",
    "1017028",
-   "1017267"
+   "847015"
   ],
   "supporting": [
    "841447"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1143,67 +1143,67 @@
   "retrieved": [
    "839364",
    "856445",
-   "892716",
    "1030431",
-   "1030432"
+   "1030432",
+   "884740"
   ],
   "supporting": [
    "856445"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_68",
   "retrieved": [
    "894408",
-   "1031498",
    "892317",
-   "1031102",
+   "1031498",
+   "895972",
    "894725"
   ],
   "supporting": [
    "894408"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_69",
   "retrieved": [
    "424349",
-   "417768",
+   "422681",
    "938871",
-   "855703",
-   "411736"
+   "896692",
+   "855703"
   ],
   "supporting": [
    "429682"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_70",
   "retrieved": [
    "885569",
-   "985219",
-   "885752",
+   "1017299",
+   "1017296",
    "854634",
-   "1017299"
+   "885752"
   ],
   "supporting": [
    "885569"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1211,75 +1211,75 @@
   "retrieved": [
    "968451",
    "845153",
-   "1016211",
-   "1045378",
-   "949085"
+   "949085",
+   "1017188",
+   "953457"
   ],
   "supporting": [
    "968451"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_72",
   "retrieved": [
    "401921",
-   "947456",
-   "425225",
-   "895148",
-   "890220"
+   "420569",
+   "422847",
+   "426794",
+   "947456"
   ],
   "supporting": [
    "420569"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_73",
   "retrieved": [
-   "879014",
    "847891",
-   "844762",
    "860941",
-   "896588"
+   "882756",
+   "879014",
+   "844762"
   ],
   "supporting": [
    "847891"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_74",
   "retrieved": [
    "430777",
+   "960187",
    "433353",
-   "940308",
-   "435548",
+   "435381",
    "940617"
   ],
   "supporting": [
    "430777"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_75",
   "retrieved": [
-   "1016444",
    "897923",
-   "958069",
+   "1016444",
+   "896058",
    "958031",
    "1042340"
   ],
@@ -1287,42 +1287,42 @@
    "1016444"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_76",
   "retrieved": [
    "886867",
-   "883393",
    "846035",
-   "886522",
-   "893607"
+   "883393",
+   "893607",
+   "837821"
   ],
   "supporting": [
    "883393"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_77",
   "retrieved": [
    "427709",
-   "886173",
    "431993",
    "877500",
+   "886173",
    "437066"
   ],
   "supporting": [
    "427709"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1338,8 +1338,8 @@
    "423487"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1347,16 +1347,16 @@
   "retrieved": [
    "1030330",
    "1028875",
-   "856891",
-   "896392",
+   "951116",
+   "976477",
    "1042343"
   ],
   "supporting": [
    "1028875"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1364,16 +1364,16 @@
   "retrieved": [
    "960306",
    "859913",
+   "896018",
    "890014",
-   "960344",
-   "896018"
+   "960344"
   ],
   "supporting": [
    "890014"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1381,16 +1381,16 @@
   "retrieved": [
    "945887",
    "839442",
-   "878252",
+   "897568",
    "961240",
-   "878180"
+   "958746"
   ],
   "supporting": [
    "945887"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1398,16 +1398,16 @@
   "retrieved": [
    "856834",
    "856797",
+   "859696",
    "880850",
-   "845373",
-   "896978"
+   "882166"
   ],
   "supporting": [
    "856834"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1415,16 +1415,16 @@
   "retrieved": [
    "968206",
    "432961",
-   "431720",
-   "434848",
-   "415729"
+   "879176",
+   "890695",
+   "434848"
   ],
   "supporting": [
    "432961"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1432,33 +1432,33 @@
   "retrieved": [
    "883407",
    "838450",
-   "841574",
    "1017264",
+   "878597",
    "885331"
   ],
   "supporting": [
    "883407"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_85",
   "retrieved": [
    "419134",
-   "419738",
-   "1017358",
-   "419729",
-   "940591"
+   "981799",
+   "887901",
+   "940592",
+   "940239"
   ],
   "supporting": [
    "419134"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1466,50 +1466,50 @@
   "retrieved": [
    "855581",
    "840569",
+   "955985",
    "962265",
-   "858485",
-   "955985"
+   "858485"
   ],
   "supporting": [
    "855581"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_87",
   "retrieved": [
-   "436195",
-   "889834",
    "877504",
+   "889834",
+   "436195",
    "433843",
-   "893569"
+   "431742"
   ],
   "supporting": [
    "889834"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_88",
   "retrieved": [
    "854404",
-   "846885",
-   "960691",
+   "954744",
    "947913",
-   "943853"
+   "890026",
+   "880951"
   ],
   "supporting": [
    "854404"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1517,16 +1517,16 @@
   "retrieved": [
    "940712",
    "434061",
-   "434705",
+   "959144",
    "943357",
-   "1042505"
+   "893975"
   ],
   "supporting": [
    "940712"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1534,16 +1534,16 @@
   "retrieved": [
    "942455",
    "891077",
+   "883930",
    "890589",
-   "939832",
-   "883930"
+   "939832"
   ],
   "supporting": [
    "942455"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1553,21 +1553,21 @@
    "949488",
    "855444",
    "855450",
-   "942248"
+   "887860"
   ],
   "supporting": [
    "886507"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_92",
   "retrieved": [
-   "859438",
    "437648",
+   "859438",
    "430937",
    "1042007",
    "430857"
@@ -1576,8 +1576,8 @@
    "859438"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1585,24 +1585,24 @@
   "retrieved": [
    "1017267",
    "885147",
-   "880628",
    "842064",
-   "1029675"
+   "845777",
+   "841164"
   ],
   "supporting": [
    "1017267"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_94",
   "retrieved": [
-   "1031560",
    "1030938",
    "897268",
+   "1031560",
    "890943",
    "979940"
   ],
@@ -1610,15 +1610,15 @@
    "1030938"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_95",
   "retrieved": [
-   "947858",
    "947435",
+   "947858",
    "1017198",
    "1017199",
    "947358"
@@ -1627,8 +1627,8 @@
    "1017198"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1636,16 +1636,16 @@
   "retrieved": [
    "886179",
    "882078",
-   "880042",
-   "880994",
-   "887054"
+   "878664",
+   "887054",
+   "891045"
   ],
   "supporting": [
    "886179"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1655,82 +1655,82 @@
    "886701",
    "878352",
    "424931",
-   "856056"
+   "857786"
   ],
   "supporting": [
    "857749"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_98",
   "retrieved": [
    "882937",
-   "939909",
+   "837882",
    "847860",
-   "976694",
-   "884622"
+   "939909",
+   "976694"
   ],
   "supporting": [
    "847860"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_99",
   "retrieved": [
+   "950834",
    "945779",
    "942122",
    "1040406",
-   "943559",
-   "950810"
+   "943559"
   ],
   "supporting": [
    "945779"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_100",
   "retrieved": [
-   "889928",
-   "950397",
    "943470",
-   "960640",
-   "896195"
+   "889928",
+   "842225",
+   "957549",
+   "943900"
   ],
   "supporting": [
    "889928"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_101",
   "retrieved": [
+   "859461",
    "1030434",
    "846363",
-   "859461",
-   "880853",
-   "885934"
+   "878648",
+   "861153"
   ],
   "supporting": [
    "859461"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1738,101 +1738,101 @@
   "retrieved": [
    "839742",
    "839710",
-   "1030225",
-   "861599",
-   "858618"
+   "879213",
+   "857010",
+   "839763"
   ],
   "supporting": [
    "839742"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_103",
   "retrieved": [
    "420373",
+   "431316",
    "432844",
    "431341",
-   "431316",
-   "435392"
+   "420383"
   ],
   "supporting": [
    "434115"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_104",
   "retrieved": [
    "959718",
+   "1046898",
+   "1046900",
    "1043866",
-   "959707",
-   "1043358",
-   "856939"
+   "959707"
   ],
   "supporting": [
    "1046898"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_105",
   "retrieved": [
    "958781",
-   "959642",
-   "949954",
    "943572",
+   "949954",
+   "959642",
    "1031364"
   ],
   "supporting": [
    "959642"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_106",
   "retrieved": [
+   "837498",
+   "881788",
    "888120",
-   "896093",
-   "1030953",
-   "895705",
-   "891774"
+   "896877",
+   "885634"
   ],
   "supporting": [
    "837498"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_107",
   "retrieved": [
    "959955",
+   "951354",
    "944054",
    "957080",
-   "887677",
-   "959964"
+   "887677"
   ],
   "supporting": [
    "951354"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1840,33 +1840,33 @@
   "retrieved": [
    "839364",
    "838825",
-   "839540",
-   "860580",
-   "854490"
+   "940129",
+   "839590",
+   "839436"
   ],
   "supporting": [
    "838825"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_109",
   "retrieved": [
    "947922",
-   "947953",
    "947937",
+   "947953",
    "966061",
-   "950949"
+   "954231"
   ],
   "supporting": [
    "954231"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1874,16 +1874,16 @@
   "retrieved": [
    "882402",
    "882557",
-   "897665",
-   "843526",
-   "883382"
+   "853777",
+   "856140",
+   "897665"
   ],
   "supporting": [
    "882402"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1892,49 +1892,49 @@
    "1017263",
    "1031122",
    "894210",
-   "404240",
-   "1030491"
+   "1031151",
+   "1031037"
   ],
   "supporting": [
    "1017263"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_112",
   "retrieved": [
    "402868",
-   "422136",
-   "428043",
-   "400574",
-   "946729"
+   "427305",
+   "946729",
+   "430020",
+   "428386"
   ],
   "supporting": [
    "402868"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_113",
   "retrieved": [
    "886772",
-   "431665",
-   "428400",
    "895450",
+   "428400",
+   "431665",
    "956202"
   ],
   "supporting": [
    "886772"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1943,15 +1943,15 @@
    "838245",
    "844911",
    "884239",
-   "880489",
-   "877432"
+   "838262",
+   "838257"
   ],
   "supporting": [
    "844911"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1959,33 +1959,33 @@
   "retrieved": [
    "1017600",
    "1046878",
-   "980702",
-   "1017142",
-   "897065"
+   "956705",
+   "976709",
+   "999328"
   ],
   "supporting": [
    "1017600"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_116",
   "retrieved": [
-   "844494",
    "857610",
-   "880489",
-   "884726",
-   "860964"
+   "844494",
+   "985200",
+   "883678",
+   "860052"
   ],
   "supporting": [
    "857610"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -1994,23 +1994,23 @@
    "860972",
    "860926",
    "844292",
-   "883026",
+   "844634",
    "860941"
   ],
   "supporting": [
    "860926"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_118",
   "retrieved": [
    "981885",
-   "944011",
    "886145",
+   "959915",
    "895985",
    "941685"
   ],
@@ -2018,16 +2018,16 @@
    "941685"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_119",
   "retrieved": [
    "939557",
-   "999101",
-   "963192",
+   "961519",
+   "1029686",
    "953284",
    "1017341"
   ],
@@ -2035,42 +2035,42 @@
    "945923"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_120",
   "retrieved": [
-   "968349",
-   "890026",
    "1031323",
+   "968349",
    "985464",
-   "859171"
+   "859171",
+   "890026"
   ],
   "supporting": [
    "985464"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_121",
   "retrieved": [
    "420669",
+   "407768",
    "417500",
-   "956178",
-   "425076",
-   "399118"
+   "418105",
+   "400574"
   ],
   "supporting": [
    "420669"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2080,31 +2080,31 @@
    "858507",
    "898608",
    "954867",
-   "842963"
+   "968420"
   ],
   "supporting": [
    "898580"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_123",
   "retrieved": [
-   "885649",
-   "885756",
    "857105",
-   "861658",
-   "885747"
+   "885649",
+   "885747",
+   "885756",
+   "861658"
   ],
   "supporting": [
    "885756"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2112,16 +2112,16 @@
   "retrieved": [
    "1016016",
    "889610",
+   "843671",
    "1029344",
-   "1015846",
-   "843671"
+   "1015846"
   ],
   "supporting": [
    "843671"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2129,16 +2129,16 @@
   "retrieved": [
    "942886",
    "968035",
-   "892311",
-   "1043205",
-   "968076"
+   "1040367",
+   "1046636",
+   "982244"
   ],
   "supporting": [
    "942886"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2146,16 +2146,16 @@
   "retrieved": [
    "882575",
    "884822",
-   "843193",
    "844292",
-   "848255"
+   "879554",
+   "877963"
   ],
   "supporting": [
    "882575"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2163,16 +2163,16 @@
   "retrieved": [
    "880645",
    "955436",
+   "422483",
    "845317",
-   "898021",
-   "978313"
+   "945538"
   ],
   "supporting": [
    "880645"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2180,33 +2180,33 @@
   "retrieved": [
    "889645",
    "1029367",
-   "897886",
    "843210",
-   "955915"
+   "897886",
+   "877710"
   ],
   "supporting": [
    "889645"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_129",
   "retrieved": [
    "897923",
-   "948342",
    "960754",
-   "963368",
-   "948347"
+   "948342",
+   "1031200",
+   "958031"
   ],
   "supporting": [
    "945990"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2214,33 +2214,33 @@
   "retrieved": [
    "397952",
    "404977",
+   "1042433",
    "421162",
-   "879954",
-   "400805"
+   "966900"
   ],
   "supporting": [
    "397952"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_131",
   "retrieved": [
-   "879592",
-   "881823",
    "417146",
-   "422470",
-   "839364"
+   "879592",
+   "839364",
+   "891498",
+   "417163"
   ],
   "supporting": [
    "417146"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2248,16 +2248,16 @@
   "retrieved": [
    "1017261",
    "430473",
-   "429780",
-   "437658",
-   "436481"
+   "432289",
+   "1030182",
+   "429780"
   ],
   "supporting": [
    "1017261"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2266,15 +2266,15 @@
    "840880",
    "840961",
    "841080",
-   "941268",
+   "888840",
    "883475"
   ],
   "supporting": [
    "840880"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2283,83 +2283,83 @@
    "433696",
    "877411",
    "427359",
-   "426846",
-   "956014"
+   "956014",
+   "886659"
   ],
   "supporting": [
    "433696"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_135",
   "retrieved": [
    "880162",
-   "888625",
-   "1029165",
    "1016422",
-   "854735"
+   "854735",
+   "1029165",
+   "887554"
   ],
   "supporting": [
    "880162"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_136",
   "retrieved": [
-   "886296",
    "402590",
-   "844942",
+   "886296",
    "416760",
+   "856758",
    "1029649"
   ],
   "supporting": [
    "424941"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_137",
   "retrieved": [
    "429689",
-   "897124",
    "427557",
-   "434084",
-   "429978"
+   "428502",
+   "959886",
+   "1045281"
   ],
   "supporting": [
    "428502"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_138",
   "retrieved": [
+   "404548",
+   "880850",
    "404807",
-   "425163",
    "418035",
-   "407580",
-   "425172"
+   "425163"
   ],
   "supporting": [
    "404807"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2368,32 +2368,32 @@
    "953751",
    "947278",
    "891389",
-   "1016597",
-   "958788"
+   "958788",
+   "958805"
   ],
   "supporting": [
    "953751"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_140",
   "retrieved": [
    "428434",
-   "859999",
-   "420456",
    "428656",
-   "427576"
+   "428723",
+   "427576",
+   "859999"
   ],
   "supporting": [
    "428434"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2401,16 +2401,16 @@
   "retrieved": [
    "845848",
    "881306",
+   "979273",
    "878139",
-   "838362",
-   "878147"
+   "892598"
   ],
   "supporting": [
    "845848"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2419,22 +2419,22 @@
    "856266",
    "883400",
    "883399",
-   "877869",
-   "885449"
+   "885449",
+   "877869"
   ],
   "supporting": [
    "856266"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_143",
   "retrieved": [
-   "840960",
    "840901",
+   "840960",
    "432034",
    "883367",
    "951007"
@@ -2443,25 +2443,25 @@
    "840960"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_144",
   "retrieved": [
-   "893577",
    "879619",
+   "893577",
    "887206",
-   "837873",
-   "841743"
+   "887710",
+   "860959"
   ],
   "supporting": [
    "887206"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2470,15 +2470,15 @@
    "949087",
    "961247",
    "952532",
-   "1016933",
-   "950305"
+   "947843",
+   "962243"
   ],
   "supporting": [
    "949087"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2486,33 +2486,33 @@
   "retrieved": [
    "844863",
    "862367",
-   "857727",
    "843959",
+   "857727",
    "862361"
   ],
   "supporting": [
    "862367"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_147",
   "retrieved": [
-   "1016122",
    "411719",
+   "1016122",
    "401789",
-   "406692",
-   "858279"
+   "890346",
+   "406692"
   ],
   "supporting": [
    "411719"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2521,15 +2521,15 @@
    "955750",
    "882031",
    "939969",
-   "843410",
+   "981190",
    "896558"
   ],
   "supporting": [
    "939969"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2545,25 +2545,25 @@
    "844929"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_150",
   "retrieved": [
    "416269",
-   "417880",
-   "416256",
+   "411797",
    "398173",
-   "417278"
+   "416256",
+   "423024"
   ],
   "supporting": [
    "416269"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2579,25 +2579,25 @@
    "893743"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_152",
   "retrieved": [
    "1028845",
-   "886948",
    "1030457",
+   "886948",
    "884467",
-   "881259"
+   "845742"
   ],
   "supporting": [
    "1028845"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2607,48 +2607,48 @@
    "880629",
    "1030253",
    "883644",
-   "840382"
+   "843888"
   ],
   "supporting": [
    "939783"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_154",
   "retrieved": [
    "858024",
-   "432299",
    "431097",
-   "431004",
-   "958473"
+   "1017361",
+   "860023",
+   "881513"
   ],
   "supporting": [
    "858024"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_155",
   "retrieved": [
    "1029273",
+   "1041603",
+   "944037",
    "1029780",
-   "947511",
-   "1046611",
-   "981957"
+   "879532"
   ],
   "supporting": [
    "879532"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2656,67 +2656,67 @@
   "retrieved": [
    "842805",
    "882698",
-   "854558",
    "843409",
-   "879740"
+   "842832",
+   "882675"
   ],
   "supporting": [
    "842805"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_157",
   "retrieved": [
-   "1017371",
-   "856390",
    "877723",
    "886500",
-   "856990"
+   "1017371",
+   "856390",
+   "856978"
   ],
   "supporting": [
    "877723"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_158",
   "retrieved": [
    "886891",
-   "1031245",
-   "897578",
-   "880242",
-   "858074"
+   "427557",
+   "837542",
+   "437746",
+   "885684"
   ],
   "supporting": [
    "886891"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_159",
   "retrieved": [
+   "947926",
    "889292",
    "952586",
    "889290",
-   "947926",
    "984872"
   ],
   "supporting": [
    "889292"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2724,50 +2724,50 @@
   "retrieved": [
    "881530",
    "881531",
-   "885120",
    "857215",
-   "857401"
+   "857401",
+   "885120"
   ],
   "supporting": [
    "881530"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_161",
   "retrieved": [
-   "882578",
    "854959",
+   "882578",
    "886589",
-   "854914",
-   "878147"
+   "857282",
+   "854914"
   ],
   "supporting": [
    "854959"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_162",
   "retrieved": [
    "886640",
-   "891110",
-   "878147",
-   "882901",
-   "1046636"
+   "956139",
+   "840408",
+   "976468",
+   "840149"
   ],
   "supporting": [
    "886640"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2776,22 +2776,22 @@
    "886643",
    "877966",
    "877738",
-   "877782",
-   "879091"
+   "403222",
+   "877782"
   ],
   "supporting": [
    "886643"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_164",
   "retrieved": [
-   "952982",
    "973146",
+   "952982",
    "940115",
    "999358",
    "940845"
@@ -2800,8 +2800,8 @@
    "952982"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2810,32 +2810,32 @@
    "857024",
    "857044",
    "1042828",
-   "982344",
-   "881368"
+   "881368",
+   "939215"
   ],
   "supporting": [
    "857024"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_166",
   "retrieved": [
-   "887212",
-   "846472",
    "846806",
-   "1030207",
+   "846472",
+   "887212",
+   "879085",
    "846840"
   ],
   "supporting": [
    "846472"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2843,16 +2843,16 @@
   "retrieved": [
    "895286",
    "843505",
-   "878789",
+   "845532",
    "837820",
-   "845532"
+   "878789"
   ],
   "supporting": [
    "843505"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2861,15 +2861,15 @@
    "942219",
    "405483",
    "950335",
-   "946955",
-   "1028636"
+   "942121",
+   "946955"
   ],
   "supporting": [
    "405483"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2878,73 +2878,73 @@
    "941950",
    "941938",
    "945887",
-   "978221",
-   "951474"
+   "845801",
+   "947511"
   ],
   "supporting": [
    "941950"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_170",
   "retrieved": [
    "858522",
-   "877963",
-   "879112",
    "858509",
-   "887212"
+   "877963",
+   "858497",
+   "879112"
   ],
   "supporting": [
    "858522"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_171",
   "retrieved": [
-   "882004",
    "1030451",
+   "882004",
    "840913",
    "840947",
-   "840901"
+   "940115"
   ],
   "supporting": [
    "1030451"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_172",
   "retrieved": [
    "836899",
-   "884701",
-   "859867",
    "878587",
-   "883840"
+   "843130",
+   "862454",
+   "884701"
   ],
   "supporting": [
    "836899"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_173",
   "retrieved": [
-   "1029912",
    "881929",
+   "1029912",
    "889457",
    "1030678",
    "1030684"
@@ -2953,8 +2953,8 @@
    "889457"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2962,33 +2962,33 @@
   "retrieved": [
    "966061",
    "947922",
-   "947937",
    "952396",
-   "950949"
+   "947937",
+   "858569"
   ],
   "supporting": [
    "947922"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_175",
   "retrieved": [
-   "411963",
    "422987",
+   "411963",
    "415844",
-   "424311",
-   "407580"
+   "425167",
+   "399880"
   ],
   "supporting": [
    "422987"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -2997,32 +2997,32 @@
    "419083",
    "411817",
    "892570",
-   "959080",
-   "420328"
+   "857126",
+   "959080"
   ],
   "supporting": [
    "411817"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_177",
   "retrieved": [
    "427122",
-   "436328",
    "427052",
-   "426903",
-   "841821"
+   "436328",
+   "437559",
+   "426903"
   ],
   "supporting": [
    "427122"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3030,16 +3030,16 @@
   "retrieved": [
    "898406",
    "855210",
-   "842290",
    "963212",
-   "963221"
+   "963221",
+   "940198"
   ],
   "supporting": [
    "855210"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3047,33 +3047,33 @@
   "retrieved": [
    "968131",
    "968125",
-   "947020",
    "968136",
-   "955311"
+   "947020",
+   "1041973"
   ],
   "supporting": [
    "968131"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_180",
   "retrieved": [
+   "844694",
    "861432",
    "895406",
-   "844694",
-   "886841",
-   "861492"
+   "861492",
+   "886841"
   ],
   "supporting": [
    "861432"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3089,8 +3089,8 @@
    "983284"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3098,33 +3098,33 @@
   "retrieved": [
    "429344",
    "428172",
+   "883545",
    "886879",
-   "880081",
-   "882483"
+   "435824"
   ],
   "supporting": [
    "429344"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_183",
   "retrieved": [
    "886130",
-   "999101",
-   "894954",
-   "1030451",
-   "884283"
+   "411642",
+   "884283",
+   "893118",
+   "840913"
   ],
   "supporting": [
    "886130"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3133,32 +3133,32 @@
    "436290",
    "877985",
    "430937",
-   "1030194",
-   "862173"
+   "862173",
+   "858282"
   ],
   "supporting": [
    "436290"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_185",
   "retrieved": [
-   "948139",
    "877983",
+   "948139",
    "1042284",
-   "998317",
+   "888175",
    "428386"
   ],
   "supporting": [
    "877983"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3166,50 +3166,50 @@
   "retrieved": [
    "841204",
    "968452",
-   "966072",
-   "423028",
-   "948988"
+   "946729",
+   "948988",
+   "966058"
   ],
   "supporting": [
    "841204"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_187",
   "retrieved": [
    "895765",
-   "960344",
-   "960319",
-   "897173",
-   "877473"
+   "890014",
+   "1040128",
+   "845034",
+   "890093"
   ],
   "supporting": [
    "895765"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_188",
   "retrieved": [
    "1031467",
-   "957840",
    "1031061",
    "940010",
+   "960749",
    "980918"
   ],
   "supporting": [
    "960749"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3218,32 +3218,32 @@
    "886188",
    "878958",
    "878989",
-   "887565",
-   "838226"
+   "838226",
+   "888599"
   ],
   "supporting": [
    "838226"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_190",
   "retrieved": [
+   "402958",
    "422483",
    "396494",
    "944180",
-   "402958",
-   "407572"
+   "887050"
   ],
   "supporting": [
    "402958"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3253,14 +3253,14 @@
    "939187",
    "841737",
    "950092",
-   "1017066"
+   "841349"
   ],
   "supporting": [
    "841350"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3269,15 +3269,15 @@
    "859273",
    "840259",
    "853822",
-   "885714",
-   "839949"
+   "839949",
+   "885714"
   ],
   "supporting": [
    "859273"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3285,16 +3285,16 @@
   "retrieved": [
    "860023",
    "418595",
-   "845361",
-   "404283",
-   "845301"
+   "845301",
+   "406807",
+   "845361"
   ],
   "supporting": [
    "860023"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3304,48 +3304,48 @@
    "857813",
    "839846",
    "878105",
-   "877664"
+   "1030065"
   ],
   "supporting": [
    "854613"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_195",
   "retrieved": [
    "1041315",
-   "960660",
-   "938927",
    "956224",
-   "968566"
+   "968566",
+   "960660",
+   "938927"
   ],
   "supporting": [
    "1041315"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_196",
   "retrieved": [
    "428790",
+   "431869",
+   "895509",
    "428006",
-   "428040",
-   "428430",
-   "427439"
+   "428040"
   ],
   "supporting": [
    "428790"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3353,16 +3353,16 @@
   "retrieved": [
    "886867",
    "839847",
-   "890589",
    "945680",
-   "939352"
+   "976868",
+   "890589"
   ],
   "supporting": [
    "839847"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3370,24 +3370,24 @@
   "retrieved": [
    "949957",
    "950267",
-   "895537",
-   "954466",
-   "950086"
+   "858452",
+   "950086",
+   "954466"
   ],
   "supporting": [
    "950267"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_199",
   "retrieved": [
    "855475",
+   "881929",
    "963368",
-   "887901",
    "878035",
    "889961"
   ],
@@ -3395,8 +3395,8 @@
    "881929"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3406,14 +3406,14 @@
    "420456",
    "428883",
    "423103",
-   "425411"
+   "414118"
   ],
   "supporting": [
    "420456"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3422,32 +3422,32 @@
    "962375",
    "962323",
    "962345",
-   "953289",
-   "893996"
+   "893996",
+   "1016211"
   ],
   "supporting": [
    "962375"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_202",
   "retrieved": [
    "960243",
-   "841966",
-   "889351",
    "983688",
-   "837335"
+   "841966",
+   "940338",
+   "951329"
   ],
   "supporting": [
    "960243"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3456,15 +3456,15 @@
    "840315",
    "941373",
    "842269",
-   "889634",
-   "881986"
+   "880523",
+   "857364"
   ],
   "supporting": [
    "840315"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3472,16 +3472,16 @@
   "retrieved": [
    "424642",
    "407359",
-   "406970",
-   "408289",
-   "404977"
+   "404977",
+   "398281",
+   "405120"
   ],
   "supporting": [
    "424642"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3491,31 +3491,31 @@
    "411263",
    "401972",
    "418595",
-   "406807"
+   "399843"
   ],
   "supporting": [
    "418595"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_206",
   "retrieved": [
-   "983355",
    "1042451",
+   "983355",
+   "956781",
    "946064",
-   "947987",
-   "956781"
+   "979610"
   ],
   "supporting": [
    "983355"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3523,16 +3523,16 @@
   "retrieved": [
    "1030434",
    "887860",
-   "837817",
-   "844436",
-   "878826"
+   "877937",
+   "883824",
+   "844436"
   ],
   "supporting": [
    "1030434"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3541,73 +3541,73 @@
    "422260",
    "422841",
    "420433",
-   "420763",
-   "408290"
+   "1031622",
+   "415844"
   ],
   "supporting": [
    "422260"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_209",
   "retrieved": [
    "886615",
-   "861565",
-   "947667",
-   "880015",
-   "1030457"
+   "1030457",
+   "886917",
+   "888289",
+   "888417"
   ],
   "supporting": [
    "886615"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_210",
   "retrieved": [
    "941640",
+   "941494",
+   "889192",
    "881929",
-   "897113",
-   "1042451",
-   "888824"
+   "1030248"
   ],
   "supporting": [
    "430388"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_211",
   "retrieved": [
    "958420",
-   "1042720",
    "957868",
    "892538",
-   "959886"
+   "1042720",
+   "1031442"
   ],
   "supporting": [
    "958420"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_212",
   "retrieved": [
-   "940308",
    "960420",
+   "940308",
    "896592",
    "896584",
    "1017342"
@@ -3616,8 +3616,8 @@
    "896584"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3626,15 +3626,15 @@
    "844535",
    "947322",
    "879080",
-   "960377",
-   "957080"
+   "885904",
+   "958097"
   ],
   "supporting": [
    "844535"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3642,16 +3642,16 @@
   "retrieved": [
    "398493",
    "411598",
-   "421377",
    "404180",
-   "421978"
+   "421978",
+   "421377"
   ],
   "supporting": [
    "398493"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3659,16 +3659,16 @@
   "retrieved": [
    "858036",
    "837907",
-   "846724",
-   "860770",
-   "845238"
+   "888834",
+   "845238",
+   "846724"
   ],
   "supporting": [
    "837907"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3676,33 +3676,33 @@
   "retrieved": [
    "893199",
    "886306",
-   "855996",
-   "846707",
-   "883179"
+   "882837",
+   "857945",
+   "855996"
   ],
   "supporting": [
    "846707"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_217",
   "retrieved": [
-   "846885",
    "848209",
+   "846885",
    "846859",
    "853801",
-   "839995"
+   "842569"
   ],
   "supporting": [
    "846885"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3711,15 +3711,15 @@
    "952396",
    "952391",
    "895946",
-   "967179",
+   "1031498",
    "1028927"
   ],
   "supporting": [
    "952396"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3727,50 +3727,50 @@
   "retrieved": [
    "1015836",
    "1046808",
-   "955436",
-   "945538",
-   "842515"
+   "951652",
+   "842515",
+   "945538"
   ],
   "supporting": [
    "1015836"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_220",
   "retrieved": [
    "425456",
-   "1043110",
    "412065",
    "843400",
+   "1043110",
    "859499"
   ],
   "supporting": [
    "843400"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_221",
   "retrieved": [
-   "959774",
-   "892735",
+   "957080",
    "945416",
-   "958974",
-   "957080"
+   "845146",
+   "892735",
+   "887677"
   ],
   "supporting": [
    "957080"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3778,58 +3778,58 @@
   "retrieved": [
    "843075",
    "878889",
-   "966287",
    "939463",
-   "888057"
+   "943717",
+   "1040160"
   ],
   "supporting": [
    "843075"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_223",
   "retrieved": [
-   "402659",
    "403461",
    "404691",
+   "402659",
    "404668",
-   "422462"
+   "402080"
   ],
   "supporting": [
    "404668"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_224",
   "retrieved": [
    "838547",
+   "958765",
    "431210",
-   "1016933",
-   "838173",
-   "415898"
+   "404257",
+   "838173"
   ],
   "supporting": [
    "838547"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_225",
   "retrieved": [
    "955970",
-   "963542",
    "955985",
+   "963542",
    "946193",
    "1030341"
   ],
@@ -3837,8 +3837,8 @@
    "955985"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3854,59 +3854,59 @@
    "953284"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_227",
   "retrieved": [
    "398949",
-   "1017502",
    "398309",
-   "418246",
-   "425245"
+   "398547",
+   "1017502",
+   "418246"
   ],
   "supporting": [
    "398309"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_228",
   "retrieved": [
    "846771",
+   "981525",
    "846637",
    "846867",
-   "846749",
-   "846799"
+   "846785"
   ],
   "supporting": [
    "846771"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_229",
   "retrieved": [
    "843562",
-   "880489",
-   "844740",
-   "1016225",
-   "968665"
+   "1029042",
+   "892370",
+   "954573",
+   "948311"
   ],
   "supporting": [
    "843562"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3914,16 +3914,16 @@
   "retrieved": [
    "846778",
    "857884",
-   "436715",
-   "880068",
-   "885726"
+   "881906",
+   "858789",
+   "436715"
   ],
   "supporting": [
    "846778"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3931,50 +3931,50 @@
   "retrieved": [
    "859873",
    "954611",
-   "951921",
+   "951520",
    "884349",
-   "951520"
+   "951283"
   ],
   "supporting": [
    "859873"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_232",
   "retrieved": [
    "406263",
-   "886023",
-   "854346",
+   "401296",
    "405889",
-   "399811"
+   "854346",
+   "886023"
   ],
   "supporting": [
    "406263"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_233",
   "retrieved": [
    "423204",
-   "411212",
    "415844",
-   "415986",
-   "424952"
+   "411212",
+   "427663",
+   "424627"
   ],
   "supporting": [
    "411212"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3984,14 +3984,14 @@
    "1031105",
    "897782",
    "980803",
-   "889014"
+   "895329"
   ],
   "supporting": [
    "893573"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -3999,16 +3999,16 @@
   "retrieved": [
    "433895",
    "419063",
-   "435138",
-   "434481",
-   "435000"
+   "891686",
+   "435000",
+   "432431"
   ],
   "supporting": [
    "433895"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4016,33 +4016,33 @@
   "retrieved": [
    "1044394",
    "962399",
-   "422954",
-   "946978",
-   "1029404"
+   "1029404",
+   "960266",
+   "959898"
   ],
   "supporting": [
    "1044394"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_237",
   "retrieved": [
-   "847114",
    "1041327",
+   "847114",
+   "948335",
    "949324",
-   "980731",
-   "957810"
+   "847144"
   ],
   "supporting": [
    "847114"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4050,33 +4050,33 @@
   "retrieved": [
    "889603",
    "880830",
+   "841301",
    "877485",
-   "886444",
-   "883026"
+   "884822"
   ],
   "supporting": [
    "889603"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_239",
   "retrieved": [
    "862152",
-   "863007",
-   "861757",
    "862274",
+   "863007",
+   "862910",
    "862740"
   ],
   "supporting": [
    "862152"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4084,50 +4084,50 @@
   "retrieved": [
    "403489",
    "408630",
-   "421580",
    "886122",
-   "893095"
+   "893095",
+   "955313"
   ],
   "supporting": [
    "403489"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_241",
   "retrieved": [
    "837388",
-   "855676",
-   "878670",
-   "837366",
-   "837347"
+   "837347",
+   "837382",
+   "837374",
+   "837366"
   ],
   "supporting": [
    "837388"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_242",
   "retrieved": [
    "889627",
-   "953344",
    "859499",
    "859517",
+   "953344",
    "434892"
   ],
   "supporting": [
    "889627"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4135,33 +4135,33 @@
   "retrieved": [
    "423144",
    "411070",
-   "416700",
-   "957911",
-   "421391"
+   "1031323",
+   "958625",
+   "951382"
   ],
   "supporting": [
    "411070"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_244",
   "retrieved": [
    "431308",
-   "955334",
    "431506",
    "427788",
-   "883052"
+   "896018",
+   "895266"
   ],
   "supporting": [
    "431308"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4170,15 +4170,15 @@
    "843548",
    "843497",
    "891931",
-   "883021",
-   "888663"
+   "888663",
+   "1044196"
   ],
   "supporting": [
    "843548"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4186,16 +4186,16 @@
   "retrieved": [
    "839759",
    "841786",
+   "879113",
    "855383",
-   "860227",
-   "857497"
+   "860227"
   ],
   "supporting": [
    "839759"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4211,25 +4211,25 @@
    "431154"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_248",
   "retrieved": [
    "419168",
-   "941845",
    "956224",
-   "1039978",
-   "968566"
+   "968566",
+   "1031308",
+   "949078"
   ],
   "supporting": [
    "419168"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4237,16 +4237,16 @@
   "retrieved": [
    "942294",
    "953751",
+   "958788",
    "963588",
-   "1016597",
    "958805"
   ],
   "supporting": [
    "942294"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4255,23 +4255,23 @@
    "1044138",
    "980482",
    "838548",
-   "1017025",
-   "897768"
+   "961698",
+   "859109"
   ],
   "supporting": [
    "1044138"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_251",
   "retrieved": [
    "425163",
-   "407580",
    "425172",
+   "407580",
    "425256",
    "404807"
   ],
@@ -4279,42 +4279,42 @@
    "425163"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_252",
   "retrieved": [
+   "845914",
    "837255",
    "845777",
-   "845914",
-   "882431",
-   "884726"
+   "884726",
+   "882431"
   ],
   "supporting": [
    "884726"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_253",
   "retrieved": [
-   "425638",
    "897578",
-   "428400",
+   "425638",
    "887002",
-   "887001"
+   "887001",
+   "428400"
   ],
   "supporting": [
    "897578"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4323,15 +4323,15 @@
    "418035",
    "418391",
    "888125",
-   "407580",
-   "416430"
+   "416430",
+   "881493"
   ],
   "supporting": [
    "418035"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4341,14 +4341,14 @@
    "843842",
    "853936",
    "877869",
-   "845877"
+   "860088"
   ],
   "supporting": [
    "843842"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4358,14 +4358,14 @@
    "944180",
    "836703",
    "966033",
-   "962141"
+   "962132"
   ],
   "supporting": [
    "941962"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4381,8 +4381,8 @@
    "427941"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4390,16 +4390,16 @@
   "retrieved": [
    "1042135",
    "943853",
-   "1040870",
-   "946729",
-   "966293"
+   "966293",
+   "963751",
+   "946729"
   ],
   "supporting": [
    "1042135"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4408,15 +4408,15 @@
    "939117",
    "954364",
    "939133",
-   "845186",
-   "950880"
+   "939129",
+   "949954"
   ],
   "supporting": [
    "954364"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4425,49 +4425,49 @@
    "880035",
    "891798",
    "892570",
-   "889696",
-   "402272"
+   "854321",
+   "888417"
   ],
   "supporting": [
    "880035"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_261",
   "retrieved": [
    "884898",
-   "1030272",
-   "844083",
+   "840747",
    "417567",
-   "840747"
+   "1030272",
+   "844083"
   ],
   "supporting": [
    "841329"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_262",
   "retrieved": [
    "888824",
-   "1016933",
+   "959413",
    "942253",
-   "861108",
-   "959413"
+   "1016933",
+   "976762"
   ],
   "supporting": [
    "942253"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4475,33 +4475,33 @@
   "retrieved": [
    "882464",
    "843281",
-   "857032",
-   "838745",
-   "837162"
+   "844475",
+   "858411",
+   "838442"
   ],
   "supporting": [
    "882464"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_264",
   "retrieved": [
-   "897501",
    "436174",
+   "897501",
    "1047124",
-   "436980",
-   "879060"
+   "436647",
+   "436980"
   ],
   "supporting": [
    "436174"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4511,21 +4511,21 @@
    "898115",
    "400303",
    "1046643",
-   "888620"
+   "954947"
   ],
   "supporting": [
    "1041443"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_266",
   "retrieved": [
-   "983122",
    "1041706",
+   "983122",
    "981799",
    "894637",
    "952829"
@@ -4534,8 +4534,8 @@
    "1041706"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4543,33 +4543,33 @@
   "retrieved": [
    "861347",
    "887301",
-   "853932",
    "883335",
-   "886416"
+   "853932",
+   "856896"
   ],
   "supporting": [
    "861347"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_268",
   "retrieved": [
+   "886283",
    "420708",
    "418070",
-   "402244",
    "422106",
-   "423747"
+   "422096"
   ],
   "supporting": [
    "886283"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4577,16 +4577,16 @@
   "retrieved": [
    "411071",
    "402994",
-   "416294",
-   "408325",
-   "424876"
+   "407162",
+   "400749",
+   "416294"
   ],
   "supporting": [
    "402994"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4602,25 +4602,25 @@
    "431565"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_271",
   "retrieved": [
    "980796",
+   "957646",
    "980791",
-   "976868",
-   "896058",
-   "956206"
+   "966785",
+   "1017444"
   ],
   "supporting": [
    "980796"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4628,16 +4628,16 @@
   "retrieved": [
    "880015",
    "846707",
-   "959886",
-   "883026",
+   "856720",
+   "859020",
    "861596"
   ],
   "supporting": [
    "880015"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4646,32 +4646,32 @@
    "877968",
    "847372",
    "857785",
-   "948139",
+   "856957",
    "943887"
   ],
   "supporting": [
    "856957"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_274",
   "retrieved": [
    "853844",
-   "858008",
-   "858954",
-   "886379",
-   "882688"
+   "983513",
+   "860524",
+   "855996",
+   "840315"
   ],
   "supporting": [
    "853844"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4687,42 +4687,42 @@
    "878180"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_276",
   "retrieved": [
    "844217",
+   "844003",
+   "880726",
    "844067",
-   "843998",
-   "844200",
-   "844339"
+   "844200"
   ],
   "supporting": [
    "844217"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_277",
   "retrieved": [
-   "895266",
    "842332",
    "940706",
-   "887050",
-   "845877"
+   "895266",
+   "842266",
+   "843193"
   ],
   "supporting": [
    "842332"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4730,16 +4730,16 @@
   "retrieved": [
    "999657",
    "960371",
+   "895576",
    "960729",
-   "984340",
-   "895052"
+   "979069"
   ],
   "supporting": [
    "999657"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4749,82 +4749,82 @@
    "968411",
    "968426",
    "1016211",
-   "857808"
+   "891235"
   ],
   "supporting": [
    "981632"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_280",
   "retrieved": [
-   "860176",
    "955405",
+   "860176",
    "953234",
-   "854285",
-   "979817"
+   "959243",
+   "959228"
   ],
   "supporting": [
    "955405"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_281",
   "retrieved": [
-   "418506",
-   "437444",
+   "843805",
    "878332",
-   "847278",
-   "938871"
+   "841234",
+   "938871",
+   "847249"
   ],
   "supporting": [
    "400579"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_282",
   "retrieved": [
    "434084",
-   "886334",
-   "897768",
-   "940471",
-   "428502"
+   "434892",
+   "958709",
+   "433469",
+   "433886"
   ],
   "supporting": [
    "434084"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_283",
   "retrieved": [
    "886117",
-   "1042334",
    "883311",
    "426385",
-   "896887"
+   "1042334",
+   "880174"
   ],
   "supporting": [
    "886117"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4832,33 +4832,33 @@
   "retrieved": [
    "856568",
    "1043358",
+   "845873",
    "858204",
-   "973110",
-   "860187"
+   "973110"
   ],
   "supporting": [
    "856568"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_285",
   "retrieved": [
    "860864",
-   "861024",
-   "860861",
    "895735",
-   "860840"
+   "861760",
+   "860840",
+   "1017057"
   ],
   "supporting": [
    "860864"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4866,16 +4866,16 @@
   "retrieved": [
    "939081",
    "437559",
-   "437582",
-   "959955",
-   "434809"
+   "437612",
+   "437578",
+   "437582"
   ],
   "supporting": [
    "437559"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4883,16 +4883,16 @@
   "retrieved": [
    "982042",
    "844735",
-   "854629",
-   "860312",
-   "854677"
+   "893189",
+   "1030092",
+   "882861"
   ],
   "supporting": [
    "982042"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4900,33 +4900,33 @@
   "retrieved": [
    "846491",
    "953010",
-   "408391",
-   "856719",
-   "859454"
+   "968303",
+   "859454",
+   "953001"
   ],
   "supporting": [
    "846491"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_289",
   "retrieved": [
+   "885474",
    "879399",
    "1029715",
-   "885474",
    "966171",
-   "966190"
+   "857032"
   ],
   "supporting": [
    "879399"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4934,16 +4934,16 @@
   "retrieved": [
    "882829",
    "888511",
-   "882813",
    "882797",
+   "882813",
    "842344"
   ],
   "supporting": [
    "882829"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4951,16 +4951,16 @@
   "retrieved": [
    "884780",
    "844808",
-   "887710",
+   "854763",
    "879080",
-   "854763"
+   "887710"
   ],
   "supporting": [
    "844808"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4969,15 +4969,15 @@
    "857172",
    "415743",
    "847076",
-   "847127",
-   "883594"
+   "883563",
+   "847127"
   ],
   "supporting": [
    "847076"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -4993,25 +4993,25 @@
    "1031167"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_294",
   "retrieved": [
-   "432777",
+   "427576",
    "429478",
    "430133",
-   "427576",
-   "429975"
+   "429975",
+   "428723"
   ],
   "supporting": [
    "428656"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": false,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -5020,15 +5020,15 @@
    "426701",
    "838049",
    "426794",
-   "855551",
-   "428819"
+   "428819",
+   "855551"
   ],
   "supporting": [
    "838049"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -5036,50 +5036,50 @@
   "retrieved": [
    "955402",
    "947632",
-   "973118",
-   "940444",
+   "979028",
+   "962947",
    "942999"
   ],
   "supporting": [
    "955402"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_297",
   "retrieved": [
-   "879611",
    "844083",
-   "883700",
    "857174",
-   "856246"
+   "879611",
+   "883700",
+   "887622"
   ],
   "supporting": [
    "857174"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
   "id": "sgl_298",
   "retrieved": [
+   "861272",
+   "888232",
    "861250",
-   "839687",
-   "889669",
-   "847003",
-   "861272"
+   "858911",
+   "839687"
   ],
   "supporting": [
    "839687"
   ],
   "prediction": null,
-  "contain": false,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  },
  {
@@ -5087,16 +5087,16 @@
   "retrieved": [
    "843396",
    "838342",
-   "837280",
    "1030080",
-   "1030076"
+   "1030076",
+   "1030168"
   ],
   "supporting": [
    "843396"
   ],
   "prediction": null,
-  "contain": true,
-  "gpt4o": true,
+  "contain": null,
+  "gpt4o": null,
   "prediction_withheld": true
  }
 ]

@@ -2,11 +2,12 @@
  "dataset": "admin_single",
  "system": "linearrag-new-gazcompsp_llm",
  "n": 300,
- "gpt4o_acc": 0.9067,
- "contain_acc": 0.8367,
+ "gpt4o_acc": 0.94,
+ "contain_acc": 0.8533,
  "gen_model": "gemma-4-31B-it",
  "qa_prompt": "linearrag.QA_SYS",
  "qa_max_tokens": 2000,
- "qa_new": 253,
- "note": "탐색적 추가 실험(2026-10-17): gazcompsp_llm"
+ "note": "탐색적 추가 실험(2026-10-17): gazcompsp_llm",
+ "gpt4o_n": 300,
+ "link_rule": "2026-12-14 LinearRAG 연결 규칙 보정(추출 기록 기준 문서–엔티티 연결, scripts/linkfix/link_exact.py) 뒤 다시 검색·응답·판정한 값"
 }

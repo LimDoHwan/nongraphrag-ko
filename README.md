@@ -8,9 +8,11 @@
 - LLM 관계 그래프(HippoRAG2)와의 성능·색인 비용
 - 검색 조정(dense-seed, PRF)의 효과
 
-**wiki_ko와 행정문서의 전체 결과는 [`RESULTS.md`](RESULTS.md)의 통합 결과표**(51개 시스템 × 4개 집합 × GPT-Acc·R@5·Contain. admin full·hard는 새 집합에서 실행한 시스템만)에서 바로 볼 수 있습니다. 금융·법률 문서와 판례의 시스템별 결과는 `python analysis/corpora_tables.py`가 냅니다(9절).
+**LinearRAG 결과는 2026-12-14에 문서–엔티티 연결 규칙을 보정한 뒤의 값입니다**([11절](#11-linearrag-연결-규칙-보정-2026-12-14-원고-41단계)). 띄어 쓴 복합명사를 붙인 엔티티가 자기 문단과 이어지지 않던 문제를 추출 기록 기준의 연결로 바로잡고, LinearRAG 결과를 모두 다시 냈습니다. 보정 뒤 다시 내지 않은 24개 시스템과 탐색 5행은 뺐고, 원 연결 규칙의 결과는 `results/track_02/linkfix/`와 git 이력(fae4298 까지)에 있습니다.
 
-이 안내문의 표 번호·부록 글자·가설 번호는 원고 39단계(2026-12-12) 번호(<표 1>~<표 55>, 부록 A~D, 가설 H1~H4)입니다. 4~9절은 그 절을 쓴 날의 기록이라, 그 안의 admin full·hard 값은 옛 집합(279·103문항) 기준입니다(각 절 머리의 표시 참조). 옛 집합의 질의·문항별 결과·스크립트는 현재 트리에서 뺐고 git 이력(커밋 d33fc60 까지)에 있습니다.
+**wiki_ko와 행정문서의 전체 결과는 [`RESULTS.md`](RESULTS.md)의 통합 결과표**(17개 시스템 + 탐색 6행 × 4개 집합 × GPT-Acc·R@5·Contain. admin full·hard는 새 집합에서 실행한 시스템만)에서 바로 볼 수 있습니다. 금융·법률 문서와 판례의 시스템별 결과는 `python analysis/corpora_tables.py`가 냅니다(9절).
+
+이 안내문의 표 번호·부록 글자·가설 번호는 원고 41단계(2026-12-14) 번호(<표 1>~<표 55>, 부록 A~D, 가설 H1~H4: H2는 compsp + 조각 몫 나눔, H4는 "실질적 차이만큼 낮지 않음", 문단 가중 계수는 부록 A 제4절의 탐색 분석)입니다. 4~10절은 그 절을 쓴 날의 기록이라, 그 안의 표 번호·가설 번호와 LinearRAG 값은 그때의 것(연결 규칙 보정 전)이고, 4~9절의 admin full·hard 값은 옛 집합(279·103문항) 기준입니다(각 절 머리의 표시 참조). 옛 집합의 질의·문항별 결과·스크립트는 현재 트리에서 뺐고 git 이력(커밋 d33fc60 까지)에 있습니다.
 
 ## 재현 수준
 
@@ -24,7 +26,7 @@ LLM 생성(질의 합성, 번역, 응답)은 temperature 0이어도 서빙 환�
 
 - **행정문서 새 집합(admin full·hard)의 값은 모두 질의를 하나씩 차례로 처리한 한 스레드 계산**입니다(작업자 1, 수치 라이브러리 스레드 4, bge-m3 GPU). 같은 설정으로 세 번 돌려 312문항의 상위 5가 모두 같았습니다(comp + 검색 조정). 여러 질의를 동시에 처리한 처음 실행(작업자 4)과는 LinearRAG 일부 시스템에서 문항 0~21개의 상위 5가 달랐고, 원인은 확인하지 못했습니다(10절).
 - 같은 한 스레드 계산에서도 igraph의 개인화 페이지랭크는 출력이 1e-16 정도로 달라질 수 있어, 점수가 거의 같은 문단이나 본문이 같은 문단의 순서가 바뀔 수 있습니다(문단 가중 계수 0 같은 칸, 10절).
-- 다른 코퍼스(wiki_ko, admin single, 금융·법률 문서, 판례)의 값은 처음 실행의 저장값입니다. LinearRAG 8개 시스템을 한 스레드로 다시 계산했을 때 64개 시스템·집합 가운데 13개 문항의 상위 5가 바뀌었지만 정답 판정과 R@5는 모두 같았습니다(`results/track_02/seq1_check/`, 10절).
+- 2026-12-14 연결 규칙 보정 뒤의 LinearRAG 값은 모든 코퍼스에서 질의를 하나씩 처리한 한 스레드 계산입니다(11절). Vanilla RAG·HippoRAG2의 wiki_ko, admin single, 금융·법률 문서, 판례 값은 처음 실행의 저장값입니다. 아래 점검은 보정 전의 것입니다: LinearRAG 8개 시스템을 한 스레드로 다시 계산했을 때 64개 시스템·집합 가운데 13개 문항의 상위 5가 바뀌었지만 정답 판정과 R@5는 모두 같았습니다(`results/track_02/seq1_check/`, 10절).
 - 관계 그래프의 행은 질의마다 31B 필터를 한 번 부른 결과입니다. 같은 입력으로 다시 부르면 50문항 가운데 1문항꼴로 상위 5가 바뀝니다(10절).
 
 ## 저장소 구성
@@ -33,6 +35,8 @@ LLM 생성(질의 합성, 번역, 응답)은 temperature 0이어도 서빙 환�
 RESULTS.md       통합 결과표 (analysis/integrated_table.py가 생성)
 THIRD_PARTY_NOTICES.md  제3자 라이선스 고지 (HippoRAG, MIT)
 analysis/        표 재생성 스크립트, 시스템 목록(systems.csv), 논문 수록값(reference/),
+                 가설 2·4와 RQ3 방식 선택, 연결 규칙 보정 전후 비교(h2_piecewt_tests.py, h4_noninferiority.py, rq3_selection.py,
+                 linkfix_before_after.py, 공용 linkfix_common.py) (11절)
                  탐색 실험 목록(systems_explore.csv)·분석(explore_compsp.py),
                  금융·법률 문서와 판례의 표(corpora_*.py, four_corpora.py, law_*.py)와 시스템 목록(systems_corpora.csv) (9절)
 docs/literature_details.md  선행연구 상세 정리 (원고 제2장 <표 4>의 문헌별 상세, 원고 33단계까지의 부록 A)
@@ -42,16 +46,18 @@ data/
   admin_ko/      admin: 다중 도약 질의(새 집합, 원 질문 문장 제외), 엔티티 사전, 코퍼스 문서 ID 목록, single ID 목록, 체크섬 (원문 없음)
   finlaw_ko/     금융·법률 문서: 문단 ID 목록, 다중 도약 질의(원 질문 문장 제외), 단일 도약 ID 목록, 사전, 체크섬 (원문 없음)
   law_ko/        판례: 판례 ID 목록, 다중 도약 질의, hard ID 목록, 단일 도약 ID 목록, 사전, 사건 부호, 체크섬 (원문 없음)
-results/track_02/  시스템×데이터셋별 eval.json, predictions.json (41개 시스템 × wiki_ko·admin single,
-                 금융·법률 문서 33개, 판례 26개), 계수 11단계 시험(pnw_sweep_*), 색인 사용량(index_usage),
+results/track_02/  시스템×데이터셋별 eval.json, predictions.json (17개 시스템과 탐색 6행 × wiki_ko·admin single,
+                 금융·법률 문서 36개, 판례 28개), 계수 11단계 시험(pnw_sweep_*), 색인 사용량(index_usage),
                  카테고리 분포(category_distribution.csv), 그래프 연결성(graph_connectivity.csv, explore_compsp_connectivity.csv)
                  LinearRAG 계열의 wiki_ko 결과는 {시스템}_wiki_ko_v2/ (아래 "wiki_ko_v2" 참조)
   admin2_seq1/   행정문서 다중 도약 새 집합의 문항별 결과(한 스레드 값, 10절)
   p1_retrieval_seq1/, pnw_sweep_admin2_seq1/, pnw_sweep_seq1/  새 집합의 한 스레드 검색 결과와 계수 시험 (10절)
   seq1_check/    다른 코퍼스의 한 스레드 점검 (10절)
   query_llm_usage/  질의 단계 31B 사용량 측정(새 집합, admin2_*) (10절)
+  linkfix/       원 연결 규칙의 문항별 결과 CSV, 두 규칙의 그래프 연결성, 조각 몫 나눔 실행 기록 (11절)
 scripts/         데이터 구축·복원, 시스템 실행, 보조 분석
   admin2/        행정문서 다중 도약 새 집합의 실행·집계 스크립트 (10절)
+  linkfix/       LinearRAG 연결 규칙 보정 코드(link_exact.py)와 다시 낸 실행·답·판정 스크립트 (11절)
   finlaw/ law/   금융·법률 문서와 판례의 실행 스크립트 (9절)
   question_construction/  금융·법률 문서와 판례 다중 도약 질의의 작성 절차와 코드 (참고 자료, 9절)
   corpus_signals/         코퍼스의 문서 통계 (재현 수준 ②, 9절)
@@ -75,41 +81,48 @@ GPU와 원천 데이터 없이, 저장소에 든 문항별 결과만으로 논�
 
 ```bash
 cd analysis
-python integrated_table.py     # 통합 결과표 RESULTS.md: 41개 시스템 + 탐색 실험 10개 행 (원고 제4장 제1절이 가리키는 표)
-python master_table.py        # 통합 결과표의 41개 시스템 행 × 4개 집합, 기준값(reference/appendix_b.csv)과 자동 대조
+python integrated_table.py     # 통합 결과표 RESULTS.md: 17개 시스템 + 탐색 실험 6개 행 (원고 제4장 제1절이 가리키는 표)
+python master_table.py        # 통합 결과표의 17개 시스템 행 × 4개 집합, 기준값(reference/appendix_b.csv)과 자동 대조
 python h1_vanilla_tests.py    # 제4장 <표 20> H1 검정과 추출 범위의 보조 비교(Vanilla RAG와의 비교 행), <표 29>의 wiki_ko·admin full 열
 python hypothesis_tests.py    # <표 20> noun 대 nnp, 복합명사 결합과 통계 사전의 효과(제4장 제2절), <표 22>·<표 23>(H3 (가)), <표 24>(H3 (나)),
-                              # 구축 LLM 규모(제4장 제3절 4항), 부록 A <표 41>·<표 40>의 single 대 comp 열(R@5 값은 <표 42>)
-python explore_compsp.py      # <표 21> H2 검정(compsp 대 comp·noun), 통합 결과표의 ☆ 행, 부록 A <표 38>(gazcompsp), 그래프 연결성(comp 대 compsp)
-python hypothesis_revision_tests.py  # 부록 A <표 37>(compsp 대 증류 사전), 증류 사전 대 관계 그래프(제4장 제4절 3항), 부록 A <표 40>의 대 HippoRAG2 열
+                              # 구축 LLM 규모(제4장 제3절 4항), 부록 A 제3절 본문의 검색 조정 구성 대 comp(R@5 값은 부록 A <표 40>)
+python h2_piecewt_tests.py    # <표 21>·<표 30> H2 검정(compsp + 조각 몫 나눔 대 comp·noun·compsp)과 판정
+python explore_compsp.py      # compsp 대 comp·noun(<표 21>의 함께 보고 행), 통합 결과표의 ☆ 행, 부록 A <표 38>(gazcompsp), 그래프 연결성(comp 대 compsp)
+python hypothesis_revision_tests.py  # 부록 A <표 37>(compsp 대 증류 사전), 증류 사전 대 관계 그래프(제4장 제4절 3항), 부록 A 제3절 본문의 대 HippoRAG2 비교
+python h4_noninferiority.py   # <표 26> H4 판정(HippoRAG2 − 경량 추출의 95% 상한 대 실질적 차이 10%·5%)
+python rq3_selection.py       # <표 34> RQ3 방식 선택(선택 규칙 1~4단계)
+python linkfix_before_after.py  # 제4장 제1절의 연결 규칙 보정 전후(먼저 item_level_csv.py)
 python cost.py                # 부록 B <표 44> 토큰, GPU-시간·화폐 환산(제4장 제4절 1항), wiki_ko·행정문서 full의 증분 비용-효과비(제4장 제4절 3항), <표 25>
-python pnw_sweep.py           # <표 26>의 최고 계수, <그림 4>, 계수별 R@5 원자료, H4 확인용 정답률(제4장 제5절 1항)
-python h5_tests.py            # <표 26> H4 판정표(①~④), 정점 위치 부트스트랩(제4장 제5절 1항)
+python pnw_sweep.py           # 부록 A <표 41>의 최고 계수, <그림 4>, 계수별 R@5 원자료, 최고점의 정답률 확인(부록 A 제4절)
+python h5_tests.py            # 부록 A <표 41> 계열별 결과(①~④), 정점 위치 부트스트랩(부록 A 제4절)
 python supplementary_analysis.py  # 부록 C <표 49> 필터 통과·제거 문항, <표 51> 판정 비교의 지표별 검정, 3.2절 GPT-Acc와 Contain의 일치, 3.3절 격차
 python category_distribution.py   # 제3장 제2절 2항의 카테고리 분포(서로 다른 정답 문서 기준). 복원한 원천 문서가 없으면 저장된 집계를 보여 줌
 python item_level_csv.py      # 제출용 문항별 결과 CSV 3개와 데이터 딕셔너리 → item_level/
 ```
 
-금융·법률 문서와 판례를 포함한 네 코퍼스의 표(<표 27>~<표 33>, 제4장 제6절, 부록 D)는 9절의 `corpora_tables.py`·`corpora_h4.py`·`four_corpora.py`·`corpora_ch5.py`·`law_gain_compare.py`가 냅니다. 이 가운데 행정문서 열(<표 29>·<표 30>·<표 33>, 새로 맞힘·잃음, 코퍼스 사이 이득 비교, 일곱 집합 격차)도 새 집합에서 셉니다.
+금융·법률 문서와 판례를 포함한 네 코퍼스의 표(<표 27>~<표 32>, 부록 A <표 42>, 제4장 제6절, 부록 D)는 9절의 `corpora_tables.py`·`corpora_h4.py`·`four_corpora.py`·`corpora_ch5.py`·`law_gain_compare.py`가 냅니다. 이 가운데 행정문서 열(<표 29>·<표 30>, 부록 A <표 42>, 새로 맞힘·잃음, 코퍼스 사이 이득 비교, 일곱 집합 격차)도 새 집합에서 셉니다.
 
-- **스크립트와 원고 표의 대응**(원고 39단계, 2026-12-12)
-  - `integrated_table.py` → `RESULTS.md`: 통합 결과표 전체(41개 시스템 + 탐색 조건 10행). 원고는 이 표를 싣지 않고 제4장 제1절에서 이 파일을 가리킵니다. 원고 <표 19>의 행은 모두 이 표에 있습니다
+- **스크립트와 원고 표의 대응**(원고 41단계, 2026-12-14)
+  - `integrated_table.py` → `RESULTS.md`: 통합 결과표 전체(17개 시스템 + 탐색 조건 6행).
+  - `h2_piecewt_tests.py`: <표 21>·<표 30>(H2: compsp + 조각 몫 나눔 대 comp·noun·compsp)과 141.6 규칙의 판정. `h4_noninferiority.py`: <표 26>(H4). `rq3_selection.py`: <표 34>(RQ3 방식 선택). `linkfix_before_after.py`: 제4장 제1절의 연결 규칙 보정 전후(11절) 원고는 이 표를 싣지 않고 제4장 제1절에서 이 파일을 가리킵니다. 원고 <표 19>의 행은 모두 이 표에 있습니다
   - `h1_vanilla_tests.py`: <표 20>의 Vanilla RAG와의 비교 행, <표 29>의 wiki_ko·admin full 열. 판정용 비교는 comp·gazcomp(PMI) × wiki_ko·admin full GPT-Acc(코퍼스마다 0.05/2). 보고용 compsp·대표 구성 블록은 원고 미수록
-  - `hypothesis_tests.py`: <표 20>의 noun 대 nnp 행, <표 22>·<표 23>·<표 24>, 복합명사 결합과 통계 사전의 효과·구축 LLM 규모(원고에서 빠진 표, 본문은 제4장 제2절 2항·제3절 4항), 부록 A <표 41>, <표 40>의 single 대 comp 열
-  - `explore_compsp.py`: <표 21>, `RESULTS.md`의 ☆ 행, 부록 A <표 38>
-  - `hypothesis_revision_tests.py`: 부록 A <표 37>, <표 24>의 wiki noun 행, 증류 사전 대 HippoRAG2 그래프(제4장 제4절 3항, 원고에서 빠진 표), 부록 A <표 40>의 대 HippoRAG2 열(H4 보조), 제4장 제5절 2항 본문
+  - `hypothesis_tests.py`: <표 20>의 noun 대 nnp 행, <표 22>·<표 23>·<표 24>, 복합명사 결합과 통계 사전의 효과·구축 LLM 규모(원고에서 빠진 표, 본문은 제4장 제2절 2항·제3절 4항), 부록 A 제3절 본문의 검색 조정 구성 대 comp, <표 40>의 single 열
+  - `explore_compsp.py`: <표 21>의 compsp 대 comp·noun(함께 보고), `RESULTS.md`의 ☆ 행, 부록 A <표 38>
+  - `hypothesis_revision_tests.py`: 부록 A <표 37>, <표 24>의 wiki noun 행, 증류 사전 대 HippoRAG2 그래프(제4장 제4절 3항, 원고에서 빠진 표), 부록 A 제3절 본문의 검색 조정 구성 대 HippoRAG2
   - `cost.py`: 부록 B <표 44>, 제4장 제4절 1항·3항의 환산 금액과 증분 비용-효과비(행정문서 full: 대표 조건 대비 초기 색인 1,470~3,636회, 필터 66~164회), <표 25>
-  - `pnw_sweep.py`·`h5_tests.py`: <표 26>, <그림 4>, 제4장 제5절 1항의 확인용 정답률과 부트스트랩 비율
+  - `pnw_sweep.py`·`h5_tests.py`: 부록 A <표 41>, <그림 4>, 부록 A 제4절의 정답률 확인과 부트스트랩 비율(파일 이름은 옛 가설 번호 그대로. 계수는 41단계부터 가설이 아니라 탐색 분석)
   - `supplementary_analysis.py`: 부록 C <표 49>, <표 51>, 3.2절·3.3절의 문단(원고에서 빠진 표 둘)과 제4장 제7절의 판정 지표 교차 확인 수치
   - `category_distribution.py`: 제3장 제2절 2항 "카테고리 분포" 문단
-  - `item_level_csv.py`: 문항별 결과의 긴 형식 CSV(한 행 = 집합 × 시스템 × 문항, 질의·정답 문장 없이 문항 ID로 식별). 집계하면 <표 19>·<표 27>·<표 28>, `RESULTS.md`, 계수별 R@5(<표 26>·<표 33>)가 되며, 쓴 뒤 기준값(`analysis/reference/`)과 자동 대조. 열 설명은 `item_level_data_dictionary.md`
+  - `item_level_csv.py`: 문항별 결과의 긴 형식 CSV(한 행 = 집합 × 시스템 × 문항, 질의·정답 문장 없이 문항 ID로 식별). 집계하면 <표 19>·<표 27>·<표 28>, `RESULTS.md`, 계수별 R@5(부록 A <표 41>·<표 42>)가 되며, 쓴 뒤 기준값(`analysis/reference/`)과 자동 대조. 열 설명은 `item_level_data_dictionary.md`
   - `scripts/admin2/a13_query_usage.py`(결과 `results/track_02/query_llm_usage/admin2_*`): 질의 1건당 31B 사용량(제4장 제4절 1항 "질의 단계 비용" 문단)
-  - `results/track_02/graph_connectivity.csv`·`explore_compsp_connectivity.csv`(`scripts/graph_connectivity.py`): 제4장 제2절 2항의 다리 엔티티 수(행정문서 noun 17,906, comp 25,796, compsp 38,417)
+  - `results/track_02/graph_connectivity.csv`·`explore_compsp_connectivity.csv`(`scripts/graph_connectivity.py`): 제4장 제2절 2항의 다리 엔티티 수(보정 뒤 행정문서 noun 17,942, comp 46,396, compsp 58,807. 두 규칙의 값은 `results/track_02/linkfix/graph_connectivity_two_rules.csv`, 셈은 `scripts/linkfix/graph_connectivity_exact.py`)
   - `scripts/corpus_signals/`: 제3장 제2절과 제4장 제6절의 코퍼스 신호(행정문서 고유명사 비율 7.0%, 서로 다른 명사 34,916, 연결어가 31B 관계 그래프의 노드인 질의 59% = 185/312). 복원한 코퍼스와 색인 캐시가 필요(재현 수준 ②)
   - `scripts/admin2/a17_tables_seq1.py`·`a18_tables_seq1_more.py`: 제4장 제3절 4항의 연결어 보유율과 동등 조건 질의의 비교(114·78문항), hard의 문단 B 검색 비율. 색인 캐시가 필요(재현 수준 ②·③). 출력은 공유 문서용 기록이라 저장소에는 없음
   - 부록 C <표 52>(관계 그래프 구현 설정 민감도): `scripts/admin2/a31_appendix_tables.py`(입력 `results/track_02/admin2_seq1/graphrag-*`, 10절)
 
-**원고에서 빠진 표.** 원고는 34단계(2026-12-10)와 39단계(2026-12-12)에 분량을 줄이며 아래 표들을 빼고 결론 문장만 본문에 남겼습니다. 빠진 표의 값은 이 저장소에서만 볼 수 있으며, 오른쪽 열의 스크립트나 파일이 그 값을 냅니다. 첫 열은 빠지기 전의 번호이고, 나머지 열의 장·절과 표 번호는 39단계 번호입니다.
+**원고에서 빠진 표.** (2026-12-14) 아래 목록 가운데 41단계에서 저장소에서도 지운 행(24개 시스템과 탐색 5행, 11절)을 가리키는 칸, 곧 <표 57>~<표 59>, <표 62>, 34단계 <표 37>·<표 38>·<표 42>·<표 43>의 값은 이제 git 이력(fae4298 까지)과 `results/track_02/linkfix/문항별결과_시스템_원연결규칙.csv`에만 있습니다. 41단계에서는 39·40단계 부록 A <표 40>·<표 41>(검색 조정 구성 대 관계 그래프·comp)이 빠져 범위만 부록 A 제3절 본문에 남았습니다(`hypothesis_revision_tests.py`, `hypothesis_tests.py`).
+
+원고는 34단계(2026-12-10)와 39단계(2026-12-12)에 분량을 줄이며 아래 표들을 빼고 결론 문장만 본문에 남겼습니다. 빠진 표의 값은 이 저장소에서만 볼 수 있으며, 오른쪽 열의 스크립트나 파일이 그 값을 냅니다. 첫 열은 빠지기 전의 번호이고, 나머지 열의 장·절과 표 번호는 39단계 번호입니다.
 
 34단계에서 빠진 표(첫 열은 33단계 번호):
 
@@ -155,9 +168,9 @@ python item_level_csv.py      # 제출용 문항별 결과 CSV 3개와 데이터
 | <표 48>~<표 53> | 예비실험(240문항·49문항) | 저장소에 자료 없음(예비실험의 질의·결과는 처음부터 공개하지 않았고 체크섬만 실었다. 39단계에 함께 뺐다) |
 
 - `analysis/systems.csv`: 논문의 시스템 이름과 결과 폴더, 실행 설정, 사용한 엔티티 사전 파일을 잇는 목록입니다. `wiki_dataset` 열은 wiki_ko 결과 폴더의 접미사(`wiki_ko` 또는 `wiki_ko_v2`)입니다. `main10 = 1`은 가설 검정에 쓴 10개 비교 시스템(응답 생성 조건 동일)입니다. `glossary_admin_full`·`glossary_admin_hard` 열은 새 집합의 사전이며, 새 집합에서 실행하지 않은 시스템은 빈칸입니다.
-- `analysis/reference/appendix_b.csv`: 통합 결과표 41개 시스템 행의 기준값입니다(원고 28단계까지 부록 B에 실었던 값이라 파일 이름에 appendix_b가 남아 있습니다). wiki_ko·admin single 열은 2026-10-15 수정값(wiki_ko 재실행 74칸, 이중 반올림 6칸)이고, admin full·hard 열은 새 집합의 10개 비교 시스템 값(원고 39단계 <표 19>와 공유 문서 128.4의 Contain, `scripts/appendix_b_admin2.json`을 export가 넣음)입니다. `master_table.py`는 이 값과 모두 일치해야 합니다.
-- `analysis/reference/corpora_tables.csv`: 원고 제4장 <표 27>(금융·법률 문서)·<표 28>(판례)의 GPT-Acc·R@5 144칸입니다. `item_level_csv.py`가 문항별 CSV를 집계해 이 값과 대조합니다.
-- `results/track_02/graph_connectivity.csv`: 추출 방식별 그래프 연결성 지표(고유·다리 엔티티 수, 허브 끈 비율, 끈 없는 언급 비율, 고립 문서 비율, 문서당 엔티티 수와 끈 수). `explore_compsp_connectivity.csv`는 comp 대 compsp(문장 층의 다리 포함)입니다. 둘 다 `scripts/graph_connectivity.py`의 출력이며, 입력인 색인 캐시는 원문 조각이 들어 있어 공개하지 않으므로 결과를 파일로 제공합니다. wiki_ko는 `wiki_ko_v2` 색인, 행정문서는 새 코퍼스(`admin2_full`, 11,072문단) 기준입니다(2026-12-12).
+- `analysis/reference/appendix_b.csv`: 통합 결과표 17개 시스템 행의 기준값입니다(2026-12-14: 지운 24행을 빼고, 연결 규칙 보정 뒤 다시 낸 LinearRAG 행은 이 저장소 결과에서 센 값으로 바꿨다. 그래서 그 행의 대조는 회귀 점검이고, 원고와의 대조는 원고 41단계 <표 19>와 11절의 대조가 맡는다. 아래 설명은 그 밖의 행에 대한 것이다)(원고 28단계까지 부록 B에 실었던 값이라 파일 이름에 appendix_b가 남아 있습니다). wiki_ko·admin single 열은 2026-10-15 수정값(wiki_ko 재실행 74칸, 이중 반올림 6칸)이고, admin full·hard 열은 새 집합의 10개 비교 시스템 값(원고 39단계 <표 19>와 공유 문서 128.4의 Contain, `scripts/appendix_b_admin2.json`을 export가 넣음)입니다. `master_table.py`는 이 값과 모두 일치해야 합니다.
+- `analysis/reference/corpora_tables.csv`: 원고 41단계 제4장 <표 27>(금융·법률 문서)·<표 28>(판례)의 GPT-Acc·R@5 156칸(compsp + 조각 몫 나눔 행 포함)입니다. 원고 표에서 옮긴 값이라 연결 규칙 보정 뒤 결과와의 독립 대조입니다. `item_level_csv.py`가 문항별 CSV를 집계해 이 값과 대조합니다.
+- `results/track_02/graph_connectivity.csv`: 추출 방식별 그래프 연결성 지표(고유·다리 엔티티 수, 허브 끈 비율, 끈 없는 언급 비율, 고립 문서 비율, 문서당 엔티티 수와 끈 수). `explore_compsp_connectivity.csv`는 comp 대 compsp(문장 층의 다리 포함)입니다. 둘 다 `scripts/graph_connectivity.py`의 출력에 2026-12-14 연결 규칙 보정 뒤의 값(`scripts/linkfix/graph_connectivity_exact.py`, 문장 층은 원래도 추출 기록 기준이라 그대로)을 넣은 것이며, 입력인 색인 캐시는 원문 조각이 들어 있어 공개하지 않으므로 결과를 파일로 제공합니다. wiki_ko는 `wiki_ko_v2` 색인, 행정문서는 새 코퍼스(`admin2_full`, 11,072문단) 기준입니다(2026-12-12).
 - 비용 표의 입력(`analysis/cost_inputs.csv`)에 대한 설명은 다음과 같습니다.
   - 입력 토큰: 실제 요청을 재구성해 센 정확값. admin full은 기존 10,554문서(`admin_full`)와 2026-12에 따로 추출한 새 정답 문서 518개(`admin_full_new`)로 나누어 적음
   - 출력 토큰: 저장된 추출 결과로 계산한 하한값(새 정답 문서는 서버 실측)
@@ -374,7 +387,7 @@ python supplementary_analysis.py
 
 ### 원고 판과 표 번호
 
-이 안내문의 1~3절·10절과 `analysis/`의 스크립트는 원고 39단계(2026-12-12) 번호(<표 1>~<표 55>, 부록 A~D, 가설 H1~H4)이고, 4~9절은 쓴 때의 번호(대부분 34단계)입니다. 이전 판의 원고나 이 저장소의 이전 커밋과 견줄 때는 다음을 참고하세요.
+이 안내문의 머리말·1~3절·11절과 `analysis/`의 스크립트는 원고 41단계(2026-12-14) 번호(<표 1>~<표 55>, 부록 A~D, 가설 H1~H4)이고, 4~10절은 쓴 때의 번호(대부분 34단계, 10절은 39단계)입니다. 이전 판의 원고나 이 저장소의 이전 커밋과 견줄 때는 다음을 참고하세요.
 
 | 원고 판 | 바뀐 것 | 이 저장소 |
 |:--|:--|:--|
@@ -383,6 +396,8 @@ python supplementary_analysis.py
 | 33단계 (2026-12-10) | 금융·법률 문서와 판례를 더함. 제4장 제6절에 새 <표 40>~<표 47>, 종합은 제7절 <표 48>, 새 부록 F(<표 94>~<표 98>). 옛 <표 40>~<표 85>가 <표 48>~<표 93>이 됨(40번 아래는 그대로). 가설이 넷이 되어 옛 H5(문단 가중 계수)가 H4, 옛 H4(관계 그래프의 비용-효과)는 가설에서 내려 "비용 분석" | 9절. 파일 이름 `analysis/h5_tests.py`는 원고가 그 이름으로 가리키므로 그대로 둠 |
 | 35~38단계 (2026-12-10~11) | 표 번호와 부록 글자는 그대로 | — |
 | 39단계 (2026-12-12) | 행정문서 다중 도약을 원고 전체에서 새 집합(312·87문항, 한 스레드 값)으로 바꿈. 부록 B(예비실험 상세)와 부록 A 제1~3절을 빼 부록을 A~D(옛 C·D·E → B·C·D), 부록 A의 옛 제4~6절을 제1~3절로, 표를 <표 1>~<표 55>로 다시 매김: 34단계 <표 40>·<표 41> → <표 37>·<표 38>, <표 44>~<표 47> → <표 39>~<표 42>, <표 54>~<표 66> → <표 43>~<표 55>(36번 아래는 그대로), <표 37>·<표 38>·<표 39>·<표 42>·<표 43>·<표 48>~<표 53>은 빠짐(1절 "원고에서 빠진 표") | 2026-12-12 커밋(10절) |
+| 40단계 (2026-12-13) | 표 번호는 그대로. 39단계 값의 검산 반영 | — |
+| 41단계 (2026-12-14) | LinearRAG 연결 규칙 보정(값만 바뀜)과 가설 재구성: H2 = compsp + 조각 몫 나눔, H4 = 실질적 차이만큼 낮지 않음(새 <표 26>), 문단 가중 계수는 부록 A 제4절 탐색 분석, RQ3 = 방식 선택표(새 <표 34>). 39·40단계 <표 26> → 부록 A <표 41>, <표 33> → 부록 A <표 42>, <표 34> → <표 33>, 부록 A <표 42> → <표 40>, 부록 A <표 40>·<표 41>은 빠짐(부록 A 제3절 본문). 나머지 번호는 그대로 | 2026-12-14 커밋(11절) |
 | 34단계 (2026-12-10) | 분량을 줄이며 표 32개와 선행연구 상세 부록을 원고에서 빼 이 저장소로 옮기고, 표를 <표 1>~<표 66>, 부록을 A~E로 다시 매김(옛 부록 B~F가 A~E). 옛 부록 B의 절은 여섯으로 합침(옛 1~4절 → 1절, 5 → 2, 7 → 3, 6·8 → 4, 9 → 5, 10 → 6). 제4장 제3절 4·5항이 4항, 제4절 다섯 항이 세 항, 제5절 2~5항이 2항이 됨 | 1절의 "원고에서 빠진 표", `docs/literature_details.md` |
 
 29·30단계에서 옮긴 표는 다음과 같습니다(34단계 번호).
@@ -644,23 +659,60 @@ python corpora_index_usage.py  # 부록 E <표 66> 색인 사용량과 처리 �
 - 옛 연결어 보유 층별 비교(`scripts/bridge_strata.py`와 `results/track_02/bridge_strata/`)
 - 예비실험(240문항·49문항): 자료는 처음부터 넣지 않았고, 체크섬 표의 줄만 뺐습니다
 
+## 11. LinearRAG 연결 규칙 보정 (2026-12-14, 원고 41단계)
+
+**무엇이 문제였나.** LinearRAG 재구현(`src/track_02/linearrag/engine.py`)은 원 저장소처럼 문서–엔티티 끈을 본문에서 엔티티 글자를 세어 정했습니다(0번이면 끈이 없음). 그런데 연속 명사를 붙인 엔티티(comp 계열, 예: '영화감독')는 본문에 띄어 쓰여 있으면('영화 감독') 글자 대조에 실패해 자기 문단과의 끈을 잃었습니다. 추출한 언급 가운데 끈을 잃은 비율은 wiki_ko comp 39.6%, 행정문서 comp 29.5%, compsp 24.2%·20.0%였고, nnp·noun은 0.4% 아래였습니다(`results/track_02/linkfix/graph_connectivity_two_rules.csv`).
+
+**보정 규칙.** 엔진은 고치지 않고 덧씌웁니다(`scripts/linkfix/link_exact.py`).
+- 대응: 문서와 엔티티는 그 문서의 추출 기록에 그 엔티티가 있을 때만 잇습니다. 문장도 그 문장의 추출 기록으로 판단합니다.
+- 횟수: 원래처럼 본문에서 글자 수를 세고, 0번이면 공백을 지운 글자로, 그래도 0번이면 1로 둡니다.
+- 적용하는 곳: 그래프의 문서–엔티티 끈, 활성 엔티티의 문단 점수, PRF(문장)의 문장 고르기. 질의 엔티티를 그래프 엔티티에 잇는 단계와 엔티티–문장 전파는 원래 그대로입니다.
+
+**다시 낸 것.** LinearRAG 결과를 모두 보정 규칙으로 다시 검색했습니다(질의를 하나씩 처리한 한 스레드 계산). 답이 있는 행은 31B 답(QA_SYS, 출력 한도 2,000, temperature 0)과 gpt-4o-2024-08-06 판정을 다시 만들었고, (질문, 상위 5)가 같은 답은 그대로 썼습니다.
+- 응답까지: wiki_ko·admin single·admin full·admin hard·금융·법률 문서·판례의 LinearRAG 비교 시스템 7개(nnp, noun, comp, gazcomp(PMI), 4B·31B 증류 사전, comp + dense0.5 + PRF(문장)), 탐색 행 compsp·compsp + dense0.5 + PRF(문장)·gazcompsp 셋
+- 검색만: comp 검색 조정 다섯 구성(admin single·full·hard), 판례 사건번호 두 조건, 계수 11단계 시험(세 코퍼스, 8계열)
+- 그대로: Vanilla RAG, HippoRAG2, dict, gazet(연결 규칙과 무관)
+
+**지운 것**(공유 문서 138.3·139절). 보정 뒤 다시 내지 않은 행입니다. 모두 출력 한도 256의 참고 행이었고 원고 본문에 없습니다.
+- 24개 시스템: compdict, gazcomp-sparse(PMI), 31B·4B 증류 NER 단독, kw 넷, 병합 사전 둘, 통계 사전·증류 사전의 검색 조정 열넷
+- 탐색 5행: compsp +dense0.5, +dense1.0, +dense0.5 +PRF(문서), +dense1.0 +PRF(문서), +dense1.0 +PRF(문장)
+- comp 검색 조정 다섯 구성(+dense0.5, +dense1.0, +PRF(문서) 둘, +dense1.0 +PRF(문장))은 행을 남기고 응답 칸만 지웠습니다. wiki_ko 결과 폴더는 빼고, admin single은 새 상위 5만 두고 `gpt4o`·`contain`을 `null`로 두었습니다.
+- `analysis/systems.csv`의 번호는 41개 순서 그대로라 빈 번호가 있습니다. 지운 행의 원래 값은 git 이력(fae4298 까지)과 `results/track_02/linkfix/문항별결과_시스템_원연결규칙.csv`에 있습니다.
+
+**더한 것.**
+- **compsp + 조각 몫 나눔**(H2 판정 조건): 질의의 이어진 명사 덩어리가 띄어쓰기 조각 k개로 나뉘면 조각 엔티티의 출발 점수에 1/k를 곱합니다(붙인 엔티티와 나뉘지 않은 엔티티는 그대로). 문서 쪽은 compsp와 같습니다. 실행 `scripts/linkfix/run_piecewt.py`(공유 문서 141.3에서 고정한 판, sha256 `9cca28d3…`), 결과 `results/track_02/linearrag-new-compsp-piecewt_*`, `admin2_seq1/linearrag-new-compsp-piecewt_admin2_{full,hard}.json`, 실행 기록 `results/track_02/linkfix/linkfix_piecewt*.json`(무게를 모두 1로 둔 재현 확인과 다시 돌린 확인. 다시 돌린 행정 두 실행은 상위 5의 문서가 모두 같고, 본문이 같은 두 문단의 순서만 1문항에서 바뀌어 답·판정은 같음).
+- **분석:** `analysis/h2_piecewt_tests.py`(<표 21>·<표 30>), `h4_noninferiority.py`(<표 26>), `rq3_selection.py`(<표 34>), `linkfix_before_after.py`(제4장 제1절의 보정 전후. 먼저 `item_level_csv.py`).
+- **`results/track_02/linkfix/`:** 원 연결 규칙의 문항별 결과 CSV 두 개(시스템, 계수 시험), 두 규칙의 그래프 연결성, 조각 몫 나눔 실행 기록.
+- **`scripts/linkfix/`:** 보정 코드와, 보정 뒤 결과를 낸 실행·답·판정 스크립트(실행한 판 그대로). 실험 작업 폴더의 경로(`results/track_02/linkfix_exact/…`, `cache/track_02/…`)를 그대로 쓰므로 다시 돌리려면 색인 캐시와 31B 서버가 필요합니다(재현 수준 ②·③). 이 경로의 결과를 저장소 결과 폴더로 옮긴 것은 내보내기 스크립트입니다.
+
+**바뀐 것.**
+- 문단 가중 계수 시험의 혼합 집합 최고 계수: 행정문서 comp 1.0 → 0.1(0.1·0.2 동률), 4B 증류 사전 0.7 → 2.0. 정답률 확인 점(`admin2_seq1/*-sweepseq1-*`)과 `h4_peaks.json`을 새 최고점으로 바꿨습니다. 0.05 점은 기본 설정으로 다시 검색한 주 실행의 답입니다. 계수 시험의 0.05 상위 5와는 comp admin full의 1문항(adm2_092)이 다릅니다. 본문이 같은 두 문단의 5위 순서라 R@5만 0.718(주 실행) 대 0.721(계수 시험)입니다.
+- 출력 한도(2,000토큰)에 닿은 답은 10개 비교 시스템의 16,990건 가운데 8건(0.05%)입니다(보정 전 같은 셈 5건, `scripts/linkfix/len_hits.py`, 답 캐시가 필요).
+- 원고 41단계의 가설: H1·H3 그대로, H2 = compsp + 조각 몫 나눔(코퍼스마다 혼합 집합에서 comp·noun 가운데 낮은 쪽보다 유의하게 높은가), H4 = 경량 추출이 HippoRAG2 31B보다 실질적 차이(정답률의 10%)만큼 낮지 않은가. 계수는 가설에서 빼 부록 A 제4절의 탐색 분석으로, RQ3는 방식 선택 규칙으로 답합니다.
+
+**검증.**
+- 저장소 결과로 다시 센 값이 원고 41단계 <표 19>와 <표 27>·<표 28>(156칸, `analysis/reference/corpora_tables.csv`)과 같습니다. 계수 범위도 원고 부록 A <표 42>와 같습니다(`item_level_csv.py`).
+- 분석 스크립트의 출력은 실험 쪽 재계산(공유 문서 140·143·144·146·147절)과 같습니다. 원고 쪽도 따로 계산해 같음을 확인했습니다(145.2).
+- 내보낸 결과는 실험 쪽 새 값과 문항마다 같고(검색 결과·판정·R@5), 공개 기준(단일 도약 출력 가림, 다중 도약의 긴 출력 가림)을 지킵니다.
+
 ## 공개하지 않은 것
 
 | 항목 | 이유 | 대신 제공하는 것 |
 |:--|:--|:--|
 | AI-Hub 원문, 원문이 든 검색 코퍼스 | AI 허브 데이터 이용정책: 원본·단순 전처리본 재배포 금지 | 코퍼스별 문서 ID 목록 + 체크섬, 복원 스크립트 |
-| admin single 질의·정답 텍스트와 모델 출력 | AI-Hub 원본 질의응답의 부분집합. 맞힌 모델 출력은 원본 정답과 같은 문자열이라, 문항 ID 목록과 합치면 원본 정답이 복원됨 | (문항 ID, 문서 ID, 원본 QA 순번) 목록. 결과 파일의 정오 판정(`gpt4o`, `contain`)과 검색 결과는 그대로. 출력 12,300건은 `prediction: null`, `prediction_withheld: true` |
+| admin single 질의·정답 텍스트와 모델 출력 | AI-Hub 원본 질의응답의 부분집합. 맞힌 모델 출력은 원본 정답과 같은 문자열이라, 문항 ID 목록과 합치면 원본 정답이 복원됨 | (문항 ID, 문서 ID, 원본 QA 순번) 목록. 결과 파일의 정오 판정(`gpt4o`, `contain`)과 검색 결과는 그대로. 출력 7,500건(결과 폴더 25개 × 300: 17개 시스템, 탐색 6행, 이전 구현 그래프 2개)은 `prediction: null`, `prediction_withheld: true` |
 | admin full·hard(새 집합)의 `hop1`·`hop2` 원 질문 문장과 원 정답 | AI 허브 원본 질의 | 원 질문 ID와 문단 ID. 복원 스크립트(`scripts/build_corpus_from_ids.py`)가 원천에서 채움. 원 정답은 `bridge`·`answer`와 같은 문자열 |
-| admin full·hard(새 집합) 결과 중 200자를 넘거나 "Thought"가 든 모델 출력 (4건) | 원문 인용이 들어 있을 수 있음 | 정오 판정은 그대로. 해당 항목은 `prediction: null`, `prediction_withheld: true`. 나머지 8,774건(`results/track_02/admin2_seq1/`의 다중 도약 파일 44개)은 공개. 같은 폴더의 admin single 확인용 응답 1,200건은 single 기준으로 모두 가림 |
+| admin full·hard(새 집합) 결과 중 200자를 넘거나 "Thought"가 든 모델 출력 (2026-12-14 보정 뒤 0건, 보정 전 4건) | 원문 인용이 들어 있을 수 있음 | 정오 판정은 그대로. 해당 항목은 `prediction: null`, `prediction_withheld: true`. 9,177건(`results/track_02/admin2_seq1/`의 다중 도약 파일 46개)은 공개. 같은 폴더의 admin single 확인용 응답 1,200건은 single 기준으로 모두 가림 |
 | 다른 코퍼스 한 스레드 점검의 답 파일(`results/track_02/seq1_check/answers/`) | 위와 같은 기준 | 단일 도약 세 집합은 질문·정답·두 출력을 모두 가림(14,400건), 다중 도약은 긴 출력 20건만 가림 |
 | 금융·법률 문서와 판례의 원문, 원문이 든 검색 코퍼스 | AI 허브 데이터 이용정책 | 문단·판례 ID 목록 + 체크섬, 복원 스크립트(`scripts/build_corpora_from_ids.py`) |
-| finlaw single·law single 질의·정답 텍스트(판례는 해설 포함)와 모델 출력 | AI 허브 원본 질의응답. 맞힌 출력이 원본 정답과 같은 문자열일 수 있음 | 문항 ID 목록(원 질문 ID, 정답 문서). 출력 7,200건은 `prediction: null`, `prediction_withheld: true` |
+| finlaw single·law single 질의·정답 텍스트(판례는 해설 포함)와 모델 출력 | AI 허브 원본 질의응답. 맞힌 출력이 원본 정답과 같은 문자열일 수 있음 | 문항 ID 목록(원 질문 ID, 정답 문서). 출력 7,800건은 `prediction: null`, `prediction_withheld: true` |
 | finlaw full·hard의 `hop1`·`hop2` 원 질문 문장 | AI 허브 원본 질의 | 원 질문 ID와 문서 ID. 복원 스크립트가 원천에서 채움 |
-| finlaw full·hard, law multi 결과 중 200자를 넘거나 "Thought"가 든 모델 출력 (10건) | 행정문서 다중 도약과 같은 기준 | 정오 판정은 그대로. 해당 항목은 `prediction: null`, `prediction_withheld: true` |
+| finlaw full·hard, law multi 결과 중 200자를 넘거나 "Thought"가 든 모델 출력 (2026-12-14 보정 뒤 17건) | 행정문서 다중 도약과 같은 기준 | 정오 판정은 그대로. 해당 항목은 `prediction: null`, `prediction_withheld: true` |
 | 판례 실험 중 원고가 쓰지 않은 것 | 원고 범위 밖 | 처음 다중 도약 424문항, 실험 쪽 hard 280문항의 결과 폴더와 계수 시험 파일, 탐색 조건(흔한 낱말 출발 무게 등)과 필터를 뺀 그래프의 결과는 넣지 않음 |
+| 31B 답 캐시 | 질문·문단 원문 포함 | 결과 파일의 답·판정. 출력 한도 도달 집계(`scripts/linkfix/len_hits.py`)는 이 캐시를 읽으므로 결과만 11절에 적음 |
 | 색인 캐시(OpenIE 결과, 임베딩) | 원문 조각 포함, 용량 | 재실행으로 생성. 두 코퍼스는 추출 호출의 토큰·시간 기록과 색인 시간만(`results/track_02/index_usage/`) |
 
-- 가리지 않은 200자 이하의 모델 출력에도 검색된 문서의 구절이 그대로 들어 있을 수 있습니다. 출력과 그 문항의 상위 5개 문서 본문이 30자 이상 그대로 겹치는 출력은 law multi 5,482건 가운데 495건(9.0%, 가장 긴 겹침 108자), finlaw full 3,330건 가운데 119건(3.6%, 67자), finlaw hard 1,141건 가운데 48건(4.2%, 67자)입니다(2026-12-10 원고 쪽 집계). 행정문서 새 집합은 다중 도약 파일 44개의 8,774건 가운데 198건(2.3%, 가장 긴 겹침 131자)입니다(2026-12-12 실험 쪽 집계. 옛 집합은 결과 폴더 20개의 5,199건 가운데 214건, 4.1%). 가리는 기준(200자 초과 또는 "Thought" 포함)은 행정문서의 기존 공개분과 같게 두었습니다.
+- 가리지 않은 200자 이하의 모델 출력에도 검색된 문서의 구절이 그대로 들어 있을 수 있습니다. 출력과 그 문항의 상위 5개 문서 본문이 30자 이상 그대로 겹치는 출력은 law multi 5,482건 가운데 495건(9.0%, 가장 긴 겹침 108자), finlaw full 3,330건 가운데 119건(3.6%, 67자), finlaw hard 1,141건 가운데 48건(4.2%, 67자)입니다(2026-12-10 원고 쪽 집계, 연결 규칙 보정 전 출력). 행정문서 새 집합은 다중 도약 파일 44개의 8,774건 가운데 198건(2.3%, 가장 긴 겹침 131자)입니다(2026-12-12 실험 쪽 집계, 보정 전 출력. 옛 집합은 결과 폴더 20개의 5,199건 가운데 214건, 4.1%). 가리는 기준(200자 초과 또는 "Thought" 포함)은 행정문서의 기존 공개분과 같게 두었습니다.
 
 ## 알려진 제약
 
@@ -672,8 +724,9 @@ python corpora_index_usage.py  # 부록 E <표 66> 색인 사용량과 처리 �
   - 라이선스: LinearRAG 원 저장소(DEEP-PolyU/LinearRAG, 커밋 5da5262, 2026-06-11 취득, GPL-3.0)의 코드를 참고해 계산식과 기본값을 맞추었으나, 원 코드를 복사하지 않고 새로 작성했습니다. 원 저장소 코드는 이 저장소에 포함되어 있지 않습니다.
   - 같은 점: 씨앗 엔티티 선택, 문장 단위 활성화 전파, 문서 점수(정규화 유사도 × passage_ratio + log(1 + 엔티티 보너스)), 문서–엔티티 끈 무게(등장 횟수 비율), 개인화 페이지랭크(prpack)의 계산식이 원 저장소와 같습니다. 설정값 7개(top-5, 반복 3, 문장 1, passage_ratio 1.5, passage_node_weight 0.05, damping 0.5, 임계값 0.5)는 원 저장소 `config.py`의 기본값입니다. 원 저장소의 2wiki 실행 스크립트는 임계값 0.4·passage_ratio 0.05를 쓰는데, 이 연구는 두 코퍼스 모두 기본값을 썼습니다.
   - 입력 처리: 처음 실험한 wiki_ko 로더는 문서 앞의 번호를 떼어 원 구현의 인접 문단 간선이 생기지 않았습니다. 이를 바로잡은 `wiki_ko_v2`로 LinearRAG 계열을 다시 실행했고, 논문과 이 저장소의 wiki_ko 결과는 모두 `wiki_ko_v2` 결과입니다(위 "wiki_ko_v2"). admin 문서는 번호로 시작하지 않아 원 저장소에서도 이 간선이 생기지 않으므로 영향이 없습니다.
+  - 연결 규칙(2026-12-14, 11절): 원 저장소는 문서–엔티티 끈을 본문에서 엔티티 글자를 세어 정합니다. 이 방식은 띄어 쓴 복합명사를 붙인 엔티티(comp 계열)에서 자기 문단과의 끈을 잃으므로, 이 저장소의 결과는 추출 기록으로 끈을 정하는 보정 규칙(`scripts/linkfix/link_exact.py`)의 값입니다. 그래서 문서–엔티티 끈 무게는 이제 원 저장소와 다르고, 아래 "대조"는 보정 전(원 저장소와 같은 규칙)의 값입니다.
   - 남은 차이: 원 저장소는 엔티티 등장 횟수를 셀 때 소문자로 바꿔 셉니다(한국어에는 영향이 거의 없음). 2wiki 전용 실행값(임계값 0.4·passage_ratio 0.05)은 쓰지 않았습니다.
-  - 대조: 원 저장소 코드로 낸 wiki_ko 검색 결과(같은 bge-m3·고유명사 추출·2wiki 실행값)와 상위 5개 문서를 1,000문항에서 비교했습니다. `wiki_ko_v2`에서 849문항이 순서까지 같았고 평균 겹침은 96.8%입니다. 번호를 뗀 이전 로더에서는 64문항(평균 겹침 70%)이었습니다. 계산식은 원 저장소와 같고, 차이는 입력 처리에서 왔다는 뜻입니다.
+  - 대조(연결 규칙 보정 전): 원 저장소 코드로 낸 wiki_ko 검색 결과(같은 bge-m3·고유명사 추출·2wiki 실행값)와 상위 5개 문서를 1,000문항에서 비교했습니다. `wiki_ko_v2`에서 849문항이 순서까지 같았고 평균 겹침은 96.8%입니다. 번호를 뗀 이전 로더에서는 64문항(평균 겹침 70%)이었습니다. 계산식은 원 저장소와 같고, 차이는 입력 처리에서 왔다는 뜻입니다.
 - **행정문서 새 집합의 검색은 한 스레드 계산입니다.** 여러 질의를 동시에 처리한 처음 실행(작업자 4, 수치 라이브러리 스레드 4)과는 LinearRAG 일부 시스템에서 상위 5가 달랐습니다(comp 4문항, comp + 검색 조정 21문항, 통계 사전 5문항, 4B 증류 사전 2문항, 31B 증류 사전 2문항, 나머지 0). 형태소·임베딩·출발 엔티티는 같았고 수치 계산 단계를 하나씩 떼어 다시 돌리면 차이가 재현되지 않아, 원인은 확인하지 못했습니다. 처음 실행의 결과는 넣지 않았습니다(10절).
 - **같은 입력에서도 31B의 응답과 필터는 조금씩 달라집니다.** temperature 0으로 같은 입력을 다시 보내도 응답은 50건 가운데 40~48건만 글자까지 같았고, 관계 그래프의 필터는 50문항 가운데 1문항꼴로 상위 5가 바뀌었습니다. 관계 그래프의 행은 필터를 한 번 부른 결과입니다. H4 확인용 4B 증류 사전의 single 칸처럼 이 범위 안에서 판정이 갈리는 칸이 있습니다(10절).
 - **금융·법률 문서와 판례의 질의는 Claude가 쓰고 사람이 검수하지 않았습니다.** 행정문서 새 집합의 질의도 같습니다(3절). 판례 다중 도약 질의의 한계와 함께 9절 "한계"에 적었습니다.
@@ -681,7 +734,7 @@ python corpora_index_usage.py  # 부록 E <표 66> 색인 사용량과 처리 �
 
 ## 구현 파일 해시와 데이터 체크섬
 
-원고 부록 B 제5절(39단계)이 가리키는 구현 파일의 해시와 데이터 체크섬입니다. 원고 28단계까지는 원고의 부록에 표로 실었고, 29단계(2026-11-21)부터는 원고에 싣지 않아 이 절이 원본입니다.
+원고 부록 B 제5절(41단계)이 가리키는 구현 파일의 해시와 데이터 체크섬입니다. 2026-12-14 연결 규칙 보정은 엔진(`engine.py`)을 고치지 않고 덧씌우는 파일을 더했으므로 엔진의 해시는 그대로입니다. 원고 28단계까지는 원고의 부록에 표로 실었고, 29단계(2026-11-21)부터는 원고에 싣지 않아 이 절이 원본입니다.
 
 ### 주요 구현 파일과 모델 가중치의 해시
 
@@ -692,6 +745,8 @@ python corpora_index_usage.py  # 부록 E <표 66> 색인 사용량과 처리 �
 | `hipporag2_korean.py` | `src/track_01/graph_rag/hipporag2_korean.py` | `9d2fd188b65e` | `9d2fd188b65e` | 같음 |
 | `graphrag/hipporag2.py` | `src/track_02/graphrag/hipporag2.py` | `efdb985ef65e` | `fa2971550cfc` | 다름(2026-12-07). 원본 방식 검색 단계 `--stage retrieve-orig`(함수 `orig_filter_template`, `orig_filter_kept`, `run_retrieve_orig`)와 2026-12 탐색 실험용 `--variant` 선택지를 더해 해시가 바뀌었다. 이전 구현의 검색·응답 함수(`run_retrieval_qa`, `--stage qa`)는 그대로이다. 함께 쓰는 프롬프트 파일 `src/track_02/graphrag/hipporag2_filter_prompt.json`의 해시는 `32b0f416e01e`이다. `efdb985ef65e`에 대한 이전 설명: 처음 기록한 해시는 `50f83806b21c`(2026-09-14)이다. 그 뒤 wiki_ko의 4B 재추출판을 돌리려고 실행 옵션 `--variant 4bv2`를 추가했다. 바뀐 곳은 캐시·결과 경로, 결과 폴더 이름 표기, 옵션 선택지, OpenIE 단계 실행 조건 4곳뿐이다. 이 4곳을 되돌리면 `50f83806b21c`가 그대로 나온다. 검색 함수(`run_retrieval_qa`)는 바뀌지 않았으므로 31B·4B 그래프 결과는 변경 전 코드와 같다. 공개본은 실험 작업본과 같은 파일이다 |
 | `linearrag/engine.py` | `src/track_02/linearrag/engine.py` | `74c3c47ee54f` | `74c3c47ee54f` | 같음 |
+| `linkfix/link_exact.py` (2026-12-14) | `scripts/linkfix/link_exact.py` | — | `5ca3ab4a3be7` | 새 파일. LinearRAG 문서–엔티티 연결 규칙 보정(11절). 실험에 쓴 파일과 같다 |
+| `linkfix/run_piecewt.py` (2026-12-14) | `scripts/linkfix/run_piecewt.py` | — | `9cca28d3acdd` | 새 파일. compsp + 조각 몫 나눔(H2 판정 조건). 공유 문서 141.3에서 고정한 판과 같다 |
 | `vanillarag/run.py` | `src/track_02/vanillarag/run.py` | `351787976145` | `351787976145` | 같음 |
 | `openie_4b.py` | `src/track_02/graphrag/openie_4b.py` | `abf34607b72a` | `abf34607b72a` | 같음. 실험 작업본의 해시는 `f841466e0c45`이다. 공개 정제로 내부 서버 주소를 환경변수 `OPENIE_4B_URL`로 바꾸고 `import os`를 추가했다. 그 밖에는 같다 |
 | `rejudge_gpt4o.py` | `src/track_02/common/rejudge_gpt4o.py` | `43287b60c14c` | `43287b60c14c` | 같음 |

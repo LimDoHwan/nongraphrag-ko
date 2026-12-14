@@ -1,0 +1,16 @@
+{
+ "dataset": "law_single",
+ "system": "linearrag-new-compsp-piecewt",
+ "n": 300,
+ "topk": 5,
+ "contain_acc": 0.0,
+ "both_at5": 0.6667,
+ "qa_prompt": "linearrag.QA_SYS",
+ "qa_max_tokens": 2000,
+ "gpt4o_acc": 0.8167,
+ "gpt4o_n": 300,
+ "judge_model": "gpt-4o-2024-08-06",
+ "corpus": "law_full (민사 판례 11,364건)",
+ "link_rule": "2026-12-14 LinearRAG 연결 규칙 보정(추출 기록 기준 문서–엔티티 연결, scripts/linkfix/link_exact.py) 뒤 다시 검색·응답·판정한 값",
+ "note": "compsp + 조각 몫 나눔: 질의의 띄어쓰기 조각 k개에 compsp 출발 점수의 1/k (공유 문서 141·143절, 가설 2 판정 조건)"
+}

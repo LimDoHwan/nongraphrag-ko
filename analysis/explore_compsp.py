@@ -3,7 +3,8 @@
 compsp    : comp 엔티티(연속 명사 결합) + 공백으로 나뉜 어절 조각.
             예) "미망인 마로지아" → 미망인마로지아, 미망인, 마로지아 / "농업재해보험심의회" → 그대로 하나
 gazcompsp : gazcomp(사전 최장 일치 우선) + 사전에 안 잡힌 명사에 compsp 규칙. 사전은 논문의 PMI·4B·31B 증류 사전.
-compsp +조정 : comp와 같은 검색 조정 6종(dense-seed 0.5/1.0 × PRF 없음/문서/문장, β=0.6).
+compsp +조정 : comp와 같은 검색 조정(dense-seed 0.5 + PRF(문장), β=0.6). 2026-12-14에 출력 한도 256의 다섯 구성은 뺐다(공유 문서 138.3·139절).
+compsp + 조각 몫 나눔 : 질의의 띄어쓰기 조각 k개에 compsp 출발 점수의 1/k(가설 2 판정 조건, 원고 41단계 <표 21>·<표 30>, analysis/h2_piecewt_tests.py).
 
 통합 결과표의 41개 시스템과 분리된 목록(analysis/systems_explore.csv)을 쓴다. 응답 생성·판정 조건은 논문의
 10개 비교 시스템(◆)과 같다(gemma-4-31B-it, QA_SYS, 출력 한도 2,000, gpt-4o 판정). 단 compsp +조정 6종의 출력 한도는
@@ -30,6 +31,7 @@ BASE = ["comp", "gazcomp(PMI)", "gazcomp(4B 증류 NER+RE)", "gazcomp(31B 증류
 STACKS = ["+dense0.5", "+dense1.0", "+dense0.5 +PRF(문서)", "+dense1.0 +PRF(문서)", "+dense0.5 +PRF(문장)",
           "+dense1.0 +PRF(문장)"]
 BASE += [f"comp {t}" for t in STACKS]
+CSP_STACKS = ["+dense0.5 +PRF(문장)"]   # compsp 의 검색 조정은 이 구성만 남았다(2026-12-14)
 SAME_DICT = {"gazcompsp(PMI)": "gazcomp(PMI)", "gazcompsp(4B 증류 NER+RE)": "gazcomp(4B 증류 NER+RE)",
              "gazcompsp(31B 증류 NER+RE)": "gazcomp(31B 증류 NER+RE)"}
 
@@ -86,16 +88,16 @@ def main():
         for b in ("gazcompsp(4B 증류 NER+RE)", "gazcompsp(31B 증류 NER+RE)"):   # compsp 위의 H3 (가) 사전 출처 대응쌍
             compare("gazcompsp(PMI)", b, metric, ds)
 
-    print("\n## 검색 조정 6종: compsp +조정 대 같은 조정의 comp (GPT-Acc, 정확 McNemar)\n")
+    print("\n## 검색 조정: compsp +조정 대 같은 조정의 comp (GPT-Acc, 정확 McNemar)\n")
     print("| 비교 | " + " | ".join(DATASETS) + " |")
     print("|:--|" + ":--|" * len(DATASETS))
-    for t in STACKS:
+    for t in CSP_STACKS:
         compare(f"compsp {t}", f"comp {t}", "acc", DATASETS)
     for metric in ("r5",):
-        print(f"\n## 검색 조정 6종 ({metric}): 같은 조정의 comp, compsp 기본과 비교\n")
+        print(f"\n## 검색 조정 ({metric}): 같은 조정의 comp, compsp 기본과 비교\n")
         print("| 비교 | " + " | ".join(DATASETS[1:]) + " |")
         print("|:--|" + ":--|" * 3)
-        for t in STACKS:
+        for t in CSP_STACKS:
             compare(f"compsp {t}", f"comp {t}", metric, DATASETS[1:])
             compare(f"compsp {t}", "compsp", metric, DATASETS[1:])
     print("\n(◆ 조건이 같은 dense0.5 +PRF(문장)만 compsp 기본과 GPT-Acc를 직접 비교)\n")

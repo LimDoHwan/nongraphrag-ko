@@ -1,0 +1,6302 @@
+[
+ {
+  "id": "sgl_0",
+  "retrieved": [
+   "891649",
+   "980929",
+   "842542",
+   "954941",
+   "954903"
+  ],
+  "supporting": [
+   "980929"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_1",
+  "retrieved": [
+   "842038",
+   "879108",
+   "845527",
+   "1042160",
+   "879113"
+  ],
+  "supporting": [
+   "842038"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_2",
+  "retrieved": [
+   "959955",
+   "941494",
+   "941533",
+   "941640",
+   "946729"
+  ],
+  "supporting": [
+   "941494"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_3",
+  "retrieved": [
+   "898402",
+   "961630",
+   "1016238",
+   "951978",
+   "961643"
+  ],
+  "supporting": [
+   "898402"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_4",
+  "retrieved": [
+   "966072",
+   "968452",
+   "889457",
+   "1030678",
+   "1030684"
+  ],
+  "supporting": [
+   "968452"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_5",
+  "retrieved": [
+   "844634",
+   "960465",
+   "891774",
+   "896953",
+   "951104"
+  ],
+  "supporting": [
+   "960465"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_6",
+  "retrieved": [
+   "884170",
+   "845556",
+   "884161",
+   "1030225",
+   "857172"
+  ],
+  "supporting": [
+   "884170"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_7",
+  "retrieved": [
+   "879980",
+   "860972",
+   "861673",
+   "860941",
+   "860926"
+  ],
+  "supporting": [
+   "846724"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_8",
+  "retrieved": [
+   "880066",
+   "877405",
+   "880061",
+   "883907",
+   "883824"
+  ],
+  "supporting": [
+   "880066"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_9",
+  "retrieved": [
+   "424642",
+   "407359",
+   "405120",
+   "404977",
+   "1031110"
+  ],
+  "supporting": [
+   "407359"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_10",
+  "retrieved": [
+   "880756",
+   "880631",
+   "878154",
+   "886552",
+   "837928"
+  ],
+  "supporting": [
+   "880756"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_11",
+  "retrieved": [
+   "939889",
+   "885147",
+   "1016186",
+   "1017315",
+   "940444"
+  ],
+  "supporting": [
+   "939889"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_12",
+  "retrieved": [
+   "416611",
+   "886041",
+   "437420",
+   "856798",
+   "861931"
+  ],
+  "supporting": [
+   "886041"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_13",
+  "retrieved": [
+   "955799",
+   "960691",
+   "430399",
+   "947913",
+   "430374"
+  ],
+  "supporting": [
+   "955799"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_14",
+  "retrieved": [
+   "896412",
+   "877485",
+   "857813",
+   "856650",
+   "861153"
+  ],
+  "supporting": [
+   "857813"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_15",
+  "retrieved": [
+   "1016775",
+   "1016796",
+   "434978",
+   "427414",
+   "1015989"
+  ],
+  "supporting": [
+   "1016796"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_16",
+  "retrieved": [
+   "855551",
+   "838136",
+   "840371",
+   "854822",
+   "843861"
+  ],
+  "supporting": [
+   "855551"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_17",
+  "retrieved": [
+   "885758",
+   "879700",
+   "896588",
+   "885693",
+   "1017536"
+  ],
+  "supporting": [
+   "885758"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_18",
+  "retrieved": [
+   "430442",
+   "430426",
+   "885819",
+   "861648",
+   "426865"
+  ],
+  "supporting": [
+   "430442"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_19",
+  "retrieved": [
+   "858033",
+   "1043205",
+   "939105",
+   "943900",
+   "957549"
+  ],
+  "supporting": [
+   "858033"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_20",
+  "retrieved": [
+   "843409",
+   "861757",
+   "877724",
+   "842832",
+   "842628"
+  ],
+  "supporting": [
+   "861757"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_21",
+  "retrieved": [
+   "877744",
+   "858956",
+   "860852",
+   "861479",
+   "863006"
+  ],
+  "supporting": [
+   "877744"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_22",
+  "retrieved": [
+   "885380",
+   "839631",
+   "854553",
+   "967948",
+   "886208"
+  ],
+  "supporting": [
+   "885380"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_23",
+  "retrieved": [
+   "894367",
+   "891908",
+   "882945",
+   "846369",
+   "858663"
+  ],
+  "supporting": [
+   "858663"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_24",
+  "retrieved": [
+   "856889",
+   "892356",
+   "882646",
+   "847960",
+   "881906"
+  ],
+  "supporting": [
+   "856889"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_25",
+  "retrieved": [
+   "839992",
+   "839944",
+   "889610",
+   "1030207",
+   "886208"
+  ],
+  "supporting": [
+   "839944"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_26",
+  "retrieved": [
+   "432551",
+   "432565",
+   "430914",
+   "854365",
+   "854363"
+  ],
+  "supporting": [
+   "854365"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_27",
+  "retrieved": [
+   "862262",
+   "860925",
+   "1017549",
+   "887138",
+   "880072"
+  ],
+  "supporting": [
+   "860925"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_28",
+  "retrieved": [
+   "944204",
+   "896235",
+   "948968",
+   "1040043",
+   "855078"
+  ],
+  "supporting": [
+   "944204"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_29",
+  "retrieved": [
+   "436715",
+   "1028909",
+   "419919",
+   "842047",
+   "1016255"
+  ],
+  "supporting": [
+   "883649"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_30",
+  "retrieved": [
+   "894196",
+   "859627",
+   "859610",
+   "848092",
+   "862554"
+  ],
+  "supporting": [
+   "894196"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_31",
+  "retrieved": [
+   "1029479",
+   "1030105",
+   "430969",
+   "886380",
+   "886378"
+  ],
+  "supporting": [
+   "1029479"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_32",
+  "retrieved": [
+   "999644",
+   "956781",
+   "1016067",
+   "1030842",
+   "420317"
+  ],
+  "supporting": [
+   "999644"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_33",
+  "retrieved": [
+   "959664",
+   "981470",
+   "1017682",
+   "420786",
+   "945904"
+  ],
+  "supporting": [
+   "1017682"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_34",
+  "retrieved": [
+   "882897",
+   "855842",
+   "838221",
+   "879316",
+   "838212"
+  ],
+  "supporting": [
+   "855842"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_35",
+  "retrieved": [
+   "1017466",
+   "421854",
+   "1029994",
+   "862100",
+   "425804"
+  ],
+  "supporting": [
+   "421854"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_36",
+  "retrieved": [
+   "434799",
+   "886147",
+   "434713",
+   "939133",
+   "847891"
+  ],
+  "supporting": [
+   "434799"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_37",
+  "retrieved": [
+   "897739",
+   "956240",
+   "960465",
+   "956634",
+   "896642"
+  ],
+  "supporting": [
+   "897739"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_38",
+  "retrieved": [
+   "407773",
+   "999107",
+   "398173",
+   "877476",
+   "945646"
+  ],
+  "supporting": [
+   "407773"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_39",
+  "retrieved": [
+   "860970",
+   "861325",
+   "860977",
+   "889929",
+   "968106"
+  ],
+  "supporting": [
+   "860970"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_40",
+  "retrieved": [
+   "892673",
+   "862836",
+   "429169",
+   "893022",
+   "434176"
+  ],
+  "supporting": [
+   "862836"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_41",
+  "retrieved": [
+   "894622",
+   "894638",
+   "950397",
+   "883697",
+   "940782"
+  ],
+  "supporting": [
+   "894638"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_42",
+  "retrieved": [
+   "881344",
+   "881368",
+   "402946",
+   "857115",
+   "856083"
+  ],
+  "supporting": [
+   "881344"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_43",
+  "retrieved": [
+   "896692",
+   "435962",
+   "845361",
+   "973143",
+   "408251"
+  ],
+  "supporting": [
+   "896692"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_44",
+  "retrieved": [
+   "859134",
+   "837802",
+   "1028943",
+   "859060",
+   "859119"
+  ],
+  "supporting": [
+   "859060"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_45",
+  "retrieved": [
+   "896592",
+   "984398",
+   "896584",
+   "1017342",
+   "885649"
+  ],
+  "supporting": [
+   "896592"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_46",
+  "retrieved": [
+   "840780",
+   "879217",
+   "847525",
+   "841235",
+   "844114"
+  ],
+  "supporting": [
+   "840780"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_47",
+  "retrieved": [
+   "885895",
+   "846007",
+   "1031027",
+   "1042282",
+   "1042283"
+  ],
+  "supporting": [
+   "885895"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_48",
+  "retrieved": [
+   "880068",
+   "888125",
+   "979972",
+   "973110",
+   "942571"
+  ],
+  "supporting": [
+   "880068"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_49",
+  "retrieved": [
+   "858598",
+   "879585",
+   "879592",
+   "893567",
+   "855625"
+  ],
+  "supporting": [
+   "879585"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_50",
+  "retrieved": [
+   "1031083",
+   "431569",
+   "967192",
+   "407138",
+   "886124"
+  ],
+  "supporting": [
+   "431569"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_51",
+  "retrieved": [
+   "945600",
+   "959635",
+   "1030972",
+   "896985",
+   "938948"
+  ],
+  "supporting": [
+   "945600"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_52",
+  "retrieved": [
+   "967098",
+   "1017533",
+   "888843",
+   "953348",
+   "959716"
+  ],
+  "supporting": [
+   "967098"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_53",
+  "retrieved": [
+   "1017003",
+   "1017013",
+   "940743",
+   "947456",
+   "846444"
+  ],
+  "supporting": [
+   "1017003"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_54",
+  "retrieved": [
+   "886331",
+   "962924",
+   "855303",
+   "854343",
+   "1030474"
+  ],
+  "supporting": [
+   "886331"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_55",
+  "retrieved": [
+   "841016",
+   "857953",
+   "844292",
+   "885475",
+   "879530"
+  ],
+  "supporting": [
+   "841016"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_56",
+  "retrieved": [
+   "437372",
+   "428642",
+   "427343",
+   "428482",
+   "428352"
+  ],
+  "supporting": [
+   "427343"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_57",
+  "retrieved": [
+   "888448",
+   "1030448",
+   "939551",
+   "1030434",
+   "897313"
+  ],
+  "supporting": [
+   "888448"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_58",
+  "retrieved": [
+   "406887",
+   "415926",
+   "407572",
+   "420541",
+   "415898"
+  ],
+  "supporting": [
+   "406887"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_59",
+  "retrieved": [
+   "1030021",
+   "893848",
+   "846988",
+   "882414",
+   "1030006"
+  ],
+  "supporting": [
+   "847015"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_60",
+  "retrieved": [
+   "1041327",
+   "949324",
+   "886181",
+   "886180",
+   "980731"
+  ],
+  "supporting": [
+   "1041327"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_61",
+  "retrieved": [
+   "889799",
+   "1015765",
+   "956125",
+   "976255",
+   "1030650"
+  ],
+  "supporting": [
+   "956125"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_62",
+  "retrieved": [
+   "840851",
+   "860317",
+   "1030513",
+   "1030515",
+   "840826"
+  ],
+  "supporting": [
+   "840851"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_63",
+  "retrieved": [
+   "985363",
+   "877495",
+   "1042301",
+   "896912",
+   "435744"
+  ],
+  "supporting": [
+   "985363"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_64",
+  "retrieved": [
+   "433214",
+   "845281",
+   "408145",
+   "403816",
+   "431720"
+  ],
+  "supporting": [
+   "408145"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_65",
+  "retrieved": [
+   "858954",
+   "893199",
+   "862262",
+   "856474",
+   "436834"
+  ],
+  "supporting": [
+   "858954"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_66",
+  "retrieved": [
+   "885150",
+   "841447",
+   "844052",
+   "981885",
+   "860580"
+  ],
+  "supporting": [
+   "841447"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_67",
+  "retrieved": [
+   "839364",
+   "856445",
+   "1030431",
+   "1030432",
+   "884740"
+  ],
+  "supporting": [
+   "856445"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_68",
+  "retrieved": [
+   "894408",
+   "892317",
+   "1031498",
+   "895972",
+   "944269"
+  ],
+  "supporting": [
+   "894408"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_69",
+  "retrieved": [
+   "422681",
+   "424349",
+   "896692",
+   "886122",
+   "938871"
+  ],
+  "supporting": [
+   "429682"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_70",
+  "retrieved": [
+   "885569",
+   "1017299",
+   "1017296",
+   "854634",
+   "985219"
+  ],
+  "supporting": [
+   "885569"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_71",
+  "retrieved": [
+   "968451",
+   "845153",
+   "897147",
+   "1017188",
+   "949085"
+  ],
+  "supporting": [
+   "968451"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_72",
+  "retrieved": [
+   "401921",
+   "420569",
+   "976089",
+   "422847",
+   "426794"
+  ],
+  "supporting": [
+   "420569"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_73",
+  "retrieved": [
+   "847891",
+   "860941",
+   "882756",
+   "879014",
+   "886552"
+  ],
+  "supporting": [
+   "847891"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_74",
+  "retrieved": [
+   "430777",
+   "960187",
+   "1030334",
+   "883938",
+   "883927"
+  ],
+  "supporting": [
+   "430777"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_75",
+  "retrieved": [
+   "897923",
+   "1016444",
+   "896058",
+   "958069",
+   "958031"
+  ],
+  "supporting": [
+   "1016444"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_76",
+  "retrieved": [
+   "886867",
+   "846035",
+   "883393",
+   "893607",
+   "886522"
+  ],
+  "supporting": [
+   "883393"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_77",
+  "retrieved": [
+   "427709",
+   "431993",
+   "877500",
+   "886173",
+   "437066"
+  ],
+  "supporting": [
+   "427709"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_78",
+  "retrieved": [
+   "423487",
+   "1016186",
+   "943007",
+   "857646",
+   "955302"
+  ],
+  "supporting": [
+   "423487"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_79",
+  "retrieved": [
+   "1030330",
+   "1028875",
+   "856891",
+   "1042343",
+   "958124"
+  ],
+  "supporting": [
+   "1028875"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_80",
+  "retrieved": [
+   "960306",
+   "859913",
+   "896018",
+   "890014",
+   "960344"
+  ],
+  "supporting": [
+   "890014"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_81",
+  "retrieved": [
+   "945887",
+   "839442",
+   "431463",
+   "897568",
+   "961240"
+  ],
+  "supporting": [
+   "945887"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_82",
+  "retrieved": [
+   "856834",
+   "856797",
+   "838296",
+   "859696",
+   "895041"
+  ],
+  "supporting": [
+   "856834"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_83",
+  "retrieved": [
+   "968206",
+   "432961",
+   "879176",
+   "890695",
+   "431720"
+  ],
+  "supporting": [
+   "432961"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_84",
+  "retrieved": [
+   "883407",
+   "838450",
+   "1017264",
+   "886148",
+   "878597"
+  ],
+  "supporting": [
+   "883407"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_85",
+  "retrieved": [
+   "419134",
+   "883244",
+   "419738",
+   "419168",
+   "419729"
+  ],
+  "supporting": [
+   "419134"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_86",
+  "retrieved": [
+   "855581",
+   "840569",
+   "955985",
+   "962265",
+   "858485"
+  ],
+  "supporting": [
+   "855581"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_87",
+  "retrieved": [
+   "877504",
+   "889834",
+   "436195",
+   "433843",
+   "431742"
+  ],
+  "supporting": [
+   "889834"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_88",
+  "retrieved": [
+   "854404",
+   "954744",
+   "846885",
+   "942768",
+   "982042"
+  ],
+  "supporting": [
+   "854404"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_89",
+  "retrieved": [
+   "940712",
+   "432888",
+   "434061",
+   "940049",
+   "839741"
+  ],
+  "supporting": [
+   "940712"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_90",
+  "retrieved": [
+   "942455",
+   "891077",
+   "883930",
+   "939832",
+   "890589"
+  ],
+  "supporting": [
+   "942455"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_91",
+  "retrieved": [
+   "886507",
+   "949488",
+   "855444",
+   "855450",
+   "963506"
+  ],
+  "supporting": [
+   "886507"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_92",
+  "retrieved": [
+   "437648",
+   "859438",
+   "430937",
+   "1042007",
+   "430857"
+  ],
+  "supporting": [
+   "859438"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_93",
+  "retrieved": [
+   "1017267",
+   "885147",
+   "841164",
+   "842064",
+   "1016186"
+  ],
+  "supporting": [
+   "1017267"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_94",
+  "retrieved": [
+   "1030938",
+   "897268",
+   "1031560",
+   "979940",
+   "890943"
+  ],
+  "supporting": [
+   "1030938"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_95",
+  "retrieved": [
+   "947435",
+   "1017198",
+   "1017199",
+   "947858",
+   "947358"
+  ],
+  "supporting": [
+   "1017198"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_96",
+  "retrieved": [
+   "886179",
+   "880042",
+   "882078",
+   "878664",
+   "887054"
+  ],
+  "supporting": [
+   "886179"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_97",
+  "retrieved": [
+   "857749",
+   "886701",
+   "878352",
+   "424931",
+   "857786"
+  ],
+  "supporting": [
+   "857749"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_98",
+  "retrieved": [
+   "882937",
+   "837882",
+   "847860",
+   "940437",
+   "939909"
+  ],
+  "supporting": [
+   "847860"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_99",
+  "retrieved": [
+   "950834",
+   "945779",
+   "942122",
+   "1040406",
+   "943559"
+  ],
+  "supporting": [
+   "945779"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_100",
+  "retrieved": [
+   "943470",
+   "889928",
+   "842225",
+   "956703",
+   "896195"
+  ],
+  "supporting": [
+   "889928"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_101",
+  "retrieved": [
+   "859461",
+   "1030434",
+   "846363",
+   "861153",
+   "435804"
+  ],
+  "supporting": [
+   "859461"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_102",
+  "retrieved": [
+   "839742",
+   "839710",
+   "879213",
+   "857010",
+   "839763"
+  ],
+  "supporting": [
+   "839742"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_103",
+  "retrieved": [
+   "420373",
+   "432844",
+   "431316",
+   "431341",
+   "420383"
+  ],
+  "supporting": [
+   "434115"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_104",
+  "retrieved": [
+   "959718",
+   "1046898",
+   "1046900",
+   "1043866",
+   "959707"
+  ],
+  "supporting": [
+   "1046898"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_105",
+  "retrieved": [
+   "958781",
+   "943572",
+   "949954",
+   "959642",
+   "1031364"
+  ],
+  "supporting": [
+   "959642"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_106",
+  "retrieved": [
+   "837498",
+   "881788",
+   "888120",
+   "431795",
+   "885634"
+  ],
+  "supporting": [
+   "837498"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_107",
+  "retrieved": [
+   "959955",
+   "951354",
+   "1042816",
+   "944054",
+   "960294"
+  ],
+  "supporting": [
+   "951354"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_108",
+  "retrieved": [
+   "839364",
+   "838825",
+   "940129",
+   "839590",
+   "839436"
+  ],
+  "supporting": [
+   "838825"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_109",
+  "retrieved": [
+   "947922",
+   "947937",
+   "947953",
+   "947559",
+   "957646"
+  ],
+  "supporting": [
+   "954231"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_110",
+  "retrieved": [
+   "882402",
+   "882557",
+   "897665",
+   "853777",
+   "846833"
+  ],
+  "supporting": [
+   "882402"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_111",
+  "retrieved": [
+   "1017263",
+   "1031151",
+   "884433",
+   "1031122",
+   "894210"
+  ],
+  "supporting": [
+   "1017263"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_112",
+  "retrieved": [
+   "402868",
+   "427305",
+   "946729",
+   "428043",
+   "430020"
+  ],
+  "supporting": [
+   "402868"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_113",
+  "retrieved": [
+   "886772",
+   "895450",
+   "431665",
+   "428400",
+   "1029489"
+  ],
+  "supporting": [
+   "886772"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_114",
+  "retrieved": [
+   "838245",
+   "844911",
+   "838257",
+   "838262",
+   "884239"
+  ],
+  "supporting": [
+   "844911"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_115",
+  "retrieved": [
+   "1017600",
+   "1046878",
+   "431463",
+   "980702",
+   "949759"
+  ],
+  "supporting": [
+   "1017600"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_116",
+  "retrieved": [
+   "857610",
+   "844494",
+   "985200",
+   "860052",
+   "985206"
+  ],
+  "supporting": [
+   "857610"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_117",
+  "retrieved": [
+   "860972",
+   "860926",
+   "844292",
+   "844634",
+   "860941"
+  ],
+  "supporting": [
+   "860926"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_118",
+  "retrieved": [
+   "981885",
+   "886145",
+   "959915",
+   "895985",
+   "944011"
+  ],
+  "supporting": [
+   "941685"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_119",
+  "retrieved": [
+   "939557",
+   "961519",
+   "1029686",
+   "953284",
+   "1017341"
+  ],
+  "supporting": [
+   "945923"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_120",
+  "retrieved": [
+   "1031323",
+   "968349",
+   "985464",
+   "890026",
+   "859171"
+  ],
+  "supporting": [
+   "985464"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_121",
+  "retrieved": [
+   "420669",
+   "398493",
+   "402323",
+   "398269",
+   "854657"
+  ],
+  "supporting": [
+   "420669"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_122",
+  "retrieved": [
+   "898580",
+   "858507",
+   "898608",
+   "842963",
+   "968420"
+  ],
+  "supporting": [
+   "898580"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_123",
+  "retrieved": [
+   "857105",
+   "885649",
+   "885747",
+   "861658",
+   "885756"
+  ],
+  "supporting": [
+   "885756"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_124",
+  "retrieved": [
+   "1016016",
+   "889610",
+   "843671",
+   "1029344",
+   "1015846"
+  ],
+  "supporting": [
+   "843671"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_125",
+  "retrieved": [
+   "942886",
+   "1040367",
+   "968035",
+   "1046636",
+   "892311"
+  ],
+  "supporting": [
+   "942886"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_126",
+  "retrieved": [
+   "882575",
+   "884822",
+   "886313",
+   "886312",
+   "844292"
+  ],
+  "supporting": [
+   "882575"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_127",
+  "retrieved": [
+   "880645",
+   "422483",
+   "955436",
+   "845317",
+   "952421"
+  ],
+  "supporting": [
+   "880645"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_128",
+  "retrieved": [
+   "889645",
+   "843210",
+   "1029367",
+   "877710",
+   "897886"
+  ],
+  "supporting": [
+   "889645"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_129",
+  "retrieved": [
+   "960754",
+   "897923",
+   "1031200",
+   "948342",
+   "948347"
+  ],
+  "supporting": [
+   "945990"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_130",
+  "retrieved": [
+   "397952",
+   "404977",
+   "1042433",
+   "421162",
+   "886876"
+  ],
+  "supporting": [
+   "397952"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_131",
+  "retrieved": [
+   "417146",
+   "839364",
+   "879592",
+   "896916",
+   "891498"
+  ],
+  "supporting": [
+   "417146"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_132",
+  "retrieved": [
+   "1017261",
+   "857444",
+   "430473",
+   "1030182",
+   "847583"
+  ],
+  "supporting": [
+   "1017261"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_133",
+  "retrieved": [
+   "840880",
+   "840961",
+   "883475",
+   "888840",
+   "841080"
+  ],
+  "supporting": [
+   "840880"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_134",
+  "retrieved": [
+   "433696",
+   "877411",
+   "432650",
+   "427359",
+   "956014"
+  ],
+  "supporting": [
+   "433696"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_135",
+  "retrieved": [
+   "880162",
+   "1016422",
+   "888625",
+   "983576",
+   "858496"
+  ],
+  "supporting": [
+   "880162"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_136",
+  "retrieved": [
+   "402590",
+   "416760",
+   "886296",
+   "856758",
+   "437346"
+  ],
+  "supporting": [
+   "424941"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_137",
+  "retrieved": [
+   "429689",
+   "427557",
+   "428502",
+   "845278",
+   "959886"
+  ],
+  "supporting": [
+   "428502"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_138",
+  "retrieved": [
+   "404548",
+   "880850",
+   "404807",
+   "425163",
+   "418035"
+  ],
+  "supporting": [
+   "404807"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_139",
+  "retrieved": [
+   "953751",
+   "947278",
+   "891389",
+   "891323",
+   "958788"
+  ],
+  "supporting": [
+   "953751"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_140",
+  "retrieved": [
+   "428434",
+   "428656",
+   "428723",
+   "427576",
+   "426835"
+  ],
+  "supporting": [
+   "428434"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_141",
+  "retrieved": [
+   "845848",
+   "881867",
+   "979273",
+   "892598",
+   "881306"
+  ],
+  "supporting": [
+   "845848"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_142",
+  "retrieved": [
+   "856266",
+   "883400",
+   "883399",
+   "885449",
+   "878161"
+  ],
+  "supporting": [
+   "856266"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_143",
+  "retrieved": [
+   "840901",
+   "840960",
+   "432034",
+   "883367",
+   "951007"
+  ],
+  "supporting": [
+   "840960"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_144",
+  "retrieved": [
+   "879619",
+   "893577",
+   "887206",
+   "860959",
+   "846842"
+  ],
+  "supporting": [
+   "887206"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_145",
+  "retrieved": [
+   "949087",
+   "961247",
+   "952532",
+   "947843",
+   "962243"
+  ],
+  "supporting": [
+   "949087"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_146",
+  "retrieved": [
+   "844863",
+   "862367",
+   "843959",
+   "857727",
+   "862343"
+  ],
+  "supporting": [
+   "862367"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_147",
+  "retrieved": [
+   "411719",
+   "1016122",
+   "401789",
+   "890346",
+   "406692"
+  ],
+  "supporting": [
+   "411719"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_148",
+  "retrieved": [
+   "882031",
+   "955750",
+   "939969",
+   "895879",
+   "896558"
+  ],
+  "supporting": [
+   "939969"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_149",
+  "retrieved": [
+   "844929",
+   "886947",
+   "844865",
+   "844942",
+   "861348"
+  ],
+  "supporting": [
+   "844929"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_150",
+  "retrieved": [
+   "416269",
+   "411797",
+   "408032",
+   "417880",
+   "400535"
+  ],
+  "supporting": [
+   "416269"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_151",
+  "retrieved": [
+   "893743",
+   "893048",
+   "840697",
+   "398233",
+   "407710"
+  ],
+  "supporting": [
+   "893743"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_152",
+  "retrieved": [
+   "1028845",
+   "1030457",
+   "886948",
+   "955281",
+   "884467"
+  ],
+  "supporting": [
+   "1028845"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_153",
+  "retrieved": [
+   "939783",
+   "880629",
+   "1030253",
+   "883644",
+   "843888"
+  ],
+  "supporting": [
+   "939783"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_154",
+  "retrieved": [
+   "858024",
+   "431097",
+   "942962",
+   "436362",
+   "1017361"
+  ],
+  "supporting": [
+   "858024"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_155",
+  "retrieved": [
+   "1029273",
+   "1041603",
+   "944037",
+   "879532",
+   "1029780"
+  ],
+  "supporting": [
+   "879532"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_156",
+  "retrieved": [
+   "842805",
+   "882698",
+   "843409",
+   "842832",
+   "882675"
+  ],
+  "supporting": [
+   "842805"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_157",
+  "retrieved": [
+   "877723",
+   "886500",
+   "1017371",
+   "856390",
+   "856978"
+  ],
+  "supporting": [
+   "877723"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_158",
+  "retrieved": [
+   "886891",
+   "1044935",
+   "980467",
+   "427225",
+   "427557"
+  ],
+  "supporting": [
+   "886891"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_159",
+  "retrieved": [
+   "947926",
+   "889292",
+   "952586",
+   "889290",
+   "984872"
+  ],
+  "supporting": [
+   "889292"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_160",
+  "retrieved": [
+   "881530",
+   "881531",
+   "857215",
+   "857401",
+   "857300"
+  ],
+  "supporting": [
+   "881530"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_161",
+  "retrieved": [
+   "882578",
+   "854959",
+   "886589",
+   "857282",
+   "889274"
+  ],
+  "supporting": [
+   "854959"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_162",
+  "retrieved": [
+   "886640",
+   "956139",
+   "840408",
+   "890963",
+   "960116"
+  ],
+  "supporting": [
+   "886640"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_163",
+  "retrieved": [
+   "886643",
+   "877966",
+   "877738",
+   "982178",
+   "860878"
+  ],
+  "supporting": [
+   "886643"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_164",
+  "retrieved": [
+   "973146",
+   "952982",
+   "940115",
+   "940845",
+   "999358"
+  ],
+  "supporting": [
+   "952982"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_165",
+  "retrieved": [
+   "857024",
+   "857044",
+   "1042828",
+   "854577",
+   "836794"
+  ],
+  "supporting": [
+   "857024"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_166",
+  "retrieved": [
+   "846472",
+   "846806",
+   "887212",
+   "879085",
+   "846840"
+  ],
+  "supporting": [
+   "846472"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_167",
+  "retrieved": [
+   "895286",
+   "843505",
+   "845532",
+   "878789",
+   "837820"
+  ],
+  "supporting": [
+   "843505"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_168",
+  "retrieved": [
+   "942219",
+   "405483",
+   "950335",
+   "942121",
+   "976062"
+  ],
+  "supporting": [
+   "405483"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_169",
+  "retrieved": [
+   "941950",
+   "941938",
+   "945887",
+   "845801",
+   "956669"
+  ],
+  "supporting": [
+   "941950"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_170",
+  "retrieved": [
+   "858522",
+   "858509",
+   "877963",
+   "858497",
+   "858485"
+  ],
+  "supporting": [
+   "858522"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_171",
+  "retrieved": [
+   "1030451",
+   "882004",
+   "940115",
+   "840947",
+   "840913"
+  ],
+  "supporting": [
+   "1030451"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_172",
+  "retrieved": [
+   "836899",
+   "878587",
+   "843130",
+   "862454",
+   "884701"
+  ],
+  "supporting": [
+   "836899"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_173",
+  "retrieved": [
+   "881929",
+   "1029912",
+   "889457",
+   "1030678",
+   "1030684"
+  ],
+  "supporting": [
+   "889457"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_174",
+  "retrieved": [
+   "966061",
+   "947922",
+   "952396",
+   "947937",
+   "858569"
+  ],
+  "supporting": [
+   "947922"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_175",
+  "retrieved": [
+   "422987",
+   "411963",
+   "415844",
+   "399880",
+   "979972"
+  ],
+  "supporting": [
+   "422987"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_176",
+  "retrieved": [
+   "419083",
+   "411817",
+   "857126",
+   "892570",
+   "421806"
+  ],
+  "supporting": [
+   "411817"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_177",
+  "retrieved": [
+   "427122",
+   "427052",
+   "436328",
+   "437559",
+   "878825"
+  ],
+  "supporting": [
+   "427122"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_178",
+  "retrieved": [
+   "898406",
+   "855210",
+   "857456",
+   "838442",
+   "842290"
+  ],
+  "supporting": [
+   "855210"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_179",
+  "retrieved": [
+   "968131",
+   "968136",
+   "968125",
+   "1041973",
+   "878236"
+  ],
+  "supporting": [
+   "968131"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_180",
+  "retrieved": [
+   "844694",
+   "861432",
+   "895406",
+   "861492",
+   "886841"
+  ],
+  "supporting": [
+   "861432"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_181",
+  "retrieved": [
+   "983284",
+   "983250",
+   "959258",
+   "955333",
+   "1042319"
+  ],
+  "supporting": [
+   "983284"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_182",
+  "retrieved": [
+   "429344",
+   "883545",
+   "428172",
+   "886879",
+   "882120"
+  ],
+  "supporting": [
+   "429344"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_183",
+  "retrieved": [
+   "886130",
+   "883931",
+   "421750",
+   "411642",
+   "435263"
+  ],
+  "supporting": [
+   "886130"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_184",
+  "retrieved": [
+   "436290",
+   "877985",
+   "401874",
+   "430937",
+   "427818"
+  ],
+  "supporting": [
+   "436290"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_185",
+  "retrieved": [
+   "877983",
+   "948139",
+   "888175",
+   "1042284",
+   "428386"
+  ],
+  "supporting": [
+   "877983"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_186",
+  "retrieved": [
+   "841204",
+   "968452",
+   "856611",
+   "838097",
+   "942768"
+  ],
+  "supporting": [
+   "841204"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_187",
+  "retrieved": [
+   "895765",
+   "890014",
+   "845034",
+   "1040128",
+   "890093"
+  ],
+  "supporting": [
+   "895765"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_188",
+  "retrieved": [
+   "1031467",
+   "1031061",
+   "940010",
+   "960749",
+   "980918"
+  ],
+  "supporting": [
+   "960749"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_189",
+  "retrieved": [
+   "886188",
+   "878958",
+   "878989",
+   "888599",
+   "1030601"
+  ],
+  "supporting": [
+   "838226"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_190",
+  "retrieved": [
+   "402958",
+   "422483",
+   "396494",
+   "944180",
+   "887050"
+  ],
+  "supporting": [
+   "402958"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_191",
+  "retrieved": [
+   "841350",
+   "939187",
+   "841737",
+   "859815",
+   "841146"
+  ],
+  "supporting": [
+   "841350"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_192",
+  "retrieved": [
+   "859273",
+   "840259",
+   "853822",
+   "885714",
+   "839949"
+  ],
+  "supporting": [
+   "859273"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_193",
+  "retrieved": [
+   "860023",
+   "418595",
+   "845301",
+   "845361",
+   "433895"
+  ],
+  "supporting": [
+   "860023"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_194",
+  "retrieved": [
+   "854613",
+   "878105",
+   "857813",
+   "839846",
+   "856438"
+  ],
+  "supporting": [
+   "854613"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_195",
+  "retrieved": [
+   "1041315",
+   "956224",
+   "968566",
+   "946782",
+   "1039956"
+  ],
+  "supporting": [
+   "1041315"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_196",
+  "retrieved": [
+   "428790",
+   "431869",
+   "895509",
+   "428006",
+   "428040"
+  ],
+  "supporting": [
+   "428790"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_197",
+  "retrieved": [
+   "886867",
+   "839847",
+   "945680",
+   "976868",
+   "959915"
+  ],
+  "supporting": [
+   "839847"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_198",
+  "retrieved": [
+   "949957",
+   "950267",
+   "858452",
+   "895537",
+   "1016205"
+  ],
+  "supporting": [
+   "950267"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_199",
+  "retrieved": [
+   "855475",
+   "881929",
+   "878035",
+   "963368",
+   "887402"
+  ],
+  "supporting": [
+   "881929"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_200",
+  "retrieved": [
+   "425412",
+   "420456",
+   "428883",
+   "423103",
+   "414118"
+  ],
+  "supporting": [
+   "420456"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_201",
+  "retrieved": [
+   "962375",
+   "962323",
+   "962345",
+   "893996",
+   "842662"
+  ],
+  "supporting": [
+   "962375"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_202",
+  "retrieved": [
+   "960243",
+   "841966",
+   "983688",
+   "422093",
+   "889351"
+  ],
+  "supporting": [
+   "960243"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_203",
+  "retrieved": [
+   "840315",
+   "941373",
+   "880523",
+   "897620",
+   "889634"
+  ],
+  "supporting": [
+   "840315"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_204",
+  "retrieved": [
+   "424642",
+   "407359",
+   "404977",
+   "405120",
+   "973110"
+  ],
+  "supporting": [
+   "424642"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_205",
+  "retrieved": [
+   "893985",
+   "411263",
+   "401972",
+   "886450",
+   "884346"
+  ],
+  "supporting": [
+   "418595"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_206",
+  "retrieved": [
+   "1042451",
+   "983355",
+   "956781",
+   "946064",
+   "979610"
+  ],
+  "supporting": [
+   "983355"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_207",
+  "retrieved": [
+   "1030434",
+   "887860",
+   "882787",
+   "878884",
+   "878830"
+  ],
+  "supporting": [
+   "1030434"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_208",
+  "retrieved": [
+   "422260",
+   "422841",
+   "839714",
+   "422054",
+   "398686"
+  ],
+  "supporting": [
+   "422260"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_209",
+  "retrieved": [
+   "886615",
+   "886917",
+   "981885",
+   "941205",
+   "1030519"
+  ],
+  "supporting": [
+   "886615"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_210",
+  "retrieved": [
+   "941640",
+   "941494",
+   "889192",
+   "430135",
+   "854833"
+  ],
+  "supporting": [
+   "430388"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_211",
+  "retrieved": [
+   "958420",
+   "957868",
+   "892538",
+   "1042720",
+   "892551"
+  ],
+  "supporting": [
+   "958420"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_212",
+  "retrieved": [
+   "960420",
+   "940308",
+   "896592",
+   "896584",
+   "1017342"
+  ],
+  "supporting": [
+   "896584"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_213",
+  "retrieved": [
+   "844535",
+   "947322",
+   "878779",
+   "857649",
+   "960141"
+  ],
+  "supporting": [
+   "844535"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_214",
+  "retrieved": [
+   "398493",
+   "411598",
+   "404180",
+   "421978",
+   "421377"
+  ],
+  "supporting": [
+   "398493"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_215",
+  "retrieved": [
+   "837907",
+   "858036",
+   "845238",
+   "940499",
+   "860770"
+  ],
+  "supporting": [
+   "837907"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_216",
+  "retrieved": [
+   "893199",
+   "886306",
+   "882837",
+   "857945",
+   "855996"
+  ],
+  "supporting": [
+   "846707"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_217",
+  "retrieved": [
+   "848209",
+   "846885",
+   "846859",
+   "853801",
+   "842569"
+  ],
+  "supporting": [
+   "846885"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_218",
+  "retrieved": [
+   "952396",
+   "952391",
+   "895946",
+   "1031498",
+   "895940"
+  ],
+  "supporting": [
+   "952396"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_219",
+  "retrieved": [
+   "1015836",
+   "1046808",
+   "951652",
+   "842515",
+   "945538"
+  ],
+  "supporting": [
+   "1015836"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_220",
+  "retrieved": [
+   "425456",
+   "412065",
+   "1043110",
+   "843400",
+   "859499"
+  ],
+  "supporting": [
+   "843400"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_221",
+  "retrieved": [
+   "945416",
+   "957080",
+   "845146",
+   "892735",
+   "887677"
+  ],
+  "supporting": [
+   "957080"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_222",
+  "retrieved": [
+   "843075",
+   "878889",
+   "854245",
+   "958070",
+   "883732"
+  ],
+  "supporting": [
+   "843075"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_223",
+  "retrieved": [
+   "403461",
+   "404691",
+   "402659",
+   "404668",
+   "402080"
+  ],
+  "supporting": [
+   "404668"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_224",
+  "retrieved": [
+   "838547",
+   "404257",
+   "431210",
+   "858485",
+   "958765"
+  ],
+  "supporting": [
+   "838547"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_225",
+  "retrieved": [
+   "955970",
+   "963542",
+   "955985",
+   "877461",
+   "981552"
+  ],
+  "supporting": [
+   "955985"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_226",
+  "retrieved": [
+   "953284",
+   "1017341",
+   "891709",
+   "980918",
+   "886188"
+  ],
+  "supporting": [
+   "953284"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_227",
+  "retrieved": [
+   "398949",
+   "398309",
+   "398547",
+   "855581",
+   "1017502"
+  ],
+  "supporting": [
+   "398309"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_228",
+  "retrieved": [
+   "981525",
+   "846771",
+   "846637",
+   "846867",
+   "846749"
+  ],
+  "supporting": [
+   "846771"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_229",
+  "retrieved": [
+   "843562",
+   "1029042",
+   "892370",
+   "431439",
+   "954573"
+  ],
+  "supporting": [
+   "843562"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_230",
+  "retrieved": [
+   "846778",
+   "857884",
+   "881906",
+   "847084",
+   "853920"
+  ],
+  "supporting": [
+   "846778"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_231",
+  "retrieved": [
+   "859873",
+   "954611",
+   "840742",
+   "951921",
+   "884349"
+  ],
+  "supporting": [
+   "859873"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_232",
+  "retrieved": [
+   "406263",
+   "401296",
+   "886023",
+   "405889",
+   "854346"
+  ],
+  "supporting": [
+   "406263"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_233",
+  "retrieved": [
+   "423204",
+   "415844",
+   "411212",
+   "427663",
+   "424952"
+  ],
+  "supporting": [
+   "411212"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_234",
+  "retrieved": [
+   "893573",
+   "1031105",
+   "897782",
+   "980803",
+   "879619"
+  ],
+  "supporting": [
+   "893573"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_235",
+  "retrieved": [
+   "433895",
+   "891686",
+   "858987",
+   "858988",
+   "419063"
+  ],
+  "supporting": [
+   "433895"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_236",
+  "retrieved": [
+   "1044394",
+   "962399",
+   "1029404",
+   "960266",
+   "422954"
+  ],
+  "supporting": [
+   "1044394"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_237",
+  "retrieved": [
+   "1041327",
+   "847114",
+   "948335",
+   "949324",
+   "847144"
+  ],
+  "supporting": [
+   "847114"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_238",
+  "retrieved": [
+   "889603",
+   "880830",
+   "984372",
+   "841301",
+   "877485"
+  ],
+  "supporting": [
+   "889603"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_239",
+  "retrieved": [
+   "862152",
+   "862274",
+   "862910",
+   "863007",
+   "862740"
+  ],
+  "supporting": [
+   "862152"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_240",
+  "retrieved": [
+   "403489",
+   "886122",
+   "408630",
+   "429330",
+   "879450"
+  ],
+  "supporting": [
+   "403489"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_241",
+  "retrieved": [
+   "837388",
+   "837347",
+   "837382",
+   "837374",
+   "837366"
+  ],
+  "supporting": [
+   "837388"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_242",
+  "retrieved": [
+   "889627",
+   "859499",
+   "859517",
+   "953344",
+   "434892"
+  ],
+  "supporting": [
+   "889627"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_243",
+  "retrieved": [
+   "423144",
+   "411070",
+   "399923",
+   "418482",
+   "416700"
+  ],
+  "supporting": [
+   "411070"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_244",
+  "retrieved": [
+   "431308",
+   "431506",
+   "427788",
+   "896018",
+   "861130"
+  ],
+  "supporting": [
+   "431308"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_245",
+  "retrieved": [
+   "843548",
+   "843497",
+   "891931",
+   "888663",
+   "891473"
+  ],
+  "supporting": [
+   "843548"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_246",
+  "retrieved": [
+   "839759",
+   "841786",
+   "879113",
+   "855383",
+   "886570"
+  ],
+  "supporting": [
+   "839759"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_247",
+  "retrieved": [
+   "431205",
+   "1042224",
+   "431154",
+   "896933",
+   "399622"
+  ],
+  "supporting": [
+   "431154"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_248",
+  "retrieved": [
+   "419168",
+   "419738",
+   "419729",
+   "956224",
+   "968566"
+  ],
+  "supporting": [
+   "419168"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_249",
+  "retrieved": [
+   "942294",
+   "953751",
+   "958788",
+   "963588",
+   "958805"
+  ],
+  "supporting": [
+   "942294"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_250",
+  "retrieved": [
+   "1044138",
+   "980482",
+   "961698",
+   "838548",
+   "859109"
+  ],
+  "supporting": [
+   "1044138"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_251",
+  "retrieved": [
+   "425163",
+   "425172",
+   "407580",
+   "1046661",
+   "425256"
+  ],
+  "supporting": [
+   "425163"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_252",
+  "retrieved": [
+   "837255",
+   "845914",
+   "845777",
+   "884726",
+   "859844"
+  ],
+  "supporting": [
+   "884726"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_253",
+  "retrieved": [
+   "897578",
+   "425638",
+   "887002",
+   "887001",
+   "428400"
+  ],
+  "supporting": [
+   "897578"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_254",
+  "retrieved": [
+   "418035",
+   "418391",
+   "888125",
+   "416430",
+   "881493"
+  ],
+  "supporting": [
+   "418035"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_255",
+  "retrieved": [
+   "854035",
+   "843842",
+   "853936",
+   "840200",
+   "860088"
+  ],
+  "supporting": [
+   "843842"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_256",
+  "retrieved": [
+   "941962",
+   "944180",
+   "836703",
+   "961815",
+   "860312"
+  ],
+  "supporting": [
+   "941962"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_257",
+  "retrieved": [
+   "427941",
+   "427833",
+   "429589",
+   "1031572",
+   "426048"
+  ],
+  "supporting": [
+   "427941"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_258",
+  "retrieved": [
+   "1042135",
+   "943853",
+   "896511",
+   "963751",
+   "1040870"
+  ],
+  "supporting": [
+   "1042135"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_259",
+  "retrieved": [
+   "939117",
+   "954364",
+   "939133",
+   "939129",
+   "949954"
+  ],
+  "supporting": [
+   "954364"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_260",
+  "retrieved": [
+   "880035",
+   "891798",
+   "892570",
+   "861423",
+   "854321"
+  ],
+  "supporting": [
+   "880035"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_261",
+  "retrieved": [
+   "884898",
+   "840747",
+   "417567",
+   "1030272",
+   "844083"
+  ],
+  "supporting": [
+   "841329"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_262",
+  "retrieved": [
+   "888824",
+   "959413",
+   "976786",
+   "1016933",
+   "942253"
+  ],
+  "supporting": [
+   "942253"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_263",
+  "retrieved": [
+   "882464",
+   "843281",
+   "844475",
+   "877642",
+   "838442"
+  ],
+  "supporting": [
+   "882464"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_264",
+  "retrieved": [
+   "436174",
+   "897501",
+   "1047124",
+   "436980",
+   "879060"
+  ],
+  "supporting": [
+   "436174"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_265",
+  "retrieved": [
+   "1041443",
+   "898115",
+   "888663",
+   "954947",
+   "400303"
+  ],
+  "supporting": [
+   "1041443"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_266",
+  "retrieved": [
+   "1041706",
+   "983122",
+   "981799",
+   "952829",
+   "894637"
+  ],
+  "supporting": [
+   "1041706"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_267",
+  "retrieved": [
+   "861347",
+   "887301",
+   "883335",
+   "853932",
+   "943642"
+  ],
+  "supporting": [
+   "861347"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_268",
+  "retrieved": [
+   "886283",
+   "420708",
+   "418070",
+   "422106",
+   "402244"
+  ],
+  "supporting": [
+   "886283"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_269",
+  "retrieved": [
+   "411071",
+   "402994",
+   "407162",
+   "400749",
+   "404318"
+  ],
+  "supporting": [
+   "402994"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_270",
+  "retrieved": [
+   "431565",
+   "837465",
+   "431657",
+   "429894",
+   "429166"
+  ],
+  "supporting": [
+   "431565"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_271",
+  "retrieved": [
+   "980796",
+   "957646",
+   "980791",
+   "966785",
+   "1017444"
+  ],
+  "supporting": [
+   "980796"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_272",
+  "retrieved": [
+   "880015",
+   "846707",
+   "856720",
+   "859020",
+   "878750"
+  ],
+  "supporting": [
+   "880015"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_273",
+  "retrieved": [
+   "877968",
+   "847372",
+   "857785",
+   "948139",
+   "856957"
+  ],
+  "supporting": [
+   "856957"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_274",
+  "retrieved": [
+   "853844",
+   "843926",
+   "878420",
+   "983513",
+   "855996"
+  ],
+  "supporting": [
+   "853844"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_275",
+  "retrieved": [
+   "878252",
+   "839490",
+   "878180",
+   "878242",
+   "893027"
+  ],
+  "supporting": [
+   "878180"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_276",
+  "retrieved": [
+   "844217",
+   "844003",
+   "880726",
+   "843998",
+   "844067"
+  ],
+  "supporting": [
+   "844217"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_277",
+  "retrieved": [
+   "842332",
+   "940706",
+   "895266",
+   "842266",
+   "843193"
+  ],
+  "supporting": [
+   "842332"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_278",
+  "retrieved": [
+   "999657",
+   "960371",
+   "895576",
+   "881287",
+   "960729"
+  ],
+  "supporting": [
+   "999657"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_279",
+  "retrieved": [
+   "981632",
+   "968411",
+   "968426",
+   "1016211",
+   "968136"
+  ],
+  "supporting": [
+   "981632"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_280",
+  "retrieved": [
+   "955405",
+   "860176",
+   "968429",
+   "854285",
+   "953234"
+  ],
+  "supporting": [
+   "955405"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_281",
+  "retrieved": [
+   "958898",
+   "400579",
+   "403824",
+   "953157",
+   "421806"
+  ],
+  "supporting": [
+   "400579"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_282",
+  "retrieved": [
+   "434084",
+   "434892",
+   "886334",
+   "958709",
+   "433469"
+  ],
+  "supporting": [
+   "434084"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_283",
+  "retrieved": [
+   "886117",
+   "883311",
+   "426385",
+   "1042334",
+   "846747"
+  ],
+  "supporting": [
+   "886117"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_284",
+  "retrieved": [
+   "856568",
+   "858204",
+   "973110",
+   "845873",
+   "1043358"
+  ],
+  "supporting": [
+   "856568"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_285",
+  "retrieved": [
+   "860864",
+   "861760",
+   "895735",
+   "1017057",
+   "861024"
+  ],
+  "supporting": [
+   "860864"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_286",
+  "retrieved": [
+   "939081",
+   "437559",
+   "437612",
+   "437578",
+   "412561"
+  ],
+  "supporting": [
+   "437559"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_287",
+  "retrieved": [
+   "982042",
+   "860312",
+   "883347",
+   "844735",
+   "893189"
+  ],
+  "supporting": [
+   "982042"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_288",
+  "retrieved": [
+   "846491",
+   "953010",
+   "968303",
+   "859454",
+   "953001"
+  ],
+  "supporting": [
+   "846491"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_289",
+  "retrieved": [
+   "885474",
+   "879399",
+   "1029715",
+   "966171",
+   "857032"
+  ],
+  "supporting": [
+   "879399"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_290",
+  "retrieved": [
+   "882829",
+   "888511",
+   "882797",
+   "882813",
+   "842344"
+  ],
+  "supporting": [
+   "882829"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_291",
+  "retrieved": [
+   "884780",
+   "844808",
+   "854763",
+   "887710",
+   "879080"
+  ],
+  "supporting": [
+   "844808"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_292",
+  "retrieved": [
+   "857172",
+   "847076",
+   "415743",
+   "883563",
+   "847127"
+  ],
+  "supporting": [
+   "847076"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_293",
+  "retrieved": [
+   "1031167",
+   "881287",
+   "893342",
+   "942073",
+   "888879"
+  ],
+  "supporting": [
+   "1031167"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_294",
+  "retrieved": [
+   "427576",
+   "429478",
+   "430133",
+   "429975",
+   "428723"
+  ],
+  "supporting": [
+   "428656"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_295",
+  "retrieved": [
+   "426701",
+   "838049",
+   "979972",
+   "426794",
+   "973110"
+  ],
+  "supporting": [
+   "838049"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_296",
+  "retrieved": [
+   "955402",
+   "947632",
+   "855287",
+   "962947",
+   "411704"
+  ],
+  "supporting": [
+   "955402"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_297",
+  "retrieved": [
+   "857174",
+   "844083",
+   "879611",
+   "883700",
+   "887622"
+  ],
+  "supporting": [
+   "857174"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_298",
+  "retrieved": [
+   "861272",
+   "888232",
+   "861250",
+   "858911",
+   "882166"
+  ],
+  "supporting": [
+   "839687"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_299",
+  "retrieved": [
+   "843396",
+   "838342",
+   "944139",
+   "1030080",
+   "1030076"
+  ],
+  "supporting": [
+   "843396"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ }
+]

@@ -14,3 +14,4 @@ gazcomp(31B 증류 NER+RE),linearrag-new-gazcomp-llm,1,1,gazcomp,data/finlaw_ko/
 "HippoRAG2 (4B 그래프, 사건번호 지움)",graphrag-4bnocase-fix,0,1,,,,,그래프에서 사건번호 엔티티를 지운 대조(scripts/law/l1_nocase.py)
 comp + 사건번호 규칙 (검색만),linearrag-explore-compcase,0,1,comp,,,,"검색만(results/track_02/p1_retrieval/law_{폴더}_{집합}.json), 사건 부호 data/law_ko/case_codes.json"
 compsp + 사건번호 규칙 (검색만),linearrag-explore-compspcase,0,1,compsp,,,,"검색만(results/track_02/p1_retrieval/law_{폴더}_{집합}.json), 사건 부호 data/law_ko/case_codes.json"
+compsp + 조각 몫 나눔,linearrag-new-compsp-piecewt,1,1,compsp,,,,"compsp + 질의 조각의 출발 점수 1/k (가설 2 판정 조건, scripts/linkfix/run_piecewt.py)"

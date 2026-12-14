@@ -1,4 +1,4 @@
-"""H4: dense 가중치(pnw) 스윕 분석 (2026-10-18, admin R@5, 검색만).
+"""문단 가중 계수(dense 가중치, pnw) 스윕 분석 (2026-10-18, admin R@5, 검색만). 원고 41단계부터 부록 A 제4절의 탐색 분석(39·40단계까지의 H4).
 
 입력(2026-12-12부터, 공유 문서 132절): 한 스레드 계수 시험(scripts/admin2/a11_seq_sweep.py 출력, pnw 별 문항 상위 5개)
   - admin full·hard(새 다중 도약 집합 312·87문항): results/track_02/pnw_sweep_admin2_seq1/{추출}[_prf]_admin2_{full|hard}.json
@@ -11,7 +11,7 @@
 - 질문 엔티티가 없어 밀집 검색으로 대체된 문항 수, pnw 0에서 시작 벡터가 비어 전역 PageRank가 된 문항 수
 다중 비교 보정 없음.
 
-원고 대응(원고 39단계 번호, 2026-12-12): <표 26>의 최고 계수·①·③ 열, <그림 4>. 계수별 R@5 곡선(single·full·hard)은 원고 28단계까지 부록 F에 실었고, 29단계부터는 원고에 싣지 않아 이 스크립트의 출력이 원자료이다. 2026-10-28 가설 재정의로 H5의 주 근거(대 Vanilla 검정·판정표는 h5_tests.py).
+원고 대응(원고 41단계 번호, 2026-12-14): 부록 A <표 41>(39·40단계 제4장 <표 26>)의 최고 계수·①·③ 열, 부록 A <그림 4>. 2026-12-14 연결 규칙 보정 뒤 값(README 11절). 계수별 R@5 곡선(single·full·hard)은 원고 28단계까지 부록 F에 실었고, 29단계부터는 원고에 싣지 않아 이 스크립트의 출력이 원자료이다. 2026-10-28 가설 재정의로 H5의 주 근거(대 Vanilla 검정·판정표는 h5_tests.py).
 
 실행: python analysis/pnw_sweep.py
 """
@@ -70,7 +70,7 @@ def cell(a, b):
 def report(prf):
     tag = "PRF(문장) 켬" if prf else "PRF 끔"
     vanilla = {d: rate(load("Vanilla RAG", d)) for d in SETS}
-    print(f"\n# H4: dense 가중치 스윕 — {tag} (R@5)\n")
+    print(f"\n# 문단 가중 계수 스윕(부록 A 제4절) — {tag} (R@5)\n")
     best_tbl = []
     for x, name in NAMES.items():
         S, meta = load_sweep(x, prf)
@@ -112,10 +112,13 @@ def report(prf):
 
 
 # 확인용 GPT-Acc 점(◆ 조건: 31B, QA_SYS, 출력 한도 2,000, gpt-4o). 한 스레드 계수 시험의 full 최고 계수(scripts/admin2/a12_seq_answers.py h4,
-# results/track_02/admin2_seq1/h4_peaks.json)와 기본값 0.05. 0.05 점도 계수 시험의 상위 5로 응답을 다시 생성했다(공유 문서 128.6-2)
+# results/track_02/admin2_seq1/h4_peaks.json)와 기본값 0.05.
+# 2026-12-14(연결 규칙 보정 뒤, 공유 문서 140.3-(3)): 최고 계수는 comp 0.1(0.1·0.2 동률), 4B 증류 사전 2.0으로 바뀌었다(보정 전 1.0·0.7).
+# 0.05 점은 계수 시험의 상위 5가 아니라 기본 설정으로 다시 검색한 주 실행(<표 19>의 기본 행)의 답이다. 계수 시험의 0.05 상위 5와는
+# comp admin full 에서 한 문항(adm2_092, 본문이 같은 두 문단의 5위 순서)이 달라 R@5 가 0.718(주 실행) 대 0.721(계수 시험)이다(공유 문서 147.1-11)
 CONFIRM = {
-    "comp": {"0.05": "linearrag-new-comp-sweepseq1-pnw0.05", "1.0": "linearrag-new-comp-sweepseq1-pnw1.0"},
-    "4B 증류": {"0.05": "linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.05", "0.7": "linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.7"},
+    "comp": {"0.05": "linearrag-new-comp-sweepseq1-pnw0.05", "0.1": "linearrag-new-comp-sweepseq1-pnw0.1"},
+    "4B 증류": {"0.05": "linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.05", "2.0": "linearrag-new-gazcomp-llm4b-sweepseq1-pnw2.0"},
 }
 # admin single 의 저장된 기본 행(◆ 시스템의 결과, 4스레드 검색): 4B 증류의 single 칸이 기준에 따라 판정이 갈리므로 함께 보인다(공유 문서 130.3-3)
 STORED_BASE = {"comp": "comp", "4B 증류": "gazcomp(4B 증류 NER+RE)"}
@@ -123,7 +126,7 @@ STORED_BASE = {"comp": "comp", "4B 증류": "gazcomp(4B 증류 NER+RE)"}
 
 def confirm():
     """확인용 점의 GPT-Acc: 0.05 대비 정확 McNemar. 최고점은 full R@5 를 보고 고른 점이다."""
-    print("\n# H4 확인용 GPT-Acc (◆ 조건, PRF 끔)\n")
+    print("\n# 최고점의 정답률 확인 GPT-Acc (◆ 조건, PRF 끔)\n")
     print("| 추출 | pnw | single | full | hard | single 대 0.05 | full 대 0.05 | hard 대 0.05 |")
     print("|:--|--:|--:|--:|--:|:--|:--|:--|")
     res_all = {}

@@ -6,12 +6,12 @@
   <표 23> H3 (가) 사전 출처 대응쌍: gazcomp(PMI) 대 4B·31B 증류 사전
   <표 24> H3 (나) 집합별 최고 호출 0회 후보(nnp·noun·comp·gazcomp(PMI) 가운데 GPT-Acc 최고) 대 LLM 방식 4개, GPT-Acc
   구축 LLM 규모(원고에서 빠진 표, 본문은 제4장 제3절 4항): 4B 대 31B (증류 사전, HippoRAG2 그래프)
-  부록 A <표 41> H4 관련(본문은 제4장 제5절 제2항): 검색 조정 6개 구성 대 comp (다중 도약 R@5)
-  부록 A <표 40>의 single 대 comp 열(R@5 값은 <표 42>): 검색 조정 6개 구성 대 comp (단일 도약 R@5)
+  부록 A 제3절 본문(39·40단계 부록 A <표 41>): 검색 조정 6개 구성 대 comp (다중 도약 R@5)
+  부록 A 제3절의 single 대 comp(R@5 값은 부록 A <표 40>): 검색 조정 6개 구성 대 comp (단일 도약 R@5)
 
-표 번호는 원고 39단계 번호(2026-12-12). noun 대 nnp는 H1의 보조 비교로 판정에 쓰지 않음(H1 판정은 h1_vanilla_tests.py, 코퍼스마다 0.05/2).
+표 번호는 원고 41단계 번호(2026-12-14). 값은 연결 규칙 보정 뒤(README 11절). noun 대 nnp는 H1의 보조 비교로 판정에 쓰지 않음(H1 판정은 h1_vanilla_tests.py, 코퍼스마다 0.05/2).
 행정문서 다중 도약(admin full·hard)은 새 집합(312·87문항, 2026-12-12)이다.
-판정 유의수준: H4 관련(부록 A <표 41>) 0.05 (보정 없음), H3 (가) 0.05 (보정 없음, 제3장 제5절).
+판정 유의수준: 검색 조정 구성 대 comp(부록 A 제3절) 0.05 (보정 없음), H3 (가) 0.05 (보정 없음, 제3장 제5절).
 표의 "b/c"는 A만 맞힌 문항 수 / B만 맞힌 문항 수, 차이는 A − B (%p)와 95% 신뢰구간.
 
 실행: python analysis/hypothesis_tests.py
@@ -76,10 +76,10 @@ def main():
 
     configs = ["comp +dense0.5 +PRF(문장)", "comp +dense0.5", "comp +dense1.0",
                "comp +dense0.5 +PRF(문서)", "comp +dense1.0 +PRF(문서)", "comp +dense1.0 +PRF(문장)"]
-    print("\n## 부록 A <표 41> H4 관련(본문은 제4장 제5절 제2항): 검색 조정 구성 대 comp (R@5)")
+    print("\n## 부록 A 제3절 본문(39·40단계 부록 A <표 41>): 검색 조정 구성 대 comp (R@5)")
     for c in configs:
         table(c, c, "comp", [(d, "r5") for d in ADMIN])
-    print("\n## 부록 A <표 40>의 single 대 comp 열(R@5 값은 <표 42>): 단일 도약 R@5, 검색 조정 구성 대 comp")
+    print("\n## 부록 A 제3절의 single 대 comp(R@5 값은 부록 A <표 40>): 단일 도약 R@5, 검색 조정 구성 대 comp")
     for c in configs:
         table(c, c, "comp", [("admin_single", "r5")])
 

@@ -1,4 +1,5 @@
-"""통합 결과표(RESULTS.md, 원고 28단계까지의 부록 B)의 41개 시스템 행 (× 4개 집합의 GPT-Acc·R@5·Contain) 재생성. 탐색 조건 10행은 integrated_table.py.
+"""통합 결과표(RESULTS.md, 원고 28단계까지의 부록 B)의 17개 시스템 행 (× 4개 집합의 GPT-Acc·R@5·Contain) 재생성. 탐색 조건 6행은 integrated_table.py.
+2026-12-14: 연결 규칙 보정 뒤 다시 내지 않은 24개 시스템을 뺐다(README 11절). 보정 뒤 LinearRAG 행의 기준값은 이 저장소 결과에서 센 값(회귀 점검).
 
 문항별 결과에서 지표를 다시 계산하고, analysis/reference/appendix_b.csv(논문 수록값)와 비교한다.
 불일치가 있으면 종료 코드 1.

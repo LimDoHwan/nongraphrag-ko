@@ -2,44 +2,44 @@
  {
   "id": "sgl_0",
   "retrieved": [
-   "980929",
    "891649",
-   "954941",
+   "980929",
    "842542",
-   "892550"
+   "954941",
+   "954903"
   ],
   "supporting": [
    "980929"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_1",
   "retrieved": [
    "842038",
-   "422696",
+   "879108",
+   "845527",
    "1042160",
-   "855732",
-   "879611"
+   "879113"
   ],
   "supporting": [
    "842038"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_2",
@@ -47,188 +47,188 @@
    "959955",
    "941494",
    "941533",
-   "854717",
-   "855742"
+   "941640",
+   "946729"
   ],
   "supporting": [
    "941494"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_3",
   "retrieved": [
-   "961630",
    "898402",
-   "951978",
+   "961630",
    "1016238",
+   "951978",
    "961643"
   ],
   "supporting": [
    "898402"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_4",
   "retrieved": [
    "966072",
    "968452",
-   "423028",
    "889457",
-   "1030678"
+   "1030678",
+   "1030684"
   ],
   "supporting": [
    "968452"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_5",
   "retrieved": [
-   "960465",
-   "896953",
    "844634",
-   "951104",
-   "844292"
+   "960465",
+   "891774",
+   "896953",
+   "893027"
   ],
   "supporting": [
    "960465"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_6",
   "retrieved": [
    "884170",
-   "1030225",
+   "845556",
    "884161",
-   "857172",
-   "845556"
+   "1030225",
+   "857172"
   ],
   "supporting": [
    "884170"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_7",
   "retrieved": [
    "879980",
    "860972",
-   "889861",
-   "955334",
-   "860941"
+   "861673",
+   "860941",
+   "860926"
   ],
   "supporting": [
    "846724"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_8",
   "retrieved": [
    "880066",
    "877405",
+   "880061",
    "883907",
-   "883824",
-   "880061"
+   "883824"
   ],
   "supporting": [
    "880066"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_9",
   "retrieved": [
    "424642",
    "407359",
-   "1031110",
-   "424876",
-   "404977"
+   "405120",
+   "404977",
+   "1031110"
   ],
   "supporting": [
    "407359"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_10",
   "retrieved": [
    "880756",
    "880631",
-   "886552",
    "878154",
-   "888446"
+   "886552",
+   "837928"
   ],
   "supporting": [
    "880756"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_11",
@@ -243,76 +243,76 @@
    "939889"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_12",
   "retrieved": [
    "416611",
    "886041",
+   "437420",
    "856798",
-   "861931",
-   "419936"
+   "861931"
   ],
   "supporting": [
    "886041"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_13",
   "retrieved": [
+   "955799",
    "960691",
    "430399",
-   "955799",
-   "430374",
-   "437412"
+   "947913",
+   "430374"
   ],
   "supporting": [
    "955799"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_14",
   "retrieved": [
-   "877485",
    "896412",
-   "861153",
-   "861161",
-   "884904"
+   "877485",
+   "857813",
+   "856650",
+   "861153"
   ],
   "supporting": [
    "857813"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_15",
@@ -327,55 +327,55 @@
    "1016796"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_16",
   "retrieved": [
-   "855551",
    "838136",
+   "855551",
    "840371",
-   "893182",
-   "886410"
+   "854822",
+   "892570"
   ],
   "supporting": [
    "855551"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_17",
   "retrieved": [
-   "896588",
    "885758",
+   "896588",
    "879700",
-   "1017536",
-   "894078"
+   "885693",
+   "1017536"
   ],
   "supporting": [
    "885758"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_18",
@@ -383,20 +383,20 @@
    "430442",
    "430426",
    "885819",
-   "426865",
-   "957080"
+   "861648",
+   "426865"
   ],
   "supporting": [
    "430442"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_19",
@@ -404,48 +404,48 @@
    "858033",
    "1043205",
    "939105",
-   "421199",
-   "955154"
+   "955154",
+   "943900"
   ],
   "supporting": [
    "858033"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_20",
   "retrieved": [
    "843409",
-   "882698",
-   "886578",
-   "854558",
-   "843988"
+   "861757",
+   "877724",
+   "842628",
+   "842832"
   ],
   "supporting": [
    "861757"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_21",
   "retrieved": [
-   "858956",
    "877744",
-   "857737",
+   "858956",
+   "860852",
    "847021",
    "973110"
   ],
@@ -453,62 +453,62 @@
    "877744"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_22",
   "retrieved": [
    "885380",
-   "854553",
    "839631",
-   "843211",
-   "1028910"
+   "854553",
+   "967948",
+   "886208"
   ],
   "supporting": [
    "885380"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_23",
   "retrieved": [
    "894367",
-   "882945",
    "891908",
-   "837162",
-   "961408"
+   "882945",
+   "846369",
+   "858663"
   ],
   "supporting": [
    "858663"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_24",
   "retrieved": [
+   "856889",
    "892356",
    "882646",
-   "856889",
    "847960",
    "892534"
   ],
@@ -516,40 +516,40 @@
    "856889"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_25",
   "retrieved": [
    "839992",
    "839944",
-   "843526",
-   "896268",
-   "999077"
+   "889610",
+   "1030207",
+   "886208"
   ],
   "supporting": [
    "839944"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_26",
   "retrieved": [
-   "432565",
    "432551",
+   "432565",
    "430914",
    "854365",
    "854363"
@@ -558,41 +558,41 @@
    "854365"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_27",
   "retrieved": [
    "862262",
    "860925",
+   "1017549",
    "887138",
-   "945725",
-   "885895"
+   "880072"
   ],
   "supporting": [
    "860925"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_28",
   "retrieved": [
    "944204",
-   "948968",
    "896235",
+   "948968",
    "1040043",
    "855078"
   ],
@@ -600,160 +600,160 @@
    "944204"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_29",
   "retrieved": [
    "436715",
+   "1028909",
    "419919",
-   "886428",
-   "842047",
+   "436722",
    "421530"
   ],
   "supporting": [
    "883649"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_30",
   "retrieved": [
    "894196",
    "859627",
-   "848092",
    "859610",
+   "848092",
    "862554"
   ],
   "supporting": [
    "894196"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_31",
   "retrieved": [
    "1029479",
+   "1030105",
+   "430969",
    "1016147",
-   "978105",
-   "845945",
-   "417241"
+   "886380"
   ],
   "supporting": [
    "1029479"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_32",
   "retrieved": [
    "999644",
-   "1016067",
    "956781",
-   "420317",
-   "895668"
+   "1016067",
+   "1030842",
+   "420317"
   ],
   "supporting": [
    "999644"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_33",
   "retrieved": [
    "959664",
-   "1017682",
    "981470",
-   "940927",
-   "1029753"
+   "1017682",
+   "420786",
+   "945904"
   ],
   "supporting": [
    "1017682"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_34",
   "retrieved": [
-   "855842",
-   "879316",
    "882897",
+   "855842",
    "838221",
-   "856817"
+   "879316",
+   "838212"
   ],
   "supporting": [
    "855842"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_35",
   "retrieved": [
    "1017466",
-   "940563",
-   "432715",
-   "856438",
-   "880278"
+   "421854",
+   "1029994",
+   "862100",
+   "953234"
   ],
   "supporting": [
    "421854"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_36",
@@ -762,67 +762,67 @@
    "886147",
    "434713",
    "939133",
-   "430744"
+   "847891"
   ],
   "supporting": [
    "434799"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_37",
   "retrieved": [
+   "897739",
    "956240",
-   "896642",
-   "838118",
    "960465",
-   "893182"
+   "956634",
+   "896642"
   ],
   "supporting": [
    "897739"
   ],
   "prediction": null,
-  "prediction_withheld": true,
-  "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": true,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
- },
- {
-  "id": "sgl_38",
-  "retrieved": [
-   "407773",
-   "398173",
-   "999107",
-   "945646",
-   "881453"
-  ],
-  "supporting": [
-   "407773"
-  ],
-  "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_38",
+  "retrieved": [
+   "407773",
+   "999107",
+   "398173",
+   "877476",
+   "945646"
+  ],
+  "supporting": [
+   "407773"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_39",
   "retrieved": [
-   "861325",
    "860970",
+   "861325",
    "860977",
    "889929",
    "968106"
@@ -831,118 +831,118 @@
    "860970"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_40",
   "retrieved": [
-   "429169",
    "892673",
    "862836",
-   "861841",
-   "893048"
+   "429169",
+   "893022",
+   "434176"
   ],
   "supporting": [
    "862836"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_41",
   "retrieved": [
    "894622",
    "894638",
+   "950397",
    "1042301",
-   "959853",
-   "431369"
+   "941803"
   ],
   "supporting": [
    "894638"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_42",
   "retrieved": [
-   "881368",
    "881344",
+   "881368",
    "402946",
-   "877738",
-   "857115"
+   "857115",
+   "856083"
   ],
   "supporting": [
    "881344"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_43",
   "retrieved": [
    "896692",
-   "405096",
-   "421408",
-   "415986",
-   "408251"
+   "845361",
+   "435962",
+   "408251",
+   "973143"
   ],
   "supporting": [
    "896692"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_44",
   "retrieved": [
    "859134",
+   "837802",
    "1028943",
    "859060",
-   "859119",
-   "837802"
+   "859119"
   ],
   "supporting": [
    "859060"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_45",
@@ -957,13 +957,13 @@
    "896592"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_46",
@@ -971,125 +971,125 @@
    "840780",
    "879217",
    "847525",
-   "847507",
-   "943849"
+   "841235",
+   "844114"
   ],
   "supporting": [
    "840780"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_47",
   "retrieved": [
-   "882787",
    "885895",
-   "879370",
+   "846007",
+   "838144",
    "1031027",
-   "1042282"
+   "879530"
   ],
   "supporting": [
    "885895"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_48",
   "retrieved": [
    "880068",
    "888125",
+   "979972",
    "973110",
-   "885684",
-   "955957"
+   "942571"
   ],
   "supporting": [
    "880068"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_49",
   "retrieved": [
-   "879585",
    "858598",
+   "879585",
    "879592",
-   "854404",
-   "1030392"
+   "893567",
+   "855625"
   ],
   "supporting": [
    "879585"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_50",
   "retrieved": [
    "1031083",
+   "431569",
    "967192",
    "407138",
-   "877435",
-   "942908"
+   "939850"
   ],
   "supporting": [
    "431569"
   ],
   "prediction": null,
-  "prediction_withheld": true,
-  "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "판정 캐시(gpt-4o-2024-08-06)"
- },
- {
-  "id": "sgl_51",
-  "retrieved": [
-   "945600",
-   "882031",
-   "959635",
-   "950335",
-   "877774"
-  ],
-  "supporting": [
-   "945600"
-  ],
-  "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_51",
+  "retrieved": [
+   "945600",
+   "959635",
+   "877774",
+   "1030972",
+   "951527"
+  ],
+  "supporting": [
+   "945600"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_52",
@@ -1104,13 +1104,13 @@
    "967098"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_53",
@@ -1118,20 +1118,20 @@
    "1017003",
    "1017013",
    "940743",
-   "846444",
-   "947456"
+   "947456",
+   "846444"
   ],
   "supporting": [
    "1017003"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_54",
@@ -1139,83 +1139,83 @@
    "886331",
    "962924",
    "855303",
-   "1030474",
-   "424882"
+   "854343",
+   "1030474"
   ],
   "supporting": [
    "886331"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_55",
   "retrieved": [
-   "857953",
    "841016",
+   "857953",
+   "844292",
    "885475",
-   "1016453",
-   "882431"
+   "879530"
   ],
   "supporting": [
    "841016"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_56",
   "retrieved": [
    "437372",
-   "419666",
-   "402032",
-   "428676",
-   "428482"
+   "428642",
+   "427343",
+   "428482",
+   "428352"
   ],
   "supporting": [
    "427343"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_57",
   "retrieved": [
    "888448",
    "1030448",
-   "1030434",
    "939551",
-   "883076"
+   "1030434",
+   "897313"
   ],
   "supporting": [
    "888448"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_58",
@@ -1223,419 +1223,419 @@
    "406887",
    "415926",
    "407572",
-   "405540",
+   "420541",
    "415898"
   ],
   "supporting": [
    "406887"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_59",
   "retrieved": [
    "1030021",
+   "893848",
    "846988",
    "882414",
-   "847015",
-   "940225"
+   "1030006"
   ],
   "supporting": [
    "847015"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
-  "r5": 1,
-  "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_60",
   "retrieved": [
    "1041327",
+   "949324",
    "886181",
    "886180",
-   "949324",
-   "947099"
+   "862454"
   ],
   "supporting": [
    "1041327"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_61",
   "retrieved": [
-   "1015765",
    "889799",
+   "1015765",
    "956125",
-   "960320",
-   "963211"
+   "976255",
+   "1030650"
   ],
   "supporting": [
    "956125"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_62",
   "retrieved": [
    "840851",
    "860317",
-   "840826",
    "1030513",
-   "1030515"
+   "1030515",
+   "840826"
   ],
   "supporting": [
    "840851"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_63",
   "retrieved": [
    "985363",
    "877495",
-   "979972",
+   "1042301",
    "436625",
-   "891409"
+   "889799"
   ],
   "supporting": [
    "985363"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_64",
   "retrieved": [
    "433214",
-   "408145",
    "845281",
-   "431720",
-   "1029344"
+   "408145",
+   "403816",
+   "431720"
   ],
   "supporting": [
    "408145"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_65",
   "retrieved": [
+   "858954",
    "893199",
    "862262",
-   "858954",
-   "885956",
-   "886291"
+   "436834",
+   "856474"
   ],
   "supporting": [
    "858954"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_66",
   "retrieved": [
    "885150",
    "841447",
-   "1017267",
-   "860580",
-   "844052"
+   "981885",
+   "844052",
+   "860580"
   ],
   "supporting": [
    "841447"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_67",
   "retrieved": [
    "839364",
-   "892716",
    "856445",
-   "884740",
-   "844675"
+   "1030431",
+   "1030432",
+   "884740"
   ],
   "supporting": [
    "856445"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_68",
   "retrieved": [
    "894408",
-   "1031498",
-   "944269",
    "892317",
-   "1031102"
+   "1031498",
+   "895972",
+   "944269"
   ],
   "supporting": [
    "894408"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_69",
   "retrieved": [
+   "422681",
    "424349",
+   "896692",
    "886122",
-   "411736",
-   "399617",
-   "420434"
+   "402743"
   ],
   "supporting": [
    "429682"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_70",
   "retrieved": [
    "885569",
-   "985219",
+   "1017299",
+   "1017296",
    "854634",
-   "985231",
-   "885752"
+   "985219"
   ],
   "supporting": [
    "885569"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_71",
   "retrieved": [
    "968451",
    "845153",
-   "887732",
-   "893723",
-   "949085"
+   "897147",
+   "1017188",
+   "887732"
   ],
   "supporting": [
    "968451"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_72",
   "retrieved": [
    "401921",
    "976089",
-   "404257",
+   "420569",
    "422847",
-   "426794"
+   "404257"
   ],
   "supporting": [
    "420569"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_73",
   "retrieved": [
-   "896588",
+   "847891",
+   "860941",
+   "882756",
    "879014",
-   "859994",
-   "886552",
-   "862720"
+   "886552"
   ],
   "supporting": [
    "847891"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_74",
   "retrieved": [
    "430777",
-   "883076",
-   "881244",
-   "401789",
-   "433353"
+   "960187",
+   "1030334",
+   "883938",
+   "883927"
   ],
   "supporting": [
    "430777"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_75",
   "retrieved": [
-   "1016444",
    "897923",
-   "885829",
+   "1016444",
+   "896058",
    "958069",
-   "938917"
+   "958031"
   ],
   "supporting": [
    "1016444"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_76",
   "retrieved": [
    "886867",
-   "883393",
    "846035",
-   "886522",
-   "880162"
+   "883393",
+   "893607",
+   "886522"
   ],
   "supporting": [
    "883393"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_77",
   "retrieved": [
    "427709",
-   "886173",
    "431993",
    "877500",
+   "886173",
    "437066"
   ],
   "supporting": [
    "427709"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_78",
@@ -1644,26 +1644,26 @@
    "1016186",
    "943007",
    "857646",
-   "880994"
+   "955302"
   ],
   "supporting": [
    "423487"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_79",
   "retrieved": [
    "1030330",
-   "856891",
    "1028875",
+   "856891",
    "1042343",
    "958124"
   ],
@@ -1671,118 +1671,118 @@
    "1028875"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": true,
-  "gpt4o": true,
+  "contain": false,
+  "gpt4o": false,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_80",
   "retrieved": [
-   "859913",
    "960306",
-   "890014",
+   "859913",
    "896018",
+   "890014",
    "960344"
   ],
   "supporting": [
    "890014"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_81",
   "retrieved": [
    "945887",
-   "431463",
    "839442",
-   "892373",
-   "940657"
+   "431463",
+   "897568",
+   "892373"
   ],
   "supporting": [
    "945887"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_82",
   "retrieved": [
    "856834",
-   "838296",
    "856797",
-   "895041",
-   "859696"
+   "838296",
+   "859696",
+   "895041"
   ],
   "supporting": [
    "856834"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_83",
   "retrieved": [
    "968206",
    "432961",
-   "415729",
-   "398398",
+   "879176",
+   "890695",
    "431720"
   ],
   "supporting": [
    "432961"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_84",
   "retrieved": [
    "883407",
    "838450",
-   "847946",
    "1017264",
-   "886148"
+   "886148",
+   "878597"
   ],
   "supporting": [
    "883407"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_85",
@@ -1797,13 +1797,13 @@
    "419134"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_86",
@@ -1811,104 +1811,104 @@
    "855581",
    "840569",
    "962265",
-   "858485",
-   "423642"
+   "955985",
+   "858485"
   ],
   "supporting": [
    "855581"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_87",
   "retrieved": [
-   "436195",
    "877504",
    "889834",
-   "429169",
-   "1044196"
+   "436195",
+   "433843",
+   "431742"
   ],
   "supporting": [
    "889834"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_88",
   "retrieved": [
    "854404",
+   "954744",
    "846885",
-   "963542",
-   "426286",
-   "960691"
+   "942768",
+   "982042"
   ],
   "supporting": [
    "854404"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_89",
   "retrieved": [
    "940712",
-   "431377",
-   "434705",
+   "432888",
    "940049",
-   "434061"
+   "434061",
+   "838745"
   ],
   "supporting": [
    "940712"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_90",
   "retrieved": [
    "942455",
    "891077",
-   "890589",
    "883930",
-   "939832"
+   "939832",
+   "955827"
   ],
   "supporting": [
    "942455"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_91",
@@ -1923,19 +1923,19 @@
    "886507"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_92",
   "retrieved": [
-   "859438",
    "437648",
+   "859438",
    "430937",
    "1042007",
    "430857"
@@ -1944,13 +1944,13 @@
    "859438"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_93",
@@ -1958,20 +1958,20 @@
    "1017267",
    "885147",
    "841164",
-   "846857",
-   "859835"
+   "842064",
+   "1016186"
   ],
   "supporting": [
    "1017267"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_94",
@@ -1986,55 +1986,55 @@
    "1030938"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_95",
   "retrieved": [
-   "947858",
    "947435",
    "1017198",
    "1017199",
+   "947858",
    "947358"
   ],
   "supporting": [
    "1017198"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_96",
   "retrieved": [
    "886179",
    "880042",
-   "945992",
-   "859392",
-   "887054"
+   "878664",
+   "882078",
+   "945992"
   ],
   "supporting": [
    "886179"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_97",
@@ -2043,271 +2043,271 @@
    "886701",
    "878352",
    "424931",
-   "854571"
+   "857786"
   ],
   "supporting": [
    "857749"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_98",
   "retrieved": [
+   "837882",
    "882937",
-   "939909",
-   "976694",
    "847860",
-   "949630"
+   "940437",
+   "939909"
   ],
   "supporting": [
    "847860"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_99",
   "retrieved": [
+   "950834",
    "945779",
    "942122",
    "1040406",
-   "943559",
-   "950810"
+   "943559"
   ],
   "supporting": [
    "945779"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_100",
   "retrieved": [
-   "1016689",
-   "976535",
-   "950397",
+   "943470",
    "889928",
-   "960640"
+   "842225",
+   "956703",
+   "896195"
   ],
   "supporting": [
    "889928"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_101",
   "retrieved": [
+   "859461",
    "1030434",
-   "883076",
-   "880853",
-   "398482",
-   "846363"
+   "846363",
+   "861153",
+   "435804"
   ],
   "supporting": [
    "859461"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "판정 캐시(gpt-4o-2024-08-06)"
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_102",
   "retrieved": [
    "839742",
    "839710",
-   "1030225",
-   "858746",
-   "432249"
+   "879213",
+   "857010",
+   "839763"
   ],
   "supporting": [
    "839742"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_103",
   "retrieved": [
    "420373",
    "432844",
+   "431316",
    "431341",
-   "435392",
-   "431316"
+   "420383"
   ],
   "supporting": [
    "434115"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_104",
   "retrieved": [
    "959718",
+   "1046898",
+   "1046900",
    "1043866",
-   "959707",
-   "981533",
-   "890839"
+   "959707"
   ],
   "supporting": [
    "1046898"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_105",
   "retrieved": [
    "958781",
-   "959642",
-   "949954",
    "943572",
+   "949954",
+   "959642",
    "1031364"
   ],
   "supporting": [
    "959642"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_106",
   "retrieved": [
+   "837498",
+   "881788",
    "888120",
    "431795",
-   "885634",
-   "895705",
-   "883300"
+   "887944"
   ],
   "supporting": [
    "837498"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_107",
   "retrieved": [
    "959955",
+   "951354",
+   "1042816",
    "960294",
-   "998354",
-   "854717",
-   "855742"
+   "854717"
   ],
   "supporting": [
    "951354"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_108",
   "retrieved": [
    "839364",
    "838825",
-   "843526",
-   "857187",
-   "967031"
+   "940129",
+   "839590",
+   "839436"
   ],
   "supporting": [
    "838825"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_109",
   "retrieved": [
    "947922",
-   "947953",
    "947937",
+   "947953",
    "947559",
-   "893259"
+   "957646"
   ],
   "supporting": [
    "954231"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_110",
@@ -2315,69 +2315,69 @@
    "882402",
    "882557",
    "897665",
-   "843526",
-   "846912"
+   "853777",
+   "846833"
   ],
   "supporting": [
    "882402"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_111",
   "retrieved": [
    "1017263",
    "1031151",
-   "885438",
    "884433",
-   "882083"
+   "877453",
+   "885438"
   ],
   "supporting": [
    "1017263"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_112",
   "retrieved": [
    "402868",
-   "428043",
-   "422136",
    "427305",
-   "419666"
+   "946729",
+   "428043",
+   "430020"
   ],
   "supporting": [
    "402868"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_113",
   "retrieved": [
    "886772",
+   "895450",
    "431665",
-   "892533",
    "428400",
    "1029489"
   ],
@@ -2385,160 +2385,160 @@
    "886772"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_114",
   "retrieved": [
    "838245",
    "844911",
-   "877432",
-   "433353",
-   "883026"
+   "838257",
+   "838262",
+   "877432"
   ],
   "supporting": [
    "844911"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_115",
   "retrieved": [
    "1017600",
    "1046878",
-   "980702",
    "431463",
+   "980702",
    "949759"
   ],
   "supporting": [
    "1017600"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_116",
   "retrieved": [
-   "844808",
-   "844494",
-   "860052",
    "857610",
-   "1030953"
+   "844494",
+   "985200",
+   "860052",
+   "985206"
   ],
   "supporting": [
    "857610"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_117",
   "retrieved": [
-   "844292",
    "860972",
    "860926",
-   "860941",
-   "844634"
+   "844292",
+   "844634",
+   "860941"
   ],
   "supporting": [
    "860926"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_118",
   "retrieved": [
    "981885",
-   "944011",
    "886145",
-   "941685",
-   "895985"
+   "959915",
+   "895985",
+   "944011"
   ],
   "supporting": [
    "941685"
   ],
   "prediction": null,
-  "prediction_withheld": true,
-  "finish_reason": "stop",
-  "contain": true,
-  "gpt4o": true,
-  "r5": 1,
-  "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
- },
- {
-  "id": "sgl_119",
-  "retrieved": [
-   "939557",
-   "999101",
-   "948642",
-   "953284",
-   "1017341"
-  ],
-  "supporting": [
-   "945923"
-  ],
-  "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "판정 캐시(gpt-4o-2024-08-06)"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_119",
+  "retrieved": [
+   "939557",
+   "1029686",
+   "961519",
+   "948642",
+   "953284"
+  ],
+  "supporting": [
+   "945923"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": false,
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_120",
   "retrieved": [
-   "968349",
-   "890026",
    "1031323",
+   "968349",
    "985464",
-   "895611"
+   "890026",
+   "859171"
   ],
   "supporting": [
    "985464"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_121",
@@ -2547,187 +2547,187 @@
    "398493",
    "406734",
    "398269",
-   "424351"
+   "402323"
   ],
   "supporting": [
    "420669"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_122",
   "retrieved": [
    "898580",
    "858507",
+   "898608",
    "842963",
-   "954867",
    "968420"
   ],
   "supporting": [
    "898580"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": true,
+  "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_123",
   "retrieved": [
-   "885649",
    "857105",
+   "885649",
+   "885747",
    "861658",
-   "885756",
-   "885667"
+   "885756"
   ],
   "supporting": [
    "885756"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_124",
   "retrieved": [
    "1016016",
    "889610",
+   "843671",
    "1029344",
-   "959642",
    "1015846"
   ],
   "supporting": [
    "843671"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_125",
   "retrieved": [
-   "892311",
-   "425694",
-   "999316",
+   "942886",
+   "1040367",
+   "968035",
    "1046636",
-   "895671"
+   "892311"
   ],
   "supporting": [
    "942886"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_126",
   "retrieved": [
-   "848255",
-   "841636",
    "882575",
-   "844730",
-   "893522"
+   "884822",
+   "886313",
+   "886312",
+   "942073"
   ],
   "supporting": [
    "882575"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_127",
   "retrieved": [
    "880645",
-   "845317",
+   "422483",
    "955436",
-   "898021",
-   "887262"
+   "845317",
+   "952421"
   ],
   "supporting": [
    "880645"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_128",
   "retrieved": [
    "889645",
-   "437707",
+   "843210",
    "1029367",
-   "897886",
-   "436445"
+   "877710",
+   "897886"
   ],
   "supporting": [
    "889645"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_129",
   "retrieved": [
-   "897923",
    "960754",
-   "948347",
+   "897923",
+   "1031200",
    "948342",
-   "985211"
+   "948347"
   ],
   "supporting": [
    "945990"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_130",
@@ -2736,61 +2736,61 @@
    "404977",
    "1042433",
    "886876",
-   "398493"
+   "878880"
   ],
   "supporting": [
    "397952"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_131",
   "retrieved": [
+   "417146",
    "839364",
    "879592",
    "896916",
-   "417146",
-   "881823"
+   "891498"
   ],
   "supporting": [
    "417146"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_132",
   "retrieved": [
    "1017261",
+   "857444",
    "847583",
    "1030182",
-   "430473",
-   "857813"
+   "430473"
   ],
   "supporting": [
    "1017261"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_133",
@@ -2798,167 +2798,167 @@
    "840880",
    "840961",
    "883475",
-   "941268",
+   "888840",
    "841080"
   ],
   "supporting": [
    "840880"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_134",
   "retrieved": [
    "433696",
    "877411",
+   "432650",
    "427359",
-   "398363",
-   "426846"
+   "431307"
   ],
   "supporting": [
    "433696"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_135",
   "retrieved": [
    "880162",
+   "1016422",
    "888625",
    "858496",
-   "983576",
-   "1016422"
+   "983576"
   ],
   "supporting": [
    "880162"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_136",
   "retrieved": [
-   "886296",
    "402590",
-   "844942",
    "416760",
-   "856745"
+   "886296",
+   "856758",
+   "437346"
   ],
   "supporting": [
    "424941"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_137",
   "retrieved": [
    "429689",
-   "897124",
    "427557",
-   "432027",
-   "842542"
+   "428502",
+   "845278",
+   "959886"
   ],
   "supporting": [
    "428502"
   ],
   "prediction": null,
-  "prediction_withheld": true,
-  "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
- },
- {
-  "id": "sgl_138",
-  "retrieved": [
-   "404807",
-   "425163",
-   "418035",
-   "407580",
-   "886992"
-  ],
-  "supporting": [
-   "404807"
-  ],
-  "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_138",
+  "retrieved": [
+   "404548",
+   "880850",
+   "404807",
+   "425163",
+   "418035"
+  ],
+  "supporting": [
+   "404807"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_139",
   "retrieved": [
    "953751",
-   "891389",
    "947278",
-   "958805",
+   "891389",
+   "891323",
    "958788"
   ],
   "supporting": [
    "953751"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_140",
   "retrieved": [
    "428434",
-   "859999",
-   "420456",
+   "428656",
+   "428723",
    "427576",
-   "428656"
+   "426835"
   ],
   "supporting": [
    "428434"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_141",
@@ -2973,13 +2973,13 @@
    "845848"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_142",
@@ -2987,188 +2987,188 @@
    "856266",
    "883400",
    "883399",
-   "847671",
-   "885449"
+   "885449",
+   "878161"
   ],
   "supporting": [
    "856266"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_143",
   "retrieved": [
-   "840960",
    "840901",
+   "840960",
    "432034",
-   "1016689",
+   "891082",
    "951007"
   ],
   "supporting": [
    "840960"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_144",
   "retrieved": [
+   "879619",
    "893577",
    "887206",
-   "879619",
-   "847021",
-   "837873"
+   "860959",
+   "846842"
   ],
   "supporting": [
    "887206"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_145",
   "retrieved": [
    "949087",
    "961247",
-   "950305",
-   "428352",
-   "985464"
+   "952532",
+   "947843",
+   "962243"
   ],
   "supporting": [
    "949087"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_146",
   "retrieved": [
    "844863",
    "862367",
+   "843959",
    "857727",
-   "1029535",
-   "843959"
+   "862343"
   ],
   "supporting": [
    "862367"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_147",
   "retrieved": [
-   "1016122",
    "411719",
+   "1016122",
    "401789",
-   "858279",
-   "956788"
+   "890346",
+   "884346"
   ],
   "supporting": [
    "411719"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_148",
   "retrieved": [
    "882031",
    "955750",
-   "939585",
+   "895879",
    "939969",
-   "960640"
+   "884762"
   ],
   "supporting": [
    "939969"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_149",
   "retrieved": [
-   "886947",
    "844929",
+   "886947",
    "844865",
    "844942",
-   "406115"
+   "861348"
   ],
   "supporting": [
    "844929"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_150",
   "retrieved": [
    "416269",
-   "417880",
+   "408032",
+   "411797",
    "400535",
-   "398674",
-   "417278"
+   "417880"
   ],
   "supporting": [
    "416269"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_151",
@@ -3176,41 +3176,41 @@
    "893743",
    "893048",
    "840697",
-   "407710",
-   "878807"
+   "398233",
+   "407710"
   ],
   "supporting": [
    "893743"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_152",
   "retrieved": [
-   "886948",
    "1028845",
-   "412296",
-   "884239",
+   "1030457",
+   "886948",
+   "955281",
    "854505"
   ],
   "supporting": [
    "1028845"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_153",
@@ -3219,103 +3219,103 @@
    "880629",
    "1030253",
    "883644",
-   "887627"
+   "843888"
   ],
   "supporting": [
    "939783"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_154",
   "retrieved": [
    "858024",
-   "879954",
+   "950441",
    "942962",
    "436362",
-   "431097"
+   "879954"
   ],
   "supporting": [
    "858024"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_155",
   "retrieved": [
    "1029273",
-   "1029780",
-   "1030105",
-   "947511",
-   "1041603"
+   "1041603",
+   "944037",
+   "879532",
+   "1029780"
   ],
   "supporting": [
    "879532"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_156",
   "retrieved": [
    "842805",
-   "854558",
    "882698",
-   "841894",
-   "889614"
+   "843409",
+   "842832",
+   "882675"
   ],
   "supporting": [
    "842805"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_157",
   "retrieved": [
-   "1017371",
-   "856390",
    "877723",
    "886500",
-   "856990"
+   "1017371",
+   "856390",
+   "856978"
   ],
   "supporting": [
    "877723"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_158",
@@ -3330,139 +3330,139 @@
    "886891"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_159",
   "retrieved": [
+   "947926",
    "889292",
    "952586",
    "889290",
-   "947926",
    "984872"
   ],
   "supporting": [
    "889292"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_160",
   "retrieved": [
-   "885120",
    "881530",
    "881531",
    "857215",
-   "857401"
+   "857401",
+   "857300"
   ],
   "supporting": [
    "881530"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_161",
   "retrieved": [
    "882578",
    "854959",
-   "854914",
-   "878147",
-   "886589"
+   "886589",
+   "857282",
+   "889274"
   ],
   "supporting": [
    "854959"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_162",
   "retrieved": [
-   "890963",
-   "420003",
-   "884243",
    "886640",
-   "958532"
+   "956139",
+   "840408",
+   "890963",
+   "420003"
   ],
   "supporting": [
    "886640"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_163",
   "retrieved": [
    "886643",
    "877966",
-   "847387",
+   "1029042",
    "982178",
-   "1029042"
+   "860878"
   ],
   "supporting": [
    "886643"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_164",
   "retrieved": [
-   "952982",
    "973146",
-   "947602",
+   "952982",
+   "940115",
    "940845",
-   "1030779"
+   "999358"
   ],
   "supporting": [
    "952982"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_165",
@@ -3470,83 +3470,83 @@
    "857024",
    "857044",
    "1042828",
-   "888676",
-   "1030452"
+   "854577",
+   "836794"
   ],
   "supporting": [
    "857024"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_166",
   "retrieved": [
-   "887212",
    "846472",
    "846806",
-   "1030207",
-   "892958"
+   "887212",
+   "879085",
+   "846840"
   ],
   "supporting": [
    "846472"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_167",
   "retrieved": [
    "895286",
    "843505",
-   "878789",
    "845532",
+   "878789",
    "837820"
   ],
   "supporting": [
    "843505"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_168",
   "retrieved": [
    "942219",
    "405483",
-   "434666",
-   "895755",
-   "976062"
+   "950335",
+   "942121",
+   "895755"
   ],
   "supporting": [
    "405483"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_169",
@@ -3554,89 +3554,89 @@
    "941950",
    "941938",
    "945887",
-   "968117",
-   "845801"
+   "845801",
+   "956669"
   ],
   "supporting": [
    "941950"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_170",
   "retrieved": [
    "858522",
+   "858509",
    "877963",
-   "854123",
-   "892958",
-   "847387"
+   "858497",
+   "858485"
   ],
   "supporting": [
    "858522"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_171",
   "retrieved": [
-   "882004",
    "1030451",
-   "840913",
-   "847689",
-   "854875"
+   "882004",
+   "940115",
+   "840947",
+   "840913"
   ],
   "supporting": [
    "1030451"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_172",
   "retrieved": [
-   "859867",
    "836899",
-   "888125",
-   "883840",
-   "844699"
+   "878587",
+   "843130",
+   "862454",
+   "884701"
   ],
   "supporting": [
    "836899"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_173",
   "retrieved": [
-   "1029912",
    "881929",
+   "1029912",
    "889457",
    "1030678",
    "1030684"
@@ -3645,160 +3645,160 @@
    "889457"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_174",
   "retrieved": [
    "966061",
    "947922",
-   "947937",
    "952396",
-   "888879"
+   "947937",
+   "858569"
   ],
   "supporting": [
    "947922"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_175",
   "retrieved": [
-   "411963",
    "422987",
+   "411963",
    "415844",
-   "398562",
-   "968711"
+   "399880",
+   "979972"
   ],
   "supporting": [
    "422987"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_176",
   "retrieved": [
    "419083",
    "411817",
-   "892570",
-   "420328",
-   "420317"
+   "857126",
+   "421806",
+   "892570"
   ],
   "supporting": [
    "411817"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_177",
   "retrieved": [
    "427122",
-   "840960",
    "427052",
-   "857929",
-   "436328"
+   "436328",
+   "437559",
+   "878825"
   ],
   "supporting": [
    "427122"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_178",
   "retrieved": [
    "898406",
    "855210",
-   "836844",
-   "405731",
-   "838442"
+   "857456",
+   "838442",
+   "842290"
   ],
   "supporting": [
    "855210"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_179",
   "retrieved": [
    "968131",
+   "968136",
+   "968125",
    "1041973",
-   "947020",
-   "895790",
    "860245"
   ],
   "supporting": [
    "968131"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_180",
   "retrieved": [
+   "844694",
    "861432",
    "895406",
-   "861214",
-   "844694",
+   "861492",
    "886841"
   ],
   "supporting": [
    "861432"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_181",
@@ -3807,334 +3807,334 @@
    "983250",
    "959258",
    "955333",
-   "999544"
+   "1042319"
   ],
   "supporting": [
    "983284"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_182",
   "retrieved": [
    "429344",
-   "428172",
    "883545",
-   "882120",
-   "947753"
+   "428172",
+   "886879",
+   "882120"
   ],
   "supporting": [
    "429344"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_183",
   "retrieved": [
    "886130",
    "421750",
+   "435263",
    "408368",
-   "417241",
-   "883931"
+   "417241"
   ],
   "supporting": [
    "886130"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_184",
   "retrieved": [
    "436290",
    "877985",
+   "401874",
    "430937",
-   "895450",
-   "1030225"
+   "427818"
   ],
   "supporting": [
    "436290"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_185",
   "retrieved": [
-   "948139",
    "877983",
-   "998317",
+   "948139",
+   "888175",
    "1042284",
-   "897124"
+   "428386"
   ],
   "supporting": [
    "877983"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_186",
   "retrieved": [
    "841204",
    "968452",
-   "417186",
+   "856611",
    "838097",
-   "423028"
+   "942768"
   ],
   "supporting": [
    "841204"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_187",
   "retrieved": [
    "895765",
-   "950335",
-   "888931",
-   "944139",
-   "960319"
+   "890014",
+   "845034",
+   "940752",
+   "938948"
   ],
   "supporting": [
    "895765"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_188",
   "retrieved": [
    "1031467",
-   "957840",
-   "955985",
-   "980918",
-   "1031061"
+   "1031061",
+   "940010",
+   "960749",
+   "980918"
   ],
   "supporting": [
    "960749"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_189",
   "retrieved": [
    "886188",
    "878958",
-   "859608",
-   "887565",
-   "883607"
+   "878989",
+   "888599",
+   "1030601"
   ],
   "supporting": [
    "838226"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "판정 캐시(gpt-4o-2024-08-06)"
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_190",
   "retrieved": [
+   "402958",
    "422483",
    "396494",
-   "846038",
-   "979065",
-   "407572"
+   "944180",
+   "887050"
   ],
   "supporting": [
    "402958"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_191",
   "retrieved": [
-   "1017066",
-   "856745",
+   "841350",
+   "939187",
    "841737",
    "973110",
-   "858744"
+   "841146"
   ],
   "supporting": [
    "841350"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_192",
   "retrieved": [
-   "840259",
    "859273",
-   "853822",
+   "840259",
    "885714",
+   "853822",
    "839949"
   ],
   "supporting": [
    "859273"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_193",
   "retrieved": [
    "860023",
    "418595",
-   "893742",
-   "845361",
+   "845301",
+   "433895",
    "401972"
   ],
   "supporting": [
    "860023"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_194",
   "retrieved": [
-   "878105",
    "854613",
-   "861867",
+   "878105",
    "839846",
-   "856438"
+   "856438",
+   "857813"
   ],
   "supporting": [
    "854613"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_195",
   "retrieved": [
    "1041315",
-   "946782",
    "956224",
    "968566",
-   "1028836"
+   "946782",
+   "1039956"
   ],
   "supporting": [
    "1041315"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_196",
   "retrieved": [
    "428790",
-   "428006",
    "431869",
-   "1029344",
-   "895509"
+   "895509",
+   "428006",
+   "428809"
   ],
   "supporting": [
    "428790"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_197",
@@ -4142,62 +4142,62 @@
    "886867",
    "839847",
    "945680",
-   "939352",
-   "879087"
+   "976868",
+   "959915"
   ],
   "supporting": [
    "839847"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_198",
   "retrieved": [
    "949957",
    "950267",
+   "858452",
    "895537",
-   "1016205",
-   "954466"
+   "1016205"
   ],
   "supporting": [
    "950267"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_199",
   "retrieved": [
    "855475",
+   "881929",
    "956166",
-   "843075",
-   "878889",
-   "955330"
+   "878035",
+   "963368"
   ],
   "supporting": [
    "881929"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_200",
@@ -4205,20 +4205,20 @@
    "425412",
    "420456",
    "428883",
-   "980918",
-   "423103"
+   "423103",
+   "414118"
   ],
   "supporting": [
    "420456"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_201",
@@ -4226,41 +4226,41 @@
    "962375",
    "962323",
    "962345",
-   "1030225",
-   "842662"
+   "842662",
+   "893996"
   ],
   "supporting": [
    "962375"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_202",
   "retrieved": [
    "960243",
    "841966",
-   "889351",
    "422093",
-   "406224"
+   "406224",
+   "983688"
   ],
   "supporting": [
    "960243"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_203",
@@ -4268,20 +4268,20 @@
    "840315",
    "941373",
    "897620",
-   "957787",
+   "880523",
    "889634"
   ],
   "supporting": [
    "840315"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_204",
@@ -4289,20 +4289,20 @@
    "424642",
    "407359",
    "404977",
-   "973110",
-   "420328"
+   "405120",
+   "973110"
   ],
   "supporting": [
    "424642"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_205",
@@ -4310,167 +4310,167 @@
    "893985",
    "411263",
    "401972",
-   "884346",
-   "848218"
+   "886450",
+   "884346"
   ],
   "supporting": [
    "418595"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_206",
   "retrieved": [
-   "983355",
    "1042451",
+   "983355",
+   "956781",
    "946064",
-   "947987",
-   "956781"
+   "979610"
   ],
   "supporting": [
    "983355"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_207",
   "retrieved": [
    "1030434",
    "887860",
+   "882787",
    "878884",
-   "878830",
-   "857187"
+   "878830"
   ],
   "supporting": [
    "1030434"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_208",
   "retrieved": [
-   "422841",
    "422260",
-   "854397",
+   "422841",
+   "839714",
    "422054",
-   "854662"
+   "398686"
   ],
   "supporting": [
    "422260"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_209",
   "retrieved": [
    "886615",
-   "861565",
-   "896272",
-   "968117",
-   "894025"
+   "886917",
+   "981885",
+   "941205",
+   "1030519"
   ],
   "supporting": [
    "886615"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_210",
   "retrieved": [
-   "403056",
    "941640",
-   "416487",
-   "402530",
-   "963825"
+   "941494",
+   "889192",
+   "430135",
+   "854833"
   ],
   "supporting": [
    "430388"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "판정 캐시(gpt-4o-2024-08-06)"
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_211",
   "retrieved": [
-   "892551",
-   "1042720",
    "958420",
-   "954948",
-   "957868"
+   "957868",
+   "892538",
+   "1042720",
+   "892551"
   ],
   "supporting": [
    "958420"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_212",
   "retrieved": [
-   "940308",
    "960420",
+   "940308",
    "896592",
-   "940824",
-   "896584"
+   "896584",
+   "1017342"
   ],
   "supporting": [
    "896584"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_213",
@@ -4478,20 +4478,20 @@
    "844535",
    "947322",
    "878779",
-   "421231",
+   "857649",
    "960141"
   ],
   "supporting": [
    "844535"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_214",
@@ -4499,83 +4499,83 @@
    "398493",
    "411598",
    "404180",
-   "421377",
-   "402081"
+   "421978",
+   "421377"
   ],
   "supporting": [
    "398493"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_215",
   "retrieved": [
-   "858036",
    "837907",
-   "860770",
+   "858036",
+   "940499",
    "845238",
-   "940499"
+   "860770"
   ],
   "supporting": [
    "837907"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_216",
   "retrieved": [
    "893199",
    "886306",
-   "855996",
-   "883179",
-   "846707"
+   "882837",
+   "857945",
+   "855996"
   ],
   "supporting": [
    "846707"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
-  "gpt4o": true,
-  "r5": 1,
-  "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "gpt4o": false,
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_217",
   "retrieved": [
-   "846885",
    "848209",
+   "846885",
    "846859",
    "853801",
-   "1031575"
+   "842569"
   ],
   "supporting": [
    "846885"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_218",
@@ -4583,20 +4583,20 @@
    "952396",
    "952391",
    "895946",
-   "967179",
-   "951696"
+   "1031498",
+   "895940"
   ],
   "supporting": [
    "952396"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_219",
@@ -4611,20 +4611,20 @@
    "1015836"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_220",
   "retrieved": [
    "425456",
-   "1043110",
    "412065",
+   "1043110",
    "843400",
    "859499"
   ],
@@ -4632,118 +4632,118 @@
    "843400"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_221",
   "retrieved": [
-   "959774",
-   "892735",
    "945416",
-   "958974",
-   "845146"
+   "957080",
+   "845146",
+   "892735",
+   "887677"
   ],
   "supporting": [
    "957080"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
+  "contain": true,
   "gpt4o": true,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_222",
   "retrieved": [
    "843075",
    "878889",
-   "966287",
-   "953284",
-   "1017341"
+   "854245",
+   "958070",
+   "855475"
   ],
   "supporting": [
    "843075"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_223",
   "retrieved": [
-   "402659",
    "403461",
    "404691",
-   "885021",
-   "404668"
+   "402659",
+   "404668",
+   "883410"
   ],
   "supporting": [
    "404668"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_224",
   "retrieved": [
    "838547",
+   "404257",
    "431210",
-   "402032",
-   "419666",
+   "858485",
    "426140"
   ],
   "supporting": [
    "838547"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_225",
   "retrieved": [
    "955970",
    "963542",
-   "957632",
-   "401739",
-   "976535"
+   "877461",
+   "955985",
+   "981552"
   ],
   "supporting": [
    "955985"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_226",
@@ -4758,55 +4758,55 @@
    "953284"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_227",
   "retrieved": [
    "398949",
-   "1017502",
-   "425245",
-   "401505",
-   "398309"
+   "398309",
+   "398547",
+   "855581",
+   "1017502"
   ],
   "supporting": [
    "398309"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_228",
   "retrieved": [
+   "981525",
    "846771",
-   "846867",
    "846637",
-   "846749",
-   "846785"
+   "846867",
+   "846749"
   ],
   "supporting": [
    "846771"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_229",
@@ -4815,26 +4815,26 @@
    "431439",
    "1029042",
    "841761",
-   "860916"
+   "954573"
   ],
   "supporting": [
    "843562"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
+  "contain": true,
+  "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_230",
   "retrieved": [
    "846778",
    "857884",
-   "861874",
+   "881906",
    "847084",
    "853920"
   ],
@@ -4842,13 +4842,13 @@
    "846778"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_231",
@@ -4856,146 +4856,146 @@
    "859873",
    "954611",
    "840742",
-   "1030434",
-   "951921"
+   "951921",
+   "884349"
   ],
   "supporting": [
    "859873"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_232",
   "retrieved": [
    "406263",
+   "401296",
    "886023",
    "399811",
-   "405889",
    "854346"
   ],
   "supporting": [
    "406263"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_233",
   "retrieved": [
    "423204",
-   "411212",
    "415844",
-   "424952",
-   "404290"
+   "411212",
+   "427663",
+   "424952"
   ],
   "supporting": [
    "411212"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_234",
   "retrieved": [
    "893573",
-   "879619",
-   "980803",
    "1031105",
-   "897782"
+   "897782",
+   "879619",
+   "980803"
   ],
   "supporting": [
    "893573"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_235",
   "retrieved": [
    "433895",
+   "891686",
    "858987",
    "858988",
-   "422756",
-   "430388"
+   "422756"
   ],
   "supporting": [
    "433895"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_236",
   "retrieved": [
-   "422954",
    "1044394",
    "962399",
-   "946978",
-   "424400"
+   "1029404",
+   "960266",
+   "422954"
   ],
   "supporting": [
    "1044394"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_237",
   "retrieved": [
-   "847114",
    "1041327",
+   "847114",
+   "948335",
    "949324",
-   "957810",
-   "946560"
+   "847144"
   ],
   "supporting": [
    "847114"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_238",
@@ -5010,139 +5010,139 @@
    "889603"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_239",
   "retrieved": [
    "862152",
-   "863007",
    "862274",
-   "861757",
-   "883416"
+   "862910",
+   "863007",
+   "862776"
   ],
   "supporting": [
    "862152"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_240",
   "retrieved": [
    "403489",
    "886122",
-   "429330",
    "408630",
+   "429330",
    "879450"
   ],
   "supporting": [
    "403489"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_241",
   "retrieved": [
    "837388",
-   "433473",
+   "837347",
    "837382",
-   "837366",
-   "855676"
+   "837374",
+   "837366"
   ],
   "supporting": [
    "837388"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_242",
   "retrieved": [
    "889627",
-   "953344",
    "859499",
    "859517",
+   "953344",
    "434892"
   ],
   "supporting": [
    "889627"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_243",
   "retrieved": [
    "423144",
    "411070",
-   "416700",
-   "957911",
-   "399923"
+   "399923",
+   "418482",
+   "878974"
   ],
   "supporting": [
    "411070"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_244",
   "retrieved": [
-   "955334",
    "431308",
    "431506",
-   "1016312",
-   "402073"
+   "427788",
+   "896018",
+   "861130"
   ],
   "supporting": [
    "431308"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_245",
@@ -5157,13 +5157,13 @@
    "843548"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_246",
@@ -5171,20 +5171,20 @@
    "839759",
    "841786",
    "879113",
-   "435178",
-   "855383"
+   "855383",
+   "854673"
   ],
   "supporting": [
    "839759"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_247",
@@ -5199,97 +5199,97 @@
    "431154"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_248",
   "retrieved": [
    "419168",
    "419738",
-   "1030495",
    "419729",
+   "861418",
    "855401"
   ],
   "supporting": [
    "419168"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_249",
   "retrieved": [
    "942294",
    "953751",
+   "958788",
    "963588",
-   "860350",
-   "860169"
+   "958805"
   ],
   "supporting": [
    "942294"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_250",
   "retrieved": [
    "1044138",
    "980482",
-   "838548",
    "961698",
-   "878905"
+   "838548",
+   "859109"
   ],
   "supporting": [
    "1044138"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_251",
   "retrieved": [
    "425163",
+   "425172",
    "407580",
    "1046661",
-   "425172",
-   "418391"
+   "886992"
   ],
   "supporting": [
    "425163"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_252",
@@ -5298,61 +5298,61 @@
    "845914",
    "845777",
    "884726",
-   "837221"
+   "859844"
   ],
   "supporting": [
    "884726"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_253",
   "retrieved": [
-   "425638",
    "897578",
-   "888780",
-   "844942",
-   "883208"
+   "425638",
+   "887002",
+   "887001",
+   "888780"
   ],
   "supporting": [
    "897578"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_254",
   "retrieved": [
+   "418035",
    "418391",
    "888125",
-   "418035",
    "416430",
-   "407580"
+   "884701"
   ],
   "supporting": [
    "418035"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_255",
@@ -5360,20 +5360,20 @@
    "854035",
    "843842",
    "853936",
-   "842279",
-   "844808"
+   "840200",
+   "860088"
   ],
   "supporting": [
    "843842"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_256",
@@ -5381,83 +5381,83 @@
    "941962",
    "944180",
    "836703",
-   "883076",
-   "1016453"
+   "860312",
+   "961815"
   ],
   "supporting": [
    "941962"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_257",
   "retrieved": [
    "427941",
    "427833",
-   "884606",
-   "426149",
-   "429589"
+   "1031572",
+   "429589",
+   "426048"
   ],
   "supporting": [
    "427941"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_258",
   "retrieved": [
    "1042135",
    "943853",
-   "960091",
-   "1041828",
-   "1040870"
+   "896511",
+   "963751",
+   "960091"
   ],
   "supporting": [
    "1042135"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_259",
   "retrieved": [
    "954364",
    "939117",
+   "939129",
    "939133",
-   "946525",
-   "1044138"
+   "949954"
   ],
   "supporting": [
    "954364"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_260",
@@ -5465,62 +5465,62 @@
    "880035",
    "891798",
    "892570",
-   "430688",
-   "886062"
+   "861423",
+   "854321"
   ],
   "supporting": [
    "880035"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_261",
   "retrieved": [
    "884898",
-   "1030272",
-   "844083",
+   "840747",
    "417567",
-   "840747"
+   "1030272",
+   "844083"
   ],
   "supporting": [
    "841329"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_262",
   "retrieved": [
    "888824",
-   "952748",
-   "861108",
    "959413",
-   "955985"
+   "976786",
+   "1016933",
+   "952748"
   ],
   "supporting": [
    "942253"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_263",
@@ -5528,146 +5528,146 @@
    "882464",
    "843281",
    "877642",
-   "1030225",
-   "967098"
+   "844475",
+   "838442"
   ],
   "supporting": [
    "882464"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_264",
   "retrieved": [
-   "897501",
    "436174",
+   "897501",
    "1047124",
    "436980",
-   "879060"
+   "968658"
   ],
   "supporting": [
    "436174"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_265",
   "retrieved": [
    "1041443",
    "898115",
-   "947338",
    "888663",
-   "954947"
+   "954947",
+   "888620"
   ],
   "supporting": [
    "1041443"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_266",
   "retrieved": [
-   "983122",
    "1041706",
+   "983122",
+   "981799",
    "952829",
-   "894637",
-   "889014"
+   "894637"
   ],
   "supporting": [
    "1041706"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_267",
   "retrieved": [
    "861347",
-   "943642",
-   "853932",
    "887301",
-   "883335"
+   "883335",
+   "943642",
+   "853932"
   ],
   "supporting": [
    "861347"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_268",
   "retrieved": [
+   "886283",
    "420708",
    "418070",
-   "402244",
    "422106",
-   "423747"
+   "402244"
   ],
   "supporting": [
    "886283"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": false,
-  "r5": 0,
-  "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_269",
   "retrieved": [
    "411071",
    "402994",
-   "1031131",
-   "408325",
-   "407162"
+   "407162",
+   "400749",
+   "404318"
   ],
   "supporting": [
    "402994"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_270",
@@ -5682,55 +5682,55 @@
    "431565"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_271",
   "retrieved": [
    "980796",
-   "976868",
-   "951312",
+   "957646",
    "980791",
-   "422260"
+   "966785",
+   "1017444"
   ],
   "supporting": [
    "980796"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
+  "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "판정 캐시(gpt-4o-2024-08-06)"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_272",
   "retrieved": [
    "880015",
    "846707",
-   "959233",
-   "854245",
-   "860023"
+   "856720",
+   "859020",
+   "859123"
   ],
   "supporting": [
    "880015"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_273",
@@ -5745,34 +5745,34 @@
    "856957"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_274",
   "retrieved": [
    "853844",
+   "843926",
    "878420",
-   "854287",
-   "888701",
-   "858008"
+   "855996",
+   "888701"
   ],
   "supporting": [
    "853844"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_275",
@@ -5780,111 +5780,111 @@
    "878252",
    "839490",
    "878180",
-   "959105",
-   "840133"
+   "878242",
+   "893027"
   ],
   "supporting": [
    "878180"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_276",
   "retrieved": [
    "844217",
+   "844003",
+   "880726",
    "843998",
-   "844067",
-   "844200",
-   "844339"
+   "844067"
   ],
   "supporting": [
    "844217"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_277",
   "retrieved": [
-   "895266",
-   "940706",
    "842332",
-   "973110",
-   "894414"
+   "940706",
+   "895266",
+   "842266",
+   "843193"
   ],
   "supporting": [
    "842332"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_278",
   "retrieved": [
    "999657",
-   "984699",
    "960371",
-   "942073",
-   "960729"
+   "895576",
+   "881287",
+   "984699"
   ],
   "supporting": [
    "999657"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_279",
   "retrieved": [
    "981632",
-   "1016211",
    "968411",
    "968426",
+   "1016211",
    "968136"
   ],
   "supporting": [
    "981632"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_280",
   "retrieved": [
-   "860176",
    "955405",
-   "953234",
+   "860176",
+   "968429",
    "854285",
    "979817"
   ],
@@ -5892,76 +5892,76 @@
    "955405"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_281",
   "retrieved": [
-   "403824",
-   "947683",
-   "954903",
    "958898",
-   "400579"
+   "400579",
+   "403824",
+   "953157",
+   "421806"
   ],
   "supporting": [
    "400579"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_282",
   "retrieved": [
-   "886334",
    "434084",
-   "897768",
-   "959352",
-   "434892"
+   "434892",
+   "886334",
+   "958709",
+   "433469"
   ],
   "supporting": [
    "434084"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_283",
   "retrieved": [
-   "1042334",
    "886117",
    "883311",
    "426385",
-   "880174"
+   "1042334",
+   "846747"
   ],
   "supporting": [
    "886117"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_284",
@@ -5969,83 +5969,83 @@
    "856568",
    "858204",
    "973110",
-   "838413",
-   "948205"
+   "845873",
+   "1029923"
   ],
   "supporting": [
    "856568"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_285",
   "retrieved": [
-   "886338",
    "860864",
-   "1017057",
    "861760",
-   "861578"
+   "895735",
+   "1017057",
+   "861024"
   ],
   "supporting": [
    "860864"
   ],
   "prediction": null,
-  "prediction_withheld": true,
-  "finish_reason": "stop",
-  "contain": false,
-  "gpt4o": true,
-  "r5": 1,
-  "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
- },
- {
-  "id": "sgl_286",
-  "retrieved": [
-   "939081",
-   "424353",
-   "401739",
-   "400364",
-   "437559"
-  ],
-  "supporting": [
-   "437559"
-  ],
-  "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
+ },
+ {
+  "id": "sgl_286",
+  "retrieved": [
+   "939081",
+   "437559",
+   "437612",
+   "437578",
+   "1016961"
+  ],
+  "supporting": [
+   "437559"
+  ],
+  "prediction": null,
+  "finish_reason": "stop",
+  "contain": true,
+  "gpt4o": true,
+  "r5": 1,
+  "r5_text": 1,
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_287",
   "retrieved": [
    "982042",
    "860312",
-   "959941",
+   "883347",
    "893189",
-   "844735"
+   "959941"
   ],
   "supporting": [
    "982042"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_288",
@@ -6054,82 +6054,82 @@
    "953010",
    "968303",
    "859454",
-   "953001"
+   "418912"
   ],
   "supporting": [
    "846491"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_289",
   "retrieved": [
+   "885474",
    "879399",
    "1029715",
-   "948271",
-   "840709",
-   "885474"
+   "966171",
+   "857032"
   ],
   "supporting": [
    "879399"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_290",
   "retrieved": [
    "882829",
    "888511",
+   "882797",
    "882813",
-   "877664",
-   "856233"
+   "842344"
   ],
   "supporting": [
    "882829"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_291",
   "retrieved": [
    "884780",
-   "887710",
    "844808",
-   "896268",
-   "854763"
+   "854763",
+   "887710",
+   "879080"
   ],
   "supporting": [
    "844808"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_292",
@@ -6137,20 +6137,20 @@
    "857172",
    "847076",
    "415743",
-   "847127",
-   "883594"
+   "883563",
+   "847127"
   ],
   "supporting": [
    "847076"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_293",
@@ -6165,118 +6165,118 @@
    "1031167"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_294",
   "retrieved": [
-   "432777",
+   "427576",
    "429478",
    "430133",
    "429975",
-   "427576"
+   "428723"
   ],
   "supporting": [
    "428656"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": false,
   "gpt4o": false,
   "r5": 0,
   "r5_text": 0,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_295",
   "retrieved": [
    "426701",
-   "1015743",
-   "973110",
+   "838049",
+   "979972",
    "426794",
-   "838049"
+   "973110"
   ],
   "supporting": [
    "838049"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_296",
   "retrieved": [
    "955402",
    "947632",
-   "411704",
-   "402419",
-   "962947"
+   "855287",
+   "962947",
+   "411704"
   ],
   "supporting": [
    "955402"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_297",
   "retrieved": [
-   "879611",
+   "857174",
    "844083",
+   "879611",
    "883700",
-   "856246",
-   "857174"
+   "887622"
   ],
   "supporting": [
    "857174"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_298",
   "retrieved": [
-   "847003",
-   "889669",
+   "861272",
+   "888232",
    "861250",
-   "839687",
+   "858911",
    "882166"
   ],
   "supporting": [
    "839687"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
-  "contain": false,
+  "contain": true,
   "gpt4o": true,
-  "r5": 1,
-  "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "r5": 0,
+  "r5_text": 0,
+  "judge_source": "판정 캐시(gpt-4o-2024-08-06)",
+  "prediction_withheld": true
  },
  {
   "id": "sgl_299",
@@ -6284,19 +6284,19 @@
    "843396",
    "838342",
    "944139",
-   "1031592",
-   "886677"
+   "886677",
+   "857918"
   ],
   "supporting": [
    "843396"
   ],
   "prediction": null,
-  "prediction_withheld": true,
   "finish_reason": "stop",
   "contain": true,
   "gpt4o": true,
   "r5": 1,
   "r5_text": 1,
-  "judge_source": "결과 폴더의 옛 판정"
+  "judge_source": "결과 폴더의 옛 판정",
+  "prediction_withheld": true
  }
 ]
