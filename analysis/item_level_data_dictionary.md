@@ -5,14 +5,15 @@
 - 2026-12-07: 관계 그래프 두 시스템(HippoRAG2 31B·4B 그래프)의 행을 원본 방식 질의 단계로 다시 낸 결과로 바꿨다(README 8절).
 - 2026-12-10: 금융·법률 문서(finlaw)와 판례(law)의 문항별 결과를 같은 형식으로 더했다(공유 문서 110절). wiki_ko·admin의 행은 그대로이고 두 코퍼스의 행은 그 뒤에 붙는다.
 - 2026-12-12: **admin_full·admin_hard를 행정문서 다중 도약의 새 집합(312·87문항, 원고 39단계)으로 바꿨다**(공유 문서 132절). 새 집합에서 실행한 시스템만 행이 있고(4.1절), 스윕과 스윕 확인용은 한 스레드 계수 시험의 값이다(5절). 옛 집합(279·103문항)의 행은 뺐다(2026-12-10 이전에 낸 파일과 git 이력에 있음). `문항별결과_시스템.csv`의 wiki_ko·admin single·금융·법률 문서·판례 행과 `문항별결과_스윕.csv`의 금융·법률 문서·판례 행은 2026-12-10에 낸 파일과 바이트 단위로 같다. admin single의 스윕 행과 `문항별결과_스윕확인용.csv`는 한 스레드 계수 시험의 값으로 모두 바뀌었다. 원고 대응 표기는 원고 39단계의 번호이다(이 파일이 가리키는 표 번호는 34단계와 같다).
+- 2026-12-14: **LinearRAG 행을 문서–엔티티 연결 규칙을 보정한 뒤의 값으로 바꿨다**(README 11절, 공유 문서 137~148절). 보정 뒤 다시 내지 않은 24개 시스템(8, 10, 12, 14, 16~23, 30~41번)과 탐색 조건 5개(E5~E8, E10)는 뺐고 번호는 비워 두었다. comp 검색 조정 다섯 구성(24~27, 29번)은 wiki_ko 행이 없고 admin single의 `gpt_acc`·`contain`이 빈칸이다(R@5만). compsp + 조각 몫 나눔(E11, 원고 41단계 H2의 판정 조건)을 더했다. 계수 시험(스윕)과 확인용 점도 보정 뒤 값이며, 확인용 점의 최고 계수는 comp 0.1, 4B 증류 사전 2.0이다. 표 번호는 원고 41단계 번호이다. 원 연결 규칙의 CSV는 `results/track_02/linkfix/문항별결과_시스템_원연결규칙.csv`·`문항별결과_스윕_원연결규칙.csv`에 있다.
 
 ## 1. 파일
 
 | 파일 | 행 수 | 한 행의 단위 | 원고 대응 |
 |:--|--:|:--|:--|
-| `문항별결과_시스템.csv` | 93,626 | 집합 × 시스템 × 문항. wiki_ko·admin single 66,300행(51개 시스템 × 1,300문항), admin full·hard 6,783행(17개 시스템 × 399문항: 응답이 있는 12개 + 검색만 있는 comp 검색 조정 5개 구성), 금융·법률 문서 7,777행(11개 시스템 × 707문항), 판례 12,766행(13개 시스템 × 982문항) | 제4장 <표 19>(wiki_ko·admin), <표 27>(금융·법률 문서), <표 28>(판례), 공개 저장소의 통합 결과표(`RESULTS.md`). 같은 집합 안의 시스템 사이 짝지은 검정(정확 McNemar, <표 20>~<표 24>, <표 29>~<표 32>. <표 31>의 사건번호 규칙 두 조건은 검색만 하여 이 파일에 없다)도 이 파일로 다시 계산할 수 있다 |
-| `문항별결과_스윕.csv` | 210,144 | 집합 × 계열 × 문단 가중 계수 × 문항 (8개 계열 × 11단계). admin 61,512행(699문항), 금융·법률 문서 62,216행(707문항), 판례 86,416행(982문항) | 제4장 <표 26>·<그림 4>와 제5절 1항의 부트스트랩 문단(admin), <표 33>과 부록 D 제2절(세 코퍼스), 계수별 R@5 원자료(원고에는 싣지 않음) |
-| `문항별결과_스윕확인용.csv` | 2,796 | 집합 × 계열 × 계수 × 문항 (4개 점 × admin 699문항) | 제4장 제5절 본문의 확인용 GPT-Acc(admin만) |
+| `문항별결과_시스템.csv` | 54,314 | 집합 × 시스템 × 문항. wiki_ko 18,000행(18개 시스템 × 1,000문항), admin single 6,900행(23개 시스템 × 300문항: 응답 칸을 지운 comp 검색 조정 5개 구성 포함), admin full·hard 7,182행(18개 시스템 × 399문항: 응답이 있는 13개 + 검색만 있는 comp 검색 조정 5개 구성), 금융·법률 문서 8,484행(12개 시스템 × 707문항), 판례 13,748행(14개 시스템 × 982문항) | 제4장 <표 19>(wiki_ko·admin), <표 27>(금융·법률 문서), <표 28>(판례), 공개 저장소의 통합 결과표(`RESULTS.md`). 같은 집합 안의 시스템 사이 짝지은 검정(정확 McNemar, <표 20>~<표 24>, <표 29>~<표 32>. <표 31>의 사건번호 규칙 두 조건은 검색만 하여 이 파일에 없다)도 이 파일로 다시 계산할 수 있다 |
+| `문항별결과_스윕.csv` | 210,144 | 집합 × 계열 × 문단 가중 계수 × 문항 (8개 계열 × 11단계). admin 61,512행(699문항), 금융·법률 문서 62,216행(707문항), 판례 86,416행(982문항) | 부록 A <표 41>·<그림 4>와 부록 A 제4절의 부트스트랩 문단(admin), 부록 A <표 42>와 부록 D 제2절(세 코퍼스), 계수별 R@5 원자료(원고에는 싣지 않음) |
+| `문항별결과_스윕확인용.csv` | 2,796 | 집합 × 계열 × 계수 × 문항 (4개 점 × admin 699문항) | 부록 A 제4절 "정답률 확인" 문단(admin만) |
 
 - 인코딩은 UTF-8(BOM 포함), 구분자는 쉼표이다. 첫 줄은 열 이름이다.
 - 평가 집합의 문항 수: wiki_ko 1,000 / admin_single 300 / admin_full 312 / admin_hard 87 / finlaw_single 300 / finlaw_full 303 / finlaw_hard 104 / law_single 300 / law_multi 422 / law_hard 260.
@@ -26,7 +27,7 @@
 | 열 | 자료형 | 정의 | 코딩·단위 | 빈칸 |
 |:--|:--|:--|:--|:--|
 | `dataset` | 문자 | 평가 집합 | `wiki_ko`, `admin_single`, `admin_full`, `admin_hard`, `finlaw_single`, `finlaw_full`, `finlaw_hard`, `law_single`, `law_multi`, `law_hard` (원고의 wiki_ko와 각 코퍼스의 단일 도약 집합, 다중 도약 혼합 집합, 탐색 필수 집합. 원고 표기로는 admin·finlaw의 single·full·hard, law의 single·multi·hard) | 없음 |
-| `system_no` | 문자 | 시스템 번호 | `1`~`41` = `analysis/systems.csv`의 `no`(통합 결과표 `RESULTS.md`의 행 순서), `E1`~`E10` = `analysis/systems_explore.csv`의 행 순서(☆ 탐색 조건), `L1`·`L2` = 판례의 대조 그래프 두 개(4.2절). 같은 시스템은 모든 집합에서 같은 번호이다 | 없음 |
+| `system_no` | 문자 | 시스템 번호 | `1`~`41` = `analysis/systems.csv`의 `no`(통합 결과표 `RESULTS.md`의 행 순서), `E1`~`E4`·`E9`·`E11` = `analysis/systems_explore.csv`의 탐색 조건(☆. 처음의 행 순서 번호이고, 2026-12-14에 뺀 E5~E8·E10은 비워 둠. E11은 compsp + 조각 몫 나눔), `L1`·`L2` = 판례의 대조 그래프 두 개(4.2절). 같은 시스템은 모든 집합에서 같은 번호이다 | 없음 |
 | `system` | 문자 | 시스템 이름 | 통합 결과표(`RESULTS.md`)의 행 이름에서 ◆·☆ 표시를 뺀 것. 원고 이름과의 대응은 4절 | 없음 |
 | `system_group` | 문자 | 시스템 구분 | `비교 시스템(◆)` = 원고의 10개 비교 시스템 / `기타 시스템` = 통합 결과표의 나머지 31개 / `탐색 조건(☆)` = wiki_ko·admin의 탐색 조건 / `추가 시스템` = 금융·법률 문서와 판례에서 10개 비교 시스템에 더한 compsp(원고 제3장 제3절 4항. 같은 시스템이 wiki_ko·admin에서는 탐색 조건 E1) / `대조 조건(판례)` = 사건번호 엔티티를 지운 관계 그래프 두 개 | 없음 |
 | `answer_max_tokens` | 정수 | 응답 생성의 출력 한도(토큰) | `2000` = ◆와 같은 응답 조건 / `256` = 일부 답이 잘린 조건이라 GPT-Acc·Contain은 참고값(통합 결과표의 설명). 금융·법률 문서와 판례의 행은 모두 2000 | 없음 |
@@ -87,50 +88,22 @@
 | 5 | noun | 비교 시스템(◆) | 2000 | noun ◆ | noun | `linearrag-new-noun_wiki_ko_v2` | `linearrag-new-noun_{집합}` |
 | 6 | comp | 비교 시스템(◆) | 2000 | comp ◆ | comp | `linearrag-new-comp_wiki_ko_v2` | `linearrag-new-comp_{집합}` |
 | 7 | dict | 기타 시스템 | 256 | dict | — | `linearrag-new-dict_wiki_ko_v2` | `linearrag-new-dict_{집합}` |
-| 8 | compdict | 기타 시스템 | 256 | compdict | — | `linearrag-new-compdict_wiki_ko_v2` | `linearrag-new-compdict_{집합}` |
 | 9 | gazcomp(PMI) | 비교 시스템(◆) | 2000 | gazcomp(PMI) ◆ | gazcomp (PMI) | `linearrag-new-gazcomp_wiki_ko_v2` | `linearrag-new-gazcomp_{집합}` |
-| 10 | gazcomp-sparse(PMI) | 기타 시스템 | 256 | gazcomp-sparse(PMI) | — | `linearrag-new-gazcomp-sparse_wiki_ko_v2` | `linearrag-new-gazcomp-sparse_{집합}` |
 | 11 | gazet(PMI) | 기타 시스템 | 256 | gazet(PMI) | — | `linearrag-new-gazet_wiki_ko_v2` | `linearrag-new-gazet_{집합}` |
-| 12 | gazcomp(31B 증류 NER) | 기타 시스템 | 256 | gazcomp(31B 증류 NER) | — | `linearrag-new-gazcomp-llmner_wiki_ko_v2` | `linearrag-new-gazcomp-llmner_{집합}` |
 | 13 | gazcomp(31B 증류 NER+RE) | 비교 시스템(◆) | 2000 | gazcomp(31B 증류 NER+RE) ◆ | gazcomp (31B 증류) | `linearrag-new-gazcomp-llm_wiki_ko_v2` | `linearrag-new-gazcomp-llm_{집합}` |
-| 14 | gazcomp(4B 증류 NER) | 기타 시스템 | 256 | gazcomp(4B 증류 NER) | — | `linearrag-new-gazcomp-llm4bner_wiki_ko_v2` | `linearrag-new-gazcomp-llm4bner_{집합}` |
 | 15 | gazcomp(4B 증류 NER+RE) | 비교 시스템(◆) | 2000 | gazcomp(4B 증류 NER+RE) ◆ | gazcomp (4B 증류) | `linearrag-new-gazcomp-llm4bv2_wiki_ko_v2` | `linearrag-new-gazcomp-llm4b_{집합}` |
-| 16 | kw(TF-IDF×TextRank k5) | 기타 시스템 | 256 | kw(TF-IDF×TextRank k5) | — | `linearrag-new-kw-k5_wiki_ko_v2` | `linearrag-new-kw-k5_{집합}` |
-| 17 | kw(TF-IDF×TextRank k10) | 기타 시스템 | 256 | kw(TF-IDF×TextRank k10) | — | `linearrag-new-kw-k10_wiki_ko_v2` | `linearrag-new-kw-k10_{집합}` |
-| 18 | kw(TF-IDF×TextRank k20) | 기타 시스템 | 256 | kw(TF-IDF×TextRank k20) | — | `linearrag-new-kw-k20_wiki_ko_v2` | `linearrag-new-kw-k20_{집합}` |
-| 19 | kw(TF-IDF×TextRank k30) | 기타 시스템 | 256 | kw(TF-IDF×TextRank k30) | — | `linearrag-new-kw-k30_wiki_ko_v2` | `linearrag-new-kw-k30_{집합}` |
-| 20 | gazcomp(병합 PMI∪31B) | 기타 시스템 | 256 | gazcomp(병합 PMI∪31B) | — | `linearrag-new-gazcomp-m31_wiki_ko_v2` | `linearrag-new-gazcomp-m31_{집합}` |
-| 21 | gazcomp(병합 PMI∪4B) | 기타 시스템 | 256 | gazcomp(병합 PMI∪4B) | — | `linearrag-new-gazcomp-m4_wiki_ko_v2` | `linearrag-new-gazcomp-m4_{집합}` |
-| 22 | gazcomp(PMI) +dense0.5 | 기타 시스템 | 256 | gazcomp(PMI) +dense0.5 | — | `linearrag-new-gazcomp-pnw0.5_wiki_ko_v2` | `linearrag-new-gazcomp-pnw0.5_{집합}` |
-| 23 | gazcomp(PMI) +dense1.0 | 기타 시스템 | 256 | gazcomp(PMI) +dense1.0 | — | `linearrag-new-gazcomp-pnw1_wiki_ko_v2` | `linearrag-new-gazcomp-pnw1_{집합}` |
-| 24 | comp +dense0.5 | 기타 시스템 | 256 | comp +dense0.5 | — | `linearrag-new-comp-pnw0.5_wiki_ko_v2` | `linearrag-new-comp-pnw0.5_{집합}` |
-| 25 | comp +dense1.0 | 기타 시스템 | 256 | comp +dense1.0 | — | `linearrag-new-comp-pnw1_wiki_ko_v2` | `linearrag-new-comp-pnw1_{집합}` |
-| 26 | comp +dense0.5 +PRF(문서) | 기타 시스템 | 256 | comp +dense0.5 +PRF(문서) | — | `linearrag-new-comp-pnw0.5-prf0.6_wiki_ko_v2` | `linearrag-new-comp-pnw0.5-prf0.6_{집합}` |
-| 27 | comp +dense1.0 +PRF(문서) | 기타 시스템 | 256 | comp +dense1.0 +PRF(문서) | — | `linearrag-new-comp-pnw1-prf0.6_wiki_ko_v2` | `linearrag-new-comp-pnw1-prf0.6_{집합}` |
+| 24 | comp +dense0.5 | 기타 시스템 | 256 | comp +dense0.5 | — | — (응답 칸을 지움, wiki_ko 결과 없음) | `linearrag-new-comp-pnw0.5_{집합}` |
+| 25 | comp +dense1.0 | 기타 시스템 | 256 | comp +dense1.0 | — | — (응답 칸을 지움, wiki_ko 결과 없음) | `linearrag-new-comp-pnw1_{집합}` |
+| 26 | comp +dense0.5 +PRF(문서) | 기타 시스템 | 256 | comp +dense0.5 +PRF(문서) | — | — (응답 칸을 지움, wiki_ko 결과 없음) | `linearrag-new-comp-pnw0.5-prf0.6_{집합}` |
+| 27 | comp +dense1.0 +PRF(문서) | 기타 시스템 | 256 | comp +dense1.0 +PRF(문서) | — | — (응답 칸을 지움, wiki_ko 결과 없음) | `linearrag-new-comp-pnw1-prf0.6_{집합}` |
 | 28 | comp +dense0.5 +PRF(문장) | 비교 시스템(◆) | 2000 | comp +dense0.5 +PRF(문장) ◆ | comp + dense0.5 + PRF(문장) | `linearrag-new-comp-pnw0.5-prf0.6sent_wiki_ko_v2` | `linearrag-new-comp-pnw0.5-prf0.6sent_{집합}` |
-| 29 | comp +dense1.0 +PRF(문장) | 기타 시스템 | 256 | comp +dense1.0 +PRF(문장) | — | `linearrag-new-comp-pnw1-prf0.6sent_wiki_ko_v2` | `linearrag-new-comp-pnw1-prf0.6sent_{집합}` |
-| 30 | gazcomp(PMI) +dense0.5 +PRF(문장) | 기타 시스템 | 256 | gazcomp(PMI) +dense0.5 +PRF(문장) | — | `linearrag-new-gazcomp-pnw0.5-prf0.6sent_wiki_ko_v2` | `linearrag-new-gazcomp-pnw0.5-prf0.6sent_{집합}` |
-| 31 | gazcomp(PMI) +dense1.0 +PRF(문장) | 기타 시스템 | 256 | gazcomp(PMI) +dense1.0 +PRF(문장) | — | `linearrag-new-gazcomp-pnw1-prf0.6sent_wiki_ko_v2` | `linearrag-new-gazcomp-pnw1-prf0.6sent_{집합}` |
-| 32 | gazcomp(4B 증류 NER+RE) +dense0.5 +PRF(문장) | 기타 시스템 | 256 | gazcomp(4B 증류 NER+RE) +dense0.5 +PRF(문장) | — | `linearrag-new-gazcomp-llm4bv2-pnw0.5-prf0.6sent_wiki_ko_v2` | `linearrag-new-gazcomp-llm4b-pnw0.5-prf0.6sent_{집합}` |
-| 33 | gazcomp(31B 증류 NER+RE) +dense0.5 +PRF(문장) | 기타 시스템 | 256 | gazcomp(31B 증류 NER+RE) +dense0.5 +PRF(문장) | — | `linearrag-new-gazcomp-llm-pnw0.5-prf0.6sent_wiki_ko_v2` | `linearrag-new-gazcomp-llm-pnw0.5-prf0.6sent_{집합}` |
-| 34 | gazcomp(PMI) +dense0.5 +PRF(문서) | 기타 시스템 | 256 | gazcomp(PMI) +dense0.5 +PRF(문서) | — | `linearrag-new-gazcomp-pnw0.5-prf0.6_wiki_ko_v2` | `linearrag-new-gazcomp-pnw0.5-prf0.6_{집합}` |
-| 35 | gazcomp(PMI) +dense1.0 +PRF(문서) | 기타 시스템 | 256 | gazcomp(PMI) +dense1.0 +PRF(문서) | — | `linearrag-new-gazcomp-pnw1-prf0.6_wiki_ko_v2` | `linearrag-new-gazcomp-pnw1-prf0.6_{집합}` |
-| 36 | gazcomp(4B 증류 NER+RE) +dense0.5 +PRF(문서) | 기타 시스템 | 256 | gazcomp(4B 증류 NER+RE) +dense0.5 +PRF(문서) | — | `linearrag-new-gazcomp-llm4bv2-pnw0.5-prf0.6_wiki_ko_v2` | `linearrag-new-gazcomp-llm4b-pnw0.5-prf0.6_{집합}` |
-| 37 | gazcomp(31B 증류 NER+RE) +dense0.5 +PRF(문서) | 기타 시스템 | 256 | gazcomp(31B 증류 NER+RE) +dense0.5 +PRF(문서) | — | `linearrag-new-gazcomp-llm-pnw0.5-prf0.6_wiki_ko_v2` | `linearrag-new-gazcomp-llm-pnw0.5-prf0.6_{집합}` |
-| 38 | gazcomp(4B 증류 NER+RE) +dense0.5 | 기타 시스템 | 256 | gazcomp(4B 증류 NER+RE) +dense0.5 | — | `linearrag-new-gazcomp-llm4bv2-pnw0.5_wiki_ko_v2` | `linearrag-new-gazcomp-llm4b-pnw0.5_{집합}` |
-| 39 | gazcomp(4B 증류 NER+RE) +dense1.0 | 기타 시스템 | 256 | gazcomp(4B 증류 NER+RE) +dense1.0 | — | `linearrag-new-gazcomp-llm4bv2-pnw1_wiki_ko_v2` | `linearrag-new-gazcomp-llm4b-pnw1_{집합}` |
-| 40 | gazcomp(31B 증류 NER+RE) +dense0.5 | 기타 시스템 | 256 | gazcomp(31B 증류 NER+RE) +dense0.5 | — | `linearrag-new-gazcomp-llm-pnw0.5_wiki_ko_v2` | `linearrag-new-gazcomp-llm-pnw0.5_{집합}` |
-| 41 | gazcomp(31B 증류 NER+RE) +dense1.0 | 기타 시스템 | 256 | gazcomp(31B 증류 NER+RE) +dense1.0 | — | `linearrag-new-gazcomp-llm-pnw1_wiki_ko_v2` | `linearrag-new-gazcomp-llm-pnw1_{집합}` |
+| 29 | comp +dense1.0 +PRF(문장) | 기타 시스템 | 256 | comp +dense1.0 +PRF(문장) | — | — (응답 칸을 지움, wiki_ko 결과 없음) | `linearrag-new-comp-pnw1-prf0.6sent_{집합}` |
 | E1 | compsp | 탐색 조건(☆) | 2000 | ☆ compsp | (탐색 조건) compsp | `linearrag-new-compsp_wiki_ko_v2` | `linearrag-new-compsp_{집합}` |
 | E2 | gazcompsp(PMI) | 탐색 조건(☆) | 2000 | ☆ gazcompsp(PMI) | — | `linearrag-new-gazcompsp_wiki_ko_v2` | `linearrag-new-gazcompsp_{집합}` |
 | E3 | gazcompsp(4B 증류 NER+RE) | 탐색 조건(☆) | 2000 | ☆ gazcompsp(4B 증류 NER+RE) | — | `linearrag-new-gazcompsp_llm4b_wiki_ko_v2` | `linearrag-new-gazcompsp_llm4b_{집합}` |
 | E4 | gazcompsp(31B 증류 NER+RE) | 탐색 조건(☆) | 2000 | ☆ gazcompsp(31B 증류 NER+RE) | — | `linearrag-new-gazcompsp_llm_wiki_ko_v2` | `linearrag-new-gazcompsp_llm_{집합}` |
-| E5 | compsp +dense0.5 | 탐색 조건(☆) | 256 | ☆ compsp +dense0.5 | — | `linearrag-new-compsp-pnw0.5_wiki_ko_v2` | `linearrag-new-compsp-pnw0.5_{집합}` |
-| E6 | compsp +dense1.0 | 탐색 조건(☆) | 256 | ☆ compsp +dense1.0 | — | `linearrag-new-compsp-pnw1_wiki_ko_v2` | `linearrag-new-compsp-pnw1_{집합}` |
-| E7 | compsp +dense0.5 +PRF(문서) | 탐색 조건(☆) | 256 | ☆ compsp +dense0.5 +PRF(문서) | — | `linearrag-new-compsp-pnw0.5-prf0.6_wiki_ko_v2` | `linearrag-new-compsp-pnw0.5-prf0.6_{집합}` |
-| E8 | compsp +dense1.0 +PRF(문서) | 탐색 조건(☆) | 256 | ☆ compsp +dense1.0 +PRF(문서) | — | `linearrag-new-compsp-pnw1-prf0.6_wiki_ko_v2` | `linearrag-new-compsp-pnw1-prf0.6_{집합}` |
 | E9 | compsp +dense0.5 +PRF(문장) | 탐색 조건(☆) | 2000 | ☆ compsp +dense0.5 +PRF(문장) | (탐색 조건) compsp + dense0.5 + PRF(문장) | `linearrag-new-compsp-pnw0.5-prf0.6sent_wiki_ko_v2` | `linearrag-new-compsp-pnw0.5-prf0.6sent_{집합}` |
-| E10 | compsp +dense1.0 +PRF(문장) | 탐색 조건(☆) | 256 | ☆ compsp +dense1.0 +PRF(문장) | — | `linearrag-new-compsp-pnw1-prf0.6sent_wiki_ko_v2` | `linearrag-new-compsp-pnw1-prf0.6sent_{집합}` |
+| E11 | compsp + 조각 몫 나눔 | 탐색 조건(☆) | 2000 | ☆ compsp + 조각 몫 나눔 | (탐색 조건) compsp + 조각 몫 나눔 | `linearrag-new-compsp-piecewt_wiki_ko_v2` | `linearrag-new-compsp-piecewt_{집합}` |
 
 원고 본문의 약칭: "4B 증류 사전" = gazcomp(4B 증류 NER+RE), "31B 증류 사전" = gazcomp(31B 증류 NER+RE), "대표 구성" = comp +dense0.5 +PRF(문장). 시스템 이름의 `+dense0.5`·`+dense1.0`은 문단 가중 계수 0.5·1.0을 뜻한다.
 
@@ -147,6 +120,7 @@
 | 5 | noun | 비교 시스템(◆) | noun | `linearrag-new-noun` | 둘 다 |
 | 6 | comp | 비교 시스템(◆) | comp | `linearrag-new-comp` | 둘 다 |
 | E1 | compsp | 추가 시스템 | compsp | `linearrag-new-compsp` | 둘 다 |
+| E11 | compsp + 조각 몫 나눔 | 추가 시스템 | compsp + 조각 몫 나눔 | `linearrag-new-compsp-piecewt` | 둘 다 |
 | 28 | comp +dense0.5 +PRF(문장) | 비교 시스템(◆) | comp + dense0.5 + PRF(문장) | `linearrag-new-comp-pnw0.5-prf0.6sent` | 둘 다 |
 | 9 | gazcomp(PMI) | 비교 시스템(◆) | gazcomp (PMI) | `linearrag-new-gazcomp` | 둘 다 |
 | 15 | gazcomp(4B 증류 NER+RE) | 비교 시스템(◆) | gazcomp (4B 증류) | `linearrag-new-gazcomp-llm4b` | 둘 다 |
@@ -178,13 +152,15 @@ admin의 원천 파일은 한 스레드 계수 시험(2026-12-12)이다: admin_s
 | series | passage_node_weight | 원천 파일 |
 |:--|--:|:--|
 | comp | 0.05 | `results/track_02/admin2_seq1/linearrag-new-comp-sweepseq1-pnw0.05_{admin_single|admin2_full|admin2_hard}.json` |
-| comp | 1.0 | `results/track_02/admin2_seq1/linearrag-new-comp-sweepseq1-pnw1.0_{…}.json` |
+| comp | 0.1 | `results/track_02/admin2_seq1/linearrag-new-comp-sweepseq1-pnw0.1_{…}.json` |
 | 4B 증류 사전 | 0.05 | `results/track_02/admin2_seq1/linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.05_{…}.json` |
-| 4B 증류 사전 | 0.7 | `results/track_02/admin2_seq1/linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.7_{…}.json` |
+| 4B 증류 사전 | 2.0 | `results/track_02/admin2_seq1/linearrag-new-gazcomp-llm4b-sweepseq1-pnw2.0_{…}.json` |
 
-0.05의 행은 계수 시험의 상위 5로 응답을 다시 생성한 것이라 `문항별결과_시스템.csv`의 기본 행과 다를 수 있다(원고 제4장 제5절의 4B 증류 사전 single 칸, 공유 문서 130.3-3).
+2026-12-14(연결 규칙 보정 뒤)부터 0.05의 행은 기본 설정으로 다시 검색한 주 실행의 답이라 `문항별결과_시스템.csv`의 기본 행과 같다(공유 문서 140.3-(3)). 보정 전에는 계수 시험의 상위 5로 응답을 다시 생성해 기본 행과 다를 수 있었다(공유 문서 130.3-3).
 
-## 6. 검증 (2026-11-02, 두 코퍼스는 2026-12-10, admin full·hard 새 집합은 2026-12-12)
+## 6. 검증 (2026-11-02, 두 코퍼스는 2026-12-10, admin full·hard 새 집합은 2026-12-12, 연결 규칙 보정 뒤는 2026-12-14)
+
+2026-12-14: 연결 규칙 보정 뒤, 시스템 CSV를 다시 읽어 집계한 값이 `analysis/reference/appendix_b.csv`(17개 시스템. 보정 뒤 LinearRAG 행은 저장소 결과에서 센 값) 135칸과 `analysis/reference/corpora_tables.csv`(원고 41단계 <표 27>·<표 28>에서 옮긴 값, compsp + 조각 몫 나눔 행 포함) 156칸과 모두 같고, 스윕의 혼합 집합 최고 계수 범위가 원고 41단계 부록 A <표 42>(금융·법률 문서 0.1~0.5, 판례 0.05~1.0)와 같음을 확인하였다. 원고 41단계 <표 19>(13행 × 7열, 91칸)도 `RESULTS.md`와 같았다. 아래는 그 이전의 대조 기록이다.
 
 2026-12-12: admin full·hard를 새 집합으로 바꾼 뒤, 시스템 CSV를 다시 읽어 집계한 값이 `analysis/reference/appendix_b.csv`(admin full·hard 열은 원고 39단계 <표 19>와 공유 문서 128.4의 10개 비교 시스템 값) 265칸과 모두 같음을 확인하였다(스크립트가 실행할 때마다 다시 확인한다). 아래 표들은 그 이전의 대조 기록이며, 그 가운데 admin full·hard 부분은 옛 집합에 대한 것이다.
 

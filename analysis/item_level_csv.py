@@ -40,7 +40,7 @@ from common import DATASETS, RESULTS, ROOT, _admin2_supporting, has, load, syste
 EXPLORE = list(csv.DictReader(open(ROOT / "analysis" / "systems_explore.csv", encoding="utf-8")))
 # 탐색 행 중 ◆와 같은 응답 조건(출력 한도 2,000)으로 생성한 행 (integrated_table.py와 같음)
 EXPLORE_LONG = {"compsp", "gazcompsp(PMI)", "gazcompsp(4B 증류 NER+RE)", "gazcompsp(31B 증류 NER+RE)",
-                "compsp +dense0.5 +PRF(문장)"}
+                "compsp +dense0.5 +PRF(문장)", "compsp + 조각 몫 나눔"}
 SETS = ["admin_single", "admin_full", "admin_hard"]
 # 스윕 파일 접두어 → (계열 이름, PRF(문장) 사용, 통합 결과표의 대응 시스템)
 SERIES = {
@@ -54,6 +54,10 @@ SERIES = {
     "gazcomp_llm4b_prf": ("4B 증류 사전 + PRF(문장)", 1, "gazcomp(4B 증류 NER+RE)"),
 }
 # 한 스레드 계수 시험의 확인용 점(admin2_seq1/{폴더}_{집합}.json). 0.05 도 계수 시험의 상위 5로 응답을 다시 생성한 것이다
+# 탐색 조건의 번호(system_no). 2026-12-14에 E5~E8·E10을 지웠으므로(README 11절) 남은 행은 처음 번호를 그대로 쓰고,
+# compsp + 조각 몫 나눔은 E11 로 둔다(번호가 당겨지지 않게)
+EXPLORE_NO = {"compsp": "E1", "gazcompsp(PMI)": "E2", "gazcompsp(4B 증류 NER+RE)": "E3", "gazcompsp(31B 증류 NER+RE)": "E4",
+              "compsp +dense0.5 +PRF(문장)": "E9", "compsp + 조각 몫 나눔": "E11"}
 CONFIRM = [("linearrag-new-comp-sweepseq1-pnw0.05", "comp", "0.05"), ("linearrag-new-comp-sweepseq1-pnw0.1", "comp", "0.1"),
            ("linearrag-new-gazcomp-llm4b-sweepseq1-pnw0.05", "4B 증류 사전", "0.05"),
            ("linearrag-new-gazcomp-llm4b-sweepseq1-pnw2.0", "4B 증류 사전", "2.0")]
@@ -88,7 +92,7 @@ def system_rows():
         tokens = 2000 if s["main10"] == "1" else 256
         out.append((s["no"], s["name"], group, tokens, s))
     for i, r in enumerate(EXPLORE, 1):
-        out.append((f"E{i}", r["name"], "탐색 조건(☆)", 2000 if r["name"] in EXPLORE_LONG else 256, r))
+        out.append((EXPLORE_NO.get(r["name"], f"E{i}"), r["name"], "탐색 조건(☆)", 2000 if r["name"] in EXPLORE_LONG else 256, r))
     return out
 
 
@@ -151,7 +155,7 @@ def corpus_system_rows():
                 no, name, group = CONTROL_NO[r["folder"]], r["name"], "대조 조건(판례)"
             else:
                 no, name, group = by_folder[r["folder"]]
-                if r["folder"] == "linearrag-new-compsp":   # 두 코퍼스에는 10개 비교 시스템에 compsp를 더한 11개를 적용했다(원고 제3장 제3절 4항)
+                if r["folder"] in ("linearrag-new-compsp", "linearrag-new-compsp-piecewt"):   # 두 코퍼스에는 10개 비교 시스템에 compsp를 더한 11개를 적용했다(원고 제3장 제3절 4항). 2026-12-14: H2 판정 조건 compsp + 조각 몫 나눔도
                     group = "추가 시스템"
             out.append((corpus, no, name, group, r["folder"]))
     return out

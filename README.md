@@ -178,6 +178,8 @@ python item_level_csv.py      # 제출용 문항별 결과 CSV 3개와 데이터
 
 ## 2. 검색 재실행
 
+> **연결 규칙(2026-12-14).** 이 절과 3절의 명령(`run_system.py`, `rerun_wiki_v2.py`, `src.track_02.linearrag.engine`, `scripts/admin2/`)은 엔진의 원래 연결 규칙(본문에서 엔티티 글자 세기)으로 검색하므로, LinearRAG 값은 **보정 전 값**(`results/track_02/linkfix/문항별결과_시스템_원연결규칙.csv`)과 맞습니다. 저장소의 LinearRAG 결과(보정 뒤)를 다시 내려면 보정 코드(`scripts/linkfix/link_exact.py`)를 엔진에 덧씌우는 `scripts/linkfix/`의 스크립트를 씁니다(11절). Vanilla RAG·HippoRAG2는 연결 규칙과 무관합니다.
+
 ### wiki_ko
 
 번역본이 저장소에 있으므로 바로 실행할 수 있습니다. LinearRAG 계열 38개 시스템은 `wiki_ko_v2`(아래)로 검색합니다.
@@ -217,18 +219,19 @@ python scripts/run_system.py --system "HippoRAG2 (31B 그래프)" --dataset wiki
    python scripts/run_system.py --system "comp +dense0.5 +PRF(문장)" --dataset admin_hard
    ```
 
-   원고의 새 집합 값을 낸 실행은 `scripts/admin2/a10_seq_main.py`(검색, 수치 라이브러리 스레드 4)와 `a12_seq_answers.py`(답·판정)입니다(10절).
+   원고 39단계의 새 집합 값(연결 규칙 보정 전)을 낸 실행은 `scripts/admin2/a10_seq_main.py`(검색, 수치 라이브러리 스레드 4)와 `a12_seq_answers.py`(답·판정)입니다(10절). 보정 뒤 값은 `scripts/linkfix/run_all.py`(검색)와 `answers.py`·`judge.py`(답·판정)가 냈습니다(11절).
 
 검색 지표만 볼 때는 `src.track_02.linearrag.engine`에 `--retrieval-only`를 붙이면 응답 생성 없이 R@5를 계산합니다.
 
 ## 3. 전체 재실행
 
-응답 생성, HippoRAG2의 OpenIE, 증류 사전 구축에는 LLM 서버가 필요합니다(`.env`).
+응답 생성, HippoRAG2의 OpenIE, 증류 사전 구축에는 LLM 서버가 필요합니다(`.env`). LinearRAG의 연결 규칙은 2절 머리의 설명과 같습니다.
 
 | 단계 | 명령 | 비고 |
 |:--|:--|:--|
 | 응답 생성·판정 | `scripts/run_system.py` 실행 결과에 대해 `python -m src.track_02.common.unify_qa` → `python -m src.track_02.common.rejudge_gpt4o` | 10개 비교 시스템은 공통 프롬프트·출력 한도 2,000토큰으로 응답을 통일. 판정은 gpt-4o |
 | wiki_ko LinearRAG 계열 | `python scripts/rerun_wiki_v2.py retrieve` → `qa --urls <31B 서버 주소…>` → `judge` → `assemble` | 생성 조건은 다른 시스템과 같음(◆ 출력 한도 2,000, 나머지 256, temperature 0). 결과는 `results/track_02/{시스템}_wiki_ko_v2/`. `validate`(원 저장소 코드 결과 대조)는 그 결과 파일이 저장소에 없어 건너뜀 |
+| LinearRAG (연결 규칙 보정 뒤, 2026-12-14) | `scripts/linkfix/run_all.py`·`run_explore.py`·`run_single_variants.py`·`run_piecewt.py`·`sweep_exact*.py`(검색) → `answers.py`(31B 답) → `judge.py`(gpt-4o-2024-08-06) | 실행한 판 그대로이며 실험 작업 폴더의 경로를 씀. 색인 캐시와 31B 서버가 필요(11절) |
 | HippoRAG2 (31B) | `python scripts/run_system.py --system "HippoRAG2 (31B 그래프)" --dataset admin_full` | OpenIE를 문서당 2회 호출(admin full 11,072문서 22,144회). 실험에서는 기존 10,554문서의 2026-06 추출을 그대로 쓰고 새 정답 문서 518개만 2026-12에 추출함(`scripts/admin2/a1_openie.py`, `a1_graph.py`) |
 | HippoRAG2 (4B) | `python -m src.track_02.graphrag.openie_4b --dataset admin2_full` 후 run_system | 위와 같음. wiki_ko는 `openie_4b_rerun.py`로 다시 추출한 판(`4bv2`) 사용 |
 | LLM 증류 사전 | `python -m src.track_02.data.distill_glossary --openie <OpenIE 캐시> --mode nerre --out <사전>` | HippoRAG2의 OpenIE 결과에서 엔티티 표층형만 회수. 검색 코퍼스 전체(정답 문서 포함)의 OpenIE 결과를 쓰며, 질의·정답 정보는 사용하지 않음. 새 집합의 사전 `glossary_{llm,llm4b}_full2.json`은 `scripts/admin2/a1_glossary.py`(같은 규칙으로 옛 사전을 먼저 재현해 확인) |
