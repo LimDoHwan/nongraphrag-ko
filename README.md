@@ -1,6 +1,6 @@
 # nongraphRAG-ko
 
-**관계 없는 그래프 RAG의 한국어 엔티티 추출 방식별 비용-효과 분석 — LLM 색인 투자는 어디에서 성능으로 이어지는가**의 재현 저장소입니다.
+**한국어 관계 추출 생략형 Graph RAG의 비용-효과 분석: 엔티티 추출 방식과 LLM 색인 투자 전략을 중심으로**의 재현 저장소입니다.
 
 관계 추출 없이 엔티티만으로 그래프를 만드는 LinearRAG(Zhuang et al., 2026)를 한국어 코퍼스 네 개(영어 위키 기원 `wiki_ko`, AI-Hub 행정문서 `admin`, AI-Hub 금융·법률 문서 `finlaw_ko`, AI-Hub 민사 판례 `law_ko`)에 적용했습니다. 금융·법률 문서와 판례는 원고 33단계(2026-12-10)에서 더했으며 [9절](#9-금융법률-문서와-판례-2026-12-10-원고-33단계)에 따로 정리했습니다. **행정문서의 다중 도약 집합(admin full·hard)은 원고 39단계(2026-12-12)에서 금융·법률 문서와 같은 방법으로 다시 만든 새 집합(312·87문항)으로 바뀌었습니다**([10절](#10-행정문서-다중-도약을-새-집합으로-바꿈-2026-12-12-원고-39단계)). 이 저장소로 다음 세 가지를 비교·재현할 수 있습니다.
 
@@ -12,7 +12,7 @@
 
 **wiki_ko와 행정문서의 전체 결과는 [`RESULTS.md`](RESULTS.md)의 통합 결과표**(17개 시스템 + 탐색 6행 × 4개 집합 × GPT-Acc·R@5·Contain. admin full·hard는 새 집합에서 실행한 시스템만)에서 바로 볼 수 있습니다. 금융·법률 문서와 판례의 시스템별 결과는 `python analysis/corpora_tables.py`가 냅니다(9절).
 
-이 안내문의 표 번호·부록 글자·가설 번호는 원고 41단계(2026-12-14) 번호(<표 1>~<표 55>, 부록 A~D, 가설 H1~H4: H2는 compsp + 조각 몫 나눔, H4는 "실질적 차이만큼 낮지 않음", 문단 가중 계수는 부록 A 제4절의 탐색 분석)입니다. 4~10절은 그 절을 쓴 날의 기록이라, 그 안의 표 번호·가설 번호와 LinearRAG 값은 그때의 것(연결 규칙 보정 전)이고, 4~9절의 admin full·hard 값은 옛 집합(279·103문항) 기준입니다(각 절 머리의 표시 참조). 옛 집합의 질의·문항별 결과·스크립트는 현재 트리에서 뺐고 git 이력(커밋 d33fc60 까지)에 있습니다.
+이 안내문의 표 번호·부록 글자·가설 번호는 원고 42단계(2026-12-16) 번호(<표 1>~<표 55>, 부록 A~D, 가설 H1~H4: H2는 compsp + 조각 몫 나눔, H4는 "실질적 차이만큼 낮지 않음", 문단 가중 계수는 부록 A 제4절의 탐색 분석)입니다. 4~10절은 그 절을 쓴 날의 기록이라, 그 안의 표 번호·가설 번호와 LinearRAG 값은 그때의 것(연결 규칙 보정 전)이고, 4~9절의 admin full·hard 값은 옛 집합(279·103문항) 기준입니다(각 절 머리의 표시 참조). 옛 집합의 질의·문항별 결과·스크립트는 현재 트리에서 뺐고 git 이력(커밋 d33fc60 까지)에 있습니다.
 
 ## 재현 수준
 
@@ -95,14 +95,15 @@ python linkfix_before_after.py  # 제4장 제1절의 연결 규칙 보정 전후
 python cost.py                # 부록 B <표 44> 토큰, GPU-시간·화폐 환산(제4장 제4절 1항), wiki_ko·행정문서 full의 증분 비용-효과비(제4장 제4절 3항), <표 25>
 python pnw_sweep.py           # 부록 A <표 41>의 최고 계수, <그림 4>, 계수별 R@5 원자료, 최고점의 정답률 확인(부록 A 제4절)
 python h5_tests.py            # 부록 A <표 41> 계열별 결과(①~④), 정점 위치 부트스트랩(부록 A 제4절)
-python supplementary_analysis.py  # 부록 C <표 49> 필터 통과·제거 문항, <표 51> 판정 비교의 지표별 검정, 3.2절 GPT-Acc와 Contain의 일치, 3.3절 격차
+python supplementary_analysis.py  # 부록 C <표 49> 필터 통과·제거 문항, 판정 비교의 지표별 검정(41단계 전의 비교 목록 34개), 3.2절 GPT-Acc와 Contain의 일치, 3.3절 격차(세 집합)
+python contain_check.py       # 부록 C <표 51> 판정 비교 100개의 GPT-Acc·Contain 검정, H4를 Contain으로 판정(제4장 제5절), 문항 단위 일치(부록 C 3.2절)(먼저 item_level_csv.py)
 python category_distribution.py   # 제3장 제2절 2항의 카테고리 분포(서로 다른 정답 문서 기준). 복원한 원천 문서가 없으면 저장된 집계를 보여 줌
 python item_level_csv.py      # 제출용 문항별 결과 CSV 3개와 데이터 딕셔너리 → item_level/
 ```
 
 금융·법률 문서와 판례를 포함한 네 코퍼스의 표(<표 27>~<표 32>, 부록 A <표 42>, 제4장 제6절, 부록 D)는 9절의 `corpora_tables.py`·`corpora_h4.py`·`four_corpora.py`·`corpora_ch5.py`·`law_gain_compare.py`가 냅니다. 이 가운데 행정문서 열(<표 29>·<표 30>, 부록 A <표 42>, 새로 맞힘·잃음, 코퍼스 사이 이득 비교, 일곱 집합 격차)도 새 집합에서 셉니다.
 
-- **스크립트와 원고 표의 대응**(원고 41단계, 2026-12-14)
+- **스크립트와 원고 표의 대응**(원고 42단계, 2026-12-16)
   - `integrated_table.py` → `RESULTS.md`: 통합 결과표 전체(17개 시스템 + 탐색 조건 6행).
   - `h2_piecewt_tests.py`: <표 21>·<표 30>(H2: compsp + 조각 몫 나눔 대 comp·noun·compsp)과 141.6 규칙의 판정. `h4_noninferiority.py`: <표 26>(H4). `rq3_selection.py`: <표 34>(RQ3 방식 선택). `linkfix_before_after.py`: 제4장 제1절의 연결 규칙 보정 전후(11절) 원고는 이 표를 싣지 않고 제4장 제1절에서 이 파일을 가리킵니다. 원고 <표 19>의 행은 모두 이 표에 있습니다
   - `h1_vanilla_tests.py`: <표 20>의 Vanilla RAG와의 비교 행, <표 29>의 wiki_ko·admin full 열. 판정용 비교는 comp·gazcomp(PMI) × wiki_ko·admin full GPT-Acc(코퍼스마다 0.05/2). 보고용 compsp·대표 구성 블록은 원고 미수록
@@ -111,7 +112,8 @@ python item_level_csv.py      # 제출용 문항별 결과 CSV 3개와 데이터
   - `hypothesis_revision_tests.py`: 부록 A <표 37>, <표 24>의 wiki noun 행, 증류 사전 대 HippoRAG2 그래프(제4장 제4절 3항, 원고에서 빠진 표), 부록 A 제3절 본문의 검색 조정 구성 대 HippoRAG2
   - `cost.py`: 부록 B <표 44>, 제4장 제4절 1항·3항의 환산 금액과 증분 비용-효과비(행정문서 full: 대표 조건 대비 초기 색인 1,470~3,636회, 필터 66~164회), <표 25>
   - `pnw_sweep.py`·`h5_tests.py`: 부록 A <표 41>, <그림 4>, 부록 A 제4절의 정답률 확인과 부트스트랩 비율(파일 이름은 옛 가설 번호 그대로. 계수는 41단계부터 가설이 아니라 탐색 분석)
-  - `supplementary_analysis.py`: 부록 C <표 49>, <표 51>, 3.2절·3.3절의 문단(원고에서 빠진 표 둘)과 제4장 제7절의 판정 지표 교차 확인 수치
+  - `supplementary_analysis.py`: 부록 C <표 49>, 3.2절·3.3절의 문단(원고에서 빠진 표 둘)과 판정 지표 교차 확인 수치. 1절의 지표별 검정은 41단계 전의 비교 목록 34개이며, 원고 42단계 <표 51>의 목록은 `contain_check.py`가 낸다
+  - `contain_check.py`: 부록 C <표 51>(원고 42단계)과 3.1·3.2절, 제4장 제5절의 H4를 Contain으로 판정한 결과, 제4장 제7절 2항의 판정 지표 확인 수치(100개 가운데 88개)
   - `category_distribution.py`: 제3장 제2절 2항 "카테고리 분포" 문단
   - `item_level_csv.py`: 문항별 결과의 긴 형식 CSV(한 행 = 집합 × 시스템 × 문항, 질의·정답 문장 없이 문항 ID로 식별). 집계하면 <표 19>·<표 27>·<표 28>, `RESULTS.md`, 계수별 R@5(부록 A <표 41>·<표 42>)가 되며, 쓴 뒤 기준값(`analysis/reference/`)과 자동 대조. 열 설명은 `item_level_data_dictionary.md`
   - `scripts/admin2/a13_query_usage.py`(결과 `results/track_02/query_llm_usage/admin2_*`): 질의 1건당 31B 사용량(제4장 제4절 1항 "질의 단계 비용" 문단)
@@ -151,7 +153,7 @@ python item_level_csv.py      # 제출용 문항별 결과 CSV 3개와 데이터
 | <표 65> | 통계 사전 대 LLM 증류 사전의 층별 비교 | 39단계에서 옛 집합의 표와 함께 빠짐 | 새 집합의 같은 꼴 비교는 `scripts/admin2/a18_tables_seq1_more.py`(색인 캐시가 필요) |
 | <표 88> | 문서 증가량과 질의량에 따른 한 해의 생성형 LLM 비용 | 부록 C 2.2절 문단 | OpenIE 쪽은 `analysis/cost.py`의 "문서 규모별 GPU 비용". 필터 쪽은 질의 1건당 평균(`results/track_02/query_llm_usage/admin2_filter_summary.json`)에 건수를 곱한 값이라 스크립트 없음 |
 | <표 90> | 정답률(GPT-Acc)과 Contain의 문항 단위 일치 | 부록 C 3.2절 문단 | `analysis/supplementary_analysis.py`(2) |
-| <표 91> | 집합별 최고 정답률과의 격차 | 부록 C 3.3절 문단, 제5장(일곱 집합) | `analysis/supplementary_analysis.py`(4), 일곱 집합은 `analysis/corpora_ch5.py`(반올림한 정답률에서 센 줄) |
+| <표 91> | 집합별 최고 정답률과의 격차 | 부록 C 3.3절 문단, 제5장(일곱 집합) | `analysis/supplementary_analysis.py`(4), 일곱 집합은 `analysis/corpora_ch5.py`(앞 블록, 반올림하지 않은 정답률) |
 | <표 92> | 구현 설정에 따른 관계 그래프의 성능 | 부록 C 제4절 문단(새 집합의 31B·4B 그래프 값) | `analysis/supplementary_analysis.py`(5). wiki_ko의 (나)는 8절의 표 |
 | <표 95> | 금융·법률 문서의 문단 가중 계수 판정 | 부록 D 제2절 문단 | `analysis/corpora_h4.py` |
 | <표 96> | 판례의 문단 가중 계수 판정 | 부록 D 제2절 문단 | `analysis/corpora_h4.py` |
@@ -390,7 +392,7 @@ python supplementary_analysis.py
 
 ### 원고 판과 표 번호
 
-이 안내문의 머리말·1~3절·11절과 `analysis/`의 스크립트는 원고 41단계(2026-12-14) 번호(<표 1>~<표 55>, 부록 A~D, 가설 H1~H4)이고, 4~10절은 쓴 때의 번호(대부분 34단계, 10절은 39단계)입니다. 이전 판의 원고나 이 저장소의 이전 커밋과 견줄 때는 다음을 참고하세요.
+이 안내문의 머리말·1~3절·11절과 `analysis/`의 스크립트는 원고 42단계(2026-12-16) 번호(<표 1>~<표 55>, 부록 A~D, 가설 H1~H4. 41단계와 다른 번호는 <표 35>·<표 36>뿐이고 스크립트는 이 두 표를 가리키지 않으므로, 머리글에 41단계로 적힌 번호도 그대로 맞음)이고, 4~10절은 쓴 때의 번호(대부분 34단계, 10절은 39단계)입니다. 이전 판의 원고나 이 저장소의 이전 커밋과 견줄 때는 다음을 참고하세요.
 
 | 원고 판 | 바뀐 것 | 이 저장소 |
 |:--|:--|:--|
@@ -401,6 +403,7 @@ python supplementary_analysis.py
 | 39단계 (2026-12-12) | 행정문서 다중 도약을 원고 전체에서 새 집합(312·87문항, 한 스레드 값)으로 바꿈. 부록 B(예비실험 상세)와 부록 A 제1~3절을 빼 부록을 A~D(옛 C·D·E → B·C·D), 부록 A의 옛 제4~6절을 제1~3절로, 표를 <표 1>~<표 55>로 다시 매김: 34단계 <표 40>·<표 41> → <표 37>·<표 38>, <표 44>~<표 47> → <표 39>~<표 42>, <표 54>~<표 66> → <표 43>~<표 55>(36번 아래는 그대로), <표 37>·<표 38>·<표 39>·<표 42>·<표 43>·<표 48>~<표 53>은 빠짐(1절 "원고에서 빠진 표") | 2026-12-12 커밋(10절) |
 | 40단계 (2026-12-13) | 표 번호는 그대로. 39단계 값의 검산 반영 | — |
 | 41단계 (2026-12-14) | LinearRAG 연결 규칙 보정(값만 바뀜)과 가설 재구성: H2 = compsp + 조각 몫 나눔, H4 = 실질적 차이만큼 낮지 않음(새 <표 26>), 문단 가중 계수는 부록 A 제4절 탐색 분석, RQ3 = 방식 선택표(새 <표 34>). 39·40단계 <표 26> → 부록 A <표 41>, <표 33> → 부록 A <표 42>, <표 34> → <표 33>, 부록 A <표 42> → <표 40>, 부록 A <표 40>·<표 41>은 빠짐(부록 A 제3절 본문). 나머지 번호는 그대로 | 2026-12-14 커밋(11절) |
+| 42단계 (2026-12-16) | 표 번호는 <표 1>~<표 55> 그대로. 제5장에 새 <표 35>(도입 의사결정 틀)가 들어가 41단계 <표 35> → <표 36>이 되고 41단계 <표 36>은 빠짐. 부록 C <표 51>에 11행을 더함. 결과 값은 그대로, 논문 제목이 바뀜 | 2026-12-16 커밋(`analysis/contain_check.py` 추가) |
 | 34단계 (2026-12-10) | 분량을 줄이며 표 32개와 선행연구 상세 부록을 원고에서 빼 이 저장소로 옮기고, 표를 <표 1>~<표 66>, 부록을 A~E로 다시 매김(옛 부록 B~F가 A~E). 옛 부록 B의 절은 여섯으로 합침(옛 1~4절 → 1절, 5 → 2, 7 → 3, 6·8 → 4, 9 → 5, 10 → 6). 제4장 제3절 4·5항이 4항, 제4절 다섯 항이 세 항, 제5절 2~5항이 2항이 됨 | 1절의 "원고에서 빠진 표", `docs/literature_details.md` |
 
 29·30단계에서 옮긴 표는 다음과 같습니다(34단계 번호).
@@ -799,14 +802,14 @@ python corpora_index_usage.py  # 부록 E <표 66> 색인 사용량과 처리 �
 
 이 저장소를 사용하면 다음 논문을 인용해 주세요. `CITATION.cff`에도 같은 정보가 있습니다.
 
-> 임도환 (2027). 관계 없는 그래프 RAG의 한국어 엔티티 추출 방식별 비용-효과 분석 — LLM 색인 투자는 어디에서 성능으로 이어지는가. 경희대학교 경영학 석사학위논문.
+> 임도환 (2027). 한국어 관계 추출 생략형 Graph RAG의 비용-효과 분석: 엔티티 추출 방식과 LLM 색인 투자 전략을 중심으로. 경희대학교 경영학 석사학위논문.
 >
-> Lim, D. (2027). *A Cost-Effectiveness Analysis of Entity Extraction Methods for Korean in Relation-Free Graph RAG: Where Does Investment in LLM-Based Indexing Translate into Performance?* Master's thesis, Kyung Hee University.
+> Lim, D. (2027). *A Cost-Effectiveness Analysis of Korean Graph RAG without Relation Extraction: Focusing on Entity Extraction Methods and LLM Indexing Investment Strategies.* Master's thesis, Kyung Hee University.
 
 ```bibtex
 @mastersthesis{lim2027nongraphrag,
   author = {임도환},
-  title  = {관계 없는 그래프 RAG의 한국어 엔티티 추출 방식별 비용-효과 분석 — LLM 색인 투자는 어디에서 성능으로 이어지는가},
+  title  = {한국어 관계 추출 생략형 Graph RAG의 비용-효과 분석: 엔티티 추출 방식과 LLM 색인 투자 전략을 중심으로},
   school = {경희대학교},
   type   = {경영학 석사학위논문},
   year   = {2027},
