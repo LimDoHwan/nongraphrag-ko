@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "이 저장소를 사용하면 아래 학위논문을 인용해 주세요. / If you use this repository, please cite the thesis below."
-title: "nongraphRAG-ko: reproduction package for a cost-effectiveness analysis of Korean entity extraction in relation-free graph RAG"
+title: "nongraphRAG-ko: reproduction package for a cost-effectiveness analysis of Korean Graph RAG without relation extraction, focusing on entity extraction methods and LLM indexing investment strategies"
 authors:
   - family-names: "임"
     given-names: "도환"
